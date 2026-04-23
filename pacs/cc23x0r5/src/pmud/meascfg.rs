@@ -2,8 +2,7 @@
 pub type R = crate::R<MeascfgSpec>;
 #[doc = "Register `MEASCFG` writer"]
 pub type W = crate::W<MeascfgSpec>;
-#[doc = "1:0\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Per {
@@ -26,8 +25,7 @@ impl crate::FieldSpec for Per {
     type Ux = u8;
 }
 impl crate::IsEnum for Per {}
-#[doc = "Field `PER` reader - 1:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `PER` reader - Internal. Only to be used through TI provided API."]
 pub type PerR = crate::FieldReader<Per>;
 impl PerR {
     #[doc = "Get enumerated values variant"]
@@ -62,8 +60,7 @@ impl PerR {
         *self == Per::Cont
     }
 }
-#[doc = "Field `PER` writer - 1:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `PER` writer - Internal. Only to be used through TI provided API."]
 pub type PerW<'a, REG> = crate::FieldWriter<'a, REG, 2, Per, crate::Safe>;
 impl<'a, REG> PerW<'a, REG>
 where
@@ -91,26 +88,15 @@ where
         self.variant(Per::Cont)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn per(&self) -> PerR {
         PerR::new((self.bits & 3) as u8)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:1 - 1:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn per(&mut self) -> PerW<MeascfgSpec> {

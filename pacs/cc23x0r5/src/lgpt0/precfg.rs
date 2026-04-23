@@ -2,8 +2,7 @@
 pub type R = crate::R<PrecfgSpec>;
 #[doc = "Register `PRECFG` writer"]
 pub type W = crate::W<PrecfgSpec>;
-#[doc = "1:0\\]
-Prescaler tick source. TICKSRC determines the source which decrements the prescaler.\n\nValue on reset: 0"]
+#[doc = "Prescaler tick source. TICKSRC determines the source which decrements the prescaler.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ticksrc {
@@ -26,8 +25,7 @@ impl crate::FieldSpec for Ticksrc {
     type Ux = u8;
 }
 impl crate::IsEnum for Ticksrc {}
-#[doc = "Field `TICKSRC` reader - 1:0\\]
-Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
+#[doc = "Field `TICKSRC` reader - Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
 pub type TicksrcR = crate::FieldReader<Ticksrc>;
 impl TicksrcR {
     #[doc = "Get enumerated values variant"]
@@ -62,8 +60,7 @@ impl TicksrcR {
         *self == Ticksrc::Clk
     }
 }
-#[doc = "Field `TICKSRC` writer - 1:0\\]
-Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
+#[doc = "Field `TICKSRC` writer - Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
 pub type TicksrcW<'a, REG> = crate::FieldWriter<'a, REG, 2, Ticksrc, crate::Safe>;
 impl<'a, REG> TicksrcW<'a, REG>
 where
@@ -91,54 +88,30 @@ where
         self.variant(Ticksrc::Clk)
     }
 }
-#[doc = "Field `RESERVED2` reader - 7:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader;
-#[doc = "Field `TICKDIV` reader - 15:8\\]
-Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
+#[doc = "Field `TICKDIV` reader - Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
 pub type TickdivR = crate::FieldReader;
-#[doc = "Field `TICKDIV` writer - 15:8\\]
-Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
+#[doc = "Field `TICKDIV` writer - Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
 pub type TickdivW<'a, REG> = crate::FieldWriter<'a, REG, 8>;
-#[doc = "Field `RESERVED16` reader - 31:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved16R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
+    #[doc = "Bits 0:1 - Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
     #[inline(always)]
     pub fn ticksrc(&self) -> TicksrcR {
         TicksrcR::new((self.bits & 3) as u8)
     }
-    #[doc = "Bits 2:7 - 7:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new(((self.bits >> 2) & 0x3f) as u8)
-    }
-    #[doc = "Bits 8:15 - 15:8\\]
-Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
+    #[doc = "Bits 8:15 - Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
     #[inline(always)]
     pub fn tickdiv(&self) -> TickdivR {
         TickdivR::new(((self.bits >> 8) & 0xff) as u8)
     }
-    #[doc = "Bits 16:31 - 31:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved16(&self) -> Reserved16R {
-        Reserved16R::new(((self.bits >> 16) & 0xffff) as u16)
-    }
 }
 impl W {
-    #[doc = "Bits 0:1 - 1:0\\]
-Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
+    #[doc = "Bits 0:1 - Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
     #[inline(always)]
     #[must_use]
     pub fn ticksrc(&mut self) -> TicksrcW<PrecfgSpec> {
         TicksrcW::new(self, 0)
     }
-    #[doc = "Bits 8:15 - 15:8\\]
-Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
+    #[doc = "Bits 8:15 - Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
     #[inline(always)]
     #[must_use]
     pub fn tickdiv(&mut self) -> TickdivW<PrecfgSpec> {

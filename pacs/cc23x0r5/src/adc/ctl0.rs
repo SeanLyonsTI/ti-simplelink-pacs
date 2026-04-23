@@ -2,11 +2,10 @@
 pub type R = crate::R<Ctl0Spec>;
 #[doc = "Register `CTL0` writer"]
 pub type W = crate::W<Ctl0Spec>;
-#[doc = "0:0\\]
-Enable conversion\n\nValue on reset: 0"]
+#[doc = "Enable conversion\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Enc {
-    #[doc = "1: Conversion enabled. ADC sequencer waits for valid trigger (software or hardware)."]
+    #[doc = "1: Conversion enabled. ADC sequencer waits for the programmed trigger (software or hardware)."]
     On = 1,
     #[doc = "0: Conversion disabled. ENC change from ON to OFF will abort single or repeat sequence on a MEMCTLx boundary. The current conversion will finish and result stored in corresponding MEMRESx."]
     Off = 0,
@@ -17,8 +16,7 @@ impl From<Enc> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ENC` reader - 0:0\\]
-Enable conversion"]
+#[doc = "Field `ENC` reader - Enable conversion"]
 pub type EncR = crate::BitReader<Enc>;
 impl EncR {
     #[doc = "Get enumerated values variant"]
@@ -29,7 +27,7 @@ impl EncR {
             false => Enc::Off,
         }
     }
-    #[doc = "Conversion enabled. ADC sequencer waits for valid trigger (software or hardware)."]
+    #[doc = "Conversion enabled. ADC sequencer waits for the programmed trigger (software or hardware)."]
     #[inline(always)]
     pub fn is_on(&self) -> bool {
         *self == Enc::On
@@ -40,14 +38,13 @@ impl EncR {
         *self == Enc::Off
     }
 }
-#[doc = "Field `ENC` writer - 0:0\\]
-Enable conversion"]
+#[doc = "Field `ENC` writer - Enable conversion"]
 pub type EncW<'a, REG> = crate::BitWriter<'a, REG, Enc>;
 impl<'a, REG> EncW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Conversion enabled. ADC sequencer waits for valid trigger (software or hardware)."]
+    #[doc = "Conversion enabled. ADC sequencer waits for the programmed trigger (software or hardware)."]
     #[inline(always)]
     pub fn on(self) -> &'a mut crate::W<REG> {
         self.variant(Enc::On)
@@ -58,11 +55,7 @@ where
         self.variant(Enc::Off)
     }
 }
-#[doc = "Field `RESERVED1` reader - 15:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u16>;
-#[doc = "16:16\\]
-Power down policy\n\nValue on reset: 0"]
+#[doc = "Power down policy\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pwrdn {
     #[doc = "1: ADC remains powered on as long as it is enabled through software."]
@@ -76,8 +69,7 @@ impl From<Pwrdn> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PWRDN` reader - 16:16\\]
-Power down policy"]
+#[doc = "Field `PWRDN` reader - Power down policy"]
 pub type PwrdnR = crate::BitReader<Pwrdn>;
 impl PwrdnR {
     #[doc = "Get enumerated values variant"]
@@ -99,8 +91,7 @@ impl PwrdnR {
         *self == Pwrdn::Auto
     }
 }
-#[doc = "Field `PWRDN` writer - 16:16\\]
-Power down policy"]
+#[doc = "Field `PWRDN` writer - Power down policy"]
 pub type PwrdnW<'a, REG> = crate::BitWriter<'a, REG, Pwrdn>;
 impl<'a, REG> PwrdnW<'a, REG>
 where
@@ -117,11 +108,7 @@ where
         self.variant(Pwrdn::Auto)
     }
 }
-#[doc = "Field `RESERVED17` reader - 23:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved17R = crate::FieldReader;
-#[doc = "26:24\\]
-Sample clock divider\n\nValue on reset: 0"]
+#[doc = "Sample clock divider\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Sclkdiv {
@@ -152,8 +139,7 @@ impl crate::FieldSpec for Sclkdiv {
     type Ux = u8;
 }
 impl crate::IsEnum for Sclkdiv {}
-#[doc = "Field `SCLKDIV` reader - 26:24\\]
-Sample clock divider"]
+#[doc = "Field `SCLKDIV` reader - Sample clock divider"]
 pub type SclkdivR = crate::FieldReader<Sclkdiv>;
 impl SclkdivR {
     #[doc = "Get enumerated values variant"]
@@ -212,8 +198,7 @@ impl SclkdivR {
         *self == Sclkdiv::DivBy1
     }
 }
-#[doc = "Field `SCLKDIV` writer - 26:24\\]
-Sample clock divider"]
+#[doc = "Field `SCLKDIV` writer - Sample clock divider"]
 pub type SclkdivW<'a, REG> = crate::FieldWriter<'a, REG, 3, Sclkdiv, crate::Safe>;
 impl<'a, REG> SclkdivW<'a, REG>
 where
@@ -261,64 +246,37 @@ where
         self.variant(Sclkdiv::DivBy1)
     }
 }
-#[doc = "Field `RESERVED27` reader - 31:27\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved27R = crate::FieldReader;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Enable conversion"]
+    #[doc = "Bit 0 - Enable conversion"]
     #[inline(always)]
     pub fn enc(&self) -> EncR {
         EncR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:15 - 15:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new(((self.bits >> 1) & 0x7fff) as u16)
-    }
-    #[doc = "Bit 16 - 16:16\\]
-Power down policy"]
+    #[doc = "Bit 16 - Power down policy"]
     #[inline(always)]
     pub fn pwrdn(&self) -> PwrdnR {
         PwrdnR::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bits 17:23 - 23:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved17(&self) -> Reserved17R {
-        Reserved17R::new(((self.bits >> 17) & 0x7f) as u8)
-    }
-    #[doc = "Bits 24:26 - 26:24\\]
-Sample clock divider"]
+    #[doc = "Bits 24:26 - Sample clock divider"]
     #[inline(always)]
     pub fn sclkdiv(&self) -> SclkdivR {
         SclkdivR::new(((self.bits >> 24) & 7) as u8)
     }
-    #[doc = "Bits 27:31 - 31:27\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved27(&self) -> Reserved27R {
-        Reserved27R::new(((self.bits >> 27) & 0x1f) as u8)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Enable conversion"]
+    #[doc = "Bit 0 - Enable conversion"]
     #[inline(always)]
     #[must_use]
     pub fn enc(&mut self) -> EncW<Ctl0Spec> {
         EncW::new(self, 0)
     }
-    #[doc = "Bit 16 - 16:16\\]
-Power down policy"]
+    #[doc = "Bit 16 - Power down policy"]
     #[inline(always)]
     #[must_use]
     pub fn pwrdn(&mut self) -> PwrdnW<Ctl0Spec> {
         PwrdnW::new(self, 16)
     }
-    #[doc = "Bits 24:26 - 26:24\\]
-Sample clock divider"]
+    #[doc = "Bits 24:26 - Sample clock divider"]
     #[inline(always)]
     #[must_use]
     pub fn sclkdiv(&mut self) -> SclkdivW<Ctl0Spec> {

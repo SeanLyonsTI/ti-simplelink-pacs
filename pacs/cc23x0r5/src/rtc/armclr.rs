@@ -2,8 +2,7 @@
 pub type R = crate::R<ArmclrSpec>;
 #[doc = "Register `ARMCLR` writer"]
 pub type W = crate::W<ArmclrSpec>;
-#[doc = "0:0\\]
-Disarming Channel 0\n\nValue on reset: 0"]
+#[doc = "Disarming Channel 0\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ch0 {
     #[doc = "1: Set channel in UNARMED state without triggering event unless a compare event happens in the same cycle"]
@@ -17,8 +16,7 @@ impl From<Ch0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CH0` reader - 0:0\\]
-Disarming Channel 0"]
+#[doc = "Field `CH0` reader - Disarming Channel 0"]
 pub type Ch0R = crate::BitReader<Ch0>;
 impl Ch0R {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl Ch0R {
         *self == Ch0::Noeff
     }
 }
-#[doc = "Field `CH0` writer - 0:0\\]
-Disarming Channel 0"]
+#[doc = "Field `CH0` writer - Disarming Channel 0"]
 pub type Ch0W<'a, REG> = crate::BitWriter<'a, REG, Ch0>;
 impl<'a, REG> Ch0W<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Ch0::Noeff)
     }
 }
-#[doc = "1:1\\]
-Disarming Channel 1\n\nValue on reset: 0"]
+#[doc = "Disarming Channel 1\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ch1 {
     #[doc = "1: Set channel in UNARMED state without triggering event unless a capture event happens in the same cycle"]
@@ -73,8 +69,7 @@ impl From<Ch1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CH1` reader - 1:1\\]
-Disarming Channel 1"]
+#[doc = "Field `CH1` reader - Disarming Channel 1"]
 pub type Ch1R = crate::BitReader<Ch1>;
 impl Ch1R {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl Ch1R {
         *self == Ch1::Noeff
     }
 }
-#[doc = "Field `CH1` writer - 1:1\\]
-Disarming Channel 1"]
+#[doc = "Field `CH1` writer - Disarming Channel 1"]
 pub type Ch1W<'a, REG> = crate::BitWriter<'a, REG, Ch1>;
 impl<'a, REG> Ch1W<'a, REG>
 where
@@ -114,39 +108,26 @@ where
         self.variant(Ch1::Noeff)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Disarming Channel 0"]
+    #[doc = "Bit 0 - Disarming Channel 0"]
     #[inline(always)]
     pub fn ch0(&self) -> Ch0R {
         Ch0R::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Disarming Channel 1"]
+    #[doc = "Bit 1 - Disarming Channel 1"]
     #[inline(always)]
     pub fn ch1(&self) -> Ch1R {
         Ch1R::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Disarming Channel 0"]
+    #[doc = "Bit 0 - Disarming Channel 0"]
     #[inline(always)]
     #[must_use]
     pub fn ch0(&mut self) -> Ch0W<ArmclrSpec> {
         Ch0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Disarming Channel 1"]
+    #[doc = "Bit 1 - Disarming Channel 1"]
     #[inline(always)]
     #[must_use]
     pub fn ch1(&mut self) -> Ch1W<ArmclrSpec> {

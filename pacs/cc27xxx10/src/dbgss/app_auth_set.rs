@@ -1,0 +1,129 @@
+#[doc = "Register `APP_AUTH_SET` writer"]
+pub type W = crate::W<AppAuthSetSpec>;
+#[doc = "Sets DBGEN bit in APP_AUTH register.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Dbgen {
+    #[doc = "1: Sets DBGEN"]
+    Set = 1,
+    #[doc = "0: Writing 0 has no effect"]
+    Noeff = 0,
+}
+impl From<Dbgen> for bool {
+    #[inline(always)]
+    fn from(variant: Dbgen) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `DBGEN` writer - Sets DBGEN bit in APP_AUTH register."]
+pub type DbgenW<'a, REG> = crate::BitWriter<'a, REG, Dbgen>;
+impl<'a, REG> DbgenW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Sets DBGEN"]
+    #[inline(always)]
+    pub fn set_(self) -> &'a mut crate::W<REG> {
+        self.variant(Dbgen::Set)
+    }
+    #[doc = "Writing 0 has no effect"]
+    #[inline(always)]
+    pub fn noeff(self) -> &'a mut crate::W<REG> {
+        self.variant(Dbgen::Noeff)
+    }
+}
+#[doc = "Sets NIDEN bit in \\[APP_AUTH \\]register.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Niden {
+    #[doc = "1: Sets NIDEN"]
+    Set = 1,
+    #[doc = "0: Writing 0 has no effect"]
+    Noeff = 0,
+}
+impl From<Niden> for bool {
+    #[inline(always)]
+    fn from(variant: Niden) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `NIDEN` writer - Sets NIDEN bit in \\[APP_AUTH \\]register."]
+pub type NidenW<'a, REG> = crate::BitWriter<'a, REG, Niden>;
+impl<'a, REG> NidenW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Sets NIDEN"]
+    #[inline(always)]
+    pub fn set_(self) -> &'a mut crate::W<REG> {
+        self.variant(Niden::Set)
+    }
+    #[doc = "Writing 0 has no effect"]
+    #[inline(always)]
+    pub fn noeff(self) -> &'a mut crate::W<REG> {
+        self.variant(Niden::Noeff)
+    }
+}
+#[doc = "This field must be configured with 0x39 in order to access this register.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Key {
+    #[doc = "57: Write this value 0x39 to unlock writing to the APP_AUTH_SET register"]
+    _ToUnlockW_ = 57,
+}
+impl From<Key> for u8 {
+    #[inline(always)]
+    fn from(variant: Key) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Key {
+    type Ux = u8;
+}
+impl crate::IsEnum for Key {}
+#[doc = "Field `KEY` writer - This field must be configured with 0x39 in order to access this register."]
+pub type KeyW<'a, REG> = crate::FieldWriter<'a, REG, 8, Key>;
+impl<'a, REG> KeyW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u8>,
+{
+    #[doc = "Write this value 0x39 to unlock writing to the APP_AUTH_SET register"]
+    #[inline(always)]
+    pub fn _to_unlock_w_(self) -> &'a mut crate::W<REG> {
+        self.variant(Key::_ToUnlockW_)
+    }
+}
+impl W {
+    #[doc = "Bit 0 - Sets DBGEN bit in APP_AUTH register."]
+    #[inline(always)]
+    #[must_use]
+    pub fn dbgen(&mut self) -> DbgenW<AppAuthSetSpec> {
+        DbgenW::new(self, 0)
+    }
+    #[doc = "Bit 1 - Sets NIDEN bit in \\[APP_AUTH \\]register."]
+    #[inline(always)]
+    #[must_use]
+    pub fn niden(&mut self) -> NidenW<AppAuthSetSpec> {
+        NidenW::new(self, 1)
+    }
+    #[doc = "Bits 24:31 - This field must be configured with 0x39 in order to access this register."]
+    #[inline(always)]
+    #[must_use]
+    pub fn key(&mut self) -> KeyW<AppAuthSetSpec> {
+        KeyW::new(self, 24)
+    }
+}
+#[doc = "This register is used for setting bits in APP_AUTH register. This register is configured and locked during device boot.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`app_auth_set::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct AppAuthSetSpec;
+impl crate::RegisterSpec for AppAuthSetSpec {
+    type Ux = u32;
+}
+#[doc = "`write(|w| ..)` method takes [`app_auth_set::W`](W) writer structure"]
+impl crate::Writable for AppAuthSetSpec {
+    type Safety = crate::Unsafe;
+    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+}
+#[doc = "`reset()` method sets APP_AUTH_SET to value 0"]
+impl crate::Resettable for AppAuthSetSpec {
+    const RESET_VALUE: u32 = 0;
+}

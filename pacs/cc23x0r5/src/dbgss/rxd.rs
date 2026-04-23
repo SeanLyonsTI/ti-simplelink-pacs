@@ -2,23 +2,19 @@
 pub type R = crate::R<RxdSpec>;
 #[doc = "Register `RXD` writer"]
 pub type W = crate::W<RxdSpec>;
-#[doc = "Field `VAL` reader - 31:0\\]
-SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+#[doc = "Field `VAL` reader - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
 pub type ValR = crate::FieldReader<u32>;
-#[doc = "Field `VAL` writer - 31:0\\]
-SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+#[doc = "Field `VAL` writer - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+    #[doc = "Bits 0:31 - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+    #[doc = "Bits 0:31 - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<RxdSpec> {

@@ -2,11 +2,7 @@
 pub type R = crate::R<LfincctlSpec>;
 #[doc = "Register `LFINCCTL` writer"]
 pub type W = crate::W<LfincctlSpec>;
-#[doc = "Field `RESERVED0` reader - 1:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved0R = crate::FieldReader;
-#[doc = "2:2\\]
-Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY.\n\nValue on reset: 1"]
+#[doc = "Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Softrstrt {
     #[doc = "1: Use soft gearing restarts"]
@@ -20,8 +16,7 @@ impl From<Softrstrt> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SOFTRSTRT` reader - 2:2\\]
-Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
+#[doc = "Field `SOFTRSTRT` reader - Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
 pub type SoftrstrtR = crate::BitReader<Softrstrt>;
 impl SoftrstrtR {
     #[doc = "Get enumerated values variant"]
@@ -43,8 +38,7 @@ impl SoftrstrtR {
         *self == Softrstrt::Off
     }
 }
-#[doc = "Field `SOFTRSTRT` writer - 2:2\\]
-Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
+#[doc = "Field `SOFTRSTRT` writer - Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
 pub type SoftrstrtW<'a, REG> = crate::BitWriter<'a, REG, Softrstrt>;
 impl<'a, REG> SoftrstrtW<'a, REG>
 where
@@ -61,8 +55,7 @@ where
         self.variant(Softrstrt::Off)
     }
 }
-#[doc = "4:3\\]
-Controls gearing restart of the LFINC filter.\n\nValue on reset: 2"]
+#[doc = "Controls gearing restart of the LFINC filter.\n\nValue on reset: 2"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Gearrstrt {
@@ -83,8 +76,7 @@ impl crate::FieldSpec for Gearrstrt {
     type Ux = u8;
 }
 impl crate::IsEnum for Gearrstrt {}
-#[doc = "Field `GEARRSTRT` reader - 4:3\\]
-Controls gearing restart of the LFINC filter."]
+#[doc = "Field `GEARRSTRT` reader - Controls gearing restart of the LFINC filter."]
 pub type GearrstrtR = crate::FieldReader<Gearrstrt>;
 impl GearrstrtR {
     #[doc = "Get enumerated values variant"]
@@ -113,8 +105,7 @@ impl GearrstrtR {
         *self == Gearrstrt::Never
     }
 }
-#[doc = "Field `GEARRSTRT` writer - 4:3\\]
-Controls gearing restart of the LFINC filter."]
+#[doc = "Field `GEARRSTRT` writer - Controls gearing restart of the LFINC filter."]
 pub type GearrstrtW<'a, REG> = crate::FieldWriter<'a, REG, 2, Gearrstrt>;
 impl<'a, REG> GearrstrtW<'a, REG>
 where
@@ -137,8 +128,7 @@ where
         self.variant(Gearrstrt::Never)
     }
 }
-#[doc = "6:5\\]
-Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR.\n\nValue on reset: 0"]
+#[doc = "Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Errthr {
@@ -161,8 +151,7 @@ impl crate::FieldSpec for Errthr {
     type Ux = u8;
 }
 impl crate::IsEnum for Errthr {}
-#[doc = "Field `ERRTHR` reader - 6:5\\]
-Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
+#[doc = "Field `ERRTHR` reader - Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
 pub type ErrthrR = crate::FieldReader<Errthr>;
 impl ErrthrR {
     #[doc = "Get enumerated values variant"]
@@ -197,8 +186,7 @@ impl ErrthrR {
         *self == Errthr::Large
     }
 }
-#[doc = "Field `ERRTHR` writer - 6:5\\]
-Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
+#[doc = "Field `ERRTHR` writer - Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
 pub type ErrthrW<'a, REG> = crate::FieldWriter<'a, REG, 2, Errthr, crate::Safe>;
 impl<'a, REG> ErrthrW<'a, REG>
 where
@@ -226,8 +214,7 @@ where
         self.variant(Errthr::Large)
     }
 }
-#[doc = "7:7\\]
-Controls the final gear of the LFINC filter.\n\nValue on reset: 0"]
+#[doc = "Controls the final gear of the LFINC filter.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Stopgear {
     #[doc = "1: Highest final gear. Best dynamic frequency tracking, but higher variation in filter value."]
@@ -241,8 +228,7 @@ impl From<Stopgear> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `STOPGEAR` reader - 7:7\\]
-Controls the final gear of the LFINC filter."]
+#[doc = "Field `STOPGEAR` reader - Controls the final gear of the LFINC filter."]
 pub type StopgearR = crate::BitReader<Stopgear>;
 impl StopgearR {
     #[doc = "Get enumerated values variant"]
@@ -264,8 +250,7 @@ impl StopgearR {
         *self == Stopgear::Low
     }
 }
-#[doc = "Field `STOPGEAR` writer - 7:7\\]
-Controls the final gear of the LFINC filter."]
+#[doc = "Field `STOPGEAR` writer - Controls the final gear of the LFINC filter."]
 pub type StopgearW<'a, REG> = crate::BitWriter<'a, REG, Stopgear>;
 impl<'a, REG> StopgearW<'a, REG>
 where
@@ -282,17 +267,11 @@ where
         self.variant(Stopgear::Low)
     }
 }
-#[doc = "Field `INT` reader - 29:8\\]
-Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
+#[doc = "Field `INT` reader - Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
 pub type IntR = crate::FieldReader<u32>;
-#[doc = "Field `INT` writer - 29:8\\]
-Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
+#[doc = "Field `INT` writer - Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
 pub type IntW<'a, REG> = crate::FieldWriter<'a, REG, 22, u32>;
-#[doc = "Field `RESERVED30` reader - 30:30\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved30R = crate::BitReader;
-#[doc = "31:31\\]
-Controls if the LFINC filter prevents STANBY entry until settled.\n\nValue on reset: 1"]
+#[doc = "Controls if the LFINC filter prevents STANBY entry until settled.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Preventstby {
     #[doc = "1: Enable. Prevent STANDBY entry."]
@@ -306,8 +285,7 @@ impl From<Preventstby> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PREVENTSTBY` reader - 31:31\\]
-Controls if the LFINC filter prevents STANBY entry until settled."]
+#[doc = "Field `PREVENTSTBY` reader - Controls if the LFINC filter prevents STANBY entry until settled."]
 pub type PreventstbyR = crate::BitReader<Preventstby>;
 impl PreventstbyR {
     #[doc = "Get enumerated values variant"]
@@ -329,8 +307,7 @@ impl PreventstbyR {
         *self == Preventstby::Off
     }
 }
-#[doc = "Field `PREVENTSTBY` writer - 31:31\\]
-Controls if the LFINC filter prevents STANBY entry until settled."]
+#[doc = "Field `PREVENTSTBY` writer - Controls if the LFINC filter prevents STANBY entry until settled."]
 pub type PreventstbyW<'a, REG> = crate::BitWriter<'a, REG, Preventstby>;
 impl<'a, REG> PreventstbyW<'a, REG>
 where
@@ -348,93 +325,69 @@ where
     }
 }
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new((self.bits & 3) as u8)
-    }
-    #[doc = "Bit 2 - 2:2\\]
-Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
+    #[doc = "Bit 2 - Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
     #[inline(always)]
     pub fn softrstrt(&self) -> SoftrstrtR {
         SoftrstrtR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bits 3:4 - 4:3\\]
-Controls gearing restart of the LFINC filter."]
+    #[doc = "Bits 3:4 - Controls gearing restart of the LFINC filter."]
     #[inline(always)]
     pub fn gearrstrt(&self) -> GearrstrtR {
         GearrstrtR::new(((self.bits >> 3) & 3) as u8)
     }
-    #[doc = "Bits 5:6 - 6:5\\]
-Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
+    #[doc = "Bits 5:6 - Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
     #[inline(always)]
     pub fn errthr(&self) -> ErrthrR {
         ErrthrR::new(((self.bits >> 5) & 3) as u8)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Controls the final gear of the LFINC filter."]
+    #[doc = "Bit 7 - Controls the final gear of the LFINC filter."]
     #[inline(always)]
     pub fn stopgear(&self) -> StopgearR {
         StopgearR::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bits 8:29 - 29:8\\]
-Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
+    #[doc = "Bits 8:29 - Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
     #[inline(always)]
     pub fn int(&self) -> IntR {
         IntR::new((self.bits >> 8) & 0x003f_ffff)
     }
-    #[doc = "Bit 30 - 30:30\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved30(&self) -> Reserved30R {
-        Reserved30R::new(((self.bits >> 30) & 1) != 0)
-    }
-    #[doc = "Bit 31 - 31:31\\]
-Controls if the LFINC filter prevents STANBY entry until settled."]
+    #[doc = "Bit 31 - Controls if the LFINC filter prevents STANBY entry until settled."]
     #[inline(always)]
     pub fn preventstby(&self) -> PreventstbyR {
         PreventstbyR::new(((self.bits >> 31) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bit 2 - 2:2\\]
-Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
+    #[doc = "Bit 2 - Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
     #[inline(always)]
     #[must_use]
     pub fn softrstrt(&mut self) -> SoftrstrtW<LfincctlSpec> {
         SoftrstrtW::new(self, 2)
     }
-    #[doc = "Bits 3:4 - 4:3\\]
-Controls gearing restart of the LFINC filter."]
+    #[doc = "Bits 3:4 - Controls gearing restart of the LFINC filter."]
     #[inline(always)]
     #[must_use]
     pub fn gearrstrt(&mut self) -> GearrstrtW<LfincctlSpec> {
         GearrstrtW::new(self, 3)
     }
-    #[doc = "Bits 5:6 - 6:5\\]
-Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
+    #[doc = "Bits 5:6 - Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
     #[inline(always)]
     #[must_use]
     pub fn errthr(&mut self) -> ErrthrW<LfincctlSpec> {
         ErrthrW::new(self, 5)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Controls the final gear of the LFINC filter."]
+    #[doc = "Bit 7 - Controls the final gear of the LFINC filter."]
     #[inline(always)]
     #[must_use]
     pub fn stopgear(&mut self) -> StopgearW<LfincctlSpec> {
         StopgearW::new(self, 7)
     }
-    #[doc = "Bits 8:29 - 29:8\\]
-Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
+    #[doc = "Bits 8:29 - Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
     #[inline(always)]
     #[must_use]
     pub fn int(&mut self) -> IntW<LfincctlSpec> {
         IntW::new(self, 8)
     }
-    #[doc = "Bit 31 - 31:31\\]
-Controls if the LFINC filter prevents STANBY entry until settled."]
+    #[doc = "Bit 31 - Controls if the LFINC filter prevents STANBY entry until settled."]
     #[inline(always)]
     #[must_use]
     pub fn preventstby(&mut self) -> PreventstbyW<LfincctlSpec> {

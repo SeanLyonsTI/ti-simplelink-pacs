@@ -2,8 +2,7 @@
 pub type R = crate::R<SysfsetSpec>;
 #[doc = "Register `SYSFSET` writer"]
 pub type W = crate::W<SysfsetSpec>;
-#[doc = "0:0\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Flag0 {
     #[doc = "1: Internal. Only to be used through TI provided API."]
@@ -17,8 +16,7 @@ impl From<Flag0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FLAG0` writer - 0:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `FLAG0` writer - Internal. Only to be used through TI provided API."]
 pub type Flag0W<'a, REG> = crate::BitWriter<'a, REG, Flag0>;
 impl<'a, REG> Flag0W<'a, REG>
 where
@@ -35,8 +33,7 @@ where
         self.variant(Flag0::Noeff)
     }
 }
-#[doc = "1:1\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Flag1 {
     #[doc = "1: Internal. Only to be used through TI provided API."]
@@ -50,8 +47,7 @@ impl From<Flag1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FLAG1` writer - 1:1\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `FLAG1` writer - Internal. Only to be used through TI provided API."]
 pub type Flag1W<'a, REG> = crate::BitWriter<'a, REG, Flag1>;
 impl<'a, REG> Flag1W<'a, REG>
 where
@@ -68,8 +64,7 @@ where
         self.variant(Flag1::Noeff)
     }
 }
-#[doc = "2:2\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Flag2 {
     #[doc = "1: Internal. Only to be used through TI provided API."]
@@ -83,8 +78,7 @@ impl From<Flag2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FLAG2` writer - 2:2\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `FLAG2` writer - Internal. Only to be used through TI provided API."]
 pub type Flag2W<'a, REG> = crate::BitWriter<'a, REG, Flag2>;
 impl<'a, REG> Flag2W<'a, REG>
 where
@@ -101,34 +95,20 @@ where
         self.variant(Flag2::Noeff)
     }
 }
-#[doc = "Field `RESERVED3` reader - 31:3\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved3R = crate::FieldReader<u32>;
-impl R {
-    #[doc = "Bits 3:31 - 31:3\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new((self.bits >> 3) & 0x1fff_ffff)
-    }
-}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn flag0(&mut self) -> Flag0W<SysfsetSpec> {
         Flag0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn flag1(&mut self) -> Flag1W<SysfsetSpec> {
         Flag1W::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn flag2(&mut self) -> Flag2W<SysfsetSpec> {

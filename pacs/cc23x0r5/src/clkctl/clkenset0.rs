@@ -2,8 +2,7 @@
 pub type R = crate::R<Clkenset0Spec>;
 #[doc = "Register `CLKENSET0` writer"]
 pub type W = crate::W<Clkenset0Spec>;
-#[doc = "0:0\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Gpio {
     #[doc = "1: Set IP clock enable"]
@@ -17,8 +16,7 @@ impl From<Gpio> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `GPIO` writer - 0:0\\]
-Configure IP clock enable"]
+#[doc = "Field `GPIO` writer - Configure IP clock enable"]
 pub type GpioW<'a, REG> = crate::BitWriter<'a, REG, Gpio>;
 impl<'a, REG> GpioW<'a, REG>
 where
@@ -35,8 +33,7 @@ where
         self.variant(Gpio::ClkUnchgd)
     }
 }
-#[doc = "1:1\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lrfd {
     #[doc = "1: Set IP clock enable"]
@@ -50,8 +47,7 @@ impl From<Lrfd> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LRFD` writer - 1:1\\]
-Configure IP clock enable"]
+#[doc = "Field `LRFD` writer - Configure IP clock enable"]
 pub type LrfdW<'a, REG> = crate::BitWriter<'a, REG, Lrfd>;
 impl<'a, REG> LrfdW<'a, REG>
 where
@@ -68,8 +64,7 @@ where
         self.variant(Lrfd::ClkUnchgd)
     }
 }
-#[doc = "2:2\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Uart0 {
     #[doc = "1: Set IP clock enable"]
@@ -83,8 +78,7 @@ impl From<Uart0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `UART0` writer - 2:2\\]
-Configure IP clock enable"]
+#[doc = "Field `UART0` writer - Configure IP clock enable"]
 pub type Uart0W<'a, REG> = crate::BitWriter<'a, REG, Uart0>;
 impl<'a, REG> Uart0W<'a, REG>
 where
@@ -101,11 +95,7 @@ where
         self.variant(Uart0::ClkUnchgd)
     }
 }
-#[doc = "Field `RESERVED3` reader - 5:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3R = crate::FieldReader;
-#[doc = "6:6\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum I2c0 {
     #[doc = "1: Set IP clock enable"]
@@ -119,8 +109,7 @@ impl From<I2c0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `I2C0` writer - 6:6\\]
-Configure IP clock enable"]
+#[doc = "Field `I2C0` writer - Configure IP clock enable"]
 pub type I2c0W<'a, REG> = crate::BitWriter<'a, REG, I2c0>;
 impl<'a, REG> I2c0W<'a, REG>
 where
@@ -137,11 +126,7 @@ where
         self.variant(I2c0::ClkUnchgd)
     }
 }
-#[doc = "Field `RESERVED7` reader - 9:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved7R = crate::FieldReader;
-#[doc = "10:10\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Spi0 {
     #[doc = "1: Set IP clock enable"]
@@ -155,8 +140,7 @@ impl From<Spi0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SPI0` writer - 10:10\\]
-Configure IP clock enable"]
+#[doc = "Field `SPI0` writer - Configure IP clock enable"]
 pub type Spi0W<'a, REG> = crate::BitWriter<'a, REG, Spi0>;
 impl<'a, REG> Spi0W<'a, REG>
 where
@@ -173,11 +157,7 @@ where
         self.variant(Spi0::ClkUnchgd)
     }
 }
-#[doc = "Field `RESERVED11` reader - 13:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved11R = crate::FieldReader;
-#[doc = "14:14\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Adc0 {
     #[doc = "1: Set IP clock enable"]
@@ -191,8 +171,7 @@ impl From<Adc0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ADC0` writer - 14:14\\]
-Configure IP clock enable"]
+#[doc = "Field `ADC0` writer - Configure IP clock enable"]
 pub type Adc0W<'a, REG> = crate::BitWriter<'a, REG, Adc0>;
 impl<'a, REG> Adc0W<'a, REG>
 where
@@ -209,11 +188,7 @@ where
         self.variant(Adc0::ClkUnchgd)
     }
 }
-#[doc = "Field `RESERVED15` reader - 15:15\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved15R = crate::BitReader;
-#[doc = "16:16\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Laes {
     #[doc = "1: Set IP clock enable"]
@@ -227,8 +202,7 @@ impl From<Laes> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LAES` writer - 16:16\\]
-Configure IP clock enable"]
+#[doc = "Field `LAES` writer - Configure IP clock enable"]
 pub type LaesW<'a, REG> = crate::BitWriter<'a, REG, Laes>;
 impl<'a, REG> LaesW<'a, REG>
 where
@@ -245,8 +219,7 @@ where
         self.variant(Laes::ClkUnchgd)
     }
 }
-#[doc = "17:17\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dma {
     #[doc = "1: Set IP clock enable"]
@@ -260,8 +233,7 @@ impl From<Dma> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DMA` writer - 17:17\\]
-Configure IP clock enable"]
+#[doc = "Field `DMA` writer - Configure IP clock enable"]
 pub type DmaW<'a, REG> = crate::BitWriter<'a, REG, Dma>;
 impl<'a, REG> DmaW<'a, REG>
 where
@@ -278,11 +250,7 @@ where
         self.variant(Dma::ClkUnchgd)
     }
 }
-#[doc = "Field `RESERVED18` reader - 26:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved18R = crate::FieldReader<u16>;
-#[doc = "27:27\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lgpt0 {
     #[doc = "1: Set IP clock enable"]
@@ -296,8 +264,7 @@ impl From<Lgpt0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LGPT0` writer - 27:27\\]
-Configure IP clock enable"]
+#[doc = "Field `LGPT0` writer - Configure IP clock enable"]
 pub type Lgpt0W<'a, REG> = crate::BitWriter<'a, REG, Lgpt0>;
 impl<'a, REG> Lgpt0W<'a, REG>
 where
@@ -314,8 +281,7 @@ where
         self.variant(Lgpt0::ClkUnchgd)
     }
 }
-#[doc = "28:28\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lgpt1 {
     #[doc = "1: Set IP clock enable"]
@@ -329,8 +295,7 @@ impl From<Lgpt1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LGPT1` writer - 28:28\\]
-Configure IP clock enable"]
+#[doc = "Field `LGPT1` writer - Configure IP clock enable"]
 pub type Lgpt1W<'a, REG> = crate::BitWriter<'a, REG, Lgpt1>;
 impl<'a, REG> Lgpt1W<'a, REG>
 where
@@ -347,8 +312,7 @@ where
         self.variant(Lgpt1::ClkUnchgd)
     }
 }
-#[doc = "29:29\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lgpt2 {
     #[doc = "1: Set IP clock enable"]
@@ -362,8 +326,7 @@ impl From<Lgpt2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LGPT2` writer - 29:29\\]
-Configure IP clock enable"]
+#[doc = "Field `LGPT2` writer - Configure IP clock enable"]
 pub type Lgpt2W<'a, REG> = crate::BitWriter<'a, REG, Lgpt2>;
 impl<'a, REG> Lgpt2W<'a, REG>
 where
@@ -380,8 +343,7 @@ where
         self.variant(Lgpt2::ClkUnchgd)
     }
 }
-#[doc = "30:30\\]
-Configure IP clock enable\n\nValue on reset: 0"]
+#[doc = "Configure IP clock enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lgpt3 {
     #[doc = "1: Set IP clock enable"]
@@ -395,8 +357,29 @@ impl From<Lgpt3> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LGPT3` writer - 30:30\\]
-Configure IP clock enable"]
+#[doc = "Field `LGPT3` reader - Configure IP clock enable"]
+pub type Lgpt3R = crate::BitReader<Lgpt3>;
+impl Lgpt3R {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Lgpt3 {
+        match self.bits {
+            true => Lgpt3::ClkSet,
+            false => Lgpt3::ClkUnchgd,
+        }
+    }
+    #[doc = "Set IP clock enable"]
+    #[inline(always)]
+    pub fn is_clk_set(&self) -> bool {
+        *self == Lgpt3::ClkSet
+    }
+    #[doc = "IP clock enable is unchanged"]
+    #[inline(always)]
+    pub fn is_clk_unchgd(&self) -> bool {
+        *self == Lgpt3::ClkUnchgd
+    }
+}
+#[doc = "Field `LGPT3` writer - Configure IP clock enable"]
 pub type Lgpt3W<'a, REG> = crate::BitWriter<'a, REG, Lgpt3>;
 impl<'a, REG> Lgpt3W<'a, REG>
 where
@@ -413,127 +396,81 @@ where
         self.variant(Lgpt3::ClkUnchgd)
     }
 }
-#[doc = "Field `RESERVED31` reader - 31:31\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved31R = crate::BitReader;
 impl R {
-    #[doc = "Bits 3:5 - 5:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
+    #[doc = "Bit 30 - Configure IP clock enable"]
     #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new(((self.bits >> 3) & 7) as u8)
-    }
-    #[doc = "Bits 7:9 - 9:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved7(&self) -> Reserved7R {
-        Reserved7R::new(((self.bits >> 7) & 7) as u8)
-    }
-    #[doc = "Bits 11:13 - 13:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved11(&self) -> Reserved11R {
-        Reserved11R::new(((self.bits >> 11) & 7) as u8)
-    }
-    #[doc = "Bit 15 - 15:15\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved15(&self) -> Reserved15R {
-        Reserved15R::new(((self.bits >> 15) & 1) != 0)
-    }
-    #[doc = "Bits 18:26 - 26:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved18(&self) -> Reserved18R {
-        Reserved18R::new(((self.bits >> 18) & 0x01ff) as u16)
-    }
-    #[doc = "Bit 31 - 31:31\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved31(&self) -> Reserved31R {
-        Reserved31R::new(((self.bits >> 31) & 1) != 0)
+    pub fn lgpt3(&self) -> Lgpt3R {
+        Lgpt3R::new(((self.bits >> 30) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Configure IP clock enable"]
+    #[doc = "Bit 0 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn gpio(&mut self) -> GpioW<Clkenset0Spec> {
         GpioW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Configure IP clock enable"]
+    #[doc = "Bit 1 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn lrfd(&mut self) -> LrfdW<Clkenset0Spec> {
         LrfdW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Configure IP clock enable"]
+    #[doc = "Bit 2 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn uart0(&mut self) -> Uart0W<Clkenset0Spec> {
         Uart0W::new(self, 2)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Configure IP clock enable"]
+    #[doc = "Bit 6 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn i2c0(&mut self) -> I2c0W<Clkenset0Spec> {
         I2c0W::new(self, 6)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Configure IP clock enable"]
+    #[doc = "Bit 10 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn spi0(&mut self) -> Spi0W<Clkenset0Spec> {
         Spi0W::new(self, 10)
     }
-    #[doc = "Bit 14 - 14:14\\]
-Configure IP clock enable"]
+    #[doc = "Bit 14 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn adc0(&mut self) -> Adc0W<Clkenset0Spec> {
         Adc0W::new(self, 14)
     }
-    #[doc = "Bit 16 - 16:16\\]
-Configure IP clock enable"]
+    #[doc = "Bit 16 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn laes(&mut self) -> LaesW<Clkenset0Spec> {
         LaesW::new(self, 16)
     }
-    #[doc = "Bit 17 - 17:17\\]
-Configure IP clock enable"]
+    #[doc = "Bit 17 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn dma(&mut self) -> DmaW<Clkenset0Spec> {
         DmaW::new(self, 17)
     }
-    #[doc = "Bit 27 - 27:27\\]
-Configure IP clock enable"]
+    #[doc = "Bit 27 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn lgpt0(&mut self) -> Lgpt0W<Clkenset0Spec> {
         Lgpt0W::new(self, 27)
     }
-    #[doc = "Bit 28 - 28:28\\]
-Configure IP clock enable"]
+    #[doc = "Bit 28 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn lgpt1(&mut self) -> Lgpt1W<Clkenset0Spec> {
         Lgpt1W::new(self, 28)
     }
-    #[doc = "Bit 29 - 29:29\\]
-Configure IP clock enable"]
+    #[doc = "Bit 29 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn lgpt2(&mut self) -> Lgpt2W<Clkenset0Spec> {
         Lgpt2W::new(self, 29)
     }
-    #[doc = "Bit 30 - 30:30\\]
-Configure IP clock enable"]
+    #[doc = "Bit 30 - Configure IP clock enable"]
     #[inline(always)]
     #[must_use]
     pub fn lgpt3(&mut self) -> Lgpt3W<Clkenset0Spec> {

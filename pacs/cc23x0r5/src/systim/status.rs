@@ -2,8 +2,7 @@
 pub type R = crate::R<StatusSpec>;
 #[doc = "Register `STATUS` writer"]
 pub type W = crate::W<StatusSpec>;
-#[doc = "0:0\\]
-This bit indicates if the system time is initialized and running.\n\nValue on reset: 0"]
+#[doc = "This bit indicates if the system time is initialized and running.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Val {
     #[doc = "1: system timer is running"]
@@ -17,8 +16,7 @@ impl From<Val> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `VAL` reader - 0:0\\]
-This bit indicates if the system time is initialized and running."]
+#[doc = "Field `VAL` reader - This bit indicates if the system time is initialized and running."]
 pub type ValR = crate::BitReader<Val>;
 impl ValR {
     #[doc = "Get enumerated values variant"]
@@ -40,54 +38,31 @@ impl ValR {
         *self == Val::Stop
     }
 }
-#[doc = "Field `RESERVED1` reader - 3:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader;
-#[doc = "Field `SYNCUP` reader - 4:4\\]
-This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1' , which gets cleared to '0' after the systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
+#[doc = "Field `SYNCUP` reader - This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1', which gets cleared to '0' after the Systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
 pub type SyncupR = crate::BitReader;
-#[doc = "Field `SYNCUP` writer - 4:4\\]
-This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1' , which gets cleared to '0' after the systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
+#[doc = "Field `SYNCUP` writer - This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1', which gets cleared to '0' after the Systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
 pub type SyncupW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED5` reader - 31:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved5R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-This bit indicates if the system time is initialized and running."]
+    #[doc = "Bit 0 - This bit indicates if the system time is initialized and running."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:3 - 3:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new(((self.bits >> 1) & 7) as u8)
-    }
-    #[doc = "Bit 4 - 4:4\\]
-This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1' , which gets cleared to '0' after the systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
+    #[doc = "Bit 4 - This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1', which gets cleared to '0' after the Systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
     #[inline(always)]
     pub fn syncup(&self) -> SyncupR {
         SyncupR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bits 5:31 - 31:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new((self.bits >> 5) & 0x07ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 4 - 4:4\\]
-This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1' , which gets cleared to '0' after the systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
+    #[doc = "Bit 4 - This bit indicates sync status of Systimer with RTC. The bitfield has a reset value of '1', which gets cleared to '0' after the Systimer synchronizes with RTC on the first LFTICK edge. A write to this bit resynchronizes the Systimer with RTC on the next LFTICK edge. A read value of '1' indicates the synchronization is ongoing and a read of '0' indicates the synchronization is done."]
     #[inline(always)]
     #[must_use]
     pub fn syncup(&mut self) -> SyncupW<StatusSpec> {
         SyncupW::new(self, 4)
     }
 }
-#[doc = "Systimer status register. This register can be used to read the running status of the timer and to resync the Systimer with RTC.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`status::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`status::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Systimer status. This register can be used to read the running status of the timer and to resync the Systimer with RTC.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`status::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`status::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StatusSpec;
 impl crate::RegisterSpec for StatusSpec {
     type Ux = u32;

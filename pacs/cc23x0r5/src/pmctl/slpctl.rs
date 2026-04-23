@@ -2,8 +2,7 @@
 pub type R = crate::R<SlpctlSpec>;
 #[doc = "Register `SLPCTL` writer"]
 pub type W = crate::W<SlpctlSpec>;
-#[doc = "0:0\\]
-The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins.\n\nValue on reset: 0"]
+#[doc = "The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Slpn {
     #[doc = "1: I/O pad sleep mode is disabled"]
@@ -17,8 +16,7 @@ impl From<Slpn> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SLPN` reader - 0:0\\]
-The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
+#[doc = "Field `SLPN` reader - The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
 pub type SlpnR = crate::BitReader<Slpn>;
 impl SlpnR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl SlpnR {
         *self == Slpn::En
     }
 }
-#[doc = "Field `SLPN` writer - 0:0\\]
-The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
+#[doc = "Field `SLPN` writer - The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
 pub type SlpnW<'a, REG> = crate::BitWriter<'a, REG, Slpn>;
 impl<'a, REG> SlpnW<'a, REG>
 where
@@ -58,40 +55,19 @@ where
         self.variant(Slpn::En)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
-#[doc = "Field `RESERVED1` writer - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1W<'a, REG> = crate::FieldWriter<'a, REG, 31, u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
+    #[doc = "Bit 0 - The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
     #[inline(always)]
     pub fn slpn(&self) -> SlpnR {
         SlpnR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
+    #[doc = "Bit 0 - The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
     #[inline(always)]
     #[must_use]
     pub fn slpn(&mut self) -> SlpnW<SlpctlSpec> {
         SlpnW::new(self, 0)
-    }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved1(&mut self) -> Reserved1W<SlpctlSpec> {
-        Reserved1W::new(self, 1)
     }
 }
 #[doc = "Sleep Control Register. This register controls I/O pad sleep mode. When I/O pad sleep mode is enabled all I/O pad outputs and I/O pad configurations are latched. Inputs are transparent if I/O pad is configured as input.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`slpctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`slpctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

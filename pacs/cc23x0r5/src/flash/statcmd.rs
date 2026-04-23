@@ -1,9 +1,6 @@
 #[doc = "Register `STATCMD` reader"]
 pub type R = crate::R<StatcmdSpec>;
-#[doc = "Register `STATCMD` writer"]
-pub type W = crate::W<StatcmdSpec>;
-#[doc = "0:0\\]
-Command Done\n\nValue on reset: 0"]
+#[doc = "Command Done\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Cmddone {
     #[doc = "1: Done"]
@@ -17,8 +14,7 @@ impl From<Cmddone> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CMDDONE` reader - 0:0\\]
-Command Done"]
+#[doc = "Field `CMDDONE` reader - Command Done"]
 pub type CmddoneR = crate::BitReader<Cmddone>;
 impl CmddoneR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +36,7 @@ impl CmddoneR {
         *self == Cmddone::Statnotdone
     }
 }
-#[doc = "1:1\\]
-Command Pass - valid when CMD_DONE field is 1\n\nValue on reset: 0"]
+#[doc = "Command Pass - valid when CMD_DONE field is 1\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Cmdpass {
     #[doc = "1: Pass"]
@@ -55,8 +50,7 @@ impl From<Cmdpass> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CMDPASS` reader - 1:1\\]
-Command Pass - valid when CMD_DONE field is 1"]
+#[doc = "Field `CMDPASS` reader - Command Pass - valid when CMD_DONE field is 1"]
 pub type CmdpassR = crate::BitReader<Cmdpass>;
 impl CmdpassR {
     #[doc = "Get enumerated values variant"]
@@ -78,8 +72,7 @@ impl CmdpassR {
         *self == Cmdpass::Statfail
     }
 }
-#[doc = "2:2\\]
-Command In Progress\n\nValue on reset: 0"]
+#[doc = "Command In Progress\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Cmdinprogress {
     #[doc = "1: In Progress"]
@@ -93,8 +86,7 @@ impl From<Cmdinprogress> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CMDINPROGRESS` reader - 2:2\\]
-Command In Progress"]
+#[doc = "Field `CMDINPROGRESS` reader - Command In Progress"]
 pub type CmdinprogressR = crate::BitReader<Cmdinprogress>;
 impl CmdinprogressR {
     #[doc = "Get enumerated values variant"]
@@ -116,11 +108,7 @@ impl CmdinprogressR {
         *self == Cmdinprogress::Statcomplete
     }
 }
-#[doc = "Field `RESERVED_3` reader - 3:3\\]
-Reserved"]
-pub type Reserved3R = crate::BitReader;
-#[doc = "4:4\\]
-Command failed due to Write/Erase Protect Sector Violation\n\nValue on reset: 0"]
+#[doc = "Command failed due to Write/Erase Protect Sector Violation\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Failweprot {
     #[doc = "1: Fail"]
@@ -134,8 +122,7 @@ impl From<Failweprot> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FAILWEPROT` reader - 4:4\\]
-Command failed due to Write/Erase Protect Sector Violation"]
+#[doc = "Field `FAILWEPROT` reader - Command failed due to Write/Erase Protect Sector Violation"]
 pub type FailweprotR = crate::BitReader<Failweprot>;
 impl FailweprotR {
     #[doc = "Get enumerated values variant"]
@@ -157,8 +144,7 @@ impl FailweprotR {
         *self == Failweprot::Statnofail
     }
 }
-#[doc = "5:5\\]
-Command failed due to verify error\n\nValue on reset: 0"]
+#[doc = "Command failed due to verify error\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Failverify {
     #[doc = "1: Fail"]
@@ -172,8 +158,7 @@ impl From<Failverify> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FAILVERIFY` reader - 5:5\\]
-Command failed due to verify error"]
+#[doc = "Field `FAILVERIFY` reader - Command failed due to verify error"]
 pub type FailverifyR = crate::BitReader<Failverify>;
 impl FailverifyR {
     #[doc = "Get enumerated values variant"]
@@ -195,8 +180,7 @@ impl FailverifyR {
         *self == Failverify::Statnofail
     }
 }
-#[doc = "6:6\\]
-Command failed due to the use of an illegal address\n\nValue on reset: 0"]
+#[doc = "Command failed due to the use of an illegal address\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Faililladdr {
     #[doc = "1: Fail"]
@@ -210,8 +194,7 @@ impl From<Faililladdr> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FAILILLADDR` reader - 6:6\\]
-Command failed due to the use of an illegal address"]
+#[doc = "Field `FAILILLADDR` reader - Command failed due to the use of an illegal address"]
 pub type FaililladdrR = crate::BitReader<Faililladdr>;
 impl FaililladdrR {
     #[doc = "Get enumerated values variant"]
@@ -233,8 +216,7 @@ impl FaililladdrR {
         *self == Faililladdr::Statnofail
     }
 }
-#[doc = "7:7\\]
-Command failed because a bank has been set to a mode other than READ. Program and Erase commands cannot be initiated unless all banks are in READ mode.\n\nValue on reset: 0"]
+#[doc = "Command failed because a bank has been set to a mode other than READ. Program and Erase commands cannot be initiated unless all banks are in READ mode.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Failmode {
     #[doc = "1: Fail"]
@@ -248,8 +230,7 @@ impl From<Failmode> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FAILMODE` reader - 7:7\\]
-Command failed because a bank has been set to a mode other than READ. Program and Erase commands cannot be initiated unless all banks are in READ mode."]
+#[doc = "Field `FAILMODE` reader - Command failed because a bank has been set to a mode other than READ. Program and Erase commands cannot be initiated unless all banks are in READ mode."]
 pub type FailmodeR = crate::BitReader<Failmode>;
 impl FailmodeR {
     #[doc = "Get enumerated values variant"]
@@ -271,8 +252,7 @@ impl FailmodeR {
         *self == Failmode::Statnofail
     }
 }
-#[doc = "8:8\\]
-Program command failed because an attempt was made to program a stored 0 value to a 1.\n\nValue on reset: 0"]
+#[doc = "Program command failed because an attempt was made to program a stored 0 value to a 1.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Failinvdata {
     #[doc = "1: Fail"]
@@ -286,8 +266,7 @@ impl From<Failinvdata> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FAILINVDATA` reader - 8:8\\]
-Program command failed because an attempt was made to program a stored 0 value to a 1."]
+#[doc = "Field `FAILINVDATA` reader - Program command failed because an attempt was made to program a stored 0 value to a 1."]
 pub type FailinvdataR = crate::BitReader<Failinvdata>;
 impl FailinvdataR {
     #[doc = "Get enumerated values variant"]
@@ -309,11 +288,7 @@ impl FailinvdataR {
         *self == Failinvdata::Statnofail
     }
 }
-#[doc = "Field `RESERVED_11_9` reader - 11:9\\]
-Reserved"]
-pub type Reserved11_9R = crate::FieldReader;
-#[doc = "12:12\\]
-Command failed due to error other than write/erase protect violation or verify error. This is an extra bit in case a new failure mechanism is added which requires a status bit.\n\nValue on reset: 0"]
+#[doc = "Command failed due to error other than write/erase protect violation or verify error. This is an extra bit in case a new failure mechanism is added which requires a status bit.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Failmisc {
     #[doc = "1: Fail"]
@@ -327,8 +302,7 @@ impl From<Failmisc> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FAILMISC` reader - 12:12\\]
-Command failed due to error other than write/erase protect violation or verify error. This is an extra bit in case a new failure mechanism is added which requires a status bit."]
+#[doc = "Field `FAILMISC` reader - Command failed due to error other than write/erase protect violation or verify error. This is an extra bit in case a new failure mechanism is added which requires a status bit."]
 pub type FailmiscR = crate::BitReader<Failmisc>;
 impl FailmiscR {
     #[doc = "Get enumerated values variant"]
@@ -350,97 +324,60 @@ impl FailmiscR {
         *self == Failmisc::Statnofail
     }
 }
-#[doc = "Field `RESERVED_31_13` reader - 31:13\\]
-Reserved"]
-pub type Reserved31_13R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Command Done"]
+    #[doc = "Bit 0 - Command Done"]
     #[inline(always)]
     pub fn cmddone(&self) -> CmddoneR {
         CmddoneR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Command Pass - valid when CMD_DONE field is 1"]
+    #[doc = "Bit 1 - Command Pass - valid when CMD_DONE field is 1"]
     #[inline(always)]
     pub fn cmdpass(&self) -> CmdpassR {
         CmdpassR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Command In Progress"]
+    #[doc = "Bit 2 - Command In Progress"]
     #[inline(always)]
     pub fn cmdinprogress(&self) -> CmdinprogressR {
         CmdinprogressR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_3(&self) -> Reserved3R {
-        Reserved3R::new(((self.bits >> 3) & 1) != 0)
-    }
-    #[doc = "Bit 4 - 4:4\\]
-Command failed due to Write/Erase Protect Sector Violation"]
+    #[doc = "Bit 4 - Command failed due to Write/Erase Protect Sector Violation"]
     #[inline(always)]
     pub fn failweprot(&self) -> FailweprotR {
         FailweprotR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Command failed due to verify error"]
+    #[doc = "Bit 5 - Command failed due to verify error"]
     #[inline(always)]
     pub fn failverify(&self) -> FailverifyR {
         FailverifyR::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Command failed due to the use of an illegal address"]
+    #[doc = "Bit 6 - Command failed due to the use of an illegal address"]
     #[inline(always)]
     pub fn faililladdr(&self) -> FaililladdrR {
         FaililladdrR::new(((self.bits >> 6) & 1) != 0)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Command failed because a bank has been set to a mode other than READ. Program and Erase commands cannot be initiated unless all banks are in READ mode."]
+    #[doc = "Bit 7 - Command failed because a bank has been set to a mode other than READ. Program and Erase commands cannot be initiated unless all banks are in READ mode."]
     #[inline(always)]
     pub fn failmode(&self) -> FailmodeR {
         FailmodeR::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Program command failed because an attempt was made to program a stored 0 value to a 1."]
+    #[doc = "Bit 8 - Program command failed because an attempt was made to program a stored 0 value to a 1."]
     #[inline(always)]
     pub fn failinvdata(&self) -> FailinvdataR {
         FailinvdataR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bits 9:11 - 11:9\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_11_9(&self) -> Reserved11_9R {
-        Reserved11_9R::new(((self.bits >> 9) & 7) as u8)
-    }
-    #[doc = "Bit 12 - 12:12\\]
-Command failed due to error other than write/erase protect violation or verify error. This is an extra bit in case a new failure mechanism is added which requires a status bit."]
+    #[doc = "Bit 12 - Command failed due to error other than write/erase protect violation or verify error. This is an extra bit in case a new failure mechanism is added which requires a status bit."]
     #[inline(always)]
     pub fn failmisc(&self) -> FailmiscR {
         FailmiscR::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bits 13:31 - 31:13\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_31_13(&self) -> Reserved31_13R {
-        Reserved31_13R::new((self.bits >> 13) & 0x0007_ffff)
-    }
 }
-impl W {}
-#[doc = "Command Status Register This register contains status regarding completion and errors of command execution.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`statcmd::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`statcmd::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Status Register This register contains status regarding completion and errors of command execution.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`statcmd::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StatcmdSpec;
 impl crate::RegisterSpec for StatcmdSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`statcmd::R`](R) reader structure"]
 impl crate::Readable for StatcmdSpec {}
-#[doc = "`write(|w| ..)` method takes [`statcmd::W`](W) writer structure"]
-impl crate::Writable for StatcmdSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets STATCMD to value 0"]
 impl crate::Resettable for StatcmdSpec {
     const RESET_VALUE: u32 = 0;

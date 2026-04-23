@@ -2,8 +2,7 @@
 pub type R = crate::R<Cmddata2Spec>;
 #[doc = "Register `CMDDATA2` writer"]
 pub type W = crate::W<Cmddata2Spec>;
-#[doc = "31:0\\]
-A 32-bit data value is placed in this field.\n\nValue on reset: 4294967295"]
+#[doc = "A 32-bit data value is placed in this field.\n\nValue on reset: 4294967295"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u32)]
 pub enum Val {
@@ -22,8 +21,7 @@ impl crate::FieldSpec for Val {
     type Ux = u32;
 }
 impl crate::IsEnum for Val {}
-#[doc = "Field `VAL` reader - 31:0\\]
-A 32-bit data value is placed in this field."]
+#[doc = "Field `VAL` reader - A 32-bit data value is placed in this field."]
 pub type ValR = crate::FieldReader<Val>;
 impl ValR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +44,7 @@ impl ValR {
         *self == Val::Minimum
     }
 }
-#[doc = "Field `VAL` writer - 31:0\\]
-A 32-bit data value is placed in this field."]
+#[doc = "Field `VAL` writer - A 32-bit data value is placed in this field."]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, Val>;
 impl<'a, REG> ValW<'a, REG>
 where
@@ -66,23 +63,21 @@ where
     }
 }
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-A 32-bit data value is placed in this field."]
+    #[doc = "Bits 0:31 - A 32-bit data value is placed in this field."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-A 32-bit data value is placed in this field."]
+    #[doc = "Bits 0:31 - A 32-bit data value is placed in this field."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<Cmddata2Spec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Command Data Register 2 This register forms the data for a command. For DATAWIDTH == 128: This register represents bits 95:64 of flash word data register 0. For DATAWIDTH == 64: This register represents bits 31:0 of flash word data register 1. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to STATCMD.DONE being set by the flash wrapper hardware. This register is used to aggregate masking for bits that do not require additional program pulses during program operations, and will be written to all 1 after the completion of all flash wrapper commands. Use cases for the CMDDATA* registers are as follows: 1) Program - These registers contain the data to be programmed. 2) Erase - These registers are not used. 3) Read Verify - These registers contain data to be verified.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmddata2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cmddata2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Data Register 2 This register forms the data for a command. For DATAWIDTH == 128: This register represents bits 95:64 of flash word data register 0. For DATAWIDTH == 64: This register represents bits 31:0 of flash word data register 1. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to STATCMD.DONE being set by the flash wrapper hardware. This register is used to aggregate masking for bits that do not require additional program pulses during program operations, and will be written to all 1 after the completion of all flash wrapper commands. Use cases for the CMDDATA* registers are as follows: 1) Program - These registers contain the data to be programmed. 2) Erase - These registers are not used.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmddata2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cmddata2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cmddata2Spec;
 impl crate::RegisterSpec for Cmddata2Spec {
     type Ux = u32;

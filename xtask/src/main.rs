@@ -26,8 +26,8 @@ fn print_help() {
     eprintln!(
         "Tasks:
 
-generate            Generate the SVDs and PACs from the XML in `input/devices`
-install-deps        Install the required dependencies for generating the SVDs and PACs and building the crates
+generate            Generate PACs from SVD files and code in the input directory.
+install-deps        Install the required dependencies for generating PACs and building the crates
 "
     )
 }
@@ -35,7 +35,8 @@ install-deps        Install the required dependencies for generating the SVDs an
 fn install_deps() -> Result<(), DynError> {
     // Create a from PAC name to target triple
     let mut map = std::collections::HashMap::new();
-    map.insert("cc2340r5", "thumbv6m-none-eabi");
+    map.insert("cc23x0r5", "thumbv6m-none-eabi");
+    map.insert("cc27xxx10", "thumbv8m.main-none-eabihf");
 
     // Check that rustup is installed and on path
     Command::new("rustup").args(["target", "list"]).output()?;
@@ -59,29 +60,17 @@ fn install_deps() -> Result<(), DynError> {
         .output()?;
 
     Command::new("cargo")
-        .args(["install", "svd2rust@0.33.1", "--locked"])
-        .stdout(io::stdout())
-        .stderr(io::stdout())
-        .output()?;
-
-    Command::new("cargo")
         .args(["install", "form@0.12.1", "--locked"])
         .stdout(io::stdout())
         .stderr(io::stdout())
         .output()?;
 
     Command::new("cargo")
-        .args([
-            "install",
-            "--git",
-            "https://github.com/seanmlyons22/tixml2svd.git",
-            "--rev",
-            "e826132977a3356cbef343442de89cf16d2b985c",
-            "--locked",
-        ])
+        .args(["install", "probe-rs-tools@0.28.0", "--locked"])
         .stdout(io::stdout())
         .stderr(io::stdout())
         .output()?;
+
     Ok(())
 }
 
@@ -99,7 +88,7 @@ fn generate_svds_and_pacs() -> Result<(), DynError> {
         python_executable = "python";
     }
 
-    // Check that svd2rust is on path before beginning. To be overly pedanic other deps could be checked
+    // Check that svd2rust is on path before beginning. To be overly pedantic other deps could be checked
     let result = Command::new("svd2rust").args(["--version"]).output();
     if result.is_err() {
         // return an error
@@ -108,19 +97,19 @@ fn generate_svds_and_pacs() -> Result<(), DynError> {
         );
     }
 
-    println!("Generating SVDs and PACs using xtask");
+    println!("Generating PACs from SVD files using xtask");
     println!("Python executable: {}", python_executable);
 
-    // Run the python script to generate the SVDs and PACs based on CCS input
-    // Redirect stdout and stderr to stdout
+    // Run the python script to generate PACs from SVD files
+    // Now using the refactored script that works directly with SVD files
+    // The device input files (CCFG definitions) are in the input/devices directory
     Command::new(python_executable)
         .args([
             "tools/generate_pacs.py",
-            "input/devices",
-            "-osvds",
-            "svds",
-            "-opacs",
-            "pacs",
+            "svds",          // SVD files directory
+            "input/devices", // Device input files directory (CCFG definitions)
+            "-o",
+            "pacs", // Output directory for PACs
         ])
         .stdout(io::stdout())
         .stderr(io::stdout())

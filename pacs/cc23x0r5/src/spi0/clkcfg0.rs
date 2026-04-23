@@ -2,8 +2,7 @@
 pub type R = crate::R<Clkcfg0Spec>;
 #[doc = "Register `CLKCFG0` writer"]
 pub type W = crate::W<Clkcfg0Spec>;
-#[doc = "2:0\\]
-Prescaler configuration\n\nValue on reset: 0"]
+#[doc = "Prescaler configuration\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Presc {
@@ -34,8 +33,7 @@ impl crate::FieldSpec for Presc {
     type Ux = u8;
 }
 impl crate::IsEnum for Presc {}
-#[doc = "Field `PRESC` reader - 2:0\\]
-Prescaler configuration"]
+#[doc = "Field `PRESC` reader - Prescaler configuration"]
 pub type PrescR = crate::FieldReader<Presc>;
 impl PrescR {
     #[doc = "Get enumerated values variant"]
@@ -94,8 +92,7 @@ impl PrescR {
         *self == Presc::DivBy1
     }
 }
-#[doc = "Field `PRESC` writer - 2:0\\]
-Prescaler configuration"]
+#[doc = "Field `PRESC` writer - Prescaler configuration"]
 pub type PrescW<'a, REG> = crate::FieldWriter<'a, REG, 3, Presc, crate::Safe>;
 impl<'a, REG> PrescW<'a, REG>
 where
@@ -143,26 +140,15 @@ where
         self.variant(Presc::DivBy1)
     }
 }
-#[doc = "Field `RESERVED3` reader - 31:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:2 - 2:0\\]
-Prescaler configuration"]
+    #[doc = "Bits 0:2 - Prescaler configuration"]
     #[inline(always)]
     pub fn presc(&self) -> PrescR {
         PrescR::new((self.bits & 7) as u8)
     }
-    #[doc = "Bits 3:31 - 31:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new((self.bits >> 3) & 0x1fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:2 - 2:0\\]
-Prescaler configuration"]
+    #[doc = "Bits 0:2 - Prescaler configuration"]
     #[inline(always)]
     #[must_use]
     pub fn presc(&mut self) -> PrescW<Clkcfg0Spec> {

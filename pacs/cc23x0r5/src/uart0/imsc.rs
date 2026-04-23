@@ -2,274 +2,173 @@
 pub type R = crate::R<ImscSpec>;
 #[doc = "Register `IMSC` writer"]
 pub type W = crate::W<ImscSpec>;
-#[doc = "Field `RESERVED0` reader - 0:0\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved0R = crate::BitReader;
-#[doc = "Field `RESERVED0` writer - 0:0\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved0W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `CTSMIM` reader - 1:1\\]
-Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSMMIS. A write of 0 clears the mask which means MIS.CTSMMIS will not reflect the interrupt."]
-pub type CtsmimR = crate::BitReader;
-#[doc = "Field `CTSMIM` writer - 1:1\\]
-Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSMMIS. A write of 0 clears the mask which means MIS.CTSMMIS will not reflect the interrupt."]
-pub type CtsmimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED2` reader - 3:2\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved2R = crate::FieldReader;
-#[doc = "Field `RESERVED2` writer - 3:2\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved2W<'a, REG> = crate::FieldWriter<'a, REG, 2>;
-#[doc = "Field `RXIM` reader - 4:4\\]
-Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RXMIS. A write of 0 clears the mask which means MIS.RXMIS will not reflect the interrupt."]
-pub type RximR = crate::BitReader;
-#[doc = "Field `RXIM` writer - 4:4\\]
-Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RXMIS. A write of 0 clears the mask which means MIS.RXMIS will not reflect the interrupt."]
-pub type RximW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `TXIM` reader - 5:5\\]
-Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TXMIS. A write of 0 clears the mask which means MIS.TXMIS will not reflect the interrupt."]
-pub type TximR = crate::BitReader;
-#[doc = "Field `TXIM` writer - 5:5\\]
-Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TXMIS. A write of 0 clears the mask which means MIS.TXMIS will not reflect the interrupt."]
-pub type TximW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RTIM` reader - 6:6\\]
-Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RTMIS. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RTRIS cannot be set unless the mask is set (RTIM = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RTMIS and RIS.RTRIS."]
-pub type RtimR = crate::BitReader;
-#[doc = "Field `RTIM` writer - 6:6\\]
-Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RTMIS. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RTRIS cannot be set unless the mask is set (RTIM = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RTMIS and RIS.RTRIS."]
-pub type RtimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `FEIM` reader - 7:7\\]
-Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FEMIS. A write of 0 clears the mask which means MIS.FEMIS will not reflect the interrupt."]
-pub type FeimR = crate::BitReader;
-#[doc = "Field `FEIM` writer - 7:7\\]
-Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FEMIS. A write of 0 clears the mask which means MIS.FEMIS will not reflect the interrupt."]
-pub type FeimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `PEIM` reader - 8:8\\]
-Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PEMIS. A write of 0 clears the mask which means MIS.PEMIS will not reflect the interrupt."]
-pub type PeimR = crate::BitReader;
-#[doc = "Field `PEIM` writer - 8:8\\]
-Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PEMIS. A write of 0 clears the mask which means MIS.PEMIS will not reflect the interrupt."]
-pub type PeimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `BEIM` reader - 9:9\\]
-Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BEMIS. A write of 0 clears the mask which means MIS.BEMIS will not reflect the interrupt."]
-pub type BeimR = crate::BitReader;
-#[doc = "Field `BEIM` writer - 9:9\\]
-Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BEMIS. A write of 0 clears the mask which means MIS.BEMIS will not reflect the interrupt."]
-pub type BeimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `OEIM` reader - 10:10\\]
-Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OEMIS. A write of 0 clears the mask which means MIS.OEMIS will not reflect the interrupt."]
-pub type OeimR = crate::BitReader;
-#[doc = "Field `OEIM` writer - 10:10\\]
-Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OEMIS. A write of 0 clears the mask which means MIS.OEMIS will not reflect the interrupt."]
-pub type OeimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `EOTIM` reader - 11:11\\]
-End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOTMIS. A write of 0 clears the mask which means MIS.EOTMIS will not reflect the interrupt."]
-pub type EotimR = crate::BitReader;
-#[doc = "Field `EOTIM` writer - 11:11\\]
-End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOTMIS. A write of 0 clears the mask which means MIS.EOTMIS will not reflect the interrupt."]
-pub type EotimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `TXDMADONEIM` reader - 12:12\\]
-Tx DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONEMIS. A write of 0 clears the mask which means MIS.TXDMADONEMIS will not reflect the interrupt."]
-pub type TxdmadoneimR = crate::BitReader;
-#[doc = "Field `TXDMADONEIM` writer - 12:12\\]
-Tx DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONEMIS. A write of 0 clears the mask which means MIS.TXDMADONEMIS will not reflect the interrupt."]
-pub type TxdmadoneimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RXDMADONEIM` reader - 13:13\\]
-Rx DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONEMIS. A write of 0 clears the mask which means MIS.RXDMADONEMIS will not reflect the interrupt."]
-pub type RxdmadoneimR = crate::BitReader;
-#[doc = "Field `RXDMADONEIM` writer - 13:13\\]
-Rx DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONEMIS. A write of 0 clears the mask which means MIS.RXDMADONEMIS will not reflect the interrupt."]
-pub type RxdmadoneimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED14` reader - 31:14\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved14R = crate::FieldReader<u32>;
-#[doc = "Field `RESERVED14` writer - 31:14\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved14W<'a, REG> = crate::FieldWriter<'a, REG, 18, u32>;
+#[doc = "Field `CTSM` reader - Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSM. A write of 0 clears the mask which means MIS.CTSM will not reflect the interrupt."]
+pub type CtsmR = crate::BitReader;
+#[doc = "Field `CTSM` writer - Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSM. A write of 0 clears the mask which means MIS.CTSM will not reflect the interrupt."]
+pub type CtsmW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `RX` reader - Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RX. A write of 0 clears the mask which means MIS.RX will not reflect the interrupt."]
+pub type RxR = crate::BitReader;
+#[doc = "Field `RX` writer - Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RX. A write of 0 clears the mask which means MIS.RX will not reflect the interrupt."]
+pub type RxW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `TX` reader - Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TX. A write of 0 clears the mask which means MIS.TX will not reflect the interrupt."]
+pub type TxR = crate::BitReader;
+#[doc = "Field `TX` writer - Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TX. A write of 0 clears the mask which means MIS.TX will not reflect the interrupt."]
+pub type TxW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `RT` reader - Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RT. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RT cannot be set unless the mask is set (RT = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RT and RIS.RT."]
+pub type RtR = crate::BitReader;
+#[doc = "Field `RT` writer - Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RT. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RT cannot be set unless the mask is set (RT = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RT and RIS.RT."]
+pub type RtW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `FE` reader - Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FE. A write of 0 clears the mask which means MIS.FE will not reflect the interrupt."]
+pub type FeR = crate::BitReader;
+#[doc = "Field `FE` writer - Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FE. A write of 0 clears the mask which means MIS.FE will not reflect the interrupt."]
+pub type FeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `PE` reader - Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PE. A write of 0 clears the mask which means MIS.PE will not reflect the interrupt."]
+pub type PeR = crate::BitReader;
+#[doc = "Field `PE` writer - Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PE. A write of 0 clears the mask which means MIS.PE will not reflect the interrupt."]
+pub type PeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `BE` reader - Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BE. A write of 0 clears the mask which means MIS.BE will not reflect the interrupt."]
+pub type BeR = crate::BitReader;
+#[doc = "Field `BE` writer - Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BE. A write of 0 clears the mask which means MIS.BE will not reflect the interrupt."]
+pub type BeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `OE` reader - Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OE. A write of 0 clears the mask which means MIS.OE will not reflect the interrupt."]
+pub type OeR = crate::BitReader;
+#[doc = "Field `OE` writer - Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OE. A write of 0 clears the mask which means MIS.OE will not reflect the interrupt."]
+pub type OeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `EOT` reader - End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOT. A write of 0 clears the mask which means MIS.EOT will not reflect the interrupt."]
+pub type EotR = crate::BitReader;
+#[doc = "Field `EOT` writer - End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOT. A write of 0 clears the mask which means MIS.EOT will not reflect the interrupt."]
+pub type EotW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `TXDMADONE` reader - TX DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONE. A write of 0 clears the mask which means MIS.TXDMADONE will not reflect the interrupt."]
+pub type TxdmadoneR = crate::BitReader;
+#[doc = "Field `TXDMADONE` writer - TX DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONE. A write of 0 clears the mask which means MIS.TXDMADONE will not reflect the interrupt."]
+pub type TxdmadoneW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `RXDMADONE` reader - RX DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONE. A write of 0 clears the mask which means MIS.RXDMADONE will not reflect the interrupt."]
+pub type RxdmadoneR = crate::BitReader;
+#[doc = "Field `RXDMADONE` writer - RX DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONE. A write of 0 clears the mask which means MIS.RXDMADONE will not reflect the interrupt."]
+pub type RxdmadoneW<'a, REG> = crate::BitWriter<'a, REG>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Reads to this field return zero, writes to this field are ignored."]
+    #[doc = "Bit 1 - Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSM. A write of 0 clears the mask which means MIS.CTSM will not reflect the interrupt."]
     #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new((self.bits & 1) != 0)
+    pub fn ctsm(&self) -> CtsmR {
+        CtsmR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSMMIS. A write of 0 clears the mask which means MIS.CTSMMIS will not reflect the interrupt."]
+    #[doc = "Bit 4 - Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RX. A write of 0 clears the mask which means MIS.RX will not reflect the interrupt."]
     #[inline(always)]
-    pub fn ctsmim(&self) -> CtsmimR {
-        CtsmimR::new(((self.bits >> 1) & 1) != 0)
+    pub fn rx(&self) -> RxR {
+        RxR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bits 2:3 - 3:2\\]
-Reads to this field return zero, writes to this field are ignored."]
+    #[doc = "Bit 5 - Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TX. A write of 0 clears the mask which means MIS.TX will not reflect the interrupt."]
     #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new(((self.bits >> 2) & 3) as u8)
+    pub fn tx(&self) -> TxR {
+        TxR::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RXMIS. A write of 0 clears the mask which means MIS.RXMIS will not reflect the interrupt."]
+    #[doc = "Bit 6 - Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RT. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RT cannot be set unless the mask is set (RT = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RT and RIS.RT."]
     #[inline(always)]
-    pub fn rxim(&self) -> RximR {
-        RximR::new(((self.bits >> 4) & 1) != 0)
+    pub fn rt(&self) -> RtR {
+        RtR::new(((self.bits >> 6) & 1) != 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TXMIS. A write of 0 clears the mask which means MIS.TXMIS will not reflect the interrupt."]
+    #[doc = "Bit 7 - Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FE. A write of 0 clears the mask which means MIS.FE will not reflect the interrupt."]
     #[inline(always)]
-    pub fn txim(&self) -> TximR {
-        TximR::new(((self.bits >> 5) & 1) != 0)
+    pub fn fe(&self) -> FeR {
+        FeR::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RTMIS. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RTRIS cannot be set unless the mask is set (RTIM = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RTMIS and RIS.RTRIS."]
+    #[doc = "Bit 8 - Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PE. A write of 0 clears the mask which means MIS.PE will not reflect the interrupt."]
     #[inline(always)]
-    pub fn rtim(&self) -> RtimR {
-        RtimR::new(((self.bits >> 6) & 1) != 0)
+    pub fn pe(&self) -> PeR {
+        PeR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FEMIS. A write of 0 clears the mask which means MIS.FEMIS will not reflect the interrupt."]
+    #[doc = "Bit 9 - Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BE. A write of 0 clears the mask which means MIS.BE will not reflect the interrupt."]
     #[inline(always)]
-    pub fn feim(&self) -> FeimR {
-        FeimR::new(((self.bits >> 7) & 1) != 0)
+    pub fn be(&self) -> BeR {
+        BeR::new(((self.bits >> 9) & 1) != 0)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PEMIS. A write of 0 clears the mask which means MIS.PEMIS will not reflect the interrupt."]
+    #[doc = "Bit 10 - Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OE. A write of 0 clears the mask which means MIS.OE will not reflect the interrupt."]
     #[inline(always)]
-    pub fn peim(&self) -> PeimR {
-        PeimR::new(((self.bits >> 8) & 1) != 0)
+    pub fn oe(&self) -> OeR {
+        OeR::new(((self.bits >> 10) & 1) != 0)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BEMIS. A write of 0 clears the mask which means MIS.BEMIS will not reflect the interrupt."]
+    #[doc = "Bit 11 - End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOT. A write of 0 clears the mask which means MIS.EOT will not reflect the interrupt."]
     #[inline(always)]
-    pub fn beim(&self) -> BeimR {
-        BeimR::new(((self.bits >> 9) & 1) != 0)
+    pub fn eot(&self) -> EotR {
+        EotR::new(((self.bits >> 11) & 1) != 0)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OEMIS. A write of 0 clears the mask which means MIS.OEMIS will not reflect the interrupt."]
+    #[doc = "Bit 12 - TX DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONE. A write of 0 clears the mask which means MIS.TXDMADONE will not reflect the interrupt."]
     #[inline(always)]
-    pub fn oeim(&self) -> OeimR {
-        OeimR::new(((self.bits >> 10) & 1) != 0)
+    pub fn txdmadone(&self) -> TxdmadoneR {
+        TxdmadoneR::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bit 11 - 11:11\\]
-End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOTMIS. A write of 0 clears the mask which means MIS.EOTMIS will not reflect the interrupt."]
+    #[doc = "Bit 13 - RX DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONE. A write of 0 clears the mask which means MIS.RXDMADONE will not reflect the interrupt."]
     #[inline(always)]
-    pub fn eotim(&self) -> EotimR {
-        EotimR::new(((self.bits >> 11) & 1) != 0)
-    }
-    #[doc = "Bit 12 - 12:12\\]
-Tx DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONEMIS. A write of 0 clears the mask which means MIS.TXDMADONEMIS will not reflect the interrupt."]
-    #[inline(always)]
-    pub fn txdmadoneim(&self) -> TxdmadoneimR {
-        TxdmadoneimR::new(((self.bits >> 12) & 1) != 0)
-    }
-    #[doc = "Bit 13 - 13:13\\]
-Rx DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONEMIS. A write of 0 clears the mask which means MIS.RXDMADONEMIS will not reflect the interrupt."]
-    #[inline(always)]
-    pub fn rxdmadoneim(&self) -> RxdmadoneimR {
-        RxdmadoneimR::new(((self.bits >> 13) & 1) != 0)
-    }
-    #[doc = "Bits 14:31 - 31:14\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    pub fn reserved14(&self) -> Reserved14R {
-        Reserved14R::new((self.bits >> 14) & 0x0003_ffff)
+    pub fn rxdmadone(&self) -> RxdmadoneR {
+        RxdmadoneR::new(((self.bits >> 13) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Reads to this field return zero, writes to this field are ignored."]
+    #[doc = "Bit 1 - Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSM. A write of 0 clears the mask which means MIS.CTSM will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn reserved0(&mut self) -> Reserved0W<ImscSpec> {
-        Reserved0W::new(self, 0)
+    pub fn ctsm(&mut self) -> CtsmW<ImscSpec> {
+        CtsmW::new(self, 1)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSMMIS. A write of 0 clears the mask which means MIS.CTSMMIS will not reflect the interrupt."]
+    #[doc = "Bit 4 - Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RX. A write of 0 clears the mask which means MIS.RX will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn ctsmim(&mut self) -> CtsmimW<ImscSpec> {
-        CtsmimW::new(self, 1)
+    pub fn rx(&mut self) -> RxW<ImscSpec> {
+        RxW::new(self, 4)
     }
-    #[doc = "Bits 2:3 - 3:2\\]
-Reads to this field return zero, writes to this field are ignored."]
+    #[doc = "Bit 5 - Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TX. A write of 0 clears the mask which means MIS.TX will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn reserved2(&mut self) -> Reserved2W<ImscSpec> {
-        Reserved2W::new(self, 2)
+    pub fn tx(&mut self) -> TxW<ImscSpec> {
+        TxW::new(self, 5)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RXMIS. A write of 0 clears the mask which means MIS.RXMIS will not reflect the interrupt."]
+    #[doc = "Bit 6 - Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RT. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RT cannot be set unless the mask is set (RT = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RT and RIS.RT."]
     #[inline(always)]
     #[must_use]
-    pub fn rxim(&mut self) -> RximW<ImscSpec> {
-        RximW::new(self, 4)
+    pub fn rt(&mut self) -> RtW<ImscSpec> {
+        RtW::new(self, 6)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TXMIS. A write of 0 clears the mask which means MIS.TXMIS will not reflect the interrupt."]
+    #[doc = "Bit 7 - Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FE. A write of 0 clears the mask which means MIS.FE will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn txim(&mut self) -> TximW<ImscSpec> {
-        TximW::new(self, 5)
+    pub fn fe(&mut self) -> FeW<ImscSpec> {
+        FeW::new(self, 7)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RTMIS. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RTRIS cannot be set unless the mask is set (RTIM = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RTMIS and RIS.RTRIS."]
+    #[doc = "Bit 8 - Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PE. A write of 0 clears the mask which means MIS.PE will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn rtim(&mut self) -> RtimW<ImscSpec> {
-        RtimW::new(self, 6)
+    pub fn pe(&mut self) -> PeW<ImscSpec> {
+        PeW::new(self, 8)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FEMIS. A write of 0 clears the mask which means MIS.FEMIS will not reflect the interrupt."]
+    #[doc = "Bit 9 - Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BE. A write of 0 clears the mask which means MIS.BE will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn feim(&mut self) -> FeimW<ImscSpec> {
-        FeimW::new(self, 7)
+    pub fn be(&mut self) -> BeW<ImscSpec> {
+        BeW::new(self, 9)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PEMIS. A write of 0 clears the mask which means MIS.PEMIS will not reflect the interrupt."]
+    #[doc = "Bit 10 - Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OE. A write of 0 clears the mask which means MIS.OE will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn peim(&mut self) -> PeimW<ImscSpec> {
-        PeimW::new(self, 8)
+    pub fn oe(&mut self) -> OeW<ImscSpec> {
+        OeW::new(self, 10)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BEMIS. A write of 0 clears the mask which means MIS.BEMIS will not reflect the interrupt."]
+    #[doc = "Bit 11 - End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOT. A write of 0 clears the mask which means MIS.EOT will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn beim(&mut self) -> BeimW<ImscSpec> {
-        BeimW::new(self, 9)
+    pub fn eot(&mut self) -> EotW<ImscSpec> {
+        EotW::new(self, 11)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OEMIS. A write of 0 clears the mask which means MIS.OEMIS will not reflect the interrupt."]
+    #[doc = "Bit 12 - TX DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONE. A write of 0 clears the mask which means MIS.TXDMADONE will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn oeim(&mut self) -> OeimW<ImscSpec> {
-        OeimW::new(self, 10)
+    pub fn txdmadone(&mut self) -> TxdmadoneW<ImscSpec> {
+        TxdmadoneW::new(self, 12)
     }
-    #[doc = "Bit 11 - 11:11\\]
-End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOTMIS. A write of 0 clears the mask which means MIS.EOTMIS will not reflect the interrupt."]
+    #[doc = "Bit 13 - RX DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONE. A write of 0 clears the mask which means MIS.RXDMADONE will not reflect the interrupt."]
     #[inline(always)]
     #[must_use]
-    pub fn eotim(&mut self) -> EotimW<ImscSpec> {
-        EotimW::new(self, 11)
-    }
-    #[doc = "Bit 12 - 12:12\\]
-Tx DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONEMIS. A write of 0 clears the mask which means MIS.TXDMADONEMIS will not reflect the interrupt."]
-    #[inline(always)]
-    #[must_use]
-    pub fn txdmadoneim(&mut self) -> TxdmadoneimW<ImscSpec> {
-        TxdmadoneimW::new(self, 12)
-    }
-    #[doc = "Bit 13 - 13:13\\]
-Rx DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONEMIS. A write of 0 clears the mask which means MIS.RXDMADONEMIS will not reflect the interrupt."]
-    #[inline(always)]
-    #[must_use]
-    pub fn rxdmadoneim(&mut self) -> RxdmadoneimW<ImscSpec> {
-        RxdmadoneimW::new(self, 13)
-    }
-    #[doc = "Bits 14:31 - 31:14\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved14(&mut self) -> Reserved14W<ImscSpec> {
-        Reserved14W::new(self, 14)
+    pub fn rxdmadone(&mut self) -> RxdmadoneW<ImscSpec> {
+        RxdmadoneW::new(self, 13)
     }
 }
 #[doc = "Interrupt Mask Set/Clear\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imsc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imsc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

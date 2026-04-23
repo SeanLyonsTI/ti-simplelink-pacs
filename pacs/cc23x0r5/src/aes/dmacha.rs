@@ -2,23 +2,19 @@
 pub type R = crate::R<DmachaSpec>;
 #[doc = "Register `DMACHA` writer"]
 pub type W = crate::W<DmachaSpec>;
-#[doc = "Field `VAL` reader - 31:0\\]
-Value transferred through DMA Channel A"]
+#[doc = "Field `VAL` reader - Value transferred through DMA Channel A"]
 pub type ValR = crate::FieldReader<u32>;
-#[doc = "Field `VAL` writer - 31:0\\]
-Value transferred through DMA Channel A"]
+#[doc = "Field `VAL` writer - Value transferred through DMA Channel A"]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-Value transferred through DMA Channel A"]
+    #[doc = "Bits 0:31 - Value transferred through DMA Channel A"]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-Value transferred through DMA Channel A"]
+    #[doc = "Bits 0:31 - Value transferred through DMA Channel A"]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<DmachaSpec> {

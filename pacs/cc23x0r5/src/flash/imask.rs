@@ -2,8 +2,7 @@
 pub type R = crate::R<ImaskSpec>;
 #[doc = "Register `IMASK` writer"]
 pub type W = crate::W<ImaskSpec>;
-#[doc = "0:0\\]
-Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register\n\nValue on reset: 0"]
+#[doc = "Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Done {
     #[doc = "1: Interrupt will request an interrupt service routine and corresponding bit in IPSTANDARD.MIS will be set"]
@@ -17,8 +16,7 @@ impl From<Done> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DONE` reader - 0:0\\]
-Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
+#[doc = "Field `DONE` reader - Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
 pub type DoneR = crate::BitReader<Done>;
 impl DoneR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl DoneR {
         *self == Done::Disabled
     }
 }
-#[doc = "Field `DONE` writer - 0:0\\]
-Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
+#[doc = "Field `DONE` writer - Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
 pub type DoneW<'a, REG> = crate::BitWriter<'a, REG, Done>;
 impl<'a, REG> DoneW<'a, REG>
 where
@@ -58,40 +55,19 @@ where
         self.variant(Done::Disabled)
     }
 }
-#[doc = "Field `RESERVED_31_1` reader - 31:1\\]
-Reserved"]
-pub type Reserved31_1R = crate::FieldReader<u32>;
-#[doc = "Field `RESERVED_31_1` writer - 31:1\\]
-Reserved"]
-pub type Reserved31_1W<'a, REG> = crate::FieldWriter<'a, REG, 31, u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
+    #[doc = "Bit 0 - Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
     #[inline(always)]
     pub fn done(&self) -> DoneR {
         DoneR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_31_1(&self) -> Reserved31_1R {
-        Reserved31_1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
+    #[doc = "Bit 0 - Interrupt mask for DONE: 0: Interrupt is disabled in MIS register 1: Interrupt is enabled in MIS register"]
     #[inline(always)]
     #[must_use]
     pub fn done(&mut self) -> DoneW<ImaskSpec> {
         DoneW::new(self, 0)
-    }
-    #[doc = "Bits 1:31 - 31:1\\]
-Reserved"]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved_31_1(&mut self) -> Reserved31_1W<ImaskSpec> {
-        Reserved31_1W::new(self, 1)
     }
 }
 #[doc = "Interrupt Mask Register: The IMASK register holds the current interrupt mask settings. Masked interrupts are read in the MIS register. PSD compliant register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

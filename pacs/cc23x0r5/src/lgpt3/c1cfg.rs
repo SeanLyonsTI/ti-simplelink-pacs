@@ -2,8 +2,7 @@
 pub type R = crate::R<C1cfgSpec>;
 #[doc = "Register `C1CFG` writer"]
 pub type W = crate::W<C1cfgSpec>;
-#[doc = "3:0\\]
-Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC.\n\nValue on reset: 0"]
+#[doc = "Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ccact {
@@ -50,8 +49,7 @@ impl crate::FieldSpec for Ccact {
     type Ux = u8;
 }
 impl crate::IsEnum for Ccact {}
-#[doc = "Field `CCACT` reader - 3:0\\]
-Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
+#[doc = "Field `CCACT` reader - Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
 pub type CcactR = crate::FieldReader<Ccact>;
 impl CcactR {
     #[doc = "Get enumerated values variant"]
@@ -158,8 +156,7 @@ impl CcactR {
         *self == Ccact::Dis
     }
 }
-#[doc = "Field `CCACT` writer - 3:0\\]
-Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
+#[doc = "Field `CCACT` writer - Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
 pub type CcactW<'a, REG> = crate::FieldWriter<'a, REG, 4, Ccact, crate::Safe>;
 impl<'a, REG> CcactW<'a, REG>
 where
@@ -247,8 +244,7 @@ where
         self.variant(Ccact::Dis)
     }
 }
-#[doc = "5:4\\]
-Determines the edge that triggers the channel input event. This happens post filter.\n\nValue on reset: 0"]
+#[doc = "Determines the edge that triggers the channel input event. This happens post filter.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Edge {
@@ -271,8 +267,7 @@ impl crate::FieldSpec for Edge {
     type Ux = u8;
 }
 impl crate::IsEnum for Edge {}
-#[doc = "Field `EDGE` reader - 5:4\\]
-Determines the edge that triggers the channel input event. This happens post filter."]
+#[doc = "Field `EDGE` reader - Determines the edge that triggers the channel input event. This happens post filter."]
 pub type EdgeR = crate::FieldReader<Edge>;
 impl EdgeR {
     #[doc = "Get enumerated values variant"]
@@ -307,8 +302,7 @@ impl EdgeR {
         *self == Edge::None
     }
 }
-#[doc = "Field `EDGE` writer - 5:4\\]
-Determines the edge that triggers the channel input event. This happens post filter."]
+#[doc = "Field `EDGE` writer - Determines the edge that triggers the channel input event. This happens post filter."]
 pub type EdgeW<'a, REG> = crate::FieldWriter<'a, REG, 2, Edge, crate::Safe>;
 impl<'a, REG> EdgeW<'a, REG>
 where
@@ -336,8 +330,7 @@ where
         self.variant(Edge::None)
     }
 }
-#[doc = "6:6\\]
-Select channel input.\n\nValue on reset: 0"]
+#[doc = "Select channel input.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Input {
     #[doc = "1: IO controller"]
@@ -351,8 +344,7 @@ impl From<Input> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `INPUT` reader - 6:6\\]
-Select channel input."]
+#[doc = "Field `INPUT` reader - Select channel input."]
 pub type InputR = crate::BitReader<Input>;
 impl InputR {
     #[doc = "Get enumerated values variant"]
@@ -374,8 +366,7 @@ impl InputR {
         *self == Input::Ev
     }
 }
-#[doc = "Field `INPUT` writer - 6:6\\]
-Select channel input."]
+#[doc = "Field `INPUT` writer - Select channel input."]
 pub type InputW<'a, REG> = crate::BitWriter<'a, REG, Input>;
 impl<'a, REG> InputW<'a, REG>
 where
@@ -392,11 +383,7 @@ where
         self.variant(Input::Ev)
     }
 }
-#[doc = "Field `RESERVED7` reader - 7:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved7R = crate::BitReader;
-#[doc = "8:8\\]
-Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event.\n\nValue on reset: 0"]
+#[doc = "Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Out0 {
     #[doc = "1: Channel 1 controls output 0."]
@@ -410,8 +397,7 @@ impl From<Out0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `OUT0` reader - 8:8\\]
-Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
+#[doc = "Field `OUT0` reader - Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
 pub type Out0R = crate::BitReader<Out0>;
 impl Out0R {
     #[doc = "Get enumerated values variant"]
@@ -433,8 +419,7 @@ impl Out0R {
         *self == Out0::Dis
     }
 }
-#[doc = "Field `OUT0` writer - 8:8\\]
-Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
+#[doc = "Field `OUT0` writer - Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
 pub type Out0W<'a, REG> = crate::BitWriter<'a, REG, Out0>;
 impl<'a, REG> Out0W<'a, REG>
 where
@@ -451,8 +436,7 @@ where
         self.variant(Out0::Dis)
     }
 }
-#[doc = "9:9\\]
-Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event.\n\nValue on reset: 0"]
+#[doc = "Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Out1 {
     #[doc = "1: Channel 1 controls output 1."]
@@ -466,8 +450,7 @@ impl From<Out1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `OUT1` reader - 9:9\\]
-Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
+#[doc = "Field `OUT1` reader - Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
 pub type Out1R = crate::BitReader<Out1>;
 impl Out1R {
     #[doc = "Get enumerated values variant"]
@@ -489,8 +472,7 @@ impl Out1R {
         *self == Out1::Dis
     }
 }
-#[doc = "Field `OUT1` writer - 9:9\\]
-Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
+#[doc = "Field `OUT1` writer - Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
 pub type Out1W<'a, REG> = crate::BitWriter<'a, REG, Out1>;
 impl<'a, REG> Out1W<'a, REG>
 where
@@ -507,8 +489,7 @@ where
         self.variant(Out1::Dis)
     }
 }
-#[doc = "10:10\\]
-Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event.\n\nValue on reset: 0"]
+#[doc = "Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Out2 {
     #[doc = "1: Channel 1 controls output 2."]
@@ -522,8 +503,7 @@ impl From<Out2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `OUT2` reader - 10:10\\]
-Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
+#[doc = "Field `OUT2` reader - Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
 pub type Out2R = crate::BitReader<Out2>;
 impl Out2R {
     #[doc = "Get enumerated values variant"]
@@ -545,8 +525,7 @@ impl Out2R {
         *self == Out2::Dis
     }
 }
-#[doc = "Field `OUT2` writer - 10:10\\]
-Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
+#[doc = "Field `OUT2` writer - Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
 pub type Out2W<'a, REG> = crate::BitWriter<'a, REG, Out2>;
 impl<'a, REG> Out2W<'a, REG>
 where
@@ -563,97 +542,70 @@ where
         self.variant(Out2::Dis)
     }
 }
-#[doc = "Field `RESERVED11` reader - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved11R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:3 - 3:0\\]
-Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
+    #[doc = "Bits 0:3 - Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
     #[inline(always)]
     pub fn ccact(&self) -> CcactR {
         CcactR::new((self.bits & 0x0f) as u8)
     }
-    #[doc = "Bits 4:5 - 5:4\\]
-Determines the edge that triggers the channel input event. This happens post filter."]
+    #[doc = "Bits 4:5 - Determines the edge that triggers the channel input event. This happens post filter."]
     #[inline(always)]
     pub fn edge(&self) -> EdgeR {
         EdgeR::new(((self.bits >> 4) & 3) as u8)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Select channel input."]
+    #[doc = "Bit 6 - Select channel input."]
     #[inline(always)]
     pub fn input(&self) -> InputR {
         InputR::new(((self.bits >> 6) & 1) != 0)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved7(&self) -> Reserved7R {
-        Reserved7R::new(((self.bits >> 7) & 1) != 0)
-    }
-    #[doc = "Bit 8 - 8:8\\]
-Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
+    #[doc = "Bit 8 - Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
     #[inline(always)]
     pub fn out0(&self) -> Out0R {
         Out0R::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
+    #[doc = "Bit 9 - Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
     #[inline(always)]
     pub fn out1(&self) -> Out1R {
         Out1R::new(((self.bits >> 9) & 1) != 0)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
+    #[doc = "Bit 10 - Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
     #[inline(always)]
     pub fn out2(&self) -> Out2R {
         Out2R::new(((self.bits >> 10) & 1) != 0)
     }
-    #[doc = "Bits 11:31 - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved11(&self) -> Reserved11R {
-        Reserved11R::new((self.bits >> 11) & 0x001f_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:3 - 3:0\\]
-Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
+    #[doc = "Bits 0:3 - Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
     #[inline(always)]
     #[must_use]
     pub fn ccact(&mut self) -> CcactW<C1cfgSpec> {
         CcactW::new(self, 0)
     }
-    #[doc = "Bits 4:5 - 5:4\\]
-Determines the edge that triggers the channel input event. This happens post filter."]
+    #[doc = "Bits 4:5 - Determines the edge that triggers the channel input event. This happens post filter."]
     #[inline(always)]
     #[must_use]
     pub fn edge(&mut self) -> EdgeW<C1cfgSpec> {
         EdgeW::new(self, 4)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Select channel input."]
+    #[doc = "Bit 6 - Select channel input."]
     #[inline(always)]
     #[must_use]
     pub fn input(&mut self) -> InputW<C1cfgSpec> {
         InputW::new(self, 6)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
+    #[doc = "Bit 8 - Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
     #[inline(always)]
     #[must_use]
     pub fn out0(&mut self) -> Out0W<C1cfgSpec> {
         Out0W::new(self, 8)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
+    #[doc = "Bit 9 - Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
     #[inline(always)]
     #[must_use]
     pub fn out1(&mut self) -> Out1W<C1cfgSpec> {
         Out1W::new(self, 9)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
+    #[doc = "Bit 10 - Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
     #[inline(always)]
     #[must_use]
     pub fn out2(&mut self) -> Out2W<C1cfgSpec> {

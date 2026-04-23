@@ -2,8 +2,7 @@
 pub type R = crate::R<ImaskSpec>;
 #[doc = "Register `IMASK` writer"]
 pub type W = crate::W<ImaskSpec>;
-#[doc = "0:0\\]
-RXFIFO overflow event mask.\n\nValue on reset: 0"]
+#[doc = "RXFIFO overflow event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rxovf {
     #[doc = "1: Set Interrrupt Mask"]
@@ -17,8 +16,7 @@ impl From<Rxovf> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RXOVF` reader - 0:0\\]
-RXFIFO overflow event mask."]
+#[doc = "Field `RXOVF` reader - RXFIFO overflow event mask."]
 pub type RxovfR = crate::BitReader<Rxovf>;
 impl RxovfR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl RxovfR {
         *self == Rxovf::Clr
     }
 }
-#[doc = "Field `RXOVF` writer - 0:0\\]
-RXFIFO overflow event mask."]
+#[doc = "Field `RXOVF` writer - RXFIFO overflow event mask."]
 pub type RxovfW<'a, REG> = crate::BitWriter<'a, REG, Rxovf>;
 impl<'a, REG> RxovfW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Rxovf::Clr)
     }
 }
-#[doc = "1:1\\]
-Parity error event mask.\n\nValue on reset: 0"]
+#[doc = "Parity error event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Per {
     #[doc = "1: Set Interrrupt Mask"]
@@ -73,8 +69,7 @@ impl From<Per> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PER` reader - 1:1\\]
-Parity error event mask."]
+#[doc = "Field `PER` reader - Parity error event mask."]
 pub type PerR = crate::BitReader<Per>;
 impl PerR {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl PerR {
         *self == Per::Clr
     }
 }
-#[doc = "Field `PER` writer - 1:1\\]
-Parity error event mask."]
+#[doc = "Field `PER` writer - Parity error event mask."]
 pub type PerW<'a, REG> = crate::BitWriter<'a, REG, Per>;
 impl<'a, REG> PerW<'a, REG>
 where
@@ -114,8 +108,7 @@ where
         self.variant(Per::Clr)
     }
 }
-#[doc = "2:2\\]
-SPI Receive Time-Out event mask.\n\nValue on reset: 0"]
+#[doc = "SPI Receive Time-Out event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rtout {
     #[doc = "1: Set Interrrupt Mask"]
@@ -129,8 +122,7 @@ impl From<Rtout> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RTOUT` reader - 2:2\\]
-SPI Receive Time-Out event mask."]
+#[doc = "Field `RTOUT` reader - SPI Receive Time-Out event mask."]
 pub type RtoutR = crate::BitReader<Rtout>;
 impl RtoutR {
     #[doc = "Get enumerated values variant"]
@@ -152,8 +144,7 @@ impl RtoutR {
         *self == Rtout::Clr
     }
 }
-#[doc = "Field `RTOUT` writer - 2:2\\]
-SPI Receive Time-Out event mask."]
+#[doc = "Field `RTOUT` writer - SPI Receive Time-Out event mask."]
 pub type RtoutW<'a, REG> = crate::BitWriter<'a, REG, Rtout>;
 impl<'a, REG> RtoutW<'a, REG>
 where
@@ -170,8 +161,7 @@ where
         self.variant(Rtout::Clr)
     }
 }
-#[doc = "3:3\\]
-Receive FIFO event.\n\nValue on reset: 0"]
+#[doc = "Receive FIFO event.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rx {
     #[doc = "1: Set Interrrupt Mask"]
@@ -185,8 +175,7 @@ impl From<Rx> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RX` reader - 3:3\\]
-Receive FIFO event."]
+#[doc = "Field `RX` reader - Receive FIFO event."]
 pub type RxR = crate::BitReader<Rx>;
 impl RxR {
     #[doc = "Get enumerated values variant"]
@@ -208,8 +197,7 @@ impl RxR {
         *self == Rx::Clr
     }
 }
-#[doc = "Field `RX` writer - 3:3\\]
-Receive FIFO event."]
+#[doc = "Field `RX` writer - Receive FIFO event."]
 pub type RxW<'a, REG> = crate::BitWriter<'a, REG, Rx>;
 impl<'a, REG> RxW<'a, REG>
 where
@@ -226,8 +214,7 @@ where
         self.variant(Rx::Clr)
     }
 }
-#[doc = "4:4\\]
-Transmit FIFO event mask.\n\nValue on reset: 0"]
+#[doc = "Transmit FIFO event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Tx {
     #[doc = "1: Set Interrrupt Mask"]
@@ -241,8 +228,7 @@ impl From<Tx> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TX` reader - 4:4\\]
-Transmit FIFO event mask."]
+#[doc = "Field `TX` reader - Transmit FIFO event mask."]
 pub type TxR = crate::BitReader<Tx>;
 impl TxR {
     #[doc = "Get enumerated values variant"]
@@ -264,8 +250,7 @@ impl TxR {
         *self == Tx::Clr
     }
 }
-#[doc = "Field `TX` writer - 4:4\\]
-Transmit FIFO event mask."]
+#[doc = "Field `TX` writer - Transmit FIFO event mask."]
 pub type TxW<'a, REG> = crate::BitWriter<'a, REG, Tx>;
 impl<'a, REG> TxW<'a, REG>
 where
@@ -282,8 +267,7 @@ where
         self.variant(Tx::Clr)
     }
 }
-#[doc = "5:5\\]
-Transmit FIFO Empty event mask.\n\nValue on reset: 0"]
+#[doc = "Transmit FIFO Empty event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Txempty {
     #[doc = "1: Set Interrrupt Mask"]
@@ -297,8 +281,7 @@ impl From<Txempty> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TXEMPTY` reader - 5:5\\]
-Transmit FIFO Empty event mask."]
+#[doc = "Field `TXEMPTY` reader - Transmit FIFO Empty event mask."]
 pub type TxemptyR = crate::BitReader<Txempty>;
 impl TxemptyR {
     #[doc = "Get enumerated values variant"]
@@ -320,8 +303,7 @@ impl TxemptyR {
         *self == Txempty::Clr
     }
 }
-#[doc = "Field `TXEMPTY` writer - 5:5\\]
-Transmit FIFO Empty event mask."]
+#[doc = "Field `TXEMPTY` writer - Transmit FIFO Empty event mask."]
 pub type TxemptyW<'a, REG> = crate::BitWriter<'a, REG, Txempty>;
 impl<'a, REG> TxemptyW<'a, REG>
 where
@@ -338,8 +320,7 @@ where
         self.variant(Txempty::Clr)
     }
 }
-#[doc = "6:6\\]
-SPI Idle event mask.\n\nValue on reset: 0"]
+#[doc = "SPI Idle event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Idle {
     #[doc = "1: Set Interrrupt Mask"]
@@ -353,8 +334,7 @@ impl From<Idle> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IDLE` reader - 6:6\\]
-SPI Idle event mask."]
+#[doc = "Field `IDLE` reader - SPI Idle event mask."]
 pub type IdleR = crate::BitReader<Idle>;
 impl IdleR {
     #[doc = "Get enumerated values variant"]
@@ -376,8 +356,7 @@ impl IdleR {
         *self == Idle::Clr
     }
 }
-#[doc = "Field `IDLE` writer - 6:6\\]
-SPI Idle event mask."]
+#[doc = "Field `IDLE` writer - SPI Idle event mask."]
 pub type IdleW<'a, REG> = crate::BitWriter<'a, REG, Idle>;
 impl<'a, REG> IdleW<'a, REG>
 where
@@ -394,8 +373,7 @@ where
         self.variant(Idle::Clr)
     }
 }
-#[doc = "7:7\\]
-DMA Done RX event mask.\n\nValue on reset: 0"]
+#[doc = "DMA Done RX event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dmarx {
     #[doc = "1: Set Interrrupt Mask"]
@@ -409,8 +387,7 @@ impl From<Dmarx> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DMARX` reader - 7:7\\]
-DMA Done RX event mask."]
+#[doc = "Field `DMARX` reader - DMA Done RX event mask."]
 pub type DmarxR = crate::BitReader<Dmarx>;
 impl DmarxR {
     #[doc = "Get enumerated values variant"]
@@ -432,8 +409,7 @@ impl DmarxR {
         *self == Dmarx::Clr
     }
 }
-#[doc = "Field `DMARX` writer - 7:7\\]
-DMA Done RX event mask."]
+#[doc = "Field `DMARX` writer - DMA Done RX event mask."]
 pub type DmarxW<'a, REG> = crate::BitWriter<'a, REG, Dmarx>;
 impl<'a, REG> DmarxW<'a, REG>
 where
@@ -450,11 +426,10 @@ where
         self.variant(Dmarx::Clr)
     }
 }
-#[doc = "8:8\\]
-DMA Done TX event mask.\n\nValue on reset: 0"]
+#[doc = "DMA Done TX event mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dmatx {
-    #[doc = "1: Set Interrrupt Mask"]
+    #[doc = "1: Set Interrupt Mask"]
     Set = 1,
     #[doc = "0: Clear Interrupt Mask"]
     Clr = 0,
@@ -465,8 +440,7 @@ impl From<Dmatx> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DMATX` reader - 8:8\\]
-DMA Done TX event mask."]
+#[doc = "Field `DMATX` reader - DMA Done TX event mask."]
 pub type DmatxR = crate::BitReader<Dmatx>;
 impl DmatxR {
     #[doc = "Get enumerated values variant"]
@@ -477,7 +451,7 @@ impl DmatxR {
             false => Dmatx::Clr,
         }
     }
-    #[doc = "Set Interrrupt Mask"]
+    #[doc = "Set Interrupt Mask"]
     #[inline(always)]
     pub fn is_set(&self) -> bool {
         *self == Dmatx::Set
@@ -488,14 +462,13 @@ impl DmatxR {
         *self == Dmatx::Clr
     }
 }
-#[doc = "Field `DMATX` writer - 8:8\\]
-DMA Done TX event mask."]
+#[doc = "Field `DMATX` writer - DMA Done TX event mask."]
 pub type DmatxW<'a, REG> = crate::BitWriter<'a, REG, Dmatx>;
 impl<'a, REG> DmatxW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Set Interrrupt Mask"]
+    #[doc = "Set Interrupt Mask"]
     #[inline(always)]
     pub fn set_(self) -> &'a mut crate::W<REG> {
         self.variant(Dmatx::Set)
@@ -506,130 +479,103 @@ where
         self.variant(Dmatx::Clr)
     }
 }
-#[doc = "Field `RESERVED9` reader - 31:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved9R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-RXFIFO overflow event mask."]
+    #[doc = "Bit 0 - RXFIFO overflow event mask."]
     #[inline(always)]
     pub fn rxovf(&self) -> RxovfR {
         RxovfR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Parity error event mask."]
+    #[doc = "Bit 1 - Parity error event mask."]
     #[inline(always)]
     pub fn per(&self) -> PerR {
         PerR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-SPI Receive Time-Out event mask."]
+    #[doc = "Bit 2 - SPI Receive Time-Out event mask."]
     #[inline(always)]
     pub fn rtout(&self) -> RtoutR {
         RtoutR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Receive FIFO event."]
+    #[doc = "Bit 3 - Receive FIFO event."]
     #[inline(always)]
     pub fn rx(&self) -> RxR {
         RxR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Transmit FIFO event mask."]
+    #[doc = "Bit 4 - Transmit FIFO event mask."]
     #[inline(always)]
     pub fn tx(&self) -> TxR {
         TxR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Transmit FIFO Empty event mask."]
+    #[doc = "Bit 5 - Transmit FIFO Empty event mask."]
     #[inline(always)]
     pub fn txempty(&self) -> TxemptyR {
         TxemptyR::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bit 6 - 6:6\\]
-SPI Idle event mask."]
+    #[doc = "Bit 6 - SPI Idle event mask."]
     #[inline(always)]
     pub fn idle(&self) -> IdleR {
         IdleR::new(((self.bits >> 6) & 1) != 0)
     }
-    #[doc = "Bit 7 - 7:7\\]
-DMA Done RX event mask."]
+    #[doc = "Bit 7 - DMA Done RX event mask."]
     #[inline(always)]
     pub fn dmarx(&self) -> DmarxR {
         DmarxR::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bit 8 - 8:8\\]
-DMA Done TX event mask."]
+    #[doc = "Bit 8 - DMA Done TX event mask."]
     #[inline(always)]
     pub fn dmatx(&self) -> DmatxR {
         DmatxR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bits 9:31 - 31:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved9(&self) -> Reserved9R {
-        Reserved9R::new((self.bits >> 9) & 0x007f_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-RXFIFO overflow event mask."]
+    #[doc = "Bit 0 - RXFIFO overflow event mask."]
     #[inline(always)]
     #[must_use]
     pub fn rxovf(&mut self) -> RxovfW<ImaskSpec> {
         RxovfW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Parity error event mask."]
+    #[doc = "Bit 1 - Parity error event mask."]
     #[inline(always)]
     #[must_use]
     pub fn per(&mut self) -> PerW<ImaskSpec> {
         PerW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-SPI Receive Time-Out event mask."]
+    #[doc = "Bit 2 - SPI Receive Time-Out event mask."]
     #[inline(always)]
     #[must_use]
     pub fn rtout(&mut self) -> RtoutW<ImaskSpec> {
         RtoutW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Receive FIFO event."]
+    #[doc = "Bit 3 - Receive FIFO event."]
     #[inline(always)]
     #[must_use]
     pub fn rx(&mut self) -> RxW<ImaskSpec> {
         RxW::new(self, 3)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Transmit FIFO event mask."]
+    #[doc = "Bit 4 - Transmit FIFO event mask."]
     #[inline(always)]
     #[must_use]
     pub fn tx(&mut self) -> TxW<ImaskSpec> {
         TxW::new(self, 4)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Transmit FIFO Empty event mask."]
+    #[doc = "Bit 5 - Transmit FIFO Empty event mask."]
     #[inline(always)]
     #[must_use]
     pub fn txempty(&mut self) -> TxemptyW<ImaskSpec> {
         TxemptyW::new(self, 5)
     }
-    #[doc = "Bit 6 - 6:6\\]
-SPI Idle event mask."]
+    #[doc = "Bit 6 - SPI Idle event mask."]
     #[inline(always)]
     #[must_use]
     pub fn idle(&mut self) -> IdleW<ImaskSpec> {
         IdleW::new(self, 6)
     }
-    #[doc = "Bit 7 - 7:7\\]
-DMA Done RX event mask."]
+    #[doc = "Bit 7 - DMA Done RX event mask."]
     #[inline(always)]
     #[must_use]
     pub fn dmarx(&mut self) -> DmarxW<ImaskSpec> {
         DmarxW::new(self, 7)
     }
-    #[doc = "Bit 8 - 8:8\\]
-DMA Done TX event mask."]
+    #[doc = "Bit 8 - DMA Done TX event mask."]
     #[inline(always)]
     #[must_use]
     pub fn dmatx(&mut self) -> DmatxW<ImaskSpec> {

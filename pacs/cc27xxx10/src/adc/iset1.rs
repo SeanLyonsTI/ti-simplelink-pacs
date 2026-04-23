@@ -1,0 +1,167 @@
+#[doc = "Register `ISET1` writer"]
+pub type W = crate::W<Iset1Spec>;
+#[doc = "Set Interrupt for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Highifg {
+    #[doc = "1: Interrupt is pending."]
+    Set = 1,
+    #[doc = "0: Interrupt is not pending."]
+    NoEffect = 0,
+}
+impl From<Highifg> for bool {
+    #[inline(always)]
+    fn from(variant: Highifg) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `HIGHIFG` writer - Set Interrupt for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator."]
+pub type HighifgW<'a, REG> = crate::BitWriter<'a, REG, Highifg>;
+impl<'a, REG> HighifgW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Interrupt is pending."]
+    #[inline(always)]
+    pub fn set_(self) -> &'a mut crate::W<REG> {
+        self.variant(Highifg::Set)
+    }
+    #[doc = "Interrupt is not pending."]
+    #[inline(always)]
+    pub fn no_effect(self) -> &'a mut crate::W<REG> {
+        self.variant(Highifg::NoEffect)
+    }
+}
+#[doc = "Set interrupt for MEMRESx result register being below than the WCLOWx threshold of the window comparator.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Lowifg {
+    #[doc = "1: Interrupt is pending."]
+    Set = 1,
+    #[doc = "0: Interrupt is not pending."]
+    NoEffect = 0,
+}
+impl From<Lowifg> for bool {
+    #[inline(always)]
+    fn from(variant: Lowifg) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `LOWIFG` writer - Set interrupt for MEMRESx result register being below than the WCLOWx threshold of the window comparator."]
+pub type LowifgW<'a, REG> = crate::BitWriter<'a, REG, Lowifg>;
+impl<'a, REG> LowifgW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Interrupt is pending."]
+    #[inline(always)]
+    pub fn set_(self) -> &'a mut crate::W<REG> {
+        self.variant(Lowifg::Set)
+    }
+    #[doc = "Interrupt is not pending."]
+    #[inline(always)]
+    pub fn no_effect(self) -> &'a mut crate::W<REG> {
+        self.variant(Lowifg::NoEffect)
+    }
+}
+#[doc = "Set INIFG interrupt register.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Inifg {
+    #[doc = "1: Interrupt is pending."]
+    Set = 1,
+    #[doc = "0: Interrupt is not pending."]
+    NoEffect = 0,
+}
+impl From<Inifg> for bool {
+    #[inline(always)]
+    fn from(variant: Inifg) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `INIFG` writer - Set INIFG interrupt register."]
+pub type InifgW<'a, REG> = crate::BitWriter<'a, REG, Inifg>;
+impl<'a, REG> InifgW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Interrupt is pending."]
+    #[inline(always)]
+    pub fn set_(self) -> &'a mut crate::W<REG> {
+        self.variant(Inifg::Set)
+    }
+    #[doc = "Interrupt is not pending."]
+    #[inline(always)]
+    pub fn no_effect(self) -> &'a mut crate::W<REG> {
+        self.variant(Inifg::NoEffect)
+    }
+}
+#[doc = "Set Interrupt status for MEMRES0.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Memresifg0 {
+    #[doc = "1: A new data is ready to be read."]
+    Set = 1,
+    #[doc = "0: No new data ready."]
+    NoEffect = 0,
+}
+impl From<Memresifg0> for bool {
+    #[inline(always)]
+    fn from(variant: Memresifg0) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `MEMRESIFG0` writer - Set Interrupt status for MEMRES0."]
+pub type Memresifg0W<'a, REG> = crate::BitWriter<'a, REG, Memresifg0>;
+impl<'a, REG> Memresifg0W<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "A new data is ready to be read."]
+    #[inline(always)]
+    pub fn set_(self) -> &'a mut crate::W<REG> {
+        self.variant(Memresifg0::Set)
+    }
+    #[doc = "No new data ready."]
+    #[inline(always)]
+    pub fn no_effect(self) -> &'a mut crate::W<REG> {
+        self.variant(Memresifg0::NoEffect)
+    }
+}
+impl W {
+    #[doc = "Bit 2 - Set Interrupt for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator."]
+    #[inline(always)]
+    #[must_use]
+    pub fn highifg(&mut self) -> HighifgW<Iset1Spec> {
+        HighifgW::new(self, 2)
+    }
+    #[doc = "Bit 3 - Set interrupt for MEMRESx result register being below than the WCLOWx threshold of the window comparator."]
+    #[inline(always)]
+    #[must_use]
+    pub fn lowifg(&mut self) -> LowifgW<Iset1Spec> {
+        LowifgW::new(self, 3)
+    }
+    #[doc = "Bit 4 - Set INIFG interrupt register."]
+    #[inline(always)]
+    #[must_use]
+    pub fn inifg(&mut self) -> InifgW<Iset1Spec> {
+        InifgW::new(self, 4)
+    }
+    #[doc = "Bit 8 - Set Interrupt status for MEMRES0."]
+    #[inline(always)]
+    #[must_use]
+    pub fn memresifg0(&mut self) -> Memresifg0W<Iset1Spec> {
+        Memresifg0W::new(self, 8)
+    }
+}
+#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct Iset1Spec;
+impl crate::RegisterSpec for Iset1Spec {
+    type Ux = u32;
+}
+#[doc = "`write(|w| ..)` method takes [`iset1::W`](W) writer structure"]
+impl crate::Writable for Iset1Spec {
+    type Safety = crate::Unsafe;
+    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+}
+#[doc = "`reset()` method sets ISET1 to value 0"]
+impl crate::Resettable for Iset1Spec {
+    const RESET_VALUE: u32 = 0;
+}

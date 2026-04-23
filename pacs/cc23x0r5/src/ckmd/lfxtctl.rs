@@ -2,47 +2,80 @@
 pub type R = crate::R<LfxtctlSpec>;
 #[doc = "Register `LFXTCTL` writer"]
 pub type W = crate::W<LfxtctlSpec>;
-#[doc = "Field `EN` reader - 0:0\\]
-LFXT enable"]
+#[doc = "Field `EN` reader - LFXT enable"]
 pub type EnR = crate::BitReader;
-#[doc = "Field `EN` writer - 0:0\\]
-LFXT enable"]
+#[doc = "Field `EN` writer - LFXT enable"]
 pub type EnW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `AMPREGEN` reader - 1:1\\]
-Amplitude regulation loop enable"]
-pub type AmpregenR = crate::BitReader;
-#[doc = "Field `AMPREGEN` writer - 1:1\\]
-Amplitude regulation loop enable"]
-pub type AmpregenW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `HPBUFEN` reader - 2:2\\]
-Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
+#[doc = "Amplitude regulation mode\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Ampregmode {
+    #[doc = "1: Amplitude control loop disabled"]
+    Loopdis = 1,
+    #[doc = "0: Amplitude control loop enabled"]
+    Loopen = 0,
+}
+impl From<Ampregmode> for bool {
+    #[inline(always)]
+    fn from(variant: Ampregmode) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `AMPREGMODE` reader - Amplitude regulation mode"]
+pub type AmpregmodeR = crate::BitReader<Ampregmode>;
+impl AmpregmodeR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Ampregmode {
+        match self.bits {
+            true => Ampregmode::Loopdis,
+            false => Ampregmode::Loopen,
+        }
+    }
+    #[doc = "Amplitude control loop disabled"]
+    #[inline(always)]
+    pub fn is_loopdis(&self) -> bool {
+        *self == Ampregmode::Loopdis
+    }
+    #[doc = "Amplitude control loop enabled"]
+    #[inline(always)]
+    pub fn is_loopen(&self) -> bool {
+        *self == Ampregmode::Loopen
+    }
+}
+#[doc = "Field `AMPREGMODE` writer - Amplitude regulation mode"]
+pub type AmpregmodeW<'a, REG> = crate::BitWriter<'a, REG, Ampregmode>;
+impl<'a, REG> AmpregmodeW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Amplitude control loop disabled"]
+    #[inline(always)]
+    pub fn loopdis(self) -> &'a mut crate::W<REG> {
+        self.variant(Ampregmode::Loopdis)
+    }
+    #[doc = "Amplitude control loop enabled"]
+    #[inline(always)]
+    pub fn loopen(self) -> &'a mut crate::W<REG> {
+        self.variant(Ampregmode::Loopen)
+    }
+}
+#[doc = "Field `HPBUFEN` reader - Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
 pub type HpbufenR = crate::BitReader;
-#[doc = "Field `HPBUFEN` writer - 2:2\\]
-Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
+#[doc = "Field `HPBUFEN` writer - Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
 pub type HpbufenW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED3` reader - 3:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3R = crate::BitReader;
-#[doc = "Field `REGBIAS` reader - 5:4\\]
-Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
+#[doc = "Field `REGBIAS` reader - Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
 pub type RegbiasR = crate::FieldReader;
-#[doc = "Field `REGBIAS` writer - 5:4\\]
-Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
+#[doc = "Field `REGBIAS` writer - Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
 pub type RegbiasW<'a, REG> = crate::FieldWriter<'a, REG, 2>;
-#[doc = "Field `BIASBOOST` reader - 7:6\\]
-Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
+#[doc = "Field `BIASBOOST` reader - Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
 pub type BiasboostR = crate::FieldReader;
-#[doc = "Field `BIASBOOST` writer - 7:6\\]
-Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
+#[doc = "Field `BIASBOOST` writer - Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
 pub type BiasboostW<'a, REG> = crate::FieldWriter<'a, REG, 2>;
-#[doc = "Field `AMPBIAS` reader - 11:8\\]
-Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
+#[doc = "Field `AMPBIAS` reader - Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
 pub type AmpbiasR = crate::FieldReader;
-#[doc = "Field `AMPBIAS` writer - 11:8\\]
-Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
+#[doc = "Field `AMPBIAS` writer - Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
 pub type AmpbiasW<'a, REG> = crate::FieldWriter<'a, REG, 4>;
-#[doc = "12:12\\]
-Control the BIAS current of the input amp in LP buffer\n\nValue on reset: 0"]
+#[doc = "Control the BIAS current of the input amp in LP buffer\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Bufbias {
     #[doc = "1: Maximum bias current: 50nA"]
@@ -56,8 +89,7 @@ impl From<Bufbias> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `BUFBIAS` reader - 12:12\\]
-Control the BIAS current of the input amp in LP buffer"]
+#[doc = "Field `BUFBIAS` reader - Control the BIAS current of the input amp in LP buffer"]
 pub type BufbiasR = crate::BitReader<Bufbias>;
 impl BufbiasR {
     #[doc = "Get enumerated values variant"]
@@ -79,8 +111,7 @@ impl BufbiasR {
         *self == Bufbias::Min
     }
 }
-#[doc = "Field `BUFBIAS` writer - 12:12\\]
-Control the BIAS current of the input amp in LP buffer"]
+#[doc = "Field `BUFBIAS` writer - Control the BIAS current of the input amp in LP buffer"]
 pub type BufbiasW<'a, REG> = crate::BitWriter<'a, REG, Bufbias>;
 impl<'a, REG> BufbiasW<'a, REG>
 where
@@ -97,8 +128,7 @@ where
         self.variant(Bufbias::Min)
     }
 }
-#[doc = "14:13\\]
-Leakage compensation control\n\nValue on reset: 0"]
+#[doc = "Leakage compensation control\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Leakcomp {
@@ -119,8 +149,7 @@ impl crate::FieldSpec for Leakcomp {
     type Ux = u8;
 }
 impl crate::IsEnum for Leakcomp {}
-#[doc = "Field `LEAKCOMP` reader - 14:13\\]
-Leakage compensation control"]
+#[doc = "Field `LEAKCOMP` reader - Leakage compensation control"]
 pub type LeakcompR = crate::FieldReader<Leakcomp>;
 impl LeakcompR {
     #[doc = "Get enumerated values variant"]
@@ -149,8 +178,7 @@ impl LeakcompR {
         *self == Leakcomp::Full
     }
 }
-#[doc = "Field `LEAKCOMP` writer - 14:13\\]
-Leakage compensation control"]
+#[doc = "Field `LEAKCOMP` writer - Leakage compensation control"]
 pub type LeakcompW<'a, REG> = crate::FieldWriter<'a, REG, 2, Leakcomp>;
 impl<'a, REG> LeakcompW<'a, REG>
 where
@@ -173,123 +201,92 @@ where
         self.variant(Leakcomp::Full)
     }
 }
-#[doc = "Field `RESERVED15` reader - 31:15\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved15R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-LFXT enable"]
+    #[doc = "Bit 0 - LFXT enable"]
     #[inline(always)]
     pub fn en(&self) -> EnR {
         EnR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Amplitude regulation loop enable"]
+    #[doc = "Bit 1 - Amplitude regulation mode"]
     #[inline(always)]
-    pub fn ampregen(&self) -> AmpregenR {
-        AmpregenR::new(((self.bits >> 1) & 1) != 0)
+    pub fn ampregmode(&self) -> AmpregmodeR {
+        AmpregmodeR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
+    #[doc = "Bit 2 - Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
     #[inline(always)]
     pub fn hpbufen(&self) -> HpbufenR {
         HpbufenR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new(((self.bits >> 3) & 1) != 0)
-    }
-    #[doc = "Bits 4:5 - 5:4\\]
-Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
+    #[doc = "Bits 4:5 - Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
     #[inline(always)]
     pub fn regbias(&self) -> RegbiasR {
         RegbiasR::new(((self.bits >> 4) & 3) as u8)
     }
-    #[doc = "Bits 6:7 - 7:6\\]
-Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
+    #[doc = "Bits 6:7 - Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
     #[inline(always)]
     pub fn biasboost(&self) -> BiasboostR {
         BiasboostR::new(((self.bits >> 6) & 3) as u8)
     }
-    #[doc = "Bits 8:11 - 11:8\\]
-Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
+    #[doc = "Bits 8:11 - Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
     #[inline(always)]
     pub fn ampbias(&self) -> AmpbiasR {
         AmpbiasR::new(((self.bits >> 8) & 0x0f) as u8)
     }
-    #[doc = "Bit 12 - 12:12\\]
-Control the BIAS current of the input amp in LP buffer"]
+    #[doc = "Bit 12 - Control the BIAS current of the input amp in LP buffer"]
     #[inline(always)]
     pub fn bufbias(&self) -> BufbiasR {
         BufbiasR::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bits 13:14 - 14:13\\]
-Leakage compensation control"]
+    #[doc = "Bits 13:14 - Leakage compensation control"]
     #[inline(always)]
     pub fn leakcomp(&self) -> LeakcompR {
         LeakcompR::new(((self.bits >> 13) & 3) as u8)
     }
-    #[doc = "Bits 15:31 - 31:15\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved15(&self) -> Reserved15R {
-        Reserved15R::new((self.bits >> 15) & 0x0001_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-LFXT enable"]
+    #[doc = "Bit 0 - LFXT enable"]
     #[inline(always)]
     #[must_use]
     pub fn en(&mut self) -> EnW<LfxtctlSpec> {
         EnW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Amplitude regulation loop enable"]
+    #[doc = "Bit 1 - Amplitude regulation mode"]
     #[inline(always)]
     #[must_use]
-    pub fn ampregen(&mut self) -> AmpregenW<LfxtctlSpec> {
-        AmpregenW::new(self, 1)
+    pub fn ampregmode(&mut self) -> AmpregmodeW<LfxtctlSpec> {
+        AmpregmodeW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
+    #[doc = "Bit 2 - Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
     #[inline(always)]
     #[must_use]
     pub fn hpbufen(&mut self) -> HpbufenW<LfxtctlSpec> {
         HpbufenW::new(self, 2)
     }
-    #[doc = "Bits 4:5 - 5:4\\]
-Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
+    #[doc = "Bits 4:5 - Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
     #[inline(always)]
     #[must_use]
     pub fn regbias(&mut self) -> RegbiasW<LfxtctlSpec> {
         RegbiasW::new(self, 4)
     }
-    #[doc = "Bits 6:7 - 7:6\\]
-Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
+    #[doc = "Bits 6:7 - Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
     #[inline(always)]
     #[must_use]
     pub fn biasboost(&mut self) -> BiasboostW<LfxtctlSpec> {
         BiasboostW::new(self, 6)
     }
-    #[doc = "Bits 8:11 - 11:8\\]
-Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
+    #[doc = "Bits 8:11 - Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
     #[inline(always)]
     #[must_use]
     pub fn ampbias(&mut self) -> AmpbiasW<LfxtctlSpec> {
         AmpbiasW::new(self, 8)
     }
-    #[doc = "Bit 12 - 12:12\\]
-Control the BIAS current of the input amp in LP buffer"]
+    #[doc = "Bit 12 - Control the BIAS current of the input amp in LP buffer"]
     #[inline(always)]
     #[must_use]
     pub fn bufbias(&mut self) -> BufbiasW<LfxtctlSpec> {
         BufbiasW::new(self, 12)
     }
-    #[doc = "Bits 13:14 - 14:13\\]
-Leakage compensation control"]
+    #[doc = "Bits 13:14 - Leakage compensation control"]
     #[inline(always)]
     #[must_use]
     pub fn leakcomp(&mut self) -> LeakcompW<LfxtctlSpec> {

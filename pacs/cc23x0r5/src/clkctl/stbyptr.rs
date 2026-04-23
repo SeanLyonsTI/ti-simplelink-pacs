@@ -2,8 +2,7 @@
 pub type R = crate::R<StbyptrSpec>;
 #[doc = "Register `STBYPTR` writer"]
 pub type W = crate::W<StbyptrSpec>;
-#[doc = "31:0\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u32)]
 pub enum Val {
@@ -20,8 +19,7 @@ impl crate::FieldSpec for Val {
     type Ux = u32;
 }
 impl crate::IsEnum for Val {}
-#[doc = "Field `VAL` reader - 31:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `VAL` reader - Internal. Only to be used through TI provided API."]
 pub type ValR = crate::FieldReader<Val>;
 impl ValR {
     #[doc = "Get enumerated values variant"]
@@ -38,8 +36,7 @@ impl ValR {
         *self == Val::Min
     }
 }
-#[doc = "Field `VAL` writer - 31:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `VAL` writer - Internal. Only to be used through TI provided API."]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, Val>;
 impl<'a, REG> ValW<'a, REG>
 where
@@ -53,16 +50,14 @@ where
     }
 }
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<StbyptrSpec> {

@@ -2,8 +2,7 @@
 pub type R = crate::R<IsetSpec>;
 #[doc = "Register `ISET` writer"]
 pub type W = crate::W<IsetSpec>;
-#[doc = "0:0\\]
-Set Channel 0 event Interrupt.\n\nValue on reset: 0"]
+#[doc = "Set Channel 0 event Interrupt.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ev0 {
     #[doc = "1: Set interrupt"]
@@ -17,8 +16,7 @@ impl From<Ev0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EV0` writer - 0:0\\]
-Set Channel 0 event Interrupt."]
+#[doc = "Field `EV0` writer - Set Channel 0 event Interrupt."]
 pub type Ev0W<'a, REG> = crate::BitWriter<'a, REG, Ev0>;
 impl<'a, REG> Ev0W<'a, REG>
 where
@@ -35,8 +33,7 @@ where
         self.variant(Ev0::NoEffect)
     }
 }
-#[doc = "1:1\\]
-Set Channel 1 event Interrupt.\n\nValue on reset: 0"]
+#[doc = "Set Channel 1 event Interrupt.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ev1 {
     #[doc = "1: Set interrupt"]
@@ -50,8 +47,7 @@ impl From<Ev1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EV1` writer - 1:1\\]
-Set Channel 1 event Interrupt."]
+#[doc = "Field `EV1` writer - Set Channel 1 event Interrupt."]
 pub type Ev1W<'a, REG> = crate::BitWriter<'a, REG, Ev1>;
 impl<'a, REG> Ev1W<'a, REG>
 where
@@ -68,27 +64,14 @@ where
         self.variant(Ev1::NoEffect)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
-impl R {
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
-}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Set Channel 0 event Interrupt."]
+    #[doc = "Bit 0 - Set Channel 0 event Interrupt."]
     #[inline(always)]
     #[must_use]
     pub fn ev0(&mut self) -> Ev0W<IsetSpec> {
         Ev0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Set Channel 1 event Interrupt."]
+    #[doc = "Bit 1 - Set Channel 1 event Interrupt."]
     #[inline(always)]
     #[must_use]
     pub fn ev1(&mut self) -> Ev1W<IsetSpec> {

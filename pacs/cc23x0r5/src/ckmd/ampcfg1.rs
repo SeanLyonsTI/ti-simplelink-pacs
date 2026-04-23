@@ -2,80 +2,64 @@
 pub type R = crate::R<Ampcfg1Spec>;
 #[doc = "Register `AMPCFG1` writer"]
 pub type W = crate::W<Ampcfg1Spec>;
-#[doc = "Field `INTERVAL` reader - 11:0\\]
-Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
+#[doc = "Field `INTERVAL` reader - Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
 pub type IntervalR = crate::FieldReader<u16>;
-#[doc = "Field `INTERVAL` writer - 11:0\\]
-Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
+#[doc = "Field `INTERVAL` writer - Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
 pub type IntervalW<'a, REG> = crate::FieldWriter<'a, REG, 12, u16>;
-#[doc = "Field `BIASLT` reader - 23:12\\]
-Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
+#[doc = "Field `BIASLT` reader - Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
 pub type BiasltR = crate::FieldReader<u16>;
-#[doc = "Field `BIASLT` writer - 23:12\\]
-Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
+#[doc = "Field `BIASLT` writer - Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
 pub type BiasltW<'a, REG> = crate::FieldWriter<'a, REG, 12, u16>;
-#[doc = "Field `IREFDLY` reader - 27:24\\]
-IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
+#[doc = "Field `IREFDLY` reader - IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
 pub type IrefdlyR = crate::FieldReader;
-#[doc = "Field `IREFDLY` writer - 27:24\\]
-IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
+#[doc = "Field `IREFDLY` writer - IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
 pub type IrefdlyW<'a, REG> = crate::FieldWriter<'a, REG, 4>;
-#[doc = "Field `IDACDLY` reader - 31:28\\]
-IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
+#[doc = "Field `IDACDLY` reader - IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
 pub type IdacdlyR = crate::FieldReader;
-#[doc = "Field `IDACDLY` writer - 31:28\\]
-IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
+#[doc = "Field `IDACDLY` writer - IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
 pub type IdacdlyW<'a, REG> = crate::FieldWriter<'a, REG, 4>;
 impl R {
-    #[doc = "Bits 0:11 - 11:0\\]
-Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
+    #[doc = "Bits 0:11 - Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
     #[inline(always)]
     pub fn interval(&self) -> IntervalR {
         IntervalR::new((self.bits & 0x0fff) as u16)
     }
-    #[doc = "Bits 12:23 - 23:12\\]
-Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
+    #[doc = "Bits 12:23 - Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
     #[inline(always)]
     pub fn biaslt(&self) -> BiasltR {
         BiasltR::new(((self.bits >> 12) & 0x0fff) as u16)
     }
-    #[doc = "Bits 24:27 - 27:24\\]
-IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
+    #[doc = "Bits 24:27 - IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
     #[inline(always)]
     pub fn irefdly(&self) -> IrefdlyR {
         IrefdlyR::new(((self.bits >> 24) & 0x0f) as u8)
     }
-    #[doc = "Bits 28:31 - 31:28\\]
-IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
+    #[doc = "Bits 28:31 - IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
     #[inline(always)]
     pub fn idacdly(&self) -> IdacdlyR {
         IdacdlyR::new(((self.bits >> 28) & 0x0f) as u8)
     }
 }
 impl W {
-    #[doc = "Bits 0:11 - 11:0\\]
-Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
+    #[doc = "Bits 0:11 - Interval for amplitude adjustments. Set to 0 to disable periodic adjustments. This value specifies the number of clock cycles between adjustments. The clock speed is defined in AMPCFG0.FSMRATE."]
     #[inline(always)]
     #[must_use]
     pub fn interval(&mut self) -> IntervalW<Ampcfg1Spec> {
         IntervalW::new(self, 0)
     }
-    #[doc = "Bits 12:23 - 23:12\\]
-Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
+    #[doc = "Bits 12:23 - Lifetime of the amplitude ADC bias value. This value specifies the number of adjustment intervals, until the ADC bias value has to be measured again. Set to 0 to disable automatic bias measurements."]
     #[inline(always)]
     #[must_use]
     pub fn biaslt(&mut self) -> BiasltW<Ampcfg1Spec> {
         BiasltW::new(self, 12)
     }
-    #[doc = "Bits 24:27 - 27:24\\]
-IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
+    #[doc = "Bits 24:27 - IREF change delay. Number of clock cycles to wait before changing IREF by one step. Clock frequency defined in AMPCFG0.FSMRATE."]
     #[inline(always)]
     #[must_use]
     pub fn irefdly(&mut self) -> IrefdlyW<Ampcfg1Spec> {
         IrefdlyW::new(self, 24)
     }
-    #[doc = "Bits 28:31 - 31:28\\]
-IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
+    #[doc = "Bits 28:31 - IDAC change delay. Time to wait before changing IDAC by one step. This time needs to be long enough for the crystal to settle. The number of clock cycles to wait is IDACDLY$lt;$lt;4 + 15. Clock frequency defined in AMPCFG0.FSMRATE."]
     #[inline(always)]
     #[must_use]
     pub fn idacdly(&mut self) -> IdacdlyW<Ampcfg1Spec> {

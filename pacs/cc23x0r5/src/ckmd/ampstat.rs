@@ -1,27 +1,18 @@
 #[doc = "Register `AMPSTAT` reader"]
 pub type R = crate::R<AmpstatSpec>;
-#[doc = "Register `AMPSTAT` writer"]
-pub type W = crate::W<AmpstatSpec>;
-#[doc = "Field `AMPGOOD` reader - 0:0\\]
-HFXT amplitude good"]
+#[doc = "Field `AMPGOOD` reader - HFXT amplitude good"]
 pub type AmpgoodR = crate::BitReader;
-#[doc = "Field `CTRLATTARGET` reader - 1:1\\]
-HFXT control values match target values. This applies to IREF, Q1CAP, Q2CAP values."]
+#[doc = "Field `CTRLATTARGET` reader - HFXT control values match target values. This applies to IREF, Q1CAP, Q2CAP values."]
 pub type CtrlattargetR = crate::BitReader;
-#[doc = "Field `Q1CAP` reader - 7:2\\]
-Current Q1CAP control value."]
+#[doc = "Field `Q1CAP` reader - Current Q1CAP control value."]
 pub type Q1capR = crate::FieldReader;
-#[doc = "Field `Q2CAP` reader - 13:8\\]
-Current Q2CAP control value."]
+#[doc = "Field `Q2CAP` reader - Current Q2CAP control value."]
 pub type Q2capR = crate::FieldReader;
-#[doc = "Field `IREF` reader - 17:14\\]
-Current IREF control value."]
+#[doc = "Field `IREF` reader - Current IREF control value."]
 pub type IrefR = crate::FieldReader;
-#[doc = "Field `IDAC` reader - 24:18\\]
-Current IDAC control value."]
+#[doc = "Field `IDAC` reader - Current IDAC control value."]
 pub type IdacR = crate::FieldReader;
-#[doc = "28:25\\]
-Current AMPCOMP FSM state.\n\nValue on reset: 0"]
+#[doc = "Current AMPCOMP FSM state.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum State {
@@ -60,8 +51,7 @@ impl crate::FieldSpec for State {
     type Ux = u8;
 }
 impl crate::IsEnum for State {}
-#[doc = "Field `STATE` reader - 28:25\\]
-Current AMPCOMP FSM state."]
+#[doc = "Field `STATE` reader - Current AMPCOMP FSM state."]
 pub type StateR = crate::FieldReader<State>;
 impl StateR {
     #[doc = "Get enumerated values variant"]
@@ -144,73 +134,50 @@ impl StateR {
         *self == State::Idle
     }
 }
-#[doc = "Field `RESERVED29` reader - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved29R = crate::FieldReader;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-HFXT amplitude good"]
+    #[doc = "Bit 0 - HFXT amplitude good"]
     #[inline(always)]
     pub fn ampgood(&self) -> AmpgoodR {
         AmpgoodR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-HFXT control values match target values. This applies to IREF, Q1CAP, Q2CAP values."]
+    #[doc = "Bit 1 - HFXT control values match target values. This applies to IREF, Q1CAP, Q2CAP values."]
     #[inline(always)]
     pub fn ctrlattarget(&self) -> CtrlattargetR {
         CtrlattargetR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bits 2:7 - 7:2\\]
-Current Q1CAP control value."]
+    #[doc = "Bits 2:7 - Current Q1CAP control value."]
     #[inline(always)]
     pub fn q1cap(&self) -> Q1capR {
         Q1capR::new(((self.bits >> 2) & 0x3f) as u8)
     }
-    #[doc = "Bits 8:13 - 13:8\\]
-Current Q2CAP control value."]
+    #[doc = "Bits 8:13 - Current Q2CAP control value."]
     #[inline(always)]
     pub fn q2cap(&self) -> Q2capR {
         Q2capR::new(((self.bits >> 8) & 0x3f) as u8)
     }
-    #[doc = "Bits 14:17 - 17:14\\]
-Current IREF control value."]
+    #[doc = "Bits 14:17 - Current IREF control value."]
     #[inline(always)]
     pub fn iref(&self) -> IrefR {
         IrefR::new(((self.bits >> 14) & 0x0f) as u8)
     }
-    #[doc = "Bits 18:24 - 24:18\\]
-Current IDAC control value."]
+    #[doc = "Bits 18:24 - Current IDAC control value."]
     #[inline(always)]
     pub fn idac(&self) -> IdacR {
         IdacR::new(((self.bits >> 18) & 0x7f) as u8)
     }
-    #[doc = "Bits 25:28 - 28:25\\]
-Current AMPCOMP FSM state."]
+    #[doc = "Bits 25:28 - Current AMPCOMP FSM state."]
     #[inline(always)]
     pub fn state(&self) -> StateR {
         StateR::new(((self.bits >> 25) & 0x0f) as u8)
     }
-    #[doc = "Bits 29:31 - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved29(&self) -> Reserved29R {
-        Reserved29R::new(((self.bits >> 29) & 7) as u8)
-    }
 }
-impl W {}
-#[doc = "HFXT Amplitude Compensation Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampstat::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ampstat::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "HFXT Amplitude Compensation Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AmpstatSpec;
 impl crate::RegisterSpec for AmpstatSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`ampstat::R`](R) reader structure"]
 impl crate::Readable for AmpstatSpec {}
-#[doc = "`write(|w| ..)` method takes [`ampstat::W`](W) writer structure"]
-impl crate::Writable for AmpstatSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets AMPSTAT to value 0"]
 impl crate::Resettable for AmpstatSpec {
     const RESET_VALUE: u32 = 0;

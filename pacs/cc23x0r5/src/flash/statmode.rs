@@ -1,9 +1,6 @@
 #[doc = "Register `STATMODE` reader"]
 pub type R = crate::R<StatmodeSpec>;
-#[doc = "Register `STATMODE` writer"]
-pub type W = crate::W<StatmodeSpec>;
-#[doc = "4:0\\]
-Bank not in read mode. Indicates which banks are not in READ mode. There is 1 bit per bank.\n\nValue on reset: 0"]
+#[doc = "Bank not in read mode. Indicates which banks are not in READ mode. There is 1 bit per bank.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Banknotinrd {
@@ -28,8 +25,7 @@ impl crate::FieldSpec for Banknotinrd {
     type Ux = u8;
 }
 impl crate::IsEnum for Banknotinrd {}
-#[doc = "Field `BANKNOTINRD` reader - 4:0\\]
-Bank not in read mode. Indicates which banks are not in READ mode. There is 1 bit per bank."]
+#[doc = "Field `BANKNOTINRD` reader - Bank not in read mode. Indicates which banks are not in READ mode. There is 1 bit per bank."]
 pub type BanknotinrdR = crate::FieldReader<Banknotinrd>;
 impl BanknotinrdR {
     #[doc = "Get enumerated values variant"]
@@ -70,11 +66,7 @@ impl BanknotinrdR {
         *self == Banknotinrd::Bank0
     }
 }
-#[doc = "Field `RESERVED_7_5` reader - 7:5\\]
-Reserved"]
-pub type Reserved7_5R = crate::FieldReader;
-#[doc = "11:8\\]
-Indicates mode of bank(s) that are not in READ mode\n\nValue on reset: 0"]
+#[doc = "Indicates mode of bank(s) that are not in READ mode\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Bankmode {
@@ -111,8 +103,7 @@ impl crate::FieldSpec for Bankmode {
     type Ux = u8;
 }
 impl crate::IsEnum for Bankmode {}
-#[doc = "Field `BANKMODE` reader - 11:8\\]
-Indicates mode of bank(s) that are not in READ mode"]
+#[doc = "Field `BANKMODE` reader - Indicates mode of bank(s) that are not in READ mode"]
 pub type BankmodeR = crate::FieldReader<Bankmode>;
 impl BankmodeR {
     #[doc = "Get enumerated values variant"]
@@ -189,11 +180,7 @@ impl BankmodeR {
         *self == Bankmode::Read
     }
 }
-#[doc = "Field `RESERVED_15_12` reader - 15:12\\]
-Reserved"]
-pub type Reserved15_12R = crate::FieldReader;
-#[doc = "16:16\\]
-Bank 2T Ready. Bank(s) are ready for 2T access. This is accomplished when the pump has fully driven power rails to the bank(s).\n\nValue on reset: 0"]
+#[doc = "Bank 2T Ready. Bank(s) are ready for 2T access. This is accomplished when the pump has fully driven power rails to the bank(s).\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Bank2trdy {
     #[doc = "1: Ready"]
@@ -207,8 +194,7 @@ impl From<Bank2trdy> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `BANK2TRDY` reader - 16:16\\]
-Bank 2T Ready. Bank(s) are ready for 2T access. This is accomplished when the pump has fully driven power rails to the bank(s)."]
+#[doc = "Field `BANK2TRDY` reader - Bank 2T Ready. Bank(s) are ready for 2T access. This is accomplished when the pump has fully driven power rails to the bank(s)."]
 pub type Bank2trdyR = crate::BitReader<Bank2trdy>;
 impl Bank2trdyR {
     #[doc = "Get enumerated values variant"]
@@ -230,8 +216,7 @@ impl Bank2trdyR {
         *self == Bank2trdy::False
     }
 }
-#[doc = "17:17\\]
-Bank 1T Ready. Bank(s) are ready for 1T access. This is accomplished when the bank and pump have been trimmed.\n\nValue on reset: 0"]
+#[doc = "Bank 1T Ready. Bank(s) are ready for 1T access. This is accomplished when the bank and pump have been trimmed.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Bank1trdy {
     #[doc = "1: Ready"]
@@ -245,8 +230,7 @@ impl From<Bank1trdy> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `BANK1TRDY` reader - 17:17\\]
-Bank 1T Ready. Bank(s) are ready for 1T access. This is accomplished when the bank and pump have been trimmed."]
+#[doc = "Field `BANK1TRDY` reader - Bank 1T Ready. Bank(s) are ready for 1T access. This is accomplished when the bank and pump have been trimmed."]
 pub type Bank1trdyR = crate::BitReader<Bank1trdy>;
 impl Bank1trdyR {
     #[doc = "Get enumerated values variant"]
@@ -268,67 +252,35 @@ impl Bank1trdyR {
         *self == Bank1trdy::False
     }
 }
-#[doc = "Field `RESERVED_31_18` reader - 31:18\\]
-Reserved"]
-pub type Reserved31_18R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:4 - 4:0\\]
-Bank not in read mode. Indicates which banks are not in READ mode. There is 1 bit per bank."]
+    #[doc = "Bits 0:5 - Bank not in read mode. Indicates which banks are not in READ mode. There is 1 bit per bank."]
     #[inline(always)]
     pub fn banknotinrd(&self) -> BanknotinrdR {
-        BanknotinrdR::new((self.bits & 0x1f) as u8)
+        BanknotinrdR::new((self.bits & 0x3f) as u8)
     }
-    #[doc = "Bits 5:7 - 7:5\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_7_5(&self) -> Reserved7_5R {
-        Reserved7_5R::new(((self.bits >> 5) & 7) as u8)
-    }
-    #[doc = "Bits 8:11 - 11:8\\]
-Indicates mode of bank(s) that are not in READ mode"]
+    #[doc = "Bits 8:11 - Indicates mode of bank(s) that are not in READ mode"]
     #[inline(always)]
     pub fn bankmode(&self) -> BankmodeR {
         BankmodeR::new(((self.bits >> 8) & 0x0f) as u8)
     }
-    #[doc = "Bits 12:15 - 15:12\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_15_12(&self) -> Reserved15_12R {
-        Reserved15_12R::new(((self.bits >> 12) & 0x0f) as u8)
-    }
-    #[doc = "Bit 16 - 16:16\\]
-Bank 2T Ready. Bank(s) are ready for 2T access. This is accomplished when the pump has fully driven power rails to the bank(s)."]
+    #[doc = "Bit 16 - Bank 2T Ready. Bank(s) are ready for 2T access. This is accomplished when the pump has fully driven power rails to the bank(s)."]
     #[inline(always)]
     pub fn bank2trdy(&self) -> Bank2trdyR {
         Bank2trdyR::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bit 17 - 17:17\\]
-Bank 1T Ready. Bank(s) are ready for 1T access. This is accomplished when the bank and pump have been trimmed."]
+    #[doc = "Bit 17 - Bank 1T Ready. Bank(s) are ready for 1T access. This is accomplished when the bank and pump have been trimmed."]
     #[inline(always)]
     pub fn bank1trdy(&self) -> Bank1trdyR {
         Bank1trdyR::new(((self.bits >> 17) & 1) != 0)
     }
-    #[doc = "Bits 18:31 - 31:18\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_31_18(&self) -> Reserved31_18R {
-        Reserved31_18R::new(((self.bits >> 18) & 0x3fff) as u16)
-    }
 }
-impl W {}
-#[doc = "Mode Status Register Indicates any banks which not in READ mode, and it indicates the mode which the bank(s) are in.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`statmode::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`statmode::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Mode Status Register Indicates one or more banks which not in READ mode, and it indicates the mode which the bank(s) are in.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`statmode::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StatmodeSpec;
 impl crate::RegisterSpec for StatmodeSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`statmode::R`](R) reader structure"]
 impl crate::Readable for StatmodeSpec {}
-#[doc = "`write(|w| ..)` method takes [`statmode::W`](W) writer structure"]
-impl crate::Writable for StatmodeSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets STATMODE to value 0"]
 impl crate::Resettable for StatmodeSpec {
     const RESET_VALUE: u32 = 0;

@@ -1,9 +1,6 @@
 #[doc = "Register `GBLINFO0` reader"]
 pub type R = crate::R<Gblinfo0Spec>;
-#[doc = "Register `GBLINFO0` writer"]
-pub type W = crate::W<Gblinfo0Spec>;
-#[doc = "15:0\\]
-Sector size in bytes\n\nValue on reset: 2048"]
+#[doc = "Sector size in bytes\n\nValue on reset: 2048"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u16)]
 pub enum Sectorsize {
@@ -22,8 +19,7 @@ impl crate::FieldSpec for Sectorsize {
     type Ux = u16;
 }
 impl crate::IsEnum for Sectorsize {}
-#[doc = "Field `SECTORSIZE` reader - 15:0\\]
-Sector size in bytes"]
+#[doc = "Field `SECTORSIZE` reader - Sector size in bytes"]
 pub type SectorsizeR = crate::FieldReader<Sectorsize>;
 impl SectorsizeR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +42,7 @@ impl SectorsizeR {
         *self == Sectorsize::Onekb
     }
 }
-#[doc = "18:16\\]
-Number of banks instantiated Minimum: 1 Maximum: 5\n\nValue on reset: 1"]
+#[doc = "Number of banks instantiated Minimum: 1 Maximum: 5\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Numbanks {
@@ -66,8 +61,7 @@ impl crate::FieldSpec for Numbanks {
     type Ux = u8;
 }
 impl crate::IsEnum for Numbanks {}
-#[doc = "Field `NUMBANKS` reader - 18:16\\]
-Number of banks instantiated Minimum: 1 Maximum: 5"]
+#[doc = "Field `NUMBANKS` reader - Number of banks instantiated Minimum: 1 Maximum: 5"]
 pub type NumbanksR = crate::FieldReader<Numbanks>;
 impl NumbanksR {
     #[doc = "Get enumerated values variant"]
@@ -90,43 +84,25 @@ impl NumbanksR {
         *self == Numbanks::Minimum
     }
 }
-#[doc = "Field `RESERVED_31_19` reader - 31:19\\]
-Reserved"]
-pub type Reserved31_19R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:15 - 15:0\\]
-Sector size in bytes"]
+    #[doc = "Bits 0:15 - Sector size in bytes"]
     #[inline(always)]
     pub fn sectorsize(&self) -> SectorsizeR {
         SectorsizeR::new((self.bits & 0xffff) as u16)
     }
-    #[doc = "Bits 16:18 - 18:16\\]
-Number of banks instantiated Minimum: 1 Maximum: 5"]
+    #[doc = "Bits 16:18 - Number of banks instantiated Minimum: 1 Maximum: 5"]
     #[inline(always)]
     pub fn numbanks(&self) -> NumbanksR {
         NumbanksR::new(((self.bits >> 16) & 7) as u8)
     }
-    #[doc = "Bits 19:31 - 31:19\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_31_19(&self) -> Reserved31_19R {
-        Reserved31_19R::new(((self.bits >> 19) & 0x1fff) as u16)
-    }
 }
-impl W {}
-#[doc = "Global Info 0 Register Read only register detailing information about sector size and number of banks present.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gblinfo0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gblinfo0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Global Info 0 Register Read only register detailing information about sector size and number of banks present.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gblinfo0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Gblinfo0Spec;
 impl crate::RegisterSpec for Gblinfo0Spec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`gblinfo0::R`](R) reader structure"]
 impl crate::Readable for Gblinfo0Spec {}
-#[doc = "`write(|w| ..)` method takes [`gblinfo0::W`](W) writer structure"]
-impl crate::Writable for Gblinfo0Spec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets GBLINFO0 to value 0x0001_0800"]
 impl crate::Resettable for Gblinfo0Spec {
     const RESET_VALUE: u32 = 0x0001_0800;

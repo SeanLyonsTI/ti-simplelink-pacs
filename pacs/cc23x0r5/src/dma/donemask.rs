@@ -2,39 +2,33 @@
 pub type R = crate::R<DonemaskSpec>;
 #[doc = "Register `DONEMASK` writer"]
 pub type W = crate::W<DonemaskSpec>;
-#[doc = "Field `CHNLS` reader - 7:0\\]
-Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
+#[doc = "Field `CHNLS` reader - Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
 = 0: uDMA done and active state for channel Ch is not blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is blocked from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: uDMA done and active state for channel Ch is blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is not blocked from contributing to generation of combined uDMA done signal Write as: Bit \\[Ch\\]
-= 0: Allows uDMA done and active stat to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
+= 0: Allows uDMA done and active state to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
 from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: Blocks uDMA done and active state to propagate to the peripherals. Note that this enables uDMA done for channel \\[Ch\\]
 to contribute to generation of combined uDMA done signal."]
 pub type ChnlsR = crate::FieldReader;
-#[doc = "Field `CHNLS` writer - 7:0\\]
-Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
+#[doc = "Field `CHNLS` writer - Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
 = 0: uDMA done and active state for channel Ch is not blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is blocked from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: uDMA done and active state for channel Ch is blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is not blocked from contributing to generation of combined uDMA done signal Write as: Bit \\[Ch\\]
-= 0: Allows uDMA done and active stat to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
+= 0: Allows uDMA done and active state to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
 from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: Blocks uDMA done and active state to propagate to the peripherals. Note that this enables uDMA done for channel \\[Ch\\]
 to contribute to generation of combined uDMA done signal."]
 pub type ChnlsW<'a, REG> = crate::FieldWriter<'a, REG, 8>;
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved8R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
+    #[doc = "Bits 0:7 - Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
 = 0: uDMA done and active state for channel Ch is not blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is blocked from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: uDMA done and active state for channel Ch is blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is not blocked from contributing to generation of combined uDMA done signal Write as: Bit \\[Ch\\]
-= 0: Allows uDMA done and active stat to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
+= 0: Allows uDMA done and active state to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
 from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: Blocks uDMA done and active state to propagate to the peripherals. Note that this enables uDMA done for channel \\[Ch\\]
 to contribute to generation of combined uDMA done signal."]
@@ -42,21 +36,14 @@ to contribute to generation of combined uDMA done signal."]
     pub fn chnls(&self) -> ChnlsR {
         ChnlsR::new((self.bits & 0xff) as u8)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:7 - 7:0\\]
-Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
+    #[doc = "Bits 0:7 - Controls the propagation of the uDMA done and active state to the assigned peripheral. Specifically used for software channels. Read as: Bit \\[Ch\\]
 = 0: uDMA done and active state for channel Ch is not blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is blocked from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: uDMA done and active state for channel Ch is blocked from reaching to the peripherals. Note that the uDMA done state for channel \\[Ch\\]
 is not blocked from contributing to generation of combined uDMA done signal Write as: Bit \\[Ch\\]
-= 0: Allows uDMA done and active stat to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
+= 0: Allows uDMA done and active state to propagate to the peripherals. Note that this disables uDMA done state for channel \\[Ch\\]
 from contributing to generation of combined uDMA done signal Bit \\[Ch\\]
 = 1: Blocks uDMA done and active state to propagate to the peripherals. Note that this enables uDMA done for channel \\[Ch\\]
 to contribute to generation of combined uDMA done signal."]

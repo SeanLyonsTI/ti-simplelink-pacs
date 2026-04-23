@@ -2,30 +2,26 @@
 pub type R = crate::R<WepraSpec>;
 #[doc = "Register `WEPRA` writer"]
 pub type W = crate::W<WepraSpec>;
-#[doc = "Field `VAL` reader - 31:0\\]
-Flash write/erase protection configuration value."]
+#[doc = "Field `VAL` reader - Flash write/erase protection configuration value."]
 pub type ValR = crate::FieldReader<u32>;
-#[doc = "Field `VAL` writer - 31:0\\]
-Flash write/erase protection configuration value."]
+#[doc = "Field `VAL` writer - Flash write/erase protection configuration value."]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-Flash write/erase protection configuration value."]
+    #[doc = "Bits 0:31 - Flash write/erase protection configuration value."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-Flash write/erase protection configuration value."]
+    #[doc = "Bits 0:31 - Flash write/erase protection configuration value."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<WepraSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Flash main region write/erase protection for first 32 sectors. Nth bit corresponds to the Nth sector. This register is sticky when written with value 0. This register is retained.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wepra::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`wepra::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Flash main region write/erase protection for first 32 sectors. Nth bit corresponds to the Nth sector. This register is sticky when written with value 0.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wepra::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`wepra::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct WepraSpec;
 impl crate::RegisterSpec for WepraSpec {
     type Ux = u32;

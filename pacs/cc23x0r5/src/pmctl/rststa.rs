@@ -1,9 +1,6 @@
 #[doc = "Register `RSTSTA` reader"]
 pub type R = crate::R<RststaSpec>;
-#[doc = "Register `RSTSTA` writer"]
-pub type W = crate::W<RststaSpec>;
-#[doc = "2:0\\]
-Shows the root cause of the last system reset. More than one reported reset source can have been active during the last system reset, but only the root cause is reported. If reset cause is SYSRESET or PINRESET, the other reset flags must be read to determine actual root cause.\n\nValue on reset: 0"]
+#[doc = "Shows the root cause of the last system reset. More than one reported reset source can have been active during the last system reset, but only the root cause is reported. If reset cause is SYSRESET or PINRESET, the other reset flags must be read to determine actual root cause.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Resetsrc {
@@ -28,8 +25,7 @@ impl crate::FieldSpec for Resetsrc {
     type Ux = u8;
 }
 impl crate::IsEnum for Resetsrc {}
-#[doc = "Field `RESETSRC` reader - 2:0\\]
-Shows the root cause of the last system reset. More than one reported reset source can have been active during the last system reset, but only the root cause is reported. If reset cause is SYSRESET or PINRESET, the other reset flags must be read to determine actual root cause."]
+#[doc = "Field `RESETSRC` reader - Shows the root cause of the last system reset. More than one reported reset source can have been active during the last system reset, but only the root cause is reported. If reset cause is SYSRESET or PINRESET, the other reset flags must be read to determine actual root cause."]
 pub type ResetsrcR = crate::FieldReader<Resetsrc>;
 impl ResetsrcR {
     #[doc = "Get enumerated values variant"]
@@ -70,8 +66,7 @@ impl ResetsrcR {
         *self == Resetsrc::Pwron
     }
 }
-#[doc = "3:3\\]
-System reset triggered by TSD event\n\nValue on reset: 0"]
+#[doc = "System reset triggered by TSD event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Tsdev {
     #[doc = "1: System reset triggered by TSD event"]
@@ -85,8 +80,7 @@ impl From<Tsdev> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TSDEV` reader - 3:3\\]
-System reset triggered by TSD event"]
+#[doc = "Field `TSDEV` reader - System reset triggered by TSD event"]
 pub type TsdevR = crate::BitReader<Tsdev>;
 impl TsdevR {
     #[doc = "Get enumerated values variant"]
@@ -108,8 +102,7 @@ impl TsdevR {
         *self == Tsdev::NoTrig
     }
 }
-#[doc = "7:4\\]
-Shows which reset event that triggered SYSRESET in RESETSRC\n\nValue on reset: 0"]
+#[doc = "Shows which reset event that triggered SYSRESET in RESETSRC\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Syssrc {
@@ -142,8 +135,7 @@ impl crate::FieldSpec for Syssrc {
     type Ux = u8;
 }
 impl crate::IsEnum for Syssrc {}
-#[doc = "Field `SYSSRC` reader - 7:4\\]
-Shows which reset event that triggered SYSRESET in RESETSRC"]
+#[doc = "Field `SYSSRC` reader - Shows which reset event that triggered SYSRESET in RESETSRC"]
 pub type SyssrcR = crate::FieldReader<Syssrc>;
 impl SyssrcR {
     #[doc = "Get enumerated values variant"]
@@ -208,11 +200,7 @@ impl SyssrcR {
         *self == Syssrc::Lflossev
     }
 }
-#[doc = "Field `RESERVED8` reader - 15:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved8R = crate::FieldReader;
-#[doc = "16:16\\]
-Wakeup from SHUTDOWN on an I/O event flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted.\n\nValue on reset: 0"]
+#[doc = "Wakeup from SHUTDOWN on an I/O event flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Iowusd {
     #[doc = "1: Wakeup from SHUTDOWN triggered by an I/O event."]
@@ -226,8 +214,7 @@ impl From<Iowusd> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IOWUSD` reader - 16:16\\]
-Wakeup from SHUTDOWN on an I/O event flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
+#[doc = "Field `IOWUSD` reader - Wakeup from SHUTDOWN on an I/O event flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
 pub type IowusdR = crate::BitReader<Iowusd>;
 impl IowusdR {
     #[doc = "Get enumerated values variant"]
@@ -249,8 +236,7 @@ impl IowusdR {
         *self == Iowusd::NoTrig
     }
 }
-#[doc = "17:17\\]
-Wakeup from SHUTDOWN flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted.\n\nValue on reset: 0"]
+#[doc = "Wakeup from SHUTDOWN flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Sddet {
     #[doc = "1: Wakeup from SHUTDOWN mode"]
@@ -264,8 +250,7 @@ impl From<Sddet> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SDDET` reader - 17:17\\]
-Wakeup from SHUTDOWN flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
+#[doc = "Field `SDDET` reader - Wakeup from SHUTDOWN flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
 pub type SddetR = crate::BitReader<Sddet>;
 impl SddetR {
     #[doc = "Get enumerated values variant"]
@@ -287,67 +272,40 @@ impl SddetR {
         *self == Sddet::NoTrig
     }
 }
-#[doc = "Field `RESERVED18` reader - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved18R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:2 - 2:0\\]
-Shows the root cause of the last system reset. More than one reported reset source can have been active during the last system reset, but only the root cause is reported. If reset cause is SYSRESET or PINRESET, the other reset flags must be read to determine actual root cause."]
+    #[doc = "Bits 0:2 - Shows the root cause of the last system reset. More than one reported reset source can have been active during the last system reset, but only the root cause is reported. If reset cause is SYSRESET or PINRESET, the other reset flags must be read to determine actual root cause."]
     #[inline(always)]
     pub fn resetsrc(&self) -> ResetsrcR {
         ResetsrcR::new((self.bits & 7) as u8)
     }
-    #[doc = "Bit 3 - 3:3\\]
-System reset triggered by TSD event"]
+    #[doc = "Bit 3 - System reset triggered by TSD event"]
     #[inline(always)]
     pub fn tsdev(&self) -> TsdevR {
         TsdevR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bits 4:7 - 7:4\\]
-Shows which reset event that triggered SYSRESET in RESETSRC"]
+    #[doc = "Bits 4:7 - Shows which reset event that triggered SYSRESET in RESETSRC"]
     #[inline(always)]
     pub fn syssrc(&self) -> SyssrcR {
         SyssrcR::new(((self.bits >> 4) & 0x0f) as u8)
     }
-    #[doc = "Bits 8:15 - 15:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new(((self.bits >> 8) & 0xff) as u8)
-    }
-    #[doc = "Bit 16 - 16:16\\]
-Wakeup from SHUTDOWN on an I/O event flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
+    #[doc = "Bit 16 - Wakeup from SHUTDOWN on an I/O event flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
     #[inline(always)]
     pub fn iowusd(&self) -> IowusdR {
         IowusdR::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bit 17 - 17:17\\]
-Wakeup from SHUTDOWN flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
+    #[doc = "Bit 17 - Wakeup from SHUTDOWN flag. Note: This flag will be cleared when SLPCTL.SLPN is asserted."]
     #[inline(always)]
     pub fn sddet(&self) -> SddetR {
         SddetR::new(((self.bits >> 17) & 1) != 0)
     }
-    #[doc = "Bits 18:31 - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved18(&self) -> Reserved18R {
-        Reserved18R::new(((self.bits >> 18) & 0x3fff) as u16)
-    }
 }
-impl W {}
-#[doc = "Reset Status. This register contains the reset source and SHUTDOWN wakeup source for the system. Check WUSTA.SRC first to ensure that wakeup from STANDBY is not set. The capture feature is not rearmed until all of the possible reset sources have been released and the result has been copied to this register. During the copy and rearm process it is one 24MHz period in which an eventual new system reset will be reported as Power on reset regardless of the root cause.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rststa::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rststa::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Reset Status. This register contains the reset source and SHUTDOWN wakeup source for the system. Check WUSTA.SRC first to ensure that wakeup from STANDBY is not set. The capture feature is not rearmed until all of the possible reset sources have been released and the result has been copied to this register. During the copy and rearm process it is one 24MHz period in which an eventual new system reset will be reported as Power on reset regardless of the root cause.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rststa::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RststaSpec;
 impl crate::RegisterSpec for RststaSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`rststa::R`](R) reader structure"]
 impl crate::Readable for RststaSpec {}
-#[doc = "`write(|w| ..)` method takes [`rststa::W`](W) writer structure"]
-impl crate::Writable for RststaSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets RSTSTA to value 0"]
 impl crate::Resettable for RststaSpec {
     const RESET_VALUE: u32 = 0;

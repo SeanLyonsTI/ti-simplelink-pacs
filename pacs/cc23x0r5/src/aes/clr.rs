@@ -1,46 +1,86 @@
-#[doc = "Register `CLR` reader"]
-pub type R = crate::R<ClrSpec>;
 #[doc = "Register `CLR` writer"]
 pub type W = crate::W<ClrSpec>;
-#[doc = "Field `BUF` writer - 0:0\\]
-Write 1 to this field to clear BUF."]
-pub type BufW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `TXT` writer - 1:1\\]
-Write 1 to this field to clear TXT."]
-pub type TxtW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED2` writer - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2W<'a, REG> = crate::FieldWriter<'a, REG, 30, u32>;
+#[doc = "Clear BUF\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Buf {
+    #[doc = "1: Clears BUF"]
+    Clr = 1,
+    #[doc = "0: Writing 0 has no effect"]
+    Noeff = 0,
+}
+impl From<Buf> for bool {
+    #[inline(always)]
+    fn from(variant: Buf) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `BUF` writer - Clear BUF"]
+pub type BufW<'a, REG> = crate::BitWriter<'a, REG, Buf>;
+impl<'a, REG> BufW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Clears BUF"]
+    #[inline(always)]
+    pub fn clr(self) -> &'a mut crate::W<REG> {
+        self.variant(Buf::Clr)
+    }
+    #[doc = "Writing 0 has no effect"]
+    #[inline(always)]
+    pub fn noeff(self) -> &'a mut crate::W<REG> {
+        self.variant(Buf::Noeff)
+    }
+}
+#[doc = "Clear TXT\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Txt {
+    #[doc = "1: Clears TXT"]
+    Clr = 1,
+    #[doc = "0: Writing 0 has no effect"]
+    Noeff = 0,
+}
+impl From<Txt> for bool {
+    #[inline(always)]
+    fn from(variant: Txt) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `TXT` writer - Clear TXT"]
+pub type TxtW<'a, REG> = crate::BitWriter<'a, REG, Txt>;
+impl<'a, REG> TxtW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Clears TXT"]
+    #[inline(always)]
+    pub fn clr(self) -> &'a mut crate::W<REG> {
+        self.variant(Txt::Clr)
+    }
+    #[doc = "Writing 0 has no effect"]
+    #[inline(always)]
+    pub fn noeff(self) -> &'a mut crate::W<REG> {
+        self.variant(Txt::Noeff)
+    }
+}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Write 1 to this field to clear BUF."]
+    #[doc = "Bit 0 - Clear BUF"]
     #[inline(always)]
     #[must_use]
     pub fn buf(&mut self) -> BufW<ClrSpec> {
         BufW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Write 1 to this field to clear TXT."]
+    #[doc = "Bit 1 - Clear TXT"]
     #[inline(always)]
     #[must_use]
     pub fn txt(&mut self) -> TxtW<ClrSpec> {
         TxtW::new(self, 1)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved2(&mut self) -> Reserved2W<ClrSpec> {
-        Reserved2W::new(self, 2)
-    }
 }
-#[doc = "Clear Use this register to clear contents of TXT and BUF when STA.STATE = IDLE. If condition is not met, the contents remain unchanged.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`clr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clear This register is used to clear contents of TXT and BUF when STA.STATE = IDLE. If condition is not met, the contents remain unchanged.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ClrSpec;
 impl crate::RegisterSpec for ClrSpec {
     type Ux = u32;
 }
-#[doc = "`read()` method returns [`clr::R`](R) reader structure"]
-impl crate::Readable for ClrSpec {}
 #[doc = "`write(|w| ..)` method takes [`clr::W`](W) writer structure"]
 impl crate::Writable for ClrSpec {
     type Safety = crate::Unsafe;

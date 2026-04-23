@@ -2,8 +2,7 @@
 pub type R = crate::R<ParkSpec>;
 #[doc = "Register `PARK` writer"]
 pub type W = crate::W<ParkSpec>;
-#[doc = "1:0\\]
-Park Control.\n\nValue on reset: 0"]
+#[doc = "Park Control.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ctl {
@@ -26,8 +25,7 @@ impl crate::FieldSpec for Ctl {
     type Ux = u8;
 }
 impl crate::IsEnum for Ctl {}
-#[doc = "Field `CTL` reader - 1:0\\]
-Park Control."]
+#[doc = "Field `CTL` reader - Park Control."]
 pub type CtlR = crate::FieldReader<Ctl>;
 impl CtlR {
     #[doc = "Get enumerated values variant"]
@@ -62,8 +60,7 @@ impl CtlR {
         *self == Ctl::Dis
     }
 }
-#[doc = "Field `CTL` writer - 1:0\\]
-Park Control."]
+#[doc = "Field `CTL` writer - Park Control."]
 pub type CtlW<'a, REG> = crate::FieldWriter<'a, REG, 2, Ctl, crate::Safe>;
 impl<'a, REG> CtlW<'a, REG>
 where
@@ -91,8 +88,7 @@ where
         self.variant(Ctl::Dis)
     }
 }
-#[doc = "2:2\\]
-IO Park State 0 Park state for IO output 0.\n\nValue on reset: 0"]
+#[doc = "IO Park State 0 Park state for IO output 0.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Iops0 {
     #[doc = "1: Output is set high in park mode."]
@@ -106,8 +102,7 @@ impl From<Iops0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IOPS0` reader - 2:2\\]
-IO Park State 0 Park state for IO output 0."]
+#[doc = "Field `IOPS0` reader - IO Park State 0 Park state for IO output 0."]
 pub type Iops0R = crate::BitReader<Iops0>;
 impl Iops0R {
     #[doc = "Get enumerated values variant"]
@@ -129,8 +124,7 @@ impl Iops0R {
         *self == Iops0::Low
     }
 }
-#[doc = "Field `IOPS0` writer - 2:2\\]
-IO Park State 0 Park state for IO output 0."]
+#[doc = "Field `IOPS0` writer - IO Park State 0 Park state for IO output 0."]
 pub type Iops0W<'a, REG> = crate::BitWriter<'a, REG, Iops0>;
 impl<'a, REG> Iops0W<'a, REG>
 where
@@ -147,8 +141,7 @@ where
         self.variant(Iops0::Low)
     }
 }
-#[doc = "3:3\\]
-IO Complementary Park State 0 Park state for IO Complementary output 0.\n\nValue on reset: 0"]
+#[doc = "IO Complementary Park State 0 Park state for IO Complementary output 0.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Iocps0 {
     #[doc = "1: Output is set high in park mode."]
@@ -162,8 +155,7 @@ impl From<Iocps0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IOCPS0` reader - 3:3\\]
-IO Complementary Park State 0 Park state for IO Complementary output 0."]
+#[doc = "Field `IOCPS0` reader - IO Complementary Park State 0 Park state for IO Complementary output 0."]
 pub type Iocps0R = crate::BitReader<Iocps0>;
 impl Iocps0R {
     #[doc = "Get enumerated values variant"]
@@ -185,8 +177,7 @@ impl Iocps0R {
         *self == Iocps0::Low
     }
 }
-#[doc = "Field `IOCPS0` writer - 3:3\\]
-IO Complementary Park State 0 Park state for IO Complementary output 0."]
+#[doc = "Field `IOCPS0` writer - IO Complementary Park State 0 Park state for IO Complementary output 0."]
 pub type Iocps0W<'a, REG> = crate::BitWriter<'a, REG, Iocps0>;
 impl<'a, REG> Iocps0W<'a, REG>
 where
@@ -203,8 +194,7 @@ where
         self.variant(Iocps0::Low)
     }
 }
-#[doc = "4:4\\]
-IO Park State 1 Park state for IO output 1.\n\nValue on reset: 0"]
+#[doc = "IO Park State 1 Park state for IO output 1.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Iops1 {
     #[doc = "1: Output is set high in park mode."]
@@ -218,8 +208,7 @@ impl From<Iops1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IOPS1` reader - 4:4\\]
-IO Park State 1 Park state for IO output 1."]
+#[doc = "Field `IOPS1` reader - IO Park State 1 Park state for IO output 1."]
 pub type Iops1R = crate::BitReader<Iops1>;
 impl Iops1R {
     #[doc = "Get enumerated values variant"]
@@ -241,8 +230,7 @@ impl Iops1R {
         *self == Iops1::Low
     }
 }
-#[doc = "Field `IOPS1` writer - 4:4\\]
-IO Park State 1 Park state for IO output 1."]
+#[doc = "Field `IOPS1` writer - IO Park State 1 Park state for IO output 1."]
 pub type Iops1W<'a, REG> = crate::BitWriter<'a, REG, Iops1>;
 impl<'a, REG> Iops1W<'a, REG>
 where
@@ -259,8 +247,7 @@ where
         self.variant(Iops1::Low)
     }
 }
-#[doc = "5:5\\]
-IO Complementary Park State 1 Park state for IO Complementary output 1.\n\nValue on reset: 0"]
+#[doc = "IO Complementary Park State 1 Park state for IO Complementary output 1.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Iocps1 {
     #[doc = "1: Output is set high in park mode."]
@@ -274,8 +261,7 @@ impl From<Iocps1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IOCPS1` reader - 5:5\\]
-IO Complementary Park State 1 Park state for IO Complementary output 1."]
+#[doc = "Field `IOCPS1` reader - IO Complementary Park State 1 Park state for IO Complementary output 1."]
 pub type Iocps1R = crate::BitReader<Iocps1>;
 impl Iocps1R {
     #[doc = "Get enumerated values variant"]
@@ -297,8 +283,7 @@ impl Iocps1R {
         *self == Iocps1::Low
     }
 }
-#[doc = "Field `IOCPS1` writer - 5:5\\]
-IO Complementary Park State 1 Park state for IO Complementary output 1."]
+#[doc = "Field `IOCPS1` writer - IO Complementary Park State 1 Park state for IO Complementary output 1."]
 pub type Iocps1W<'a, REG> = crate::BitWriter<'a, REG, Iocps1>;
 impl<'a, REG> Iocps1W<'a, REG>
 where
@@ -315,8 +300,7 @@ where
         self.variant(Iocps1::Low)
     }
 }
-#[doc = "6:6\\]
-IO Park State 2 Park state for IO output 2.\n\nValue on reset: 0"]
+#[doc = "IO Park State 2 Park state for IO output 2.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Iops2 {
     #[doc = "1: Output is set high in park mode."]
@@ -330,8 +314,7 @@ impl From<Iops2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IOPS2` reader - 6:6\\]
-IO Park State 2 Park state for IO output 2."]
+#[doc = "Field `IOPS2` reader - IO Park State 2 Park state for IO output 2."]
 pub type Iops2R = crate::BitReader<Iops2>;
 impl Iops2R {
     #[doc = "Get enumerated values variant"]
@@ -353,8 +336,7 @@ impl Iops2R {
         *self == Iops2::Low
     }
 }
-#[doc = "Field `IOPS2` writer - 6:6\\]
-IO Park State 2 Park state for IO output 2."]
+#[doc = "Field `IOPS2` writer - IO Park State 2 Park state for IO output 2."]
 pub type Iops2W<'a, REG> = crate::BitWriter<'a, REG, Iops2>;
 impl<'a, REG> Iops2W<'a, REG>
 where
@@ -371,8 +353,7 @@ where
         self.variant(Iops2::Low)
     }
 }
-#[doc = "7:7\\]
-IO Complementary Park State 2 Park state for IO Complementary output 2.\n\nValue on reset: 0"]
+#[doc = "IO Complementary Park State 2 Park state for IO Complementary output 2.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Iocps2 {
     #[doc = "1: Output is set high in park mode."]
@@ -386,8 +367,7 @@ impl From<Iocps2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IOCPS2` reader - 7:7\\]
-IO Complementary Park State 2 Park state for IO Complementary output 2."]
+#[doc = "Field `IOCPS2` reader - IO Complementary Park State 2 Park state for IO Complementary output 2."]
 pub type Iocps2R = crate::BitReader<Iocps2>;
 impl Iocps2R {
     #[doc = "Get enumerated values variant"]
@@ -409,8 +389,7 @@ impl Iocps2R {
         *self == Iocps2::Low
     }
 }
-#[doc = "Field `IOCPS2` writer - 7:7\\]
-IO Complementary Park State 2 Park state for IO Complementary output 2."]
+#[doc = "Field `IOCPS2` writer - IO Complementary Park State 2 Park state for IO Complementary output 2."]
 pub type Iocps2W<'a, REG> = crate::BitWriter<'a, REG, Iocps2>;
 impl<'a, REG> Iocps2W<'a, REG>
 where
@@ -427,104 +406,81 @@ where
         self.variant(Iocps2::Low)
     }
 }
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved8R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Park Control."]
+    #[doc = "Bits 0:1 - Park Control."]
     #[inline(always)]
     pub fn ctl(&self) -> CtlR {
         CtlR::new((self.bits & 3) as u8)
     }
-    #[doc = "Bit 2 - 2:2\\]
-IO Park State 0 Park state for IO output 0."]
+    #[doc = "Bit 2 - IO Park State 0 Park state for IO output 0."]
     #[inline(always)]
     pub fn iops0(&self) -> Iops0R {
         Iops0R::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-IO Complementary Park State 0 Park state for IO Complementary output 0."]
+    #[doc = "Bit 3 - IO Complementary Park State 0 Park state for IO Complementary output 0."]
     #[inline(always)]
     pub fn iocps0(&self) -> Iocps0R {
         Iocps0R::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-IO Park State 1 Park state for IO output 1."]
+    #[doc = "Bit 4 - IO Park State 1 Park state for IO output 1."]
     #[inline(always)]
     pub fn iops1(&self) -> Iops1R {
         Iops1R::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-IO Complementary Park State 1 Park state for IO Complementary output 1."]
+    #[doc = "Bit 5 - IO Complementary Park State 1 Park state for IO Complementary output 1."]
     #[inline(always)]
     pub fn iocps1(&self) -> Iocps1R {
         Iocps1R::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bit 6 - 6:6\\]
-IO Park State 2 Park state for IO output 2."]
+    #[doc = "Bit 6 - IO Park State 2 Park state for IO output 2."]
     #[inline(always)]
     pub fn iops2(&self) -> Iops2R {
         Iops2R::new(((self.bits >> 6) & 1) != 0)
     }
-    #[doc = "Bit 7 - 7:7\\]
-IO Complementary Park State 2 Park state for IO Complementary output 2."]
+    #[doc = "Bit 7 - IO Complementary Park State 2 Park state for IO Complementary output 2."]
     #[inline(always)]
     pub fn iocps2(&self) -> Iocps2R {
         Iocps2R::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:1 - 1:0\\]
-Park Control."]
+    #[doc = "Bits 0:1 - Park Control."]
     #[inline(always)]
     #[must_use]
     pub fn ctl(&mut self) -> CtlW<ParkSpec> {
         CtlW::new(self, 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-IO Park State 0 Park state for IO output 0."]
+    #[doc = "Bit 2 - IO Park State 0 Park state for IO output 0."]
     #[inline(always)]
     #[must_use]
     pub fn iops0(&mut self) -> Iops0W<ParkSpec> {
         Iops0W::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-IO Complementary Park State 0 Park state for IO Complementary output 0."]
+    #[doc = "Bit 3 - IO Complementary Park State 0 Park state for IO Complementary output 0."]
     #[inline(always)]
     #[must_use]
     pub fn iocps0(&mut self) -> Iocps0W<ParkSpec> {
         Iocps0W::new(self, 3)
     }
-    #[doc = "Bit 4 - 4:4\\]
-IO Park State 1 Park state for IO output 1."]
+    #[doc = "Bit 4 - IO Park State 1 Park state for IO output 1."]
     #[inline(always)]
     #[must_use]
     pub fn iops1(&mut self) -> Iops1W<ParkSpec> {
         Iops1W::new(self, 4)
     }
-    #[doc = "Bit 5 - 5:5\\]
-IO Complementary Park State 1 Park state for IO Complementary output 1."]
+    #[doc = "Bit 5 - IO Complementary Park State 1 Park state for IO Complementary output 1."]
     #[inline(always)]
     #[must_use]
     pub fn iocps1(&mut self) -> Iocps1W<ParkSpec> {
         Iocps1W::new(self, 5)
     }
-    #[doc = "Bit 6 - 6:6\\]
-IO Park State 2 Park state for IO output 2."]
+    #[doc = "Bit 6 - IO Park State 2 Park state for IO output 2."]
     #[inline(always)]
     #[must_use]
     pub fn iops2(&mut self) -> Iops2W<ParkSpec> {
         Iops2W::new(self, 6)
     }
-    #[doc = "Bit 7 - 7:7\\]
-IO Complementary Park State 2 Park state for IO Complementary output 2."]
+    #[doc = "Bit 7 - IO Complementary Park State 2 Park state for IO Complementary output 2."]
     #[inline(always)]
     #[must_use]
     pub fn iocps2(&mut self) -> Iocps2W<ParkSpec> {

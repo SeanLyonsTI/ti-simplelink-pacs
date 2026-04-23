@@ -2,8 +2,7 @@
 pub type R = crate::R<Gposel1Spec>;
 #[doc = "Register `GPOSEL1` writer"]
 pub type W = crate::W<Gposel1Spec>;
-#[doc = "4:0\\]
-Select source of radio GPO line 4\n\nValue on reset: 0"]
+#[doc = "Select source of radio GPO line 4\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src4 {
@@ -70,8 +69,7 @@ impl crate::FieldSpec for Src4 {
     type Ux = u8;
 }
 impl crate::IsEnum for Src4 {}
-#[doc = "Field `SRC4` reader - 4:0\\]
-Select source of radio GPO line 4"]
+#[doc = "Field `SRC4` reader - Select source of radio GPO line 4"]
 pub type Src4R = crate::FieldReader<Src4>;
 impl Src4R {
     #[doc = "Get enumerated values variant"]
@@ -238,8 +236,7 @@ impl Src4R {
         *self == Src4::Dis
     }
 }
-#[doc = "Field `SRC4` writer - 4:0\\]
-Select source of radio GPO line 4"]
+#[doc = "Field `SRC4` writer - Select source of radio GPO line 4"]
 pub type Src4W<'a, REG> = crate::FieldWriter<'a, REG, 5, Src4>;
 impl<'a, REG> Src4W<'a, REG>
 where
@@ -377,11 +374,7 @@ where
         self.variant(Src4::Dis)
     }
 }
-#[doc = "Field `RESERVED5` reader - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved5R = crate::FieldReader;
-#[doc = "12:8\\]
-Select source of radio GPO line 5\n\nValue on reset: 0"]
+#[doc = "Select source of radio GPO line 5\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src5 {
@@ -448,8 +441,7 @@ impl crate::FieldSpec for Src5 {
     type Ux = u8;
 }
 impl crate::IsEnum for Src5 {}
-#[doc = "Field `SRC5` reader - 12:8\\]
-Select source of radio GPO line 5"]
+#[doc = "Field `SRC5` reader - Select source of radio GPO line 5"]
 pub type Src5R = crate::FieldReader<Src5>;
 impl Src5R {
     #[doc = "Get enumerated values variant"]
@@ -616,8 +608,7 @@ impl Src5R {
         *self == Src5::Dis
     }
 }
-#[doc = "Field `SRC5` writer - 12:8\\]
-Select source of radio GPO line 5"]
+#[doc = "Field `SRC5` writer - Select source of radio GPO line 5"]
 pub type Src5W<'a, REG> = crate::FieldWriter<'a, REG, 5, Src5>;
 impl<'a, REG> Src5W<'a, REG>
 where
@@ -755,11 +746,7 @@ where
         self.variant(Src5::Dis)
     }
 }
-#[doc = "Field `RESERVED13` reader - 15:13\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved13R = crate::FieldReader;
-#[doc = "20:16\\]
-Select source of radio GPO line 6\n\nValue on reset: 0"]
+#[doc = "Select source of radio GPO line 6\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src6 {
@@ -826,8 +813,7 @@ impl crate::FieldSpec for Src6 {
     type Ux = u8;
 }
 impl crate::IsEnum for Src6 {}
-#[doc = "Field `SRC6` reader - 20:16\\]
-Select source of radio GPO line 6"]
+#[doc = "Field `SRC6` reader - Select source of radio GPO line 6"]
 pub type Src6R = crate::FieldReader<Src6>;
 impl Src6R {
     #[doc = "Get enumerated values variant"]
@@ -994,8 +980,7 @@ impl Src6R {
         *self == Src6::Dis
     }
 }
-#[doc = "Field `SRC6` writer - 20:16\\]
-Select source of radio GPO line 6"]
+#[doc = "Field `SRC6` writer - Select source of radio GPO line 6"]
 pub type Src6W<'a, REG> = crate::FieldWriter<'a, REG, 5, Src6>;
 impl<'a, REG> Src6W<'a, REG>
 where
@@ -1133,11 +1118,7 @@ where
         self.variant(Src6::Dis)
     }
 }
-#[doc = "Field `RESERVED21` reader - 23:21\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved21R = crate::FieldReader;
-#[doc = "28:24\\]
-Select source of radio GPO line 7\n\nValue on reset: 0"]
+#[doc = "Select source of radio GPO line 7\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src7 {
@@ -1204,8 +1185,7 @@ impl crate::FieldSpec for Src7 {
     type Ux = u8;
 }
 impl crate::IsEnum for Src7 {}
-#[doc = "Field `SRC7` reader - 28:24\\]
-Select source of radio GPO line 7"]
+#[doc = "Field `SRC7` reader - Select source of radio GPO line 7"]
 pub type Src7R = crate::FieldReader<Src7>;
 impl Src7R {
     #[doc = "Get enumerated values variant"]
@@ -1372,8 +1352,7 @@ impl Src7R {
         *self == Src7::Dis
     }
 }
-#[doc = "Field `SRC7` writer - 28:24\\]
-Select source of radio GPO line 7"]
+#[doc = "Field `SRC7` writer - Select source of radio GPO line 7"]
 pub type Src7W<'a, REG> = crate::FieldWriter<'a, REG, 5, Src7>;
 impl<'a, REG> Src7W<'a, REG>
 where
@@ -1511,83 +1490,48 @@ where
         self.variant(Src7::Dis)
     }
 }
-#[doc = "Field `RESERVED29` reader - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved29R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:4 - 4:0\\]
-Select source of radio GPO line 4"]
+    #[doc = "Bits 0:4 - Select source of radio GPO line 4"]
     #[inline(always)]
     pub fn src4(&self) -> Src4R {
         Src4R::new((self.bits & 0x1f) as u8)
     }
-    #[doc = "Bits 5:7 - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new(((self.bits >> 5) & 7) as u8)
-    }
-    #[doc = "Bits 8:12 - 12:8\\]
-Select source of radio GPO line 5"]
+    #[doc = "Bits 8:12 - Select source of radio GPO line 5"]
     #[inline(always)]
     pub fn src5(&self) -> Src5R {
         Src5R::new(((self.bits >> 8) & 0x1f) as u8)
     }
-    #[doc = "Bits 13:15 - 15:13\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved13(&self) -> Reserved13R {
-        Reserved13R::new(((self.bits >> 13) & 7) as u8)
-    }
-    #[doc = "Bits 16:20 - 20:16\\]
-Select source of radio GPO line 6"]
+    #[doc = "Bits 16:20 - Select source of radio GPO line 6"]
     #[inline(always)]
     pub fn src6(&self) -> Src6R {
         Src6R::new(((self.bits >> 16) & 0x1f) as u8)
     }
-    #[doc = "Bits 21:23 - 23:21\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved21(&self) -> Reserved21R {
-        Reserved21R::new(((self.bits >> 21) & 7) as u8)
-    }
-    #[doc = "Bits 24:28 - 28:24\\]
-Select source of radio GPO line 7"]
+    #[doc = "Bits 24:28 - Select source of radio GPO line 7"]
     #[inline(always)]
     pub fn src7(&self) -> Src7R {
         Src7R::new(((self.bits >> 24) & 0x1f) as u8)
     }
-    #[doc = "Bits 29:31 - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved29(&self) -> Reserved29R {
-        Reserved29R::new(((self.bits >> 29) & 7) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:4 - 4:0\\]
-Select source of radio GPO line 4"]
+    #[doc = "Bits 0:4 - Select source of radio GPO line 4"]
     #[inline(always)]
     #[must_use]
     pub fn src4(&mut self) -> Src4W<Gposel1Spec> {
         Src4W::new(self, 0)
     }
-    #[doc = "Bits 8:12 - 12:8\\]
-Select source of radio GPO line 5"]
+    #[doc = "Bits 8:12 - Select source of radio GPO line 5"]
     #[inline(always)]
     #[must_use]
     pub fn src5(&mut self) -> Src5W<Gposel1Spec> {
         Src5W::new(self, 8)
     }
-    #[doc = "Bits 16:20 - 20:16\\]
-Select source of radio GPO line 6"]
+    #[doc = "Bits 16:20 - Select source of radio GPO line 6"]
     #[inline(always)]
     #[must_use]
     pub fn src6(&mut self) -> Src6W<Gposel1Spec> {
         Src6W::new(self, 16)
     }
-    #[doc = "Bits 24:28 - 28:24\\]
-Select source of radio GPO line 7"]
+    #[doc = "Bits 24:28 - Select source of radio GPO line 7"]
     #[inline(always)]
     #[must_use]
     pub fn src7(&mut self) -> Src7W<Gposel1Spec> {

@@ -1,9 +1,6 @@
 #[doc = "Register `GBLINFO1` reader"]
 pub type R = crate::R<Gblinfo1Spec>;
-#[doc = "Register `GBLINFO1` writer"]
-pub type W = crate::W<Gblinfo1Spec>;
-#[doc = "7:0\\]
-Data width in bits\n\nValue on reset: 128"]
+#[doc = "Data width in bits\n\nValue on reset: 128"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Datawidth {
@@ -22,8 +19,7 @@ impl crate::FieldSpec for Datawidth {
     type Ux = u8;
 }
 impl crate::IsEnum for Datawidth {}
-#[doc = "Field `DATAWIDTH` reader - 7:0\\]
-Data width in bits"]
+#[doc = "Field `DATAWIDTH` reader - Data width in bits"]
 pub type DatawidthR = crate::FieldReader<Datawidth>;
 impl DatawidthR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +42,7 @@ impl DatawidthR {
         *self == Datawidth::W64bit
     }
 }
-#[doc = "12:8\\]
-ECC data width in bits\n\nValue on reset: 0"]
+#[doc = "ECC data width in bits\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Eccwidth {
@@ -68,8 +63,7 @@ impl crate::FieldSpec for Eccwidth {
     type Ux = u8;
 }
 impl crate::IsEnum for Eccwidth {}
-#[doc = "Field `ECCWIDTH` reader - 12:8\\]
-ECC data width in bits"]
+#[doc = "Field `ECCWIDTH` reader - ECC data width in bits"]
 pub type EccwidthR = crate::FieldReader<Eccwidth>;
 impl EccwidthR {
     #[doc = "Get enumerated values variant"]
@@ -98,11 +92,7 @@ impl EccwidthR {
         *self == Eccwidth::W0bit
     }
 }
-#[doc = "Field `RESERVED_15_13` reader - 15:13\\]
-Reserved"]
-pub type Reserved15_13R = crate::FieldReader;
-#[doc = "18:16\\]
-Redundant data width in bits\n\nValue on reset: 4"]
+#[doc = "Redundant data width in bits\n\nValue on reset: 4"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Redwidth {
@@ -123,8 +113,7 @@ impl crate::FieldSpec for Redwidth {
     type Ux = u8;
 }
 impl crate::IsEnum for Redwidth {}
-#[doc = "Field `REDWIDTH` reader - 18:16\\]
-Redundant data width in bits"]
+#[doc = "Field `REDWIDTH` reader - Redundant data width in bits"]
 pub type RedwidthR = crate::FieldReader<Redwidth>;
 impl RedwidthR {
     #[doc = "Get enumerated values variant"]
@@ -153,55 +142,30 @@ impl RedwidthR {
         *self == Redwidth::W0bit
     }
 }
-#[doc = "Field `RESERVED_31_19` reader - 31:19\\]
-Reserved"]
-pub type Reserved31_19R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Data width in bits"]
+    #[doc = "Bits 0:7 - Data width in bits"]
     #[inline(always)]
     pub fn datawidth(&self) -> DatawidthR {
         DatawidthR::new((self.bits & 0xff) as u8)
     }
-    #[doc = "Bits 8:12 - 12:8\\]
-ECC data width in bits"]
+    #[doc = "Bits 8:12 - ECC data width in bits"]
     #[inline(always)]
     pub fn eccwidth(&self) -> EccwidthR {
         EccwidthR::new(((self.bits >> 8) & 0x1f) as u8)
     }
-    #[doc = "Bits 13:15 - 15:13\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_15_13(&self) -> Reserved15_13R {
-        Reserved15_13R::new(((self.bits >> 13) & 7) as u8)
-    }
-    #[doc = "Bits 16:18 - 18:16\\]
-Redundant data width in bits"]
+    #[doc = "Bits 16:18 - Redundant data width in bits"]
     #[inline(always)]
     pub fn redwidth(&self) -> RedwidthR {
         RedwidthR::new(((self.bits >> 16) & 7) as u8)
     }
-    #[doc = "Bits 19:31 - 31:19\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_31_19(&self) -> Reserved31_19R {
-        Reserved31_19R::new(((self.bits >> 19) & 0x1fff) as u16)
-    }
 }
-impl W {}
-#[doc = "Global Info 1 Register Read only register detailing information about data, ecc and redundant data widths in bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gblinfo1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gblinfo1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Global Info 1 Register Read only register detailing information about data, ecc and redundant data widths in bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gblinfo1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Gblinfo1Spec;
 impl crate::RegisterSpec for Gblinfo1Spec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`gblinfo1::R`](R) reader structure"]
 impl crate::Readable for Gblinfo1Spec {}
-#[doc = "`write(|w| ..)` method takes [`gblinfo1::W`](W) writer structure"]
-impl crate::Writable for Gblinfo1Spec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets GBLINFO1 to value 0x0004_0080"]
 impl crate::Resettable for Gblinfo1Spec {
     const RESET_VALUE: u32 = 0x0004_0080;

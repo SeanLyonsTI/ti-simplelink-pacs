@@ -1,12 +1,8 @@
 #[doc = "Register `LFCLKSTAT` reader"]
 pub type R = crate::R<LfclkstatSpec>;
-#[doc = "Register `LFCLKSTAT` writer"]
-pub type W = crate::W<LfclkstatSpec>;
-#[doc = "Field `LFINC` reader - 21:0\\]
-Measured value of LFINC. Given in microseconds with 16 fractional bits. This value is calculated by Hardware. It is the LFCLK period according to CLKULL cycles."]
+#[doc = "Field `LFINC` reader - Measured value of LFINC. Given in microseconds with 16 fractional bits. This value is calculated by Hardware. It is the LFCLK period according to CLKULL cycles."]
 pub type LfincR = crate::FieldReader<u32>;
-#[doc = "23:22\\]
-Source of LFINC used by the RTC. This value depends on LFINCOVR.OVERRIDE, LF clock availability, HF tracking loop status and the device state (ACTIVE/STANDBY).\n\nValue on reset: 0"]
+#[doc = "Source of LFINC used by the RTC. This value depends on LFINCOVR.OVERRIDE, LF clock availability, HF tracking loop status and the device state (ACTIVE/STANDBY).\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Lfincsrc {
@@ -29,8 +25,7 @@ impl crate::FieldSpec for Lfincsrc {
     type Ux = u8;
 }
 impl crate::IsEnum for Lfincsrc {}
-#[doc = "Field `LFINCSRC` reader - 23:22\\]
-Source of LFINC used by the RTC. This value depends on LFINCOVR.OVERRIDE, LF clock availability, HF tracking loop status and the device state (ACTIVE/STANDBY)."]
+#[doc = "Field `LFINCSRC` reader - Source of LFINC used by the RTC. This value depends on LFINCOVR.OVERRIDE, LF clock availability, HF tracking loop status and the device state (ACTIVE/STANDBY)."]
 pub type LfincsrcR = crate::FieldReader<Lfincsrc>;
 impl LfincsrcR {
     #[doc = "Get enumerated values variant"]
@@ -65,8 +60,7 @@ impl LfincsrcR {
         *self == Lfincsrc::Meas
     }
 }
-#[doc = "24:24\\]
-Source of LFTICK.\n\nValue on reset: 0"]
+#[doc = "Source of LFTICK.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lfticksrc {
     #[doc = "1: LFTICK generated from CLKULL (LFCLK not available)"]
@@ -80,8 +74,7 @@ impl From<Lfticksrc> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LFTICKSRC` reader - 24:24\\]
-Source of LFTICK."]
+#[doc = "Field `LFTICKSRC` reader - Source of LFTICK."]
 pub type LfticksrcR = crate::BitReader<Lfticksrc>;
 impl LfticksrcR {
     #[doc = "Get enumerated values variant"]
@@ -103,67 +96,44 @@ impl LfticksrcR {
         *self == Lfticksrc::Lfclk
     }
 }
-#[doc = "Field `FLTSETTLED` reader - 25:25\\]
-LFINC filter is running and settled."]
+#[doc = "Field `FLTSETTLED` reader - LFINC filter is running and settled."]
 pub type FltsettledR = crate::BitReader;
-#[doc = "Field `RESERVED26` reader - 30:26\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved26R = crate::FieldReader;
-#[doc = "Field `GOOD` reader - 31:31\\]
-Low frequency clock good Note: This is only a coarse frequency check based on LFQUALCTL. The clock may not be accurate enough for timing purposes."]
+#[doc = "Field `GOOD` reader - Low frequency clock good Note: This is only a coarse frequency check based on LFQUALCTL. The clock may not be accurate enough for timing purposes."]
 pub type GoodR = crate::BitReader;
 impl R {
-    #[doc = "Bits 0:21 - 21:0\\]
-Measured value of LFINC. Given in microseconds with 16 fractional bits. This value is calculated by Hardware. It is the LFCLK period according to CLKULL cycles."]
+    #[doc = "Bits 0:21 - Measured value of LFINC. Given in microseconds with 16 fractional bits. This value is calculated by Hardware. It is the LFCLK period according to CLKULL cycles."]
     #[inline(always)]
     pub fn lfinc(&self) -> LfincR {
         LfincR::new(self.bits & 0x003f_ffff)
     }
-    #[doc = "Bits 22:23 - 23:22\\]
-Source of LFINC used by the RTC. This value depends on LFINCOVR.OVERRIDE, LF clock availability, HF tracking loop status and the device state (ACTIVE/STANDBY)."]
+    #[doc = "Bits 22:23 - Source of LFINC used by the RTC. This value depends on LFINCOVR.OVERRIDE, LF clock availability, HF tracking loop status and the device state (ACTIVE/STANDBY)."]
     #[inline(always)]
     pub fn lfincsrc(&self) -> LfincsrcR {
         LfincsrcR::new(((self.bits >> 22) & 3) as u8)
     }
-    #[doc = "Bit 24 - 24:24\\]
-Source of LFTICK."]
+    #[doc = "Bit 24 - Source of LFTICK."]
     #[inline(always)]
     pub fn lfticksrc(&self) -> LfticksrcR {
         LfticksrcR::new(((self.bits >> 24) & 1) != 0)
     }
-    #[doc = "Bit 25 - 25:25\\]
-LFINC filter is running and settled."]
+    #[doc = "Bit 25 - LFINC filter is running and settled."]
     #[inline(always)]
     pub fn fltsettled(&self) -> FltsettledR {
         FltsettledR::new(((self.bits >> 25) & 1) != 0)
     }
-    #[doc = "Bits 26:30 - 30:26\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved26(&self) -> Reserved26R {
-        Reserved26R::new(((self.bits >> 26) & 0x1f) as u8)
-    }
-    #[doc = "Bit 31 - 31:31\\]
-Low frequency clock good Note: This is only a coarse frequency check based on LFQUALCTL. The clock may not be accurate enough for timing purposes."]
+    #[doc = "Bit 31 - Low frequency clock good Note: This is only a coarse frequency check based on LFQUALCTL. The clock may not be accurate enough for timing purposes."]
     #[inline(always)]
     pub fn good(&self) -> GoodR {
         GoodR::new(((self.bits >> 31) & 1) != 0)
     }
 }
-impl W {}
-#[doc = "Low-frequency clock status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfclkstat::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfclkstat::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Low-frequency clock status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfclkstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LfclkstatSpec;
 impl crate::RegisterSpec for LfclkstatSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`lfclkstat::R`](R) reader structure"]
 impl crate::Readable for LfclkstatSpec {}
-#[doc = "`write(|w| ..)` method takes [`lfclkstat::W`](W) writer structure"]
-impl crate::Writable for LfclkstatSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets LFCLKSTAT to value 0"]
 impl crate::Resettable for LfclkstatSpec {
     const RESET_VALUE: u32 = 0;

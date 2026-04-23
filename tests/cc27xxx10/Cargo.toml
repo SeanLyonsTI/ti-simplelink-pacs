@@ -1,0 +1,24 @@
+[package]
+authors = ["Sean Lyons"]
+edition = "2018"
+readme = "README.md"
+name = "cc27xxx10"
+version = "0.1.0"
+
+[dependencies]
+cortex-m.workspace = true
+cortex-m.features = ["critical-section-single-core"]
+vcell.workspace = true
+cortex-m-rt.workspace = true
+critical-section.workspace = true
+panic-halt = "0.2.0"
+cc27xxx10_pac = { path = "../../pacs/cc27xxx10", features = ["critical-section", "rt"]}
+rtt-target = { version = "0.6.1", features = ["defmt"] }
+defmt = { version = "0.3.8"}
+
+# this lets you use `cargo fix`!
+[[bin]]
+name = "cc27xxx10"
+test = false
+bench = false
+

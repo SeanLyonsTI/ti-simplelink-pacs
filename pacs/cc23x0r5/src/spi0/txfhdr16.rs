@@ -1,26 +1,20 @@
-#[doc = "Register `TXFHDR16` reader"]
-pub type R = crate::R<Txfhdr16Spec>;
 #[doc = "Register `TXFHDR16` writer"]
 pub type W = crate::W<Txfhdr16Spec>;
-#[doc = "Field `DATA` writer - 31:0\\]
-This field can be used to write two bytes of header data"]
+#[doc = "Field `DATA` writer - This field can be used to write two bytes of header data into the TXFIFO."]
 pub type DataW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-This field can be used to write two bytes of header data"]
+    #[doc = "Bits 0:31 - This field can be used to write two bytes of header data into the TXFIFO."]
     #[inline(always)]
     #[must_use]
     pub fn data(&mut self) -> DataW<Txfhdr16Spec> {
         DataW::new(self, 0)
     }
 }
-#[doc = "Header update reigster for 16 bits of data.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txfhdr16::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txfhdr16::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Header update register for 16 bits of data into the TXFIFO.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txfhdr16::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Txfhdr16Spec;
 impl crate::RegisterSpec for Txfhdr16Spec {
     type Ux = u32;
 }
-#[doc = "`read()` method returns [`txfhdr16::R`](R) reader structure"]
-impl crate::Readable for Txfhdr16Spec {}
 #[doc = "`write(|w| ..)` method takes [`txfhdr16::W`](W) writer structure"]
 impl crate::Writable for Txfhdr16Spec {
     type Safety = crate::Unsafe;

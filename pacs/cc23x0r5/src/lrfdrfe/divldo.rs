@@ -1,0 +1,577 @@
+#[doc = "Register `DIVLDO` reader"]
+pub type R = crate::R<DivldoSpec>;
+#[doc = "Register `DIVLDO` writer"]
+pub type W = crate::W<DivldoSpec>;
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Ctl {
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    En = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Dis = 0,
+}
+impl From<Ctl> for bool {
+    #[inline(always)]
+    fn from(variant: Ctl) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `CTL` reader - Internal. Only to be used through TI provided API."]
+pub type CtlR = crate::BitReader<Ctl>;
+impl CtlR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Ctl {
+        match self.bits {
+            true => Ctl::En,
+            false => Ctl::Dis,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_en(&self) -> bool {
+        *self == Ctl::En
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_dis(&self) -> bool {
+        *self == Ctl::Dis
+    }
+}
+#[doc = "Field `CTL` writer - Internal. Only to be used through TI provided API."]
+pub type CtlW<'a, REG> = crate::BitWriter<'a, REG, Ctl>;
+impl<'a, REG> CtlW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Ctl::En)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Ctl::Dis)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Bypass {
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    En = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Dis = 0,
+}
+impl From<Bypass> for bool {
+    #[inline(always)]
+    fn from(variant: Bypass) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `BYPASS` reader - Internal. Only to be used through TI provided API."]
+pub type BypassR = crate::BitReader<Bypass>;
+impl BypassR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Bypass {
+        match self.bits {
+            true => Bypass::En,
+            false => Bypass::Dis,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_en(&self) -> bool {
+        *self == Bypass::En
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_dis(&self) -> bool {
+        *self == Bypass::Dis
+    }
+}
+#[doc = "Field `BYPASS` writer - Internal. Only to be used through TI provided API."]
+pub type BypassW<'a, REG> = crate::BitWriter<'a, REG, Bypass>;
+impl<'a, REG> BypassW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Bypass::En)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Bypass::Dis)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Mode {
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    Fast = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Norm = 0,
+}
+impl From<Mode> for bool {
+    #[inline(always)]
+    fn from(variant: Mode) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `MODE` reader - Internal. Only to be used through TI provided API."]
+pub type ModeR = crate::BitReader<Mode>;
+impl ModeR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Mode {
+        match self.bits {
+            true => Mode::Fast,
+            false => Mode::Norm,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_fast(&self) -> bool {
+        *self == Mode::Fast
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_norm(&self) -> bool {
+        *self == Mode::Norm
+    }
+}
+#[doc = "Field `MODE` writer - Internal. Only to be used through TI provided API."]
+pub type ModeW<'a, REG> = crate::BitWriter<'a, REG, Mode>;
+impl<'a, REG> ModeW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn fast(self) -> &'a mut crate::W<REG> {
+        self.variant(Mode::Fast)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn norm(self) -> &'a mut crate::W<REG> {
+        self.variant(Mode::Norm)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Spare3 {
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    One = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Zero = 0,
+}
+impl From<Spare3> for bool {
+    #[inline(always)]
+    fn from(variant: Spare3) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `SPARE3` reader - Internal. Only to be used through TI provided API."]
+pub type Spare3R = crate::BitReader<Spare3>;
+impl Spare3R {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Spare3 {
+        match self.bits {
+            true => Spare3::One,
+            false => Spare3::Zero,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_one(&self) -> bool {
+        *self == Spare3::One
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_zero(&self) -> bool {
+        *self == Spare3::Zero
+    }
+}
+#[doc = "Field `SPARE3` writer - Internal. Only to be used through TI provided API."]
+pub type Spare3W<'a, REG> = crate::BitWriter<'a, REG, Spare3>;
+impl<'a, REG> Spare3W<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn one(self) -> &'a mut crate::W<REG> {
+        self.variant(Spare3::One)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn zero(self) -> &'a mut crate::W<REG> {
+        self.variant(Spare3::Zero)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Tmux {
+    #[doc = "4: Internal. Only to be used through TI provided API."]
+    Vddr = 4,
+    #[doc = "2: Internal. Only to be used through TI provided API."]
+    LdoOut = 2,
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    Gnd = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Off = 0,
+}
+impl From<Tmux> for u8 {
+    #[inline(always)]
+    fn from(variant: Tmux) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Tmux {
+    type Ux = u8;
+}
+impl crate::IsEnum for Tmux {}
+#[doc = "Field `TMUX` reader - Internal. Only to be used through TI provided API."]
+pub type TmuxR = crate::FieldReader<Tmux>;
+impl TmuxR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Tmux> {
+        match self.bits {
+            4 => Some(Tmux::Vddr),
+            2 => Some(Tmux::LdoOut),
+            1 => Some(Tmux::Gnd),
+            0 => Some(Tmux::Off),
+            _ => None,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_vddr(&self) -> bool {
+        *self == Tmux::Vddr
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_ldo_out(&self) -> bool {
+        *self == Tmux::LdoOut
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_gnd(&self) -> bool {
+        *self == Tmux::Gnd
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_off(&self) -> bool {
+        *self == Tmux::Off
+    }
+}
+#[doc = "Field `TMUX` writer - Internal. Only to be used through TI provided API."]
+pub type TmuxW<'a, REG> = crate::FieldWriter<'a, REG, 3, Tmux>;
+impl<'a, REG> TmuxW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u8>,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn vddr(self) -> &'a mut crate::W<REG> {
+        self.variant(Tmux::Vddr)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn ldo_out(self) -> &'a mut crate::W<REG> {
+        self.variant(Tmux::LdoOut)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn gnd(self) -> &'a mut crate::W<REG> {
+        self.variant(Tmux::Gnd)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn off(self) -> &'a mut crate::W<REG> {
+        self.variant(Tmux::Off)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Itst {
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    En = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Dis = 0,
+}
+impl From<Itst> for bool {
+    #[inline(always)]
+    fn from(variant: Itst) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `ITST` reader - Internal. Only to be used through TI provided API."]
+pub type ItstR = crate::BitReader<Itst>;
+impl ItstR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Itst {
+        match self.bits {
+            true => Itst::En,
+            false => Itst::Dis,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_en(&self) -> bool {
+        *self == Itst::En
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_dis(&self) -> bool {
+        *self == Itst::Dis
+    }
+}
+#[doc = "Field `ITST` writer - Internal. Only to be used through TI provided API."]
+pub type ItstW<'a, REG> = crate::BitWriter<'a, REG, Itst>;
+impl<'a, REG> ItstW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Itst::En)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Itst::Dis)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Vouttrim {
+    #[doc = "127: Internal. Only to be used through TI provided API."]
+    Ones = 127,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Zeros = 0,
+}
+impl From<Vouttrim> for u8 {
+    #[inline(always)]
+    fn from(variant: Vouttrim) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Vouttrim {
+    type Ux = u8;
+}
+impl crate::IsEnum for Vouttrim {}
+#[doc = "Field `VOUTTRIM` reader - Internal. Only to be used through TI provided API."]
+pub type VouttrimR = crate::FieldReader<Vouttrim>;
+impl VouttrimR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Vouttrim> {
+        match self.bits {
+            127 => Some(Vouttrim::Ones),
+            0 => Some(Vouttrim::Zeros),
+            _ => None,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_ones(&self) -> bool {
+        *self == Vouttrim::Ones
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_zeros(&self) -> bool {
+        *self == Vouttrim::Zeros
+    }
+}
+#[doc = "Field `VOUTTRIM` writer - Internal. Only to be used through TI provided API."]
+pub type VouttrimW<'a, REG> = crate::FieldWriter<'a, REG, 7, Vouttrim>;
+impl<'a, REG> VouttrimW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u8>,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn ones(self) -> &'a mut crate::W<REG> {
+        self.variant(Vouttrim::Ones)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn zeros(self) -> &'a mut crate::W<REG> {
+        self.variant(Vouttrim::Zeros)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Spare15 {
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    Ones = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Zeros = 0,
+}
+impl From<Spare15> for bool {
+    #[inline(always)]
+    fn from(variant: Spare15) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `SPARE15` reader - Internal. Only to be used through TI provided API."]
+pub type Spare15R = crate::BitReader<Spare15>;
+impl Spare15R {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Spare15 {
+        match self.bits {
+            true => Spare15::Ones,
+            false => Spare15::Zeros,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_ones(&self) -> bool {
+        *self == Spare15::Ones
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_zeros(&self) -> bool {
+        *self == Spare15::Zeros
+    }
+}
+#[doc = "Field `SPARE15` writer - Internal. Only to be used through TI provided API."]
+pub type Spare15W<'a, REG> = crate::BitWriter<'a, REG, Spare15>;
+impl<'a, REG> Spare15W<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn ones(self) -> &'a mut crate::W<REG> {
+        self.variant(Spare15::Ones)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn zeros(self) -> &'a mut crate::W<REG> {
+        self.variant(Spare15::Zeros)
+    }
+}
+impl R {
+    #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn ctl(&self) -> CtlR {
+        CtlR::new((self.bits & 1) != 0)
+    }
+    #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn bypass(&self) -> BypassR {
+        BypassR::new(((self.bits >> 1) & 1) != 0)
+    }
+    #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn mode(&self) -> ModeR {
+        ModeR::new(((self.bits >> 2) & 1) != 0)
+    }
+    #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn spare3(&self) -> Spare3R {
+        Spare3R::new(((self.bits >> 3) & 1) != 0)
+    }
+    #[doc = "Bits 4:6 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn tmux(&self) -> TmuxR {
+        TmuxR::new(((self.bits >> 4) & 7) as u8)
+    }
+    #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn itst(&self) -> ItstR {
+        ItstR::new(((self.bits >> 7) & 1) != 0)
+    }
+    #[doc = "Bits 8:14 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn vouttrim(&self) -> VouttrimR {
+        VouttrimR::new(((self.bits >> 8) & 0x7f) as u8)
+    }
+    #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn spare15(&self) -> Spare15R {
+        Spare15R::new(((self.bits >> 15) & 1) != 0)
+    }
+}
+impl W {
+    #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn ctl(&mut self) -> CtlW<DivldoSpec> {
+        CtlW::new(self, 0)
+    }
+    #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn bypass(&mut self) -> BypassW<DivldoSpec> {
+        BypassW::new(self, 1)
+    }
+    #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn mode(&mut self) -> ModeW<DivldoSpec> {
+        ModeW::new(self, 2)
+    }
+    #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn spare3(&mut self) -> Spare3W<DivldoSpec> {
+        Spare3W::new(self, 3)
+    }
+    #[doc = "Bits 4:6 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn tmux(&mut self) -> TmuxW<DivldoSpec> {
+        TmuxW::new(self, 4)
+    }
+    #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn itst(&mut self) -> ItstW<DivldoSpec> {
+        ItstW::new(self, 7)
+    }
+    #[doc = "Bits 8:14 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn vouttrim(&mut self) -> VouttrimW<DivldoSpec> {
+        VouttrimW::new(self, 8)
+    }
+    #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn spare15(&mut self) -> Spare15W<DivldoSpec> {
+        Spare15W::new(self, 15)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`divldo::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`divldo::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct DivldoSpec;
+impl crate::RegisterSpec for DivldoSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`divldo::R`](R) reader structure"]
+impl crate::Readable for DivldoSpec {}
+#[doc = "`write(|w| ..)` method takes [`divldo::W`](W) writer structure"]
+impl crate::Writable for DivldoSpec {
+    type Safety = crate::Unsafe;
+    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+}
+#[doc = "`reset()` method sets DIVLDO to value 0"]
+impl crate::Resettable for DivldoSpec {
+    const RESET_VALUE: u32 = 0;
+}

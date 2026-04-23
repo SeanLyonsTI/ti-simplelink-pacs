@@ -1,85 +1,78 @@
 #[doc = "Register `RIS` reader"]
 pub type R = crate::R<RisSpec>;
-#[doc = "Register `RIS` writer"]
-pub type W = crate::W<RisSpec>;
-#[doc = "0:0\\]
-Raw interrupt status for ECB Done\n\nValue on reset: 0"]
+#[doc = "Raw Interrupt Status for AES Done\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum Ecbdone {
+pub enum Aesdone {
     #[doc = "1: Interrupt occurred"]
     Set = 1,
     #[doc = "0: Interrupt did not occur"]
     Clr = 0,
 }
-impl From<Ecbdone> for bool {
+impl From<Aesdone> for bool {
     #[inline(always)]
-    fn from(variant: Ecbdone) -> Self {
+    fn from(variant: Aesdone) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ECBDONE` reader - 0:0\\]
-Raw interrupt status for ECB Done"]
-pub type EcbdoneR = crate::BitReader<Ecbdone>;
-impl EcbdoneR {
+#[doc = "Field `AESDONE` reader - Raw Interrupt Status for AES Done"]
+pub type AesdoneR = crate::BitReader<Aesdone>;
+impl AesdoneR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> Ecbdone {
+    pub const fn variant(&self) -> Aesdone {
         match self.bits {
-            true => Ecbdone::Set,
-            false => Ecbdone::Clr,
+            true => Aesdone::Set,
+            false => Aesdone::Clr,
         }
     }
     #[doc = "Interrupt occurred"]
     #[inline(always)]
     pub fn is_set(&self) -> bool {
-        *self == Ecbdone::Set
+        *self == Aesdone::Set
     }
     #[doc = "Interrupt did not occur"]
     #[inline(always)]
     pub fn is_clr(&self) -> bool {
-        *self == Ecbdone::Clr
+        *self == Aesdone::Clr
     }
 }
-#[doc = "1:1\\]
-Raw interrupt status for ECB Start\n\nValue on reset: 0"]
+#[doc = "Raw Interrupt Status for AES Start\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum Ecbstart {
+pub enum Aesstart {
     #[doc = "1: Interrupt occurred"]
     Set = 1,
     #[doc = "0: Interrupt did not occur"]
     Clr = 0,
 }
-impl From<Ecbstart> for bool {
+impl From<Aesstart> for bool {
     #[inline(always)]
-    fn from(variant: Ecbstart) -> Self {
+    fn from(variant: Aesstart) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ECBSTART` reader - 1:1\\]
-Raw interrupt status for ECB Start"]
-pub type EcbstartR = crate::BitReader<Ecbstart>;
-impl EcbstartR {
+#[doc = "Field `AESSTART` reader - Raw Interrupt Status for AES Start"]
+pub type AesstartR = crate::BitReader<Aesstart>;
+impl AesstartR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> Ecbstart {
+    pub const fn variant(&self) -> Aesstart {
         match self.bits {
-            true => Ecbstart::Set,
-            false => Ecbstart::Clr,
+            true => Aesstart::Set,
+            false => Aesstart::Clr,
         }
     }
     #[doc = "Interrupt occurred"]
     #[inline(always)]
     pub fn is_set(&self) -> bool {
-        *self == Ecbstart::Set
+        *self == Aesstart::Set
     }
     #[doc = "Interrupt did not occur"]
     #[inline(always)]
     pub fn is_clr(&self) -> bool {
-        *self == Ecbstart::Clr
+        *self == Aesstart::Clr
     }
 }
-#[doc = "2:2\\]
-Raw interrupt status for DMA Channel A Done\n\nValue on reset: 0"]
+#[doc = "Raw Interrupt Status for DMA Channel A Done\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Chadone {
     #[doc = "1: Interrupt occurred"]
@@ -93,8 +86,7 @@ impl From<Chadone> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CHADONE` reader - 2:2\\]
-Raw interrupt status for DMA Channel A Done"]
+#[doc = "Field `CHADONE` reader - Raw Interrupt Status for DMA Channel A Done"]
 pub type ChadoneR = crate::BitReader<Chadone>;
 impl ChadoneR {
     #[doc = "Get enumerated values variant"]
@@ -116,8 +108,7 @@ impl ChadoneR {
         *self == Chadone::Clr
     }
 }
-#[doc = "3:3\\]
-Raw interrupt status for DMA Channel B Done\n\nValue on reset: 0"]
+#[doc = "Raw Interrupt Status for DMA Channel B Done\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Chbdone {
     #[doc = "1: Interrupt occurred"]
@@ -131,8 +122,7 @@ impl From<Chbdone> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CHBDONE` reader - 3:3\\]
-Raw interrupt status for DMA Channel B Done"]
+#[doc = "Field `CHBDONE` reader - Raw Interrupt Status for DMA Channel B Done"]
 pub type ChbdoneR = crate::BitReader<Chbdone>;
 impl ChbdoneR {
     #[doc = "Get enumerated values variant"]
@@ -154,55 +144,35 @@ impl ChbdoneR {
         *self == Chbdone::Clr
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:4\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Raw interrupt status for ECB Done"]
+    #[doc = "Bit 0 - Raw Interrupt Status for AES Done"]
     #[inline(always)]
-    pub fn ecbdone(&self) -> EcbdoneR {
-        EcbdoneR::new((self.bits & 1) != 0)
+    pub fn aesdone(&self) -> AesdoneR {
+        AesdoneR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Raw interrupt status for ECB Start"]
+    #[doc = "Bit 1 - Raw Interrupt Status for AES Start"]
     #[inline(always)]
-    pub fn ecbstart(&self) -> EcbstartR {
-        EcbstartR::new(((self.bits >> 1) & 1) != 0)
+    pub fn aesstart(&self) -> AesstartR {
+        AesstartR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Raw interrupt status for DMA Channel A Done"]
+    #[doc = "Bit 2 - Raw Interrupt Status for DMA Channel A Done"]
     #[inline(always)]
     pub fn chadone(&self) -> ChadoneR {
         ChadoneR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Raw interrupt status for DMA Channel B Done"]
+    #[doc = "Bit 3 - Raw Interrupt Status for DMA Channel B Done"]
     #[inline(always)]
     pub fn chbdone(&self) -> ChbdoneR {
         ChbdoneR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bits 4:31 - 31:4\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 4) & 0x0fff_ffff)
-    }
 }
-impl W {}
-#[doc = "Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ris::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Raw Interrupt Status register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RisSpec;
 impl crate::RegisterSpec for RisSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`ris::R`](R) reader structure"]
 impl crate::Readable for RisSpec {}
-#[doc = "`write(|w| ..)` method takes [`ris::W`](W) writer structure"]
-impl crate::Writable for RisSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets RIS to value 0"]
 impl crate::Resettable for RisSpec {
     const RESET_VALUE: u32 = 0;

@@ -2,19 +2,17 @@
 pub type R = crate::R<EntryEndSpec>;
 #[doc = "Register `EntryEnd` writer"]
 pub type W = crate::W<EntryEndSpec>;
-#[doc = "Field `END` reader - 31:0\\]
-Blank ROM Table entry indicating the end of the ROM Table content."]
+#[doc = "Field `END` reader - Blank ROM Table entry indicating the end of the ROM Table content."]
 pub type EndR = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-Blank ROM Table entry indicating the end of the ROM Table content."]
+    #[doc = "Bits 0:31 - Blank ROM Table entry indicating the end of the ROM Table content."]
     #[inline(always)]
     pub fn end(&self) -> EndR {
         EndR::new(self.bits)
     }
 }
 impl W {}
-#[doc = "Marks of end of table.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`entry_end::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`entry_end::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "ROM Table Entry Marks of end of table.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`entry_end::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`entry_end::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EntryEndSpec;
 impl crate::RegisterSpec for EntryEndSpec {
     type Ux = u32;

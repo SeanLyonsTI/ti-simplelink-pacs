@@ -2,8 +2,7 @@
 pub type R = crate::R<Test6Spec>;
 #[doc = "Register `TEST6` writer"]
 pub type W = crate::W<Test6Spec>;
-#[doc = "3:0\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Atestsel {
@@ -28,8 +27,7 @@ impl crate::FieldSpec for Atestsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Atestsel {}
-#[doc = "Field `ATESTSEL` reader - 3:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `ATESTSEL` reader - Internal. Only to be used through TI provided API."]
 pub type AtestselR = crate::FieldReader<Atestsel>;
 impl AtestselR {
     #[doc = "Get enumerated values variant"]
@@ -70,8 +68,7 @@ impl AtestselR {
         *self == Atestsel::Val0
     }
 }
-#[doc = "Field `ATESTSEL` writer - 3:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `ATESTSEL` writer - Internal. Only to be used through TI provided API."]
 pub type AtestselW<'a, REG> = crate::FieldWriter<'a, REG, 4, Atestsel>;
 impl<'a, REG> AtestselW<'a, REG>
 where
@@ -104,26 +101,15 @@ where
         self.variant(Atestsel::Val0)
     }
 }
-#[doc = "Field `RESERVED4` reader - 31:4\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved4R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:3 - 3:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn atestsel(&self) -> AtestselR {
         AtestselR::new((self.bits & 0x0f) as u8)
     }
-    #[doc = "Bits 4:31 - 31:4\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new((self.bits >> 4) & 0x0fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:3 - 3:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn atestsel(&mut self) -> AtestselW<Test6Spec> {

@@ -2,76 +2,60 @@
 pub type R = crate::R<TxcrcSpec>;
 #[doc = "Register `TXCRC` writer"]
 pub type W = crate::W<TxcrcSpec>;
-#[doc = "Field `DATA` reader - 15:0\\]
-CRC value"]
+#[doc = "Field `DATA` reader - CRC value"]
 pub type DataR = crate::FieldReader<u16>;
-#[doc = "Field `DATA` writer - 15:0\\]
-CRC value"]
+#[doc = "Field `DATA` writer - CRC value"]
 pub type DataW<'a, REG> = crate::FieldWriter<'a, REG, 16, u16>;
-#[doc = "Field `RESERVED16` reader - 30:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved16R = crate::FieldReader<u16>;
-#[doc = "31:31\\]
-Status to indicate if Auto CRC has been inserted into TXFIFO. This is valid only if CTL0.AUTO_CRC enable bit is set\n\nValue on reset: 0"]
+#[doc = "Status to indicate if Auto CRC has been inserted into TXFIFO. This is applicable only if CTL0.AUTOCRC enable bit is set. SW should read TXCRC register to clear auto inserted CRC at the end of the transfer.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum AutoCrcInsStat {
+pub enum Autocrcins {
     #[doc = "1: Auto CRC inserted"]
     Ins = 1,
     #[doc = "0: Auto CRC not yet inserted"]
     Notins = 0,
 }
-impl From<AutoCrcInsStat> for bool {
+impl From<Autocrcins> for bool {
     #[inline(always)]
-    fn from(variant: AutoCrcInsStat) -> Self {
+    fn from(variant: Autocrcins) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `AUTO_CRC_INS_STAT` reader - 31:31\\]
-Status to indicate if Auto CRC has been inserted into TXFIFO. This is valid only if CTL0.AUTO_CRC enable bit is set"]
-pub type AutoCrcInsStatR = crate::BitReader<AutoCrcInsStat>;
-impl AutoCrcInsStatR {
+#[doc = "Field `AUTOCRCINS` reader - Status to indicate if Auto CRC has been inserted into TXFIFO. This is applicable only if CTL0.AUTOCRC enable bit is set. SW should read TXCRC register to clear auto inserted CRC at the end of the transfer."]
+pub type AutocrcinsR = crate::BitReader<Autocrcins>;
+impl AutocrcinsR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> AutoCrcInsStat {
+    pub const fn variant(&self) -> Autocrcins {
         match self.bits {
-            true => AutoCrcInsStat::Ins,
-            false => AutoCrcInsStat::Notins,
+            true => Autocrcins::Ins,
+            false => Autocrcins::Notins,
         }
     }
     #[doc = "Auto CRC inserted"]
     #[inline(always)]
     pub fn is_ins(&self) -> bool {
-        *self == AutoCrcInsStat::Ins
+        *self == Autocrcins::Ins
     }
     #[doc = "Auto CRC not yet inserted"]
     #[inline(always)]
     pub fn is_notins(&self) -> bool {
-        *self == AutoCrcInsStat::Notins
+        *self == Autocrcins::Notins
     }
 }
 impl R {
-    #[doc = "Bits 0:15 - 15:0\\]
-CRC value"]
+    #[doc = "Bits 0:15 - CRC value"]
     #[inline(always)]
     pub fn data(&self) -> DataR {
         DataR::new((self.bits & 0xffff) as u16)
     }
-    #[doc = "Bits 16:30 - 30:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
+    #[doc = "Bit 31 - Status to indicate if Auto CRC has been inserted into TXFIFO. This is applicable only if CTL0.AUTOCRC enable bit is set. SW should read TXCRC register to clear auto inserted CRC at the end of the transfer."]
     #[inline(always)]
-    pub fn reserved16(&self) -> Reserved16R {
-        Reserved16R::new(((self.bits >> 16) & 0x7fff) as u16)
-    }
-    #[doc = "Bit 31 - 31:31\\]
-Status to indicate if Auto CRC has been inserted into TXFIFO. This is valid only if CTL0.AUTO_CRC enable bit is set"]
-    #[inline(always)]
-    pub fn auto_crc_ins_stat(&self) -> AutoCrcInsStatR {
-        AutoCrcInsStatR::new(((self.bits >> 31) & 1) != 0)
+    pub fn autocrcins(&self) -> AutocrcinsR {
+        AutocrcinsR::new(((self.bits >> 31) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bits 0:15 - 15:0\\]
-CRC value"]
+    #[doc = "Bits 0:15 - CRC value"]
     #[inline(always)]
     #[must_use]
     pub fn data(&mut self) -> DataW<TxcrcSpec> {
@@ -79,7 +63,7 @@ CRC value"]
     }
 }
 #[doc = "Transmit CRC register. Reading this register provides the computed CRC value from the transmit side CRC unit. Reading this register or writing to this register with any value auto initializes the seed. The seed value is 0xFF when CTL0.CRCPOLY = 0 and 0xFFFF when CTL0.CRCPOLY = 1 for CCITT CRC polynomials. Bits\\[15:8\\]
-are a don't care when CTL0.CRCPOLY = 0.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txcrc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txcrc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+are don't care when CTL0.CRCPOLY = 0.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txcrc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txcrc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TxcrcSpec;
 impl crate::RegisterSpec for TxcrcSpec {
     type Ux = u32;

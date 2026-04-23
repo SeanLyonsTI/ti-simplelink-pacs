@@ -244,20 +244,11 @@ where
         self.variant(Src::Dis)
     }
 }
-#[doc = "Field `RESERVED4` reader - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved4R = crate::FieldReader<u32>;
 impl R {
     #[doc = "Bits 0:3"]
     #[inline(always)]
     pub fn src(&self) -> SrcR {
         SrcR::new((self.bits & 0x0f) as u8)
-    }
-    #[doc = "Bits 4:31 - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new((self.bits >> 4) & 0x0fff_ffff)
     }
 }
 impl W {

@@ -1,0 +1,62 @@
+#[doc = "Register `RXFBRD` reader"]
+pub type R = crate::R<RxfbrdSpec>;
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Data {
+    #[doc = "255: Internal. Only to be used through TI provided API."]
+    Allones = 255,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Allzeros = 0,
+}
+impl From<Data> for u8 {
+    #[inline(always)]
+    fn from(variant: Data) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Data {
+    type Ux = u8;
+}
+impl crate::IsEnum for Data {}
+#[doc = "Field `DATA` reader - Internal. Only to be used through TI provided API."]
+pub type DataR = crate::FieldReader<Data>;
+impl DataR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Data> {
+        match self.bits {
+            255 => Some(Data::Allones),
+            0 => Some(Data::Allzeros),
+            _ => None,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_allones(&self) -> bool {
+        *self == Data::Allones
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_allzeros(&self) -> bool {
+        *self == Data::Allzeros
+    }
+}
+impl R {
+    #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn data(&self) -> DataR {
+        DataR::new((self.bits & 0xff) as u8)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxfbrd::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct RxfbrdSpec;
+impl crate::RegisterSpec for RxfbrdSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`rxfbrd::R`](R) reader structure"]
+impl crate::Readable for RxfbrdSpec {}
+#[doc = "`reset()` method sets RXFBRD to value 0"]
+impl crate::Resettable for RxfbrdSpec {
+    const RESET_VALUE: u32 = 0;
+}

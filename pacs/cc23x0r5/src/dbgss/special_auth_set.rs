@@ -2,8 +2,7 @@
 pub type R = crate::R<SpecialAuthSetSpec>;
 #[doc = "Register `SPECIAL_AUTH_SET` writer"]
 pub type W = crate::W<SpecialAuthSetSpec>;
-#[doc = "0:0\\]
-This bit sets SECAPEN bit in SPECIAL_AUTH register.\n\nValue on reset: 1"]
+#[doc = "This bit sets SECAPEN bit in SPECIAL_AUTH register.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Secapen {
     #[doc = "1: Set SECAPEN"]
@@ -17,8 +16,7 @@ impl From<Secapen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SECAPEN` writer - 0:0\\]
-This bit sets SECAPEN bit in SPECIAL_AUTH register."]
+#[doc = "Field `SECAPEN` writer - This bit sets SECAPEN bit in SPECIAL_AUTH register."]
 pub type SecapenW<'a, REG> = crate::BitWriter<'a, REG, Secapen>;
 impl<'a, REG> SecapenW<'a, REG>
 where
@@ -35,44 +33,10 @@ where
         self.variant(Secapen::Noeff)
     }
 }
-#[doc = "1:1\\]
-This bit sets FAKESTBYEN in SPECIAL_AUTH register.\n\nValue on reset: 1"]
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum Fakestbyen {
-    #[doc = "1: Set FAKESTBYEN"]
-    Set = 1,
-    #[doc = "0: Writing 0 has no effect"]
-    Noeff = 0,
-}
-impl From<Fakestbyen> for bool {
-    #[inline(always)]
-    fn from(variant: Fakestbyen) -> Self {
-        variant as u8 != 0
-    }
-}
-#[doc = "Field `FAKESTBYEN` writer - 1:1\\]
-This bit sets FAKESTBYEN in SPECIAL_AUTH register."]
-pub type FakestbyenW<'a, REG> = crate::BitWriter<'a, REG, Fakestbyen>;
-impl<'a, REG> FakestbyenW<'a, REG>
-where
-    REG: crate::Writable + crate::RegisterSpec,
-{
-    #[doc = "Set FAKESTBYEN"]
-    #[inline(always)]
-    pub fn set_(self) -> &'a mut crate::W<REG> {
-        self.variant(Fakestbyen::Set)
-    }
-    #[doc = "Writing 0 has no effect"]
-    #[inline(always)]
-    pub fn noeff(self) -> &'a mut crate::W<REG> {
-        self.variant(Fakestbyen::Noeff)
-    }
-}
-#[doc = "2:2\\]
-This bit sets DFTAPEN in SPECIAL_AUTH register.\n\nValue on reset: 0"]
+#[doc = "This bit sets DFTAPEN in SPECIAL_AUTH register.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dftapen {
-    #[doc = "1: Set DFTTAPEN"]
+    #[doc = "1: Set DFTAPEN"]
     Set = 1,
     #[doc = "0: Writing 0 has no effect"]
     Noeff = 0,
@@ -83,14 +47,13 @@ impl From<Dftapen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DFTAPEN` writer - 2:2\\]
-This bit sets DFTAPEN in SPECIAL_AUTH register."]
+#[doc = "Field `DFTAPEN` writer - This bit sets DFTAPEN in SPECIAL_AUTH register."]
 pub type DftapenW<'a, REG> = crate::BitWriter<'a, REG, Dftapen>;
 impl<'a, REG> DftapenW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Set DFTTAPEN"]
+    #[doc = "Set DFTAPEN"]
     #[inline(always)]
     pub fn set_(self) -> &'a mut crate::W<REG> {
         self.variant(Dftapen::Set)
@@ -101,11 +64,7 @@ where
         self.variant(Dftapen::Noeff)
     }
 }
-#[doc = "Field `RESERVED3` writer - 3:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "4:4\\]
-This bit sets CFGAPEN in SPECIAL_AUTH register.\n\nValue on reset: 1"]
+#[doc = "This bit sets CFGAPEN in SPECIAL_AUTH register.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Cfgapen {
     #[doc = "1: Set CFGAPEN"]
@@ -119,8 +78,7 @@ impl From<Cfgapen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CFGAPEN` writer - 4:4\\]
-This bit sets CFGAPEN in SPECIAL_AUTH register."]
+#[doc = "Field `CFGAPEN` writer - This bit sets CFGAPEN in SPECIAL_AUTH register."]
 pub type CfgapenW<'a, REG> = crate::BitWriter<'a, REG, Cfgapen>;
 impl<'a, REG> CfgapenW<'a, REG>
 where
@@ -137,8 +95,7 @@ where
         self.variant(Cfgapen::Noeff)
     }
 }
-#[doc = "5:5\\]
-This bit sets AHBAPEN in SPECIAL_AUTH register.\n\nValue on reset: 0"]
+#[doc = "This bit sets AHBAPEN in SPECIAL_AUTH register.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ahbapen {
     #[doc = "1: SET AHB-AP"]
@@ -152,8 +109,7 @@ impl From<Ahbapen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `AHBAPEN` writer - 5:5\\]
-This bit sets AHBAPEN in SPECIAL_AUTH register."]
+#[doc = "Field `AHBAPEN` writer - This bit sets AHBAPEN in SPECIAL_AUTH register."]
 pub type AhbapenW<'a, REG> = crate::BitWriter<'a, REG, Ahbapen>;
 impl<'a, REG> AhbapenW<'a, REG>
 where
@@ -170,8 +126,7 @@ where
         self.variant(Ahbapen::Noeff)
     }
 }
-#[doc = "6:6\\]
-This bit sets DBGDIS in SPECIAL_AUTH register.\n\nValue on reset: 0"]
+#[doc = "This bit sets DBGDIS in SPECIAL_AUTH register.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dbgdis {
     #[doc = "1: SET DBGDIS"]
@@ -185,8 +140,7 @@ impl From<Dbgdis> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DBGDIS` writer - 6:6\\]
-This bit sets DBGDIS in SPECIAL_AUTH register."]
+#[doc = "Field `DBGDIS` writer - This bit sets DBGDIS in SPECIAL_AUTH register."]
 pub type DbgdisW<'a, REG> = crate::BitWriter<'a, REG, Dbgdis>;
 impl<'a, REG> DbgdisW<'a, REG>
 where
@@ -203,11 +157,7 @@ where
         self.variant(Dbgdis::Noeff)
     }
 }
-#[doc = "Field `RESERVED7` reader - 23:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved7R = crate::FieldReader<u32>;
-#[doc = "31:24\\]
-This field must be configured with 0xA5 in order to access this register.\n\nValue on reset: 0"]
+#[doc = "This field must be configured with 0xA5 in order to access this register.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Key {
@@ -224,8 +174,7 @@ impl crate::FieldSpec for Key {
     type Ux = u8;
 }
 impl crate::IsEnum for Key {}
-#[doc = "Field `KEY` writer - 31:24\\]
-This field must be configured with 0xA5 in order to access this register."]
+#[doc = "Field `KEY` writer - This field must be configured with 0xA5 in order to access this register."]
 pub type KeyW<'a, REG> = crate::FieldWriter<'a, REG, 8, Key>;
 impl<'a, REG> KeyW<'a, REG>
 where
@@ -238,66 +187,38 @@ where
         self.variant(Key::_ToUnlockW_)
     }
 }
-impl R {
-    #[doc = "Bits 7:23 - 23:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved7(&self) -> Reserved7R {
-        Reserved7R::new((self.bits >> 7) & 0x0001_ffff)
-    }
-}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-This bit sets SECAPEN bit in SPECIAL_AUTH register."]
+    #[doc = "Bit 0 - This bit sets SECAPEN bit in SPECIAL_AUTH register."]
     #[inline(always)]
     #[must_use]
     pub fn secapen(&mut self) -> SecapenW<SpecialAuthSetSpec> {
         SecapenW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-This bit sets FAKESTBYEN in SPECIAL_AUTH register."]
-    #[inline(always)]
-    #[must_use]
-    pub fn fakestbyen(&mut self) -> FakestbyenW<SpecialAuthSetSpec> {
-        FakestbyenW::new(self, 1)
-    }
-    #[doc = "Bit 2 - 2:2\\]
-This bit sets DFTAPEN in SPECIAL_AUTH register."]
+    #[doc = "Bit 2 - This bit sets DFTAPEN in SPECIAL_AUTH register."]
     #[inline(always)]
     #[must_use]
     pub fn dftapen(&mut self) -> DftapenW<SpecialAuthSetSpec> {
         DftapenW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved3(&mut self) -> Reserved3W<SpecialAuthSetSpec> {
-        Reserved3W::new(self, 3)
-    }
-    #[doc = "Bit 4 - 4:4\\]
-This bit sets CFGAPEN in SPECIAL_AUTH register."]
+    #[doc = "Bit 4 - This bit sets CFGAPEN in SPECIAL_AUTH register."]
     #[inline(always)]
     #[must_use]
     pub fn cfgapen(&mut self) -> CfgapenW<SpecialAuthSetSpec> {
         CfgapenW::new(self, 4)
     }
-    #[doc = "Bit 5 - 5:5\\]
-This bit sets AHBAPEN in SPECIAL_AUTH register."]
+    #[doc = "Bit 5 - This bit sets AHBAPEN in SPECIAL_AUTH register."]
     #[inline(always)]
     #[must_use]
     pub fn ahbapen(&mut self) -> AhbapenW<SpecialAuthSetSpec> {
         AhbapenW::new(self, 5)
     }
-    #[doc = "Bit 6 - 6:6\\]
-This bit sets DBGDIS in SPECIAL_AUTH register."]
+    #[doc = "Bit 6 - This bit sets DBGDIS in SPECIAL_AUTH register."]
     #[inline(always)]
     #[must_use]
     pub fn dbgdis(&mut self) -> DbgdisW<SpecialAuthSetSpec> {
         DbgdisW::new(self, 6)
     }
-    #[doc = "Bits 24:31 - 31:24\\]
-This field must be configured with 0xA5 in order to access this register."]
+    #[doc = "Bits 24:31 - This field must be configured with 0xA5 in order to access this register."]
     #[inline(always)]
     #[must_use]
     pub fn key(&mut self) -> KeyW<SpecialAuthSetSpec> {

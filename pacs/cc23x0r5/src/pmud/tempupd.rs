@@ -2,36 +2,72 @@
 pub type R = crate::R<TempupdSpec>;
 #[doc = "Register `TEMPUPD` writer"]
 pub type W = crate::W<TempupdSpec>;
-#[doc = "Field `STAT` reader - 0:0\\]
-0: No update since last clear 1: New temperature is present. Write 1 to clear the status."]
-pub type StatR = crate::BitReader;
-#[doc = "Field `STAT` writer - 0:0\\]
-0: No update since last clear 1: New temperature is present. Write 1 to clear the status."]
-pub type StatW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
-impl R {
-    #[doc = "Bit 0 - 0:0\\]
-0: No update since last clear 1: New temperature is present. Write 1 to clear the status."]
+#[doc = "Temperature update status. Write 1 to clear the status.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Sta {
+    #[doc = "1: New temperature value present"]
+    Upd = 1,
+    #[doc = "0: No temperature update since last clear"]
+    Noupd = 0,
+}
+impl From<Sta> for bool {
     #[inline(always)]
-    pub fn stat(&self) -> StatR {
-        StatR::new((self.bits & 1) != 0)
+    fn from(variant: Sta) -> Self {
+        variant as u8 != 0
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
+}
+#[doc = "Field `STA` reader - Temperature update status. Write 1 to clear the status."]
+pub type StaR = crate::BitReader<Sta>;
+impl StaR {
+    #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
+    pub const fn variant(&self) -> Sta {
+        match self.bits {
+            true => Sta::Upd,
+            false => Sta::Noupd,
+        }
+    }
+    #[doc = "New temperature value present"]
+    #[inline(always)]
+    pub fn is_upd(&self) -> bool {
+        *self == Sta::Upd
+    }
+    #[doc = "No temperature update since last clear"]
+    #[inline(always)]
+    pub fn is_noupd(&self) -> bool {
+        *self == Sta::Noupd
+    }
+}
+#[doc = "Field `STA` writer - Temperature update status. Write 1 to clear the status."]
+pub type StaW<'a, REG> = crate::BitWriter<'a, REG, Sta>;
+impl<'a, REG> StaW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "New temperature value present"]
+    #[inline(always)]
+    pub fn upd(self) -> &'a mut crate::W<REG> {
+        self.variant(Sta::Upd)
+    }
+    #[doc = "No temperature update since last clear"]
+    #[inline(always)]
+    pub fn noupd(self) -> &'a mut crate::W<REG> {
+        self.variant(Sta::Noupd)
+    }
+}
+impl R {
+    #[doc = "Bit 0 - Temperature update status. Write 1 to clear the status."]
+    #[inline(always)]
+    pub fn sta(&self) -> StaR {
+        StaR::new((self.bits & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-0: No update since last clear 1: New temperature is present. Write 1 to clear the status."]
+    #[doc = "Bit 0 - Temperature update status. Write 1 to clear the status."]
     #[inline(always)]
     #[must_use]
-    pub fn stat(&mut self) -> StatW<TempupdSpec> {
-        StatW::new(self, 0)
+    pub fn sta(&mut self) -> StaW<TempupdSpec> {
+        StaW::new(self, 0)
     }
 }
 #[doc = "Temperature Update Indicates TEMP Updates\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tempupd::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tempupd::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

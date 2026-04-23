@@ -2,8 +2,7 @@
 pub type R = crate::R<VddrctlSpec>;
 #[doc = "Register `VDDRCTL` writer"]
 pub type W = crate::W<VddrctlSpec>;
-#[doc = "0:0\\]
-Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode).\n\nValue on reset: 0"]
+#[doc = "Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode).\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Select {
     #[doc = "1: DCDC enabled for regulation of VDDR voltage"]
@@ -17,8 +16,7 @@ impl From<Select> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SELECT` reader - 0:0\\]
-Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
+#[doc = "Field `SELECT` reader - Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
 pub type SelectR = crate::BitReader<Select>;
 impl SelectR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl SelectR {
         *self == Select::Gldo
     }
 }
-#[doc = "Field `SELECT` writer - 0:0\\]
-Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
+#[doc = "Field `SELECT` writer - Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
 pub type SelectW<'a, REG> = crate::BitWriter<'a, REG, Select>;
 impl<'a, REG> SelectW<'a, REG>
 where
@@ -58,13 +55,12 @@ where
         self.variant(Select::Gldo)
     }
 }
-#[doc = "1:1\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Select between continuous or duty-cycled VDDR regulation in STANDBY mode.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Stby {
-    #[doc = "1: Internal. Only to be used through TI provided API."]
+    #[doc = "1: Continuous VDDR regulation in STANDBY mode."]
     Psuedo = 1,
-    #[doc = "0: Internal. Only to be used through TI provided API."]
+    #[doc = "0: Duty-cycled VDDR regulation in STANDBY mode."]
     Normal = 0,
 }
 impl From<Stby> for bool {
@@ -73,8 +69,7 @@ impl From<Stby> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `STBY` reader - 1:1\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `STBY` reader - Select between continuous or duty-cycled VDDR regulation in STANDBY mode."]
 pub type StbyR = crate::BitReader<Stby>;
 impl StbyR {
     #[doc = "Get enumerated values variant"]
@@ -85,68 +80,54 @@ impl StbyR {
             false => Stby::Normal,
         }
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Continuous VDDR regulation in STANDBY mode."]
     #[inline(always)]
     pub fn is_psuedo(&self) -> bool {
         *self == Stby::Psuedo
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Duty-cycled VDDR regulation in STANDBY mode."]
     #[inline(always)]
     pub fn is_normal(&self) -> bool {
         *self == Stby::Normal
     }
 }
-#[doc = "Field `STBY` writer - 1:1\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `STBY` writer - Select between continuous or duty-cycled VDDR regulation in STANDBY mode."]
 pub type StbyW<'a, REG> = crate::BitWriter<'a, REG, Stby>;
 impl<'a, REG> StbyW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Continuous VDDR regulation in STANDBY mode."]
     #[inline(always)]
     pub fn psuedo(self) -> &'a mut crate::W<REG> {
         self.variant(Stby::Psuedo)
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Duty-cycled VDDR regulation in STANDBY mode."]
     #[inline(always)]
     pub fn normal(self) -> &'a mut crate::W<REG> {
         self.variant(Stby::Normal)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
+    #[doc = "Bit 0 - Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
     #[inline(always)]
     pub fn select(&self) -> SelectR {
         SelectR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 1 - Select between continuous or duty-cycled VDDR regulation in STANDBY mode."]
     #[inline(always)]
     pub fn stby(&self) -> StbyR {
         StbyR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
+    #[doc = "Bit 0 - Select between GLDO and DCDC as VDDR regulator (in ACTIVE, IDLE and STANDBY mode)."]
     #[inline(always)]
     #[must_use]
     pub fn select(&mut self) -> SelectW<VddrctlSpec> {
         SelectW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 1 - Select between continuous or duty-cycled VDDR regulation in STANDBY mode."]
     #[inline(always)]
     #[must_use]
     pub fn stby(&mut self) -> StbyW<VddrctlSpec> {

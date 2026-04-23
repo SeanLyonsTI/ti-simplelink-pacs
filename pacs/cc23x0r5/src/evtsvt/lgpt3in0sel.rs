@@ -2,8 +2,7 @@
 pub type R = crate::R<Lgpt3in0selSpec>;
 #[doc = "Register `LGPT3IN0SEL` writer"]
 pub type W = crate::W<Lgpt3in0selSpec>;
-#[doc = "5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior.\n\nValue on reset: 0"]
+#[doc = "Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Pubid {
@@ -130,8 +129,7 @@ impl crate::FieldSpec for Pubid {
     type Ux = u8;
 }
 impl crate::IsEnum for Pubid {}
-#[doc = "Field `PUBID` reader - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+#[doc = "Field `PUBID` reader - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
 pub type PubidR = crate::FieldReader<Pubid>;
 impl PubidR {
     #[doc = "Get enumerated values variant"]
@@ -478,8 +476,7 @@ impl PubidR {
         *self == Pubid::None
     }
 }
-#[doc = "Field `PUBID` writer - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+#[doc = "Field `PUBID` writer - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
 pub type PubidW<'a, REG> = crate::FieldWriter<'a, REG, 6, Pubid>;
 impl<'a, REG> PubidW<'a, REG>
 where
@@ -767,33 +764,22 @@ where
         self.variant(Pubid::None)
     }
 }
-#[doc = "Field `RESERVED6` reader - 31:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-pub type Reserved6R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:5 - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+    #[doc = "Bits 0:5 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
     pub fn pubid(&self) -> PubidR {
         PubidR::new((self.bits & 0x3f) as u8)
     }
-    #[doc = "Bits 6:31 - 31:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-    #[inline(always)]
-    pub fn reserved6(&self) -> Reserved6R {
-        Reserved6R::new((self.bits >> 6) & 0x03ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:5 - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+    #[doc = "Bits 0:5 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
     #[must_use]
     pub fn pubid(&mut self) -> PubidW<Lgpt3in0selSpec> {
         PubidW::new(self, 0)
     }
 }
-#[doc = "Output Selection for CPU Interrupt LGPT3IN0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt3in0sel::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt3in0sel::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Output Selection for LGPT3IN0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt3in0sel::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt3in0sel::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lgpt3in0selSpec;
 impl crate::RegisterSpec for Lgpt3in0selSpec {
     type Ux = u32;

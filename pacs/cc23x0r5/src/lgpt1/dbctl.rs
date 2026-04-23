@@ -2,8 +2,7 @@
 pub type R = crate::R<DbctlSpec>;
 #[doc = "Register `DBCTL` writer"]
 pub type W = crate::W<DbctlSpec>;
-#[doc = "0:0\\]
-Enable dead band on IO and IO complementary output 0.\n\nValue on reset: 0"]
+#[doc = "Enable dead band on IO and IO complementary output 0.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Io0 {
     #[doc = "1: Enable"]
@@ -17,8 +16,7 @@ impl From<Io0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IO0` reader - 0:0\\]
-Enable dead band on IO and IO complementary output 0."]
+#[doc = "Field `IO0` reader - Enable dead band on IO and IO complementary output 0."]
 pub type Io0R = crate::BitReader<Io0>;
 impl Io0R {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl Io0R {
         *self == Io0::Dis
     }
 }
-#[doc = "Field `IO0` writer - 0:0\\]
-Enable dead band on IO and IO complementary output 0."]
+#[doc = "Field `IO0` writer - Enable dead band on IO and IO complementary output 0."]
 pub type Io0W<'a, REG> = crate::BitWriter<'a, REG, Io0>;
 impl<'a, REG> Io0W<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Io0::Dis)
     }
 }
-#[doc = "1:1\\]
-Enable dead band on IO and IO complementary output 1.\n\nValue on reset: 0"]
+#[doc = "Enable dead band on IO and IO complementary output 1.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Io1 {
     #[doc = "1: Enable"]
@@ -73,8 +69,7 @@ impl From<Io1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IO1` reader - 1:1\\]
-Enable dead band on IO and IO complementary output 1."]
+#[doc = "Field `IO1` reader - Enable dead band on IO and IO complementary output 1."]
 pub type Io1R = crate::BitReader<Io1>;
 impl Io1R {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl Io1R {
         *self == Io1::Dis
     }
 }
-#[doc = "Field `IO1` writer - 1:1\\]
-Enable dead band on IO and IO complementary output 1."]
+#[doc = "Field `IO1` writer - Enable dead band on IO and IO complementary output 1."]
 pub type Io1W<'a, REG> = crate::BitWriter<'a, REG, Io1>;
 impl<'a, REG> Io1W<'a, REG>
 where
@@ -114,8 +108,7 @@ where
         self.variant(Io1::Dis)
     }
 }
-#[doc = "2:2\\]
-Enable dead band on IO and IO complementary output 2.\n\nValue on reset: 0"]
+#[doc = "Enable dead band on IO and IO complementary output 2.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Io2 {
     #[doc = "1: Enable"]
@@ -129,8 +122,7 @@ impl From<Io2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `IO2` reader - 2:2\\]
-Enable dead band on IO and IO complementary output 2."]
+#[doc = "Field `IO2` reader - Enable dead band on IO and IO complementary output 2."]
 pub type Io2R = crate::BitReader<Io2>;
 impl Io2R {
     #[doc = "Get enumerated values variant"]
@@ -152,8 +144,7 @@ impl Io2R {
         *self == Io2::Dis
     }
 }
-#[doc = "Field `IO2` writer - 2:2\\]
-Enable dead band on IO and IO complementary output 2."]
+#[doc = "Field `IO2` writer - Enable dead band on IO and IO complementary output 2."]
 pub type Io2W<'a, REG> = crate::BitWriter<'a, REG, Io2>;
 impl<'a, REG> Io2W<'a, REG>
 where
@@ -170,52 +161,37 @@ where
         self.variant(Io2::Dis)
     }
 }
-#[doc = "Field `RESERVED3` reader - 31:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Enable dead band on IO and IO complementary output 0."]
+    #[doc = "Bit 0 - Enable dead band on IO and IO complementary output 0."]
     #[inline(always)]
     pub fn io0(&self) -> Io0R {
         Io0R::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Enable dead band on IO and IO complementary output 1."]
+    #[doc = "Bit 1 - Enable dead band on IO and IO complementary output 1."]
     #[inline(always)]
     pub fn io1(&self) -> Io1R {
         Io1R::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Enable dead band on IO and IO complementary output 2."]
+    #[doc = "Bit 2 - Enable dead band on IO and IO complementary output 2."]
     #[inline(always)]
     pub fn io2(&self) -> Io2R {
         Io2R::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bits 3:31 - 31:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new((self.bits >> 3) & 0x1fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Enable dead band on IO and IO complementary output 0."]
+    #[doc = "Bit 0 - Enable dead band on IO and IO complementary output 0."]
     #[inline(always)]
     #[must_use]
     pub fn io0(&mut self) -> Io0W<DbctlSpec> {
         Io0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Enable dead band on IO and IO complementary output 1."]
+    #[doc = "Bit 1 - Enable dead band on IO and IO complementary output 1."]
     #[inline(always)]
     #[must_use]
     pub fn io1(&mut self) -> Io1W<DbctlSpec> {
         Io1W::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Enable dead band on IO and IO complementary output 2."]
+    #[doc = "Bit 2 - Enable dead band on IO and IO complementary output 2."]
     #[inline(always)]
     #[must_use]
     pub fn io2(&mut self) -> Io2W<DbctlSpec> {

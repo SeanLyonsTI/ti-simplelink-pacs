@@ -2,8 +2,7 @@
 pub type R = crate::R<BpComp1Spec>;
 #[doc = "Register `BP_COMP1` writer"]
 pub type W = crate::W<BpComp1Spec>;
-#[doc = "0:0\\]
-Comparison address, UNKNOWN on reset.\n\nValue on reset: 0"]
+#[doc = "Comparison address, UNKNOWN on reset.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Enable {
     #[doc = "1: Breakpoint Comparator Register 1 compare enabled"]
@@ -17,8 +16,7 @@ impl From<Enable> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ENABLE` reader - 0:0\\]
-Comparison address, UNKNOWN on reset."]
+#[doc = "Field `ENABLE` reader - Comparison address, UNKNOWN on reset."]
 pub type EnableR = crate::BitReader<Enable>;
 impl EnableR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl EnableR {
         *self == Enable::BkptCompEn
     }
 }
-#[doc = "Field `ENABLE` writer - 0:0\\]
-Comparison address, UNKNOWN on reset."]
+#[doc = "Field `ENABLE` writer - Comparison address, UNKNOWN on reset."]
 pub type EnableW<'a, REG> = crate::BitWriter<'a, REG, Enable>;
 impl<'a, REG> EnableW<'a, REG>
 where
@@ -58,20 +55,11 @@ where
         self.variant(Enable::BkptCompEn)
     }
 }
-#[doc = "Field `RESERVED1` reader - 1:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::BitReader;
-#[doc = "Field `COMP` reader - 28:2\\]
-Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
+#[doc = "Field `COMP` reader - Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
 pub type CompR = crate::FieldReader<u32>;
-#[doc = "Field `COMP` writer - 28:2\\]
-Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
+#[doc = "Field `COMP` writer - Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
 pub type CompW<'a, REG> = crate::FieldWriter<'a, REG, 27, u32>;
-#[doc = "Field `RESERVED29` reader - 29:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved29R = crate::BitReader;
-#[doc = "31:30\\]
-This selects what happens when the COMP address is matched\n\nValue on reset: 0"]
+#[doc = "This selects what happens when the COMP address is matched\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum BpMatch {
@@ -94,8 +82,7 @@ impl crate::FieldSpec for BpMatch {
     type Ux = u8;
 }
 impl crate::IsEnum for BpMatch {}
-#[doc = "Field `BP_MATCH` reader - 31:30\\]
-This selects what happens when the COMP address is matched"]
+#[doc = "Field `BP_MATCH` reader - This selects what happens when the COMP address is matched"]
 pub type BpMatchR = crate::FieldReader<BpMatch>;
 impl BpMatchR {
     #[doc = "Get enumerated values variant"]
@@ -130,8 +117,7 @@ impl BpMatchR {
         *self == BpMatch::BkptCompNone
     }
 }
-#[doc = "Field `BP_MATCH` writer - 31:30\\]
-This selects what happens when the COMP address is matched"]
+#[doc = "Field `BP_MATCH` writer - This selects what happens when the COMP address is matched"]
 pub type BpMatchW<'a, REG> = crate::FieldWriter<'a, REG, 2, BpMatch, crate::Safe>;
 impl<'a, REG> BpMatchW<'a, REG>
 where
@@ -160,61 +146,43 @@ where
     }
 }
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Comparison address, UNKNOWN on reset."]
+    #[doc = "Bit 0 - Comparison address, UNKNOWN on reset."]
     #[inline(always)]
     pub fn enable(&self) -> EnableR {
         EnableR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new(((self.bits >> 1) & 1) != 0)
-    }
-    #[doc = "Bits 2:28 - 28:2\\]
-Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
+    #[doc = "Bits 2:28 - Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
     #[inline(always)]
     pub fn comp(&self) -> CompR {
         CompR::new((self.bits >> 2) & 0x07ff_ffff)
     }
-    #[doc = "Bit 29 - 29:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved29(&self) -> Reserved29R {
-        Reserved29R::new(((self.bits >> 29) & 1) != 0)
-    }
-    #[doc = "Bits 30:31 - 31:30\\]
-This selects what happens when the COMP address is matched"]
+    #[doc = "Bits 30:31 - This selects what happens when the COMP address is matched"]
     #[inline(always)]
     pub fn bp_match(&self) -> BpMatchR {
         BpMatchR::new(((self.bits >> 30) & 3) as u8)
     }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Comparison address, UNKNOWN on reset."]
+    #[doc = "Bit 0 - Comparison address, UNKNOWN on reset."]
     #[inline(always)]
     #[must_use]
     pub fn enable(&mut self) -> EnableW<BpComp1Spec> {
         EnableW::new(self, 0)
     }
-    #[doc = "Bits 2:28 - 28:2\\]
-Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
+    #[doc = "Bits 2:28 - Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
     #[inline(always)]
     #[must_use]
     pub fn comp(&mut self) -> CompW<BpComp1Spec> {
         CompW::new(self, 2)
     }
-    #[doc = "Bits 30:31 - 31:30\\]
-This selects what happens when the COMP address is matched"]
+    #[doc = "Bits 30:31 - This selects what happens when the COMP address is matched"]
     #[inline(always)]
     #[must_use]
     pub fn bp_match(&mut self) -> BpMatchW<BpComp1Spec> {
         BpMatchW::new(self, 30)
     }
 }
-#[doc = "Use the Breakpoint Comparator Registers to store the values to compare with the instruction address.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bp_comp1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bp_comp1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Breakpoint Comparator Register 1 Use the Breakpoint Comparator Registers to store the values to compare with the instruction address.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bp_comp1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bp_comp1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BpComp1Spec;
 impl crate::RegisterSpec for BpComp1Spec {
     type Ux = u32;

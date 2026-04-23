@@ -1,9 +1,6 @@
 #[doc = "Register `RIS0` reader"]
 pub type R = crate::R<Ris0Spec>;
-#[doc = "Register `RIS0` writer"]
-pub type W = crate::W<Ris0Spec>;
-#[doc = "0:0\\]
-PBE0 event\n\nValue on reset: 0"]
+#[doc = "PBE0 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe0 {
     #[doc = "1: Interrupt occurred"]
@@ -17,8 +14,7 @@ impl From<Pbe0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE0` reader - 0:0\\]
-PBE0 event"]
+#[doc = "Field `PBE0` reader - PBE0 event"]
 pub type Pbe0R = crate::BitReader<Pbe0>;
 impl Pbe0R {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +36,7 @@ impl Pbe0R {
         *self == Pbe0::Clr
     }
 }
-#[doc = "1:1\\]
-PBE1 event\n\nValue on reset: 0"]
+#[doc = "PBE1 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe1 {
     #[doc = "1: Interrupt occurred"]
@@ -55,8 +50,7 @@ impl From<Pbe1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE1` reader - 1:1\\]
-PBE1 event"]
+#[doc = "Field `PBE1` reader - PBE1 event"]
 pub type Pbe1R = crate::BitReader<Pbe1>;
 impl Pbe1R {
     #[doc = "Get enumerated values variant"]
@@ -78,8 +72,7 @@ impl Pbe1R {
         *self == Pbe1::Clr
     }
 }
-#[doc = "2:2\\]
-PBE2 event\n\nValue on reset: 0"]
+#[doc = "PBE2 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe2 {
     #[doc = "1: Interrupt occurred"]
@@ -93,8 +86,7 @@ impl From<Pbe2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE2` reader - 2:2\\]
-PBE2 event"]
+#[doc = "Field `PBE2` reader - PBE2 event"]
 pub type Pbe2R = crate::BitReader<Pbe2>;
 impl Pbe2R {
     #[doc = "Get enumerated values variant"]
@@ -116,8 +108,7 @@ impl Pbe2R {
         *self == Pbe2::Clr
     }
 }
-#[doc = "3:3\\]
-PBE3 event\n\nValue on reset: 0"]
+#[doc = "PBE3 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe3 {
     #[doc = "1: Interrupt occurred"]
@@ -131,8 +122,7 @@ impl From<Pbe3> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE3` reader - 3:3\\]
-PBE3 event"]
+#[doc = "Field `PBE3` reader - PBE3 event"]
 pub type Pbe3R = crate::BitReader<Pbe3>;
 impl Pbe3R {
     #[doc = "Get enumerated values variant"]
@@ -154,8 +144,7 @@ impl Pbe3R {
         *self == Pbe3::Clr
     }
 }
-#[doc = "4:4\\]
-PBE4 event\n\nValue on reset: 0"]
+#[doc = "PBE4 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe4 {
     #[doc = "1: Interrupt occurred"]
@@ -169,8 +158,7 @@ impl From<Pbe4> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE4` reader - 4:4\\]
-PBE4 event"]
+#[doc = "Field `PBE4` reader - PBE4 event"]
 pub type Pbe4R = crate::BitReader<Pbe4>;
 impl Pbe4R {
     #[doc = "Get enumerated values variant"]
@@ -192,8 +180,7 @@ impl Pbe4R {
         *self == Pbe4::Clr
     }
 }
-#[doc = "5:5\\]
-PBE5 event\n\nValue on reset: 0"]
+#[doc = "PBE5 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe5 {
     #[doc = "1: Interrupt occurred"]
@@ -207,8 +194,7 @@ impl From<Pbe5> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE5` reader - 5:5\\]
-PBE5 event"]
+#[doc = "Field `PBE5` reader - PBE5 event"]
 pub type Pbe5R = crate::BitReader<Pbe5>;
 impl Pbe5R {
     #[doc = "Get enumerated values variant"]
@@ -230,8 +216,7 @@ impl Pbe5R {
         *self == Pbe5::Clr
     }
 }
-#[doc = "6:6\\]
-PBE6 event\n\nValue on reset: 0"]
+#[doc = "PBE6 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe6 {
     #[doc = "1: Interrupt occurred"]
@@ -245,8 +230,7 @@ impl From<Pbe6> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE6` reader - 6:6\\]
-PBE6 event"]
+#[doc = "Field `PBE6` reader - PBE6 event"]
 pub type Pbe6R = crate::BitReader<Pbe6>;
 impl Pbe6R {
     #[doc = "Get enumerated values variant"]
@@ -268,8 +252,7 @@ impl Pbe6R {
         *self == Pbe6::Clr
     }
 }
-#[doc = "7:7\\]
-PBE7 event\n\nValue on reset: 0"]
+#[doc = "PBE7 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe7 {
     #[doc = "1: Interrupt occurred"]
@@ -283,8 +266,7 @@ impl From<Pbe7> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE7` reader - 7:7\\]
-PBE7 event"]
+#[doc = "Field `PBE7` reader - PBE7 event"]
 pub type Pbe7R = crate::BitReader<Pbe7>;
 impl Pbe7R {
     #[doc = "Get enumerated values variant"]
@@ -306,8 +288,7 @@ impl Pbe7R {
         *self == Pbe7::Clr
     }
 }
-#[doc = "8:8\\]
-PBE8 event\n\nValue on reset: 0"]
+#[doc = "PBE8 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe8 {
     #[doc = "1: Interrupt occurred"]
@@ -321,8 +302,7 @@ impl From<Pbe8> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE8` reader - 8:8\\]
-PBE8 event"]
+#[doc = "Field `PBE8` reader - PBE8 event"]
 pub type Pbe8R = crate::BitReader<Pbe8>;
 impl Pbe8R {
     #[doc = "Get enumerated values variant"]
@@ -344,8 +324,7 @@ impl Pbe8R {
         *self == Pbe8::Clr
     }
 }
-#[doc = "9:9\\]
-PBE9 event\n\nValue on reset: 0"]
+#[doc = "PBE9 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe9 {
     #[doc = "1: Interrupt occurred"]
@@ -359,8 +338,7 @@ impl From<Pbe9> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE9` reader - 9:9\\]
-PBE9 event"]
+#[doc = "Field `PBE9` reader - PBE9 event"]
 pub type Pbe9R = crate::BitReader<Pbe9>;
 impl Pbe9R {
     #[doc = "Get enumerated values variant"]
@@ -382,8 +360,7 @@ impl Pbe9R {
         *self == Pbe9::Clr
     }
 }
-#[doc = "10:10\\]
-PBE10 event\n\nValue on reset: 0"]
+#[doc = "PBE10 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe10 {
     #[doc = "1: Interrupt occurred"]
@@ -397,8 +374,7 @@ impl From<Pbe10> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE10` reader - 10:10\\]
-PBE10 event"]
+#[doc = "Field `PBE10` reader - PBE10 event"]
 pub type Pbe10R = crate::BitReader<Pbe10>;
 impl Pbe10R {
     #[doc = "Get enumerated values variant"]
@@ -420,8 +396,7 @@ impl Pbe10R {
         *self == Pbe10::Clr
     }
 }
-#[doc = "11:11\\]
-PBE11 event\n\nValue on reset: 0"]
+#[doc = "PBE11 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe11 {
     #[doc = "1: Interrupt occurred"]
@@ -435,8 +410,7 @@ impl From<Pbe11> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE11` reader - 11:11\\]
-PBE11 event"]
+#[doc = "Field `PBE11` reader - PBE11 event"]
 pub type Pbe11R = crate::BitReader<Pbe11>;
 impl Pbe11R {
     #[doc = "Get enumerated values variant"]
@@ -458,8 +432,7 @@ impl Pbe11R {
         *self == Pbe11::Clr
     }
 }
-#[doc = "12:12\\]
-PBE12 event\n\nValue on reset: 0"]
+#[doc = "PBE12 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe12 {
     #[doc = "1: Interrupt occurred"]
@@ -473,8 +446,7 @@ impl From<Pbe12> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE12` reader - 12:12\\]
-PBE12 event"]
+#[doc = "Field `PBE12` reader - PBE12 event"]
 pub type Pbe12R = crate::BitReader<Pbe12>;
 impl Pbe12R {
     #[doc = "Get enumerated values variant"]
@@ -496,8 +468,7 @@ impl Pbe12R {
         *self == Pbe12::Clr
     }
 }
-#[doc = "13:13\\]
-PBE13 event\n\nValue on reset: 0"]
+#[doc = "PBE13 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe13 {
     #[doc = "1: Interrupt occurred"]
@@ -511,8 +482,7 @@ impl From<Pbe13> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE13` reader - 13:13\\]
-PBE13 event"]
+#[doc = "Field `PBE13` reader - PBE13 event"]
 pub type Pbe13R = crate::BitReader<Pbe13>;
 impl Pbe13R {
     #[doc = "Get enumerated values variant"]
@@ -534,8 +504,7 @@ impl Pbe13R {
         *self == Pbe13::Clr
     }
 }
-#[doc = "14:14\\]
-PBE14 event\n\nValue on reset: 0"]
+#[doc = "PBE14 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe14 {
     #[doc = "1: Interrupt occurred"]
@@ -549,8 +518,7 @@ impl From<Pbe14> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE14` reader - 14:14\\]
-PBE14 event"]
+#[doc = "Field `PBE14` reader - PBE14 event"]
 pub type Pbe14R = crate::BitReader<Pbe14>;
 impl Pbe14R {
     #[doc = "Get enumerated values variant"]
@@ -572,8 +540,7 @@ impl Pbe14R {
         *self == Pbe14::Clr
     }
 }
-#[doc = "15:15\\]
-PBE15 event\n\nValue on reset: 0"]
+#[doc = "PBE15 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe15 {
     #[doc = "1: Interrupt occurred"]
@@ -587,8 +554,7 @@ impl From<Pbe15> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE15` reader - 15:15\\]
-PBE15 event"]
+#[doc = "Field `PBE15` reader - PBE15 event"]
 pub type Pbe15R = crate::BitReader<Pbe15>;
 impl Pbe15R {
     #[doc = "Get enumerated values variant"]
@@ -610,8 +576,7 @@ impl Pbe15R {
         *self == Pbe15::Clr
     }
 }
-#[doc = "16:16\\]
-RXFIFO event\n\nValue on reset: 0"]
+#[doc = "RXFIFO event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rxfifo {
     #[doc = "1: Interrupt occurred"]
@@ -625,8 +590,7 @@ impl From<Rxfifo> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RXFIFO` reader - 16:16\\]
-RXFIFO event"]
+#[doc = "Field `RXFIFO` reader - RXFIFO event"]
 pub type RxfifoR = crate::BitReader<Rxfifo>;
 impl RxfifoR {
     #[doc = "Get enumerated values variant"]
@@ -648,8 +612,7 @@ impl RxfifoR {
         *self == Rxfifo::Clr
     }
 }
-#[doc = "17:17\\]
-TXFIFO event\n\nValue on reset: 0"]
+#[doc = "TXFIFO event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Txfifo {
     #[doc = "1: Interrupt occurred"]
@@ -663,8 +626,7 @@ impl From<Txfifo> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TXFIFO` reader - 17:17\\]
-TXFIFO event"]
+#[doc = "Field `TXFIFO` reader - TXFIFO event"]
 pub type TxfifoR = crate::BitReader<Txfifo>;
 impl TxfifoR {
     #[doc = "Get enumerated values variant"]
@@ -686,8 +648,7 @@ impl TxfifoR {
         *self == Txfifo::Clr
     }
 }
-#[doc = "18:18\\]
-LOSS_OF_LOCK event\n\nValue on reset: 0"]
+#[doc = "LOSS_OF_LOCK event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lol {
     #[doc = "1: Interrupt occurred"]
@@ -701,8 +662,7 @@ impl From<Lol> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LOL` reader - 18:18\\]
-LOSS_OF_LOCK event"]
+#[doc = "Field `LOL` reader - LOSS_OF_LOCK event"]
 pub type LolR = crate::BitReader<Lol>;
 impl LolR {
     #[doc = "Get enumerated values variant"]
@@ -724,8 +684,7 @@ impl LolR {
         *self == Lol::Clr
     }
 }
-#[doc = "19:19\\]
-LOCK event\n\nValue on reset: 0"]
+#[doc = "LOCK event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lock {
     #[doc = "1: Interrupt occurred"]
@@ -739,8 +698,7 @@ impl From<Lock> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LOCK` reader - 19:19\\]
-LOCK event"]
+#[doc = "Field `LOCK` reader - LOCK event"]
 pub type LockR = crate::BitReader<Lock>;
 impl LockR {
     #[doc = "Get enumerated values variant"]
@@ -762,8 +720,7 @@ impl LockR {
         *self == Lock::Clr
     }
 }
-#[doc = "20:20\\]
-RFESOFT0 event\n\nValue on reset: 0"]
+#[doc = "RFESOFT0 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rfesoft0 {
     #[doc = "1: Interrupt occurred"]
@@ -777,8 +734,7 @@ impl From<Rfesoft0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RFESOFT0` reader - 20:20\\]
-RFESOFT0 event"]
+#[doc = "Field `RFESOFT0` reader - RFESOFT0 event"]
 pub type Rfesoft0R = crate::BitReader<Rfesoft0>;
 impl Rfesoft0R {
     #[doc = "Get enumerated values variant"]
@@ -800,8 +756,7 @@ impl Rfesoft0R {
         *self == Rfesoft0::Clr
     }
 }
-#[doc = "21:21\\]
-RFESOFT1 event\n\nValue on reset: 0"]
+#[doc = "RFESOFT1 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rfesoft1 {
     #[doc = "1: Interrupt occurred"]
@@ -815,8 +770,7 @@ impl From<Rfesoft1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RFESOFT1` reader - 21:21\\]
-RFESOFT1 event"]
+#[doc = "Field `RFESOFT1` reader - RFESOFT1 event"]
 pub type Rfesoft1R = crate::BitReader<Rfesoft1>;
 impl Rfesoft1R {
     #[doc = "Get enumerated values variant"]
@@ -838,8 +792,7 @@ impl Rfesoft1R {
         *self == Rfesoft1::Clr
     }
 }
-#[doc = "22:22\\]
-RFEDONE event\n\nValue on reset: 0"]
+#[doc = "RFEDONE event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rfedone {
     #[doc = "1: Interrupt occurred"]
@@ -853,8 +806,7 @@ impl From<Rfedone> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RFEDONE` reader - 22:22\\]
-RFEDONE event"]
+#[doc = "Field `RFEDONE` reader - RFEDONE event"]
 pub type RfedoneR = crate::BitReader<Rfedone>;
 impl RfedoneR {
     #[doc = "Get enumerated values variant"]
@@ -876,8 +828,7 @@ impl RfedoneR {
         *self == Rfedone::Clr
     }
 }
-#[doc = "23:23\\]
-MDMSOFT event\n\nValue on reset: 0"]
+#[doc = "MDMSOFT event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mdmsoft0 {
     #[doc = "1: Interrupt occurred"]
@@ -891,8 +842,7 @@ impl From<Mdmsoft0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MDMSOFT0` reader - 23:23\\]
-MDMSOFT event"]
+#[doc = "Field `MDMSOFT0` reader - MDMSOFT event"]
 pub type Mdmsoft0R = crate::BitReader<Mdmsoft0>;
 impl Mdmsoft0R {
     #[doc = "Get enumerated values variant"]
@@ -914,8 +864,7 @@ impl Mdmsoft0R {
         *self == Mdmsoft0::Clr
     }
 }
-#[doc = "24:24\\]
-MDMSOFT1 event\n\nValue on reset: 0"]
+#[doc = "MDMSOFT1 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mdmsoft1 {
     #[doc = "1: Interrupt occurred"]
@@ -929,8 +878,7 @@ impl From<Mdmsoft1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MDMSOFT1` reader - 24:24\\]
-MDMSOFT1 event"]
+#[doc = "Field `MDMSOFT1` reader - MDMSOFT1 event"]
 pub type Mdmsoft1R = crate::BitReader<Mdmsoft1>;
 impl Mdmsoft1R {
     #[doc = "Get enumerated values variant"]
@@ -952,8 +900,7 @@ impl Mdmsoft1R {
         *self == Mdmsoft1::Clr
     }
 }
-#[doc = "25:25\\]
-MDMSOFT event\n\nValue on reset: 0"]
+#[doc = "MDMSOFT event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mdmsoft2 {
     #[doc = "1: Interrupt occurred"]
@@ -967,8 +914,7 @@ impl From<Mdmsoft2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MDMSOFT2` reader - 25:25\\]
-MDMSOFT event"]
+#[doc = "Field `MDMSOFT2` reader - MDMSOFT event"]
 pub type Mdmsoft2R = crate::BitReader<Mdmsoft2>;
 impl Mdmsoft2R {
     #[doc = "Get enumerated values variant"]
@@ -990,8 +936,7 @@ impl Mdmsoft2R {
         *self == Mdmsoft2::Clr
     }
 }
-#[doc = "26:26\\]
-MDMOUT event\n\nValue on reset: 0"]
+#[doc = "MDMOUT event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mdmout {
     #[doc = "1: Interrupt occurred"]
@@ -1005,8 +950,7 @@ impl From<Mdmout> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MDMOUT` reader - 26:26\\]
-MDMOUT event"]
+#[doc = "Field `MDMOUT` reader - MDMOUT event"]
 pub type MdmoutR = crate::BitReader<Mdmout>;
 impl MdmoutR {
     #[doc = "Get enumerated values variant"]
@@ -1028,8 +972,7 @@ impl MdmoutR {
         *self == Mdmout::Clr
     }
 }
-#[doc = "27:27\\]
-MDMIN event\n\nValue on reset: 0"]
+#[doc = "MDMIN event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mdmin {
     #[doc = "1: Interrupt occurred"]
@@ -1043,8 +986,7 @@ impl From<Mdmin> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MDMIN` reader - 27:27\\]
-MDMIN event"]
+#[doc = "Field `MDMIN` reader - MDMIN event"]
 pub type MdminR = crate::BitReader<Mdmin>;
 impl MdminR {
     #[doc = "Get enumerated values variant"]
@@ -1066,8 +1008,7 @@ impl MdminR {
         *self == Mdmin::Clr
     }
 }
-#[doc = "28:28\\]
-MDMDONE event\n\nValue on reset: 0"]
+#[doc = "MDMDONE event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mdmdone {
     #[doc = "1: Interrupt occurred"]
@@ -1081,8 +1022,7 @@ impl From<Mdmdone> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MDMDONE` reader - 28:28\\]
-MDMDONE event"]
+#[doc = "Field `MDMDONE` reader - MDMDONE event"]
 pub type MdmdoneR = crate::BitReader<Mdmdone>;
 impl MdmdoneR {
     #[doc = "Get enumerated values variant"]
@@ -1104,8 +1044,7 @@ impl MdmdoneR {
         *self == Mdmdone::Clr
     }
 }
-#[doc = "29:29\\]
-SYSTIM0 event\n\nValue on reset: 0"]
+#[doc = "SYSTIM0 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Systim0 {
     #[doc = "1: Interrupt occurred"]
@@ -1119,8 +1058,7 @@ impl From<Systim0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SYSTIM0` reader - 29:29\\]
-SYSTIM0 event"]
+#[doc = "Field `SYSTIM0` reader - SYSTIM0 event"]
 pub type Systim0R = crate::BitReader<Systim0>;
 impl Systim0R {
     #[doc = "Get enumerated values variant"]
@@ -1142,8 +1080,7 @@ impl Systim0R {
         *self == Systim0::Clr
     }
 }
-#[doc = "30:30\\]
-SYSTIM1 event\n\nValue on reset: 0"]
+#[doc = "SYSTIM1 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Systim1 {
     #[doc = "1: Interrupt occurred"]
@@ -1157,8 +1094,7 @@ impl From<Systim1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SYSTIM1` reader - 30:30\\]
-SYSTIM1 event"]
+#[doc = "Field `SYSTIM1` reader - SYSTIM1 event"]
 pub type Systim1R = crate::BitReader<Systim1>;
 impl Systim1R {
     #[doc = "Get enumerated values variant"]
@@ -1180,8 +1116,7 @@ impl Systim1R {
         *self == Systim1::Clr
     }
 }
-#[doc = "31:31\\]
-SYSTIM2 event\n\nValue on reset: 0"]
+#[doc = "SYSTIM2 event\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Systim2 {
     #[doc = "1: Interrupt occurred"]
@@ -1195,8 +1130,7 @@ impl From<Systim2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SYSTIM2` reader - 31:31\\]
-SYSTIM2 event"]
+#[doc = "Field `SYSTIM2` reader - SYSTIM2 event"]
 pub type Systim2R = crate::BitReader<Systim2>;
 impl Systim2R {
     #[doc = "Get enumerated values variant"]
@@ -1219,213 +1153,174 @@ impl Systim2R {
     }
 }
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-PBE0 event"]
+    #[doc = "Bit 0 - PBE0 event"]
     #[inline(always)]
     pub fn pbe0(&self) -> Pbe0R {
         Pbe0R::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-PBE1 event"]
+    #[doc = "Bit 1 - PBE1 event"]
     #[inline(always)]
     pub fn pbe1(&self) -> Pbe1R {
         Pbe1R::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-PBE2 event"]
+    #[doc = "Bit 2 - PBE2 event"]
     #[inline(always)]
     pub fn pbe2(&self) -> Pbe2R {
         Pbe2R::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-PBE3 event"]
+    #[doc = "Bit 3 - PBE3 event"]
     #[inline(always)]
     pub fn pbe3(&self) -> Pbe3R {
         Pbe3R::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-PBE4 event"]
+    #[doc = "Bit 4 - PBE4 event"]
     #[inline(always)]
     pub fn pbe4(&self) -> Pbe4R {
         Pbe4R::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-PBE5 event"]
+    #[doc = "Bit 5 - PBE5 event"]
     #[inline(always)]
     pub fn pbe5(&self) -> Pbe5R {
         Pbe5R::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bit 6 - 6:6\\]
-PBE6 event"]
+    #[doc = "Bit 6 - PBE6 event"]
     #[inline(always)]
     pub fn pbe6(&self) -> Pbe6R {
         Pbe6R::new(((self.bits >> 6) & 1) != 0)
     }
-    #[doc = "Bit 7 - 7:7\\]
-PBE7 event"]
+    #[doc = "Bit 7 - PBE7 event"]
     #[inline(always)]
     pub fn pbe7(&self) -> Pbe7R {
         Pbe7R::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bit 8 - 8:8\\]
-PBE8 event"]
+    #[doc = "Bit 8 - PBE8 event"]
     #[inline(always)]
     pub fn pbe8(&self) -> Pbe8R {
         Pbe8R::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bit 9 - 9:9\\]
-PBE9 event"]
+    #[doc = "Bit 9 - PBE9 event"]
     #[inline(always)]
     pub fn pbe9(&self) -> Pbe9R {
         Pbe9R::new(((self.bits >> 9) & 1) != 0)
     }
-    #[doc = "Bit 10 - 10:10\\]
-PBE10 event"]
+    #[doc = "Bit 10 - PBE10 event"]
     #[inline(always)]
     pub fn pbe10(&self) -> Pbe10R {
         Pbe10R::new(((self.bits >> 10) & 1) != 0)
     }
-    #[doc = "Bit 11 - 11:11\\]
-PBE11 event"]
+    #[doc = "Bit 11 - PBE11 event"]
     #[inline(always)]
     pub fn pbe11(&self) -> Pbe11R {
         Pbe11R::new(((self.bits >> 11) & 1) != 0)
     }
-    #[doc = "Bit 12 - 12:12\\]
-PBE12 event"]
+    #[doc = "Bit 12 - PBE12 event"]
     #[inline(always)]
     pub fn pbe12(&self) -> Pbe12R {
         Pbe12R::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bit 13 - 13:13\\]
-PBE13 event"]
+    #[doc = "Bit 13 - PBE13 event"]
     #[inline(always)]
     pub fn pbe13(&self) -> Pbe13R {
         Pbe13R::new(((self.bits >> 13) & 1) != 0)
     }
-    #[doc = "Bit 14 - 14:14\\]
-PBE14 event"]
+    #[doc = "Bit 14 - PBE14 event"]
     #[inline(always)]
     pub fn pbe14(&self) -> Pbe14R {
         Pbe14R::new(((self.bits >> 14) & 1) != 0)
     }
-    #[doc = "Bit 15 - 15:15\\]
-PBE15 event"]
+    #[doc = "Bit 15 - PBE15 event"]
     #[inline(always)]
     pub fn pbe15(&self) -> Pbe15R {
         Pbe15R::new(((self.bits >> 15) & 1) != 0)
     }
-    #[doc = "Bit 16 - 16:16\\]
-RXFIFO event"]
+    #[doc = "Bit 16 - RXFIFO event"]
     #[inline(always)]
     pub fn rxfifo(&self) -> RxfifoR {
         RxfifoR::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bit 17 - 17:17\\]
-TXFIFO event"]
+    #[doc = "Bit 17 - TXFIFO event"]
     #[inline(always)]
     pub fn txfifo(&self) -> TxfifoR {
         TxfifoR::new(((self.bits >> 17) & 1) != 0)
     }
-    #[doc = "Bit 18 - 18:18\\]
-LOSS_OF_LOCK event"]
+    #[doc = "Bit 18 - LOSS_OF_LOCK event"]
     #[inline(always)]
     pub fn lol(&self) -> LolR {
         LolR::new(((self.bits >> 18) & 1) != 0)
     }
-    #[doc = "Bit 19 - 19:19\\]
-LOCK event"]
+    #[doc = "Bit 19 - LOCK event"]
     #[inline(always)]
     pub fn lock(&self) -> LockR {
         LockR::new(((self.bits >> 19) & 1) != 0)
     }
-    #[doc = "Bit 20 - 20:20\\]
-RFESOFT0 event"]
+    #[doc = "Bit 20 - RFESOFT0 event"]
     #[inline(always)]
     pub fn rfesoft0(&self) -> Rfesoft0R {
         Rfesoft0R::new(((self.bits >> 20) & 1) != 0)
     }
-    #[doc = "Bit 21 - 21:21\\]
-RFESOFT1 event"]
+    #[doc = "Bit 21 - RFESOFT1 event"]
     #[inline(always)]
     pub fn rfesoft1(&self) -> Rfesoft1R {
         Rfesoft1R::new(((self.bits >> 21) & 1) != 0)
     }
-    #[doc = "Bit 22 - 22:22\\]
-RFEDONE event"]
+    #[doc = "Bit 22 - RFEDONE event"]
     #[inline(always)]
     pub fn rfedone(&self) -> RfedoneR {
         RfedoneR::new(((self.bits >> 22) & 1) != 0)
     }
-    #[doc = "Bit 23 - 23:23\\]
-MDMSOFT event"]
+    #[doc = "Bit 23 - MDMSOFT event"]
     #[inline(always)]
     pub fn mdmsoft0(&self) -> Mdmsoft0R {
         Mdmsoft0R::new(((self.bits >> 23) & 1) != 0)
     }
-    #[doc = "Bit 24 - 24:24\\]
-MDMSOFT1 event"]
+    #[doc = "Bit 24 - MDMSOFT1 event"]
     #[inline(always)]
     pub fn mdmsoft1(&self) -> Mdmsoft1R {
         Mdmsoft1R::new(((self.bits >> 24) & 1) != 0)
     }
-    #[doc = "Bit 25 - 25:25\\]
-MDMSOFT event"]
+    #[doc = "Bit 25 - MDMSOFT event"]
     #[inline(always)]
     pub fn mdmsoft2(&self) -> Mdmsoft2R {
         Mdmsoft2R::new(((self.bits >> 25) & 1) != 0)
     }
-    #[doc = "Bit 26 - 26:26\\]
-MDMOUT event"]
+    #[doc = "Bit 26 - MDMOUT event"]
     #[inline(always)]
     pub fn mdmout(&self) -> MdmoutR {
         MdmoutR::new(((self.bits >> 26) & 1) != 0)
     }
-    #[doc = "Bit 27 - 27:27\\]
-MDMIN event"]
+    #[doc = "Bit 27 - MDMIN event"]
     #[inline(always)]
     pub fn mdmin(&self) -> MdminR {
         MdminR::new(((self.bits >> 27) & 1) != 0)
     }
-    #[doc = "Bit 28 - 28:28\\]
-MDMDONE event"]
+    #[doc = "Bit 28 - MDMDONE event"]
     #[inline(always)]
     pub fn mdmdone(&self) -> MdmdoneR {
         MdmdoneR::new(((self.bits >> 28) & 1) != 0)
     }
-    #[doc = "Bit 29 - 29:29\\]
-SYSTIM0 event"]
+    #[doc = "Bit 29 - SYSTIM0 event"]
     #[inline(always)]
     pub fn systim0(&self) -> Systim0R {
         Systim0R::new(((self.bits >> 29) & 1) != 0)
     }
-    #[doc = "Bit 30 - 30:30\\]
-SYSTIM1 event"]
+    #[doc = "Bit 30 - SYSTIM1 event"]
     #[inline(always)]
     pub fn systim1(&self) -> Systim1R {
         Systim1R::new(((self.bits >> 30) & 1) != 0)
     }
-    #[doc = "Bit 31 - 31:31\\]
-SYSTIM2 event"]
+    #[doc = "Bit 31 - SYSTIM2 event"]
     #[inline(always)]
     pub fn systim2(&self) -> Systim2R {
         Systim2R::new(((self.bits >> 31) & 1) != 0)
     }
 }
-impl W {}
-#[doc = "Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ris0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ris0Spec;
 impl crate::RegisterSpec for Ris0Spec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`ris0::R`](R) reader structure"]
 impl crate::Readable for Ris0Spec {}
-#[doc = "`write(|w| ..)` method takes [`ris0::W`](W) writer structure"]
-impl crate::Writable for Ris0Spec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets RIS0 to value 0"]
 impl crate::Resettable for Ris0Spec {
     const RESET_VALUE: u32 = 0;

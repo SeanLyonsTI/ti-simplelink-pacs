@@ -2,31 +2,35 @@
 pub type R = crate::R<CmdweprotnmSpec>;
 #[doc = "Register `CMDWEPROTNM` writer"]
 pub type W = crate::W<CmdweprotnmSpec>;
-#[doc = "0:0\\]
-Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase.\n\nValue on reset: 1"]
+#[doc = "Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u32)]
 pub enum Val {
-    #[doc = "1: Maximum value of VAL"]
-    Maximum = 1,
+    #[doc = "4294967295: Maximum value of VAL"]
+    Maximum = 4294967295,
     #[doc = "0: Minimum value of VAL"]
     Minimum = 0,
 }
-impl From<Val> for bool {
+impl From<Val> for u32 {
     #[inline(always)]
     fn from(variant: Val) -> Self {
-        variant as u8 != 0
+        variant as _
     }
 }
-#[doc = "Field `VAL` reader - 0:0\\]
-Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
-pub type ValR = crate::BitReader<Val>;
+impl crate::FieldSpec for Val {
+    type Ux = u32;
+}
+impl crate::IsEnum for Val {}
+#[doc = "Field `VAL` reader - Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
+pub type ValR = crate::FieldReader<Val>;
 impl ValR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> Val {
+    pub const fn variant(&self) -> Option<Val> {
         match self.bits {
-            true => Val::Maximum,
-            false => Val::Minimum,
+            4294967295 => Some(Val::Maximum),
+            0 => Some(Val::Minimum),
+            _ => None,
         }
     }
     #[doc = "Maximum value of VAL"]
@@ -40,12 +44,12 @@ impl ValR {
         *self == Val::Minimum
     }
 }
-#[doc = "Field `VAL` writer - 0:0\\]
-Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
-pub type ValW<'a, REG> = crate::BitWriter<'a, REG, Val>;
+#[doc = "Field `VAL` writer - Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
+pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, Val>;
 impl<'a, REG> ValW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u32>,
 {
     #[doc = "Maximum value of VAL"]
     #[inline(always)]
@@ -58,26 +62,15 @@ where
         self.variant(Val::Minimum)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
+    #[doc = "Bits 0:31 - Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
-        ValR::new((self.bits & 1) != 0)
-    }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
+        ValR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
+    #[doc = "Bits 0:31 - Each bit protects 1 sector. bit \\[0\\]: When 1, sector 0 of the non-main region will be protected from program and erase. bit \\[1\\]: When 1, sector 1 of the non-main region will be protected from program and erase. : : bit \\[31\\]: When 1, sector 31 of the non-main will be protected from program and erase."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<CmdweprotnmSpec> {

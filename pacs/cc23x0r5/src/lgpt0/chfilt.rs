@@ -2,8 +2,7 @@
 pub type R = crate::R<ChfiltSpec>;
 #[doc = "Register `CHFILT` writer"]
 pub type W = crate::W<ChfiltSpec>;
-#[doc = "1:0\\]
-Channel filter mode\n\nValue on reset: 0"]
+#[doc = "Channel filter mode\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Mode {
@@ -26,8 +25,7 @@ impl crate::FieldSpec for Mode {
     type Ux = u8;
 }
 impl crate::IsEnum for Mode {}
-#[doc = "Field `MODE` reader - 1:0\\]
-Channel filter mode"]
+#[doc = "Field `MODE` reader - Channel filter mode"]
 pub type ModeR = crate::FieldReader<Mode>;
 impl ModeR {
     #[doc = "Get enumerated values variant"]
@@ -62,8 +60,7 @@ impl ModeR {
         *self == Mode::Bypass
     }
 }
-#[doc = "Field `MODE` writer - 1:0\\]
-Channel filter mode"]
+#[doc = "Field `MODE` writer - Channel filter mode"]
 pub type ModeW<'a, REG> = crate::FieldWriter<'a, REG, 2, Mode, crate::Safe>;
 impl<'a, REG> ModeW<'a, REG>
 where
@@ -91,54 +88,30 @@ where
         self.variant(Mode::Bypass)
     }
 }
-#[doc = "Field `RESERVED2` reader - 7:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader;
-#[doc = "Field `LOAD` reader - 15:8\\]
-The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
+#[doc = "Field `LOAD` reader - The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
 pub type LoadR = crate::FieldReader;
-#[doc = "Field `LOAD` writer - 15:8\\]
-The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
+#[doc = "Field `LOAD` writer - The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
 pub type LoadW<'a, REG> = crate::FieldWriter<'a, REG, 8>;
-#[doc = "Field `RESERVED16` reader - 31:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved16R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Channel filter mode"]
+    #[doc = "Bits 0:1 - Channel filter mode"]
     #[inline(always)]
     pub fn mode(&self) -> ModeR {
         ModeR::new((self.bits & 3) as u8)
     }
-    #[doc = "Bits 2:7 - 7:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new(((self.bits >> 2) & 0x3f) as u8)
-    }
-    #[doc = "Bits 8:15 - 15:8\\]
-The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
+    #[doc = "Bits 8:15 - The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
     #[inline(always)]
     pub fn load(&self) -> LoadR {
         LoadR::new(((self.bits >> 8) & 0xff) as u8)
     }
-    #[doc = "Bits 16:31 - 31:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved16(&self) -> Reserved16R {
-        Reserved16R::new(((self.bits >> 16) & 0xffff) as u16)
-    }
 }
 impl W {
-    #[doc = "Bits 0:1 - 1:0\\]
-Channel filter mode"]
+    #[doc = "Bits 0:1 - Channel filter mode"]
     #[inline(always)]
     #[must_use]
     pub fn mode(&mut self) -> ModeW<ChfiltSpec> {
         ModeW::new(self, 0)
     }
-    #[doc = "Bits 8:15 - 15:8\\]
-The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
+    #[doc = "Bits 8:15 - The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
     #[inline(always)]
     #[must_use]
     pub fn load(&mut self) -> LoadW<ChfiltSpec> {

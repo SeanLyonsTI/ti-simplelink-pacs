@@ -1,0 +1,31 @@
+[target.thumbv8m.main-none-eabihf]
+# OpenOCD-based runner for CC27xxx10 (probe-rs does not support this device)
+# Uses TI's OpenOCD fork: https://github.com/TexasInstruments/ti-openocd
+runner = [
+  "sh", "-c",
+  "openocd -f board/ti_lp_em_cc2745r10.cfg -c \"program $1 reset exit\"", "--"
+]
+
+[target.'cfg(all(target_arch = "arm", target_os = "none"))']
+
+rustflags = [
+  # Previously, the linker arguments --nmagic and -Tlink.x were set here.
+  # They are now set by build.rs instead. The linker argument can still
+  # only be set here, if a custom linker is needed.
+
+  # By default, the LLD linker is used, which is shipped with the Rust
+  # toolchain. If you run into problems with LLD, you can switch to the
+  # GNU linker by uncommenting this line:
+  # "-C", "linker=arm-none-eabi-ld",
+
+  # If you need to link to pre-compiled C libraries provided by a C toolchain
+  # use GCC as the linker by uncommenting the three lines below:
+  # "-C", "linker=arm-none-eabi-gcc",
+  # "-C", "link-arg=-Wl,-Tlink.x",
+  # "-Clink-args=-Map=app.map" # Generate a map file
+  # "-C", "link-arg=-nostartfiles",
+]
+
+[build]
+# CC27xxx10 uses Cortex-M33F (with FPU)
+target = "thumbv8m.main-none-eabihf" # Cortex-M33 (with FPU)

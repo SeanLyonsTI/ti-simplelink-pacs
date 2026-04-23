@@ -2,8 +2,7 @@
 pub type R = crate::R<Ctl2Spec>;
 #[doc = "Register `CTL2` writer"]
 pub type W = crate::W<Ctl2Spec>;
-#[doc = "0:0\\]
-Data read-back format. Data is always stored in binary unsigned format.\n\nValue on reset: 0"]
+#[doc = "Data read-back format. Data is always stored in binary unsigned format.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Df {
     #[doc = "1: Digital result reads Signed Binary. (2s complement), left aligned."]
@@ -17,8 +16,7 @@ impl From<Df> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DF` reader - 0:0\\]
-Data read-back format. Data is always stored in binary unsigned format."]
+#[doc = "Field `DF` reader - Data read-back format. Data is always stored in binary unsigned format."]
 pub type DfR = crate::BitReader<Df>;
 impl DfR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl DfR {
         *self == Df::Unsigned
     }
 }
-#[doc = "Field `DF` writer - 0:0\\]
-Data read-back format. Data is always stored in binary unsigned format."]
+#[doc = "Field `DF` writer - Data read-back format. Data is always stored in binary unsigned format."]
 pub type DfW<'a, REG> = crate::BitWriter<'a, REG, Df>;
 impl<'a, REG> DfW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Df::Unsigned)
     }
 }
-#[doc = "2:1\\]
-Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution.\n\nValue on reset: 0"]
+#[doc = "Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Res {
@@ -80,8 +76,7 @@ impl crate::FieldSpec for Res {
     type Ux = u8;
 }
 impl crate::IsEnum for Res {}
-#[doc = "Field `RES` reader - 2:1\\]
-Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
+#[doc = "Field `RES` reader - Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
 pub type ResR = crate::FieldReader<Res>;
 impl ResR {
     #[doc = "Get enumerated values variant"]
@@ -110,8 +105,7 @@ impl ResR {
         *self == Res::Bit12
     }
 }
-#[doc = "Field `RES` writer - 2:1\\]
-Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
+#[doc = "Field `RES` writer - Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
 pub type ResW<'a, REG> = crate::FieldWriter<'a, REG, 2, Res>;
 impl<'a, REG> ResW<'a, REG>
 where
@@ -134,17 +128,13 @@ where
         self.variant(Res::Bit12)
     }
 }
-#[doc = "Field `RESERVED3` reader - 7:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3R = crate::FieldReader;
-#[doc = "8:8\\]
-Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers.\n\nValue on reset: 0"]
+#[doc = "Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dmaen {
     #[doc = "1: DMA trigger enabled"]
-    Enable = 1,
+    En = 1,
     #[doc = "0: DMA trigger not enabled"]
-    Disable = 0,
+    Dis = 0,
 }
 impl From<Dmaen> for bool {
     #[inline(always)]
@@ -152,31 +142,29 @@ impl From<Dmaen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DMAEN` reader - 8:8\\]
-Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
+#[doc = "Field `DMAEN` reader - Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
 pub type DmaenR = crate::BitReader<Dmaen>;
 impl DmaenR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Dmaen {
         match self.bits {
-            true => Dmaen::Enable,
-            false => Dmaen::Disable,
+            true => Dmaen::En,
+            false => Dmaen::Dis,
         }
     }
     #[doc = "DMA trigger enabled"]
     #[inline(always)]
-    pub fn is_enable(&self) -> bool {
-        *self == Dmaen::Enable
+    pub fn is_en(&self) -> bool {
+        *self == Dmaen::En
     }
     #[doc = "DMA trigger not enabled"]
     #[inline(always)]
-    pub fn is_disable(&self) -> bool {
-        *self == Dmaen::Disable
+    pub fn is_dis(&self) -> bool {
+        *self == Dmaen::Dis
     }
 }
-#[doc = "Field `DMAEN` writer - 8:8\\]
-Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
+#[doc = "Field `DMAEN` writer - Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
 pub type DmaenW<'a, REG> = crate::BitWriter<'a, REG, Dmaen>;
 impl<'a, REG> DmaenW<'a, REG>
 where
@@ -184,26 +172,22 @@ where
 {
     #[doc = "DMA trigger enabled"]
     #[inline(always)]
-    pub fn enable(self) -> &'a mut crate::W<REG> {
-        self.variant(Dmaen::Enable)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Dmaen::En)
     }
     #[doc = "DMA trigger not enabled"]
     #[inline(always)]
-    pub fn disable(self) -> &'a mut crate::W<REG> {
-        self.variant(Dmaen::Disable)
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Dmaen::Dis)
     }
 }
-#[doc = "Field `RESERVED9` reader - 9:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved9R = crate::BitReader;
-#[doc = "10:10\\]
-Enable FIFO based operation\n\nValue on reset: 0"]
+#[doc = "Enable FIFO based operation\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Fifoen {
     #[doc = "1: Enable"]
-    Enable = 1,
+    En = 1,
     #[doc = "0: Disable"]
-    Disable = 0,
+    Dis = 0,
 }
 impl From<Fifoen> for bool {
     #[inline(always)]
@@ -211,31 +195,29 @@ impl From<Fifoen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FIFOEN` reader - 10:10\\]
-Enable FIFO based operation"]
+#[doc = "Field `FIFOEN` reader - Enable FIFO based operation"]
 pub type FifoenR = crate::BitReader<Fifoen>;
 impl FifoenR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Fifoen {
         match self.bits {
-            true => Fifoen::Enable,
-            false => Fifoen::Disable,
+            true => Fifoen::En,
+            false => Fifoen::Dis,
         }
     }
     #[doc = "Enable"]
     #[inline(always)]
-    pub fn is_enable(&self) -> bool {
-        *self == Fifoen::Enable
+    pub fn is_en(&self) -> bool {
+        *self == Fifoen::En
     }
     #[doc = "Disable"]
     #[inline(always)]
-    pub fn is_disable(&self) -> bool {
-        *self == Fifoen::Disable
+    pub fn is_dis(&self) -> bool {
+        *self == Fifoen::Dis
     }
 }
-#[doc = "Field `FIFOEN` writer - 10:10\\]
-Enable FIFO based operation"]
+#[doc = "Field `FIFOEN` writer - Enable FIFO based operation"]
 pub type FifoenW<'a, REG> = crate::BitWriter<'a, REG, Fifoen>;
 impl<'a, REG> FifoenW<'a, REG>
 where
@@ -243,63 +225,19 @@ where
 {
     #[doc = "Enable"]
     #[inline(always)]
-    pub fn enable(self) -> &'a mut crate::W<REG> {
-        self.variant(Fifoen::Enable)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Fifoen::En)
     }
     #[doc = "Disable"]
     #[inline(always)]
-    pub fn disable(self) -> &'a mut crate::W<REG> {
-        self.variant(Fifoen::Disable)
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Fifoen::Dis)
     }
 }
-#[doc = "Field `RESERVED11` reader - 15:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved11R = crate::FieldReader;
-#[doc = "20:16\\]
-Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23.\n\nValue on reset: 0"]
+#[doc = "Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Startadd {
-    #[doc = "23: MEMCTL23 is selected as start address of a sequence or for a single conversion."]
-    Addr23 = 23,
-    #[doc = "22: MEMCTL22 is selected as start address of a sequence or for a single conversion."]
-    Addr22 = 22,
-    #[doc = "21: MEMCTL21 is selected as start address of a sequence or for a single conversion."]
-    Addr21 = 21,
-    #[doc = "20: MEMCTL20 is selected as start address of a sequence or for a single conversion."]
-    Addr20 = 20,
-    #[doc = "19: MEMCTL19 is selected as start address of a sequence or for a single conversion."]
-    Addr19 = 19,
-    #[doc = "18: MEMCTL18 is selected as start address of a sequence or for a single conversion."]
-    Addr18 = 18,
-    #[doc = "17: MEMCTL17 is selected as start address of a sequence or for a single conversion."]
-    Addr17 = 17,
-    #[doc = "16: MEMCTL16 is selected as start address of a sequence or for a single conversion."]
-    Addr16 = 16,
-    #[doc = "15: MEMCTL15 is selected as start address of a sequence or for a single conversion."]
-    Addr15 = 15,
-    #[doc = "14: MEMCTL14 is selected as start address of a sequence or for a single conversion."]
-    Addr14 = 14,
-    #[doc = "13: MEMCTL13 is selected as start address of a sequence or for a single conversion."]
-    Addr13 = 13,
-    #[doc = "12: MEMCTL12 is selected as start address of a sequence or for a single conversion."]
-    Addr12 = 12,
-    #[doc = "11: MEMCTL11 is selected as start address of a sequence or for a single conversion."]
-    Addr11 = 11,
-    #[doc = "10: MEMCTL10 is selected as start address of a sequence or for a single conversion."]
-    Addr10 = 10,
-    #[doc = "9: MEMCTL9 is selected as start address of a sequence or for a single conversion."]
-    Addr09 = 9,
-    #[doc = "8: MEMCTL8 is selected as start address of a sequence or for a single conversion."]
-    Addr08 = 8,
-    #[doc = "7: MEMCTL7 is selected as start address of a sequence or for a single conversion."]
-    Addr07 = 7,
-    #[doc = "6: MEMCTL6 is selected as start address of a sequence or for a single conversion."]
-    Addr06 = 6,
-    #[doc = "5: MEMCTL5 is selected as start address of a sequence or for a single conversion."]
-    Addr05 = 5,
-    #[doc = "4: MEMCTL4 is selected as start address of a sequence or for a single conversion."]
-    Addr04 = 4,
     #[doc = "3: MEMCTL3 is selected as start address of a sequence or for a single conversion."]
     Addr03 = 3,
     #[doc = "2: MEMCTL2 is selected as start address of a sequence or for a single conversion."]
@@ -319,140 +257,19 @@ impl crate::FieldSpec for Startadd {
     type Ux = u8;
 }
 impl crate::IsEnum for Startadd {}
-#[doc = "Field `STARTADD` reader - 20:16\\]
-Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+#[doc = "Field `STARTADD` reader - Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
 pub type StartaddR = crate::FieldReader<Startadd>;
 impl StartaddR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Option<Startadd> {
         match self.bits {
-            23 => Some(Startadd::Addr23),
-            22 => Some(Startadd::Addr22),
-            21 => Some(Startadd::Addr21),
-            20 => Some(Startadd::Addr20),
-            19 => Some(Startadd::Addr19),
-            18 => Some(Startadd::Addr18),
-            17 => Some(Startadd::Addr17),
-            16 => Some(Startadd::Addr16),
-            15 => Some(Startadd::Addr15),
-            14 => Some(Startadd::Addr14),
-            13 => Some(Startadd::Addr13),
-            12 => Some(Startadd::Addr12),
-            11 => Some(Startadd::Addr11),
-            10 => Some(Startadd::Addr10),
-            9 => Some(Startadd::Addr09),
-            8 => Some(Startadd::Addr08),
-            7 => Some(Startadd::Addr07),
-            6 => Some(Startadd::Addr06),
-            5 => Some(Startadd::Addr05),
-            4 => Some(Startadd::Addr04),
             3 => Some(Startadd::Addr03),
             2 => Some(Startadd::Addr02),
             1 => Some(Startadd::Addr01),
             0 => Some(Startadd::Addr00),
             _ => None,
         }
-    }
-    #[doc = "MEMCTL23 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_23(&self) -> bool {
-        *self == Startadd::Addr23
-    }
-    #[doc = "MEMCTL22 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_22(&self) -> bool {
-        *self == Startadd::Addr22
-    }
-    #[doc = "MEMCTL21 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_21(&self) -> bool {
-        *self == Startadd::Addr21
-    }
-    #[doc = "MEMCTL20 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_20(&self) -> bool {
-        *self == Startadd::Addr20
-    }
-    #[doc = "MEMCTL19 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_19(&self) -> bool {
-        *self == Startadd::Addr19
-    }
-    #[doc = "MEMCTL18 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_18(&self) -> bool {
-        *self == Startadd::Addr18
-    }
-    #[doc = "MEMCTL17 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_17(&self) -> bool {
-        *self == Startadd::Addr17
-    }
-    #[doc = "MEMCTL16 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_16(&self) -> bool {
-        *self == Startadd::Addr16
-    }
-    #[doc = "MEMCTL15 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_15(&self) -> bool {
-        *self == Startadd::Addr15
-    }
-    #[doc = "MEMCTL14 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_14(&self) -> bool {
-        *self == Startadd::Addr14
-    }
-    #[doc = "MEMCTL13 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_13(&self) -> bool {
-        *self == Startadd::Addr13
-    }
-    #[doc = "MEMCTL12 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_12(&self) -> bool {
-        *self == Startadd::Addr12
-    }
-    #[doc = "MEMCTL11 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_11(&self) -> bool {
-        *self == Startadd::Addr11
-    }
-    #[doc = "MEMCTL10 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_10(&self) -> bool {
-        *self == Startadd::Addr10
-    }
-    #[doc = "MEMCTL9 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_09(&self) -> bool {
-        *self == Startadd::Addr09
-    }
-    #[doc = "MEMCTL8 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_08(&self) -> bool {
-        *self == Startadd::Addr08
-    }
-    #[doc = "MEMCTL7 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_07(&self) -> bool {
-        *self == Startadd::Addr07
-    }
-    #[doc = "MEMCTL6 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_06(&self) -> bool {
-        *self == Startadd::Addr06
-    }
-    #[doc = "MEMCTL5 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_05(&self) -> bool {
-        *self == Startadd::Addr05
-    }
-    #[doc = "MEMCTL4 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn is_addr_04(&self) -> bool {
-        *self == Startadd::Addr04
     }
     #[doc = "MEMCTL3 is selected as start address of a sequence or for a single conversion."]
     #[inline(always)]
@@ -475,114 +292,13 @@ impl StartaddR {
         *self == Startadd::Addr00
     }
 }
-#[doc = "Field `STARTADD` writer - 20:16\\]
-Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+#[doc = "Field `STARTADD` writer - Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
 pub type StartaddW<'a, REG> = crate::FieldWriter<'a, REG, 5, Startadd>;
 impl<'a, REG> StartaddW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "MEMCTL23 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_23(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr23)
-    }
-    #[doc = "MEMCTL22 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_22(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr22)
-    }
-    #[doc = "MEMCTL21 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_21(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr21)
-    }
-    #[doc = "MEMCTL20 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_20(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr20)
-    }
-    #[doc = "MEMCTL19 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_19(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr19)
-    }
-    #[doc = "MEMCTL18 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_18(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr18)
-    }
-    #[doc = "MEMCTL17 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_17(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr17)
-    }
-    #[doc = "MEMCTL16 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_16(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr16)
-    }
-    #[doc = "MEMCTL15 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_15(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr15)
-    }
-    #[doc = "MEMCTL14 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_14(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr14)
-    }
-    #[doc = "MEMCTL13 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_13(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr13)
-    }
-    #[doc = "MEMCTL12 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_12(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr12)
-    }
-    #[doc = "MEMCTL11 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_11(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr11)
-    }
-    #[doc = "MEMCTL10 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_10(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr10)
-    }
-    #[doc = "MEMCTL9 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_09(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr09)
-    }
-    #[doc = "MEMCTL8 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_08(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr08)
-    }
-    #[doc = "MEMCTL7 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_07(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr07)
-    }
-    #[doc = "MEMCTL6 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_06(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr06)
-    }
-    #[doc = "MEMCTL5 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_05(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr05)
-    }
-    #[doc = "MEMCTL4 is selected as start address of a sequence or for a single conversion."]
-    #[inline(always)]
-    pub fn addr_04(self) -> &'a mut crate::W<REG> {
-        self.variant(Startadd::Addr04)
-    }
     #[doc = "MEMCTL3 is selected as start address of a sequence or for a single conversion."]
     #[inline(always)]
     pub fn addr_03(self) -> &'a mut crate::W<REG> {
@@ -604,54 +320,10 @@ where
         self.variant(Startadd::Addr00)
     }
 }
-#[doc = "Field `RESERVED21` reader - 23:21\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved21R = crate::FieldReader;
-#[doc = "28:24\\]
-Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23.\n\nValue on reset: 0"]
+#[doc = "Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x03 corresponding to MEMRES0 to MEMRES3.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Endadd {
-    #[doc = "23: MEMCTL23 is selected as end address of sequence."]
-    Addr23 = 23,
-    #[doc = "22: MEMCTL22 is selected as end address of sequence."]
-    Addr22 = 22,
-    #[doc = "21: MEMCTL21 is selected as end address of sequence."]
-    Addr21 = 21,
-    #[doc = "20: MEMCTL20 is selected as end address of sequence."]
-    Addr20 = 20,
-    #[doc = "19: MEMCTL19 is selected as end address of sequence."]
-    Addr19 = 19,
-    #[doc = "18: MEMCTL18 is selected as end address of sequence."]
-    Addr18 = 18,
-    #[doc = "17: MEMCTL17 is selected as end address of sequence."]
-    Addr17 = 17,
-    #[doc = "16: MEMCTL16 is selected as end address of sequence."]
-    Addr16 = 16,
-    #[doc = "15: MEMCTL15 is selected as end address of sequence."]
-    Addr15 = 15,
-    #[doc = "14: MEMCTL14 is selected as end address of sequence."]
-    Addr14 = 14,
-    #[doc = "13: MEMCTL13 is selected as end address of sequence."]
-    Addr13 = 13,
-    #[doc = "12: MEMCTL12 is selected as end address of sequence."]
-    Addr12 = 12,
-    #[doc = "11: MEMCTL11 is selected as end address of sequence."]
-    Addr11 = 11,
-    #[doc = "10: MEMCTL10 is selected as end address of sequence."]
-    Addr10 = 10,
-    #[doc = "9: MEMCTL9 is selected as end address of sequence."]
-    Addr09 = 9,
-    #[doc = "8: MEMCTL8 is selected as end address of sequence."]
-    Addr08 = 8,
-    #[doc = "7: MEMCTL7 is selected as end address of sequence."]
-    Addr07 = 7,
-    #[doc = "6: MEMCTL6 is selected as end address of sequence."]
-    Addr06 = 6,
-    #[doc = "5: MEMCTL5 is selected as end address of sequence."]
-    Addr05 = 5,
-    #[doc = "4: MEMCTL4 is selected as end address of sequence."]
-    Addr04 = 4,
     #[doc = "3: MEMCTL3 is selected as end address of sequence."]
     Addr03 = 3,
     #[doc = "2: MEMCTL2 is selected as end address of sequence."]
@@ -671,140 +343,19 @@ impl crate::FieldSpec for Endadd {
     type Ux = u8;
 }
 impl crate::IsEnum for Endadd {}
-#[doc = "Field `ENDADD` reader - 28:24\\]
-Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+#[doc = "Field `ENDADD` reader - Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x03 corresponding to MEMRES0 to MEMRES3."]
 pub type EndaddR = crate::FieldReader<Endadd>;
 impl EndaddR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Option<Endadd> {
         match self.bits {
-            23 => Some(Endadd::Addr23),
-            22 => Some(Endadd::Addr22),
-            21 => Some(Endadd::Addr21),
-            20 => Some(Endadd::Addr20),
-            19 => Some(Endadd::Addr19),
-            18 => Some(Endadd::Addr18),
-            17 => Some(Endadd::Addr17),
-            16 => Some(Endadd::Addr16),
-            15 => Some(Endadd::Addr15),
-            14 => Some(Endadd::Addr14),
-            13 => Some(Endadd::Addr13),
-            12 => Some(Endadd::Addr12),
-            11 => Some(Endadd::Addr11),
-            10 => Some(Endadd::Addr10),
-            9 => Some(Endadd::Addr09),
-            8 => Some(Endadd::Addr08),
-            7 => Some(Endadd::Addr07),
-            6 => Some(Endadd::Addr06),
-            5 => Some(Endadd::Addr05),
-            4 => Some(Endadd::Addr04),
             3 => Some(Endadd::Addr03),
             2 => Some(Endadd::Addr02),
             1 => Some(Endadd::Addr01),
             0 => Some(Endadd::Addr00),
             _ => None,
         }
-    }
-    #[doc = "MEMCTL23 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_23(&self) -> bool {
-        *self == Endadd::Addr23
-    }
-    #[doc = "MEMCTL22 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_22(&self) -> bool {
-        *self == Endadd::Addr22
-    }
-    #[doc = "MEMCTL21 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_21(&self) -> bool {
-        *self == Endadd::Addr21
-    }
-    #[doc = "MEMCTL20 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_20(&self) -> bool {
-        *self == Endadd::Addr20
-    }
-    #[doc = "MEMCTL19 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_19(&self) -> bool {
-        *self == Endadd::Addr19
-    }
-    #[doc = "MEMCTL18 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_18(&self) -> bool {
-        *self == Endadd::Addr18
-    }
-    #[doc = "MEMCTL17 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_17(&self) -> bool {
-        *self == Endadd::Addr17
-    }
-    #[doc = "MEMCTL16 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_16(&self) -> bool {
-        *self == Endadd::Addr16
-    }
-    #[doc = "MEMCTL15 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_15(&self) -> bool {
-        *self == Endadd::Addr15
-    }
-    #[doc = "MEMCTL14 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_14(&self) -> bool {
-        *self == Endadd::Addr14
-    }
-    #[doc = "MEMCTL13 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_13(&self) -> bool {
-        *self == Endadd::Addr13
-    }
-    #[doc = "MEMCTL12 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_12(&self) -> bool {
-        *self == Endadd::Addr12
-    }
-    #[doc = "MEMCTL11 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_11(&self) -> bool {
-        *self == Endadd::Addr11
-    }
-    #[doc = "MEMCTL10 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_10(&self) -> bool {
-        *self == Endadd::Addr10
-    }
-    #[doc = "MEMCTL9 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_09(&self) -> bool {
-        *self == Endadd::Addr09
-    }
-    #[doc = "MEMCTL8 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_08(&self) -> bool {
-        *self == Endadd::Addr08
-    }
-    #[doc = "MEMCTL7 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_07(&self) -> bool {
-        *self == Endadd::Addr07
-    }
-    #[doc = "MEMCTL6 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_06(&self) -> bool {
-        *self == Endadd::Addr06
-    }
-    #[doc = "MEMCTL5 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_05(&self) -> bool {
-        *self == Endadd::Addr05
-    }
-    #[doc = "MEMCTL4 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn is_addr_04(&self) -> bool {
-        *self == Endadd::Addr04
     }
     #[doc = "MEMCTL3 is selected as end address of sequence."]
     #[inline(always)]
@@ -827,114 +378,13 @@ impl EndaddR {
         *self == Endadd::Addr00
     }
 }
-#[doc = "Field `ENDADD` writer - 28:24\\]
-Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+#[doc = "Field `ENDADD` writer - Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x03 corresponding to MEMRES0 to MEMRES3."]
 pub type EndaddW<'a, REG> = crate::FieldWriter<'a, REG, 5, Endadd>;
 impl<'a, REG> EndaddW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "MEMCTL23 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_23(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr23)
-    }
-    #[doc = "MEMCTL22 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_22(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr22)
-    }
-    #[doc = "MEMCTL21 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_21(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr21)
-    }
-    #[doc = "MEMCTL20 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_20(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr20)
-    }
-    #[doc = "MEMCTL19 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_19(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr19)
-    }
-    #[doc = "MEMCTL18 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_18(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr18)
-    }
-    #[doc = "MEMCTL17 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_17(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr17)
-    }
-    #[doc = "MEMCTL16 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_16(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr16)
-    }
-    #[doc = "MEMCTL15 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_15(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr15)
-    }
-    #[doc = "MEMCTL14 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_14(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr14)
-    }
-    #[doc = "MEMCTL13 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_13(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr13)
-    }
-    #[doc = "MEMCTL12 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_12(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr12)
-    }
-    #[doc = "MEMCTL11 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_11(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr11)
-    }
-    #[doc = "MEMCTL10 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_10(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr10)
-    }
-    #[doc = "MEMCTL9 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_09(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr09)
-    }
-    #[doc = "MEMCTL8 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_08(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr08)
-    }
-    #[doc = "MEMCTL7 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_07(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr07)
-    }
-    #[doc = "MEMCTL6 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_06(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr06)
-    }
-    #[doc = "MEMCTL5 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_05(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr05)
-    }
-    #[doc = "MEMCTL4 is selected as end address of sequence."]
-    #[inline(always)]
-    pub fn addr_04(self) -> &'a mut crate::W<REG> {
-        self.variant(Endadd::Addr04)
-    }
     #[doc = "MEMCTL3 is selected as end address of sequence."]
     #[inline(always)]
     pub fn addr_03(self) -> &'a mut crate::W<REG> {
@@ -956,115 +406,70 @@ where
         self.variant(Endadd::Addr00)
     }
 }
-#[doc = "Field `RESERVED29` reader - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved29R = crate::FieldReader;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Data read-back format. Data is always stored in binary unsigned format."]
+    #[doc = "Bit 0 - Data read-back format. Data is always stored in binary unsigned format."]
     #[inline(always)]
     pub fn df(&self) -> DfR {
         DfR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:2 - 2:1\\]
-Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
+    #[doc = "Bits 1:2 - Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
     #[inline(always)]
     pub fn res(&self) -> ResR {
         ResR::new(((self.bits >> 1) & 3) as u8)
     }
-    #[doc = "Bits 3:7 - 7:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new(((self.bits >> 3) & 0x1f) as u8)
-    }
-    #[doc = "Bit 8 - 8:8\\]
-Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
+    #[doc = "Bit 8 - Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
     #[inline(always)]
     pub fn dmaen(&self) -> DmaenR {
         DmaenR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved9(&self) -> Reserved9R {
-        Reserved9R::new(((self.bits >> 9) & 1) != 0)
-    }
-    #[doc = "Bit 10 - 10:10\\]
-Enable FIFO based operation"]
+    #[doc = "Bit 10 - Enable FIFO based operation"]
     #[inline(always)]
     pub fn fifoen(&self) -> FifoenR {
         FifoenR::new(((self.bits >> 10) & 1) != 0)
     }
-    #[doc = "Bits 11:15 - 15:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved11(&self) -> Reserved11R {
-        Reserved11R::new(((self.bits >> 11) & 0x1f) as u8)
-    }
-    #[doc = "Bits 16:20 - 20:16\\]
-Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+    #[doc = "Bits 16:20 - Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
     #[inline(always)]
     pub fn startadd(&self) -> StartaddR {
         StartaddR::new(((self.bits >> 16) & 0x1f) as u8)
     }
-    #[doc = "Bits 21:23 - 23:21\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved21(&self) -> Reserved21R {
-        Reserved21R::new(((self.bits >> 21) & 7) as u8)
-    }
-    #[doc = "Bits 24:28 - 28:24\\]
-Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+    #[doc = "Bits 24:28 - Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x03 corresponding to MEMRES0 to MEMRES3."]
     #[inline(always)]
     pub fn endadd(&self) -> EndaddR {
         EndaddR::new(((self.bits >> 24) & 0x1f) as u8)
     }
-    #[doc = "Bits 29:31 - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved29(&self) -> Reserved29R {
-        Reserved29R::new(((self.bits >> 29) & 7) as u8)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Data read-back format. Data is always stored in binary unsigned format."]
+    #[doc = "Bit 0 - Data read-back format. Data is always stored in binary unsigned format."]
     #[inline(always)]
     #[must_use]
     pub fn df(&mut self) -> DfW<Ctl2Spec> {
         DfW::new(self, 0)
     }
-    #[doc = "Bits 1:2 - 2:1\\]
-Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
+    #[doc = "Bits 1:2 - Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
     #[inline(always)]
     #[must_use]
     pub fn res(&mut self) -> ResW<Ctl2Spec> {
         ResW::new(self, 1)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
+    #[doc = "Bit 8 - Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
     #[inline(always)]
     #[must_use]
     pub fn dmaen(&mut self) -> DmaenW<Ctl2Spec> {
         DmaenW::new(self, 8)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Enable FIFO based operation"]
+    #[doc = "Bit 10 - Enable FIFO based operation"]
     #[inline(always)]
     #[must_use]
     pub fn fifoen(&mut self) -> FifoenW<Ctl2Spec> {
         FifoenW::new(self, 10)
     }
-    #[doc = "Bits 16:20 - 20:16\\]
-Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+    #[doc = "Bits 16:20 - Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
     #[inline(always)]
     #[must_use]
     pub fn startadd(&mut self) -> StartaddW<Ctl2Spec> {
         StartaddW::new(self, 16)
     }
-    #[doc = "Bits 24:28 - 28:24\\]
-Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
+    #[doc = "Bits 24:28 - Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x03 corresponding to MEMRES0 to MEMRES3."]
     #[inline(always)]
     #[must_use]
     pub fn endadd(&mut self) -> EndaddW<Ctl2Spec> {

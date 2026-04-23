@@ -1,0 +1,62 @@
+#[doc = "Register `MCEDATIN1` reader"]
+pub type R = crate::R<Mcedatin1Spec>;
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u16)]
+pub enum Val {
+    #[doc = "65535: Internal. Only to be used through TI provided API."]
+    Allones = 65535,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Allzeros = 0,
+}
+impl From<Val> for u16 {
+    #[inline(always)]
+    fn from(variant: Val) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Val {
+    type Ux = u16;
+}
+impl crate::IsEnum for Val {}
+#[doc = "Field `VAL` reader - Internal. Only to be used through TI provided API."]
+pub type ValR = crate::FieldReader<Val>;
+impl ValR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Val> {
+        match self.bits {
+            65535 => Some(Val::Allones),
+            0 => Some(Val::Allzeros),
+            _ => None,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_allones(&self) -> bool {
+        *self == Val::Allones
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_allzeros(&self) -> bool {
+        *self == Val::Allzeros
+    }
+}
+impl R {
+    #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn val(&self) -> ValR {
+        ValR::new((self.bits & 0xffff) as u16)
+    }
+}
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcedatin1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct Mcedatin1Spec;
+impl crate::RegisterSpec for Mcedatin1Spec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`mcedatin1::R`](R) reader structure"]
+impl crate::Readable for Mcedatin1Spec {}
+#[doc = "`reset()` method sets MCEDATIN1 to value 0"]
+impl crate::Resettable for Mcedatin1Spec {
+    const RESET_VALUE: u32 = 0;
+}

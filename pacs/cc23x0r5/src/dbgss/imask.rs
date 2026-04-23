@@ -2,8 +2,7 @@
 pub type R = crate::R<ImaskSpec>;
 #[doc = "Register `IMASK` writer"]
 pub type W = crate::W<ImaskSpec>;
-#[doc = "0:0\\]
-TXIFG interrupt mask\n\nValue on reset: 0"]
+#[doc = "TXIFG interrupt mask\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Txifg {
     #[doc = "1: Enable Interrupt Mask"]
@@ -17,8 +16,7 @@ impl From<Txifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TXIFG` reader - 0:0\\]
-TXIFG interrupt mask"]
+#[doc = "Field `TXIFG` reader - TXIFG interrupt mask"]
 pub type TxifgR = crate::BitReader<Txifg>;
 impl TxifgR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl TxifgR {
         *self == Txifg::Dis
     }
 }
-#[doc = "Field `TXIFG` writer - 0:0\\]
-TXIFG interrupt mask"]
+#[doc = "Field `TXIFG` writer - TXIFG interrupt mask"]
 pub type TxifgW<'a, REG> = crate::BitWriter<'a, REG, Txifg>;
 impl<'a, REG> TxifgW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Txifg::Dis)
     }
 }
-#[doc = "1:1\\]
-RXIFG interrupt mask\n\nValue on reset: 0"]
+#[doc = "RXIFG interrupt mask\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rxifg {
     #[doc = "1: Interrupt will request an interrupt service routine and corresponding bit in MIS will be set"]
@@ -73,8 +69,7 @@ impl From<Rxifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RXIFG` reader - 1:1\\]
-RXIFG interrupt mask"]
+#[doc = "Field `RXIFG` reader - RXIFG interrupt mask"]
 pub type RxifgR = crate::BitReader<Rxifg>;
 impl RxifgR {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl RxifgR {
         *self == Rxifg::Clr
     }
 }
-#[doc = "Field `RXIFG` writer - 1:1\\]
-RXIFG interrupt mask"]
+#[doc = "Field `RXIFG` writer - RXIFG interrupt mask"]
 pub type RxifgW<'a, REG> = crate::BitWriter<'a, REG, Rxifg>;
 impl<'a, REG> RxifgW<'a, REG>
 where
@@ -114,8 +108,7 @@ where
         self.variant(Rxifg::Clr)
     }
 }
-#[doc = "2:2\\]
-PWRUPIFG interrupt mask\n\nValue on reset: 0"]
+#[doc = "PWRUPIFG interrupt mask\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pwrupifg {
     #[doc = "1: Interrupt will request an interrupt service routine and corresponding bit in MIS will be set"]
@@ -129,8 +122,7 @@ impl From<Pwrupifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PWRUPIFG` reader - 2:2\\]
-PWRUPIFG interrupt mask"]
+#[doc = "Field `PWRUPIFG` reader - PWRUPIFG interrupt mask"]
 pub type PwrupifgR = crate::BitReader<Pwrupifg>;
 impl PwrupifgR {
     #[doc = "Get enumerated values variant"]
@@ -152,8 +144,7 @@ impl PwrupifgR {
         *self == Pwrupifg::Clr
     }
 }
-#[doc = "Field `PWRUPIFG` writer - 2:2\\]
-PWRUPIFG interrupt mask"]
+#[doc = "Field `PWRUPIFG` writer - PWRUPIFG interrupt mask"]
 pub type PwrupifgW<'a, REG> = crate::BitWriter<'a, REG, Pwrupifg>;
 impl<'a, REG> PwrupifgW<'a, REG>
 where
@@ -170,8 +161,7 @@ where
         self.variant(Pwrupifg::Clr)
     }
 }
-#[doc = "3:3\\]
-PWRDWNIFG interrupt mask\n\nValue on reset: 0"]
+#[doc = "PWRDWNIFG interrupt mask\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pwrdwnifg {
     #[doc = "1: Interrupt will request an interrupt service routine and corresponding bit in MIS will be set"]
@@ -185,8 +175,7 @@ impl From<Pwrdwnifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PWRDWNIFG` reader - 3:3\\]
-PWRDWNIFG interrupt mask"]
+#[doc = "Field `PWRDWNIFG` reader - PWRDWNIFG interrupt mask"]
 pub type PwrdwnifgR = crate::BitReader<Pwrdwnifg>;
 impl PwrdwnifgR {
     #[doc = "Get enumerated values variant"]
@@ -208,8 +197,7 @@ impl PwrdwnifgR {
         *self == Pwrdwnifg::Clr
     }
 }
-#[doc = "Field `PWRDWNIFG` writer - 3:3\\]
-PWRDWNIFG interrupt mask"]
+#[doc = "Field `PWRDWNIFG` writer - PWRDWNIFG interrupt mask"]
 pub type PwrdwnifgW<'a, REG> = crate::BitWriter<'a, REG, Pwrdwnifg>;
 impl<'a, REG> PwrdwnifgW<'a, REG>
 where
@@ -226,65 +214,48 @@ where
         self.variant(Pwrdwnifg::Clr)
     }
 }
-#[doc = "Field `RESERVED4` reader - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved4R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-TXIFG interrupt mask"]
+    #[doc = "Bit 0 - TXIFG interrupt mask"]
     #[inline(always)]
     pub fn txifg(&self) -> TxifgR {
         TxifgR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-RXIFG interrupt mask"]
+    #[doc = "Bit 1 - RXIFG interrupt mask"]
     #[inline(always)]
     pub fn rxifg(&self) -> RxifgR {
         RxifgR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-PWRUPIFG interrupt mask"]
+    #[doc = "Bit 2 - PWRUPIFG interrupt mask"]
     #[inline(always)]
     pub fn pwrupifg(&self) -> PwrupifgR {
         PwrupifgR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-PWRDWNIFG interrupt mask"]
+    #[doc = "Bit 3 - PWRDWNIFG interrupt mask"]
     #[inline(always)]
     pub fn pwrdwnifg(&self) -> PwrdwnifgR {
         PwrdwnifgR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bits 4:31 - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new((self.bits >> 4) & 0x0fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-TXIFG interrupt mask"]
+    #[doc = "Bit 0 - TXIFG interrupt mask"]
     #[inline(always)]
     #[must_use]
     pub fn txifg(&mut self) -> TxifgW<ImaskSpec> {
         TxifgW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-RXIFG interrupt mask"]
+    #[doc = "Bit 1 - RXIFG interrupt mask"]
     #[inline(always)]
     #[must_use]
     pub fn rxifg(&mut self) -> RxifgW<ImaskSpec> {
         RxifgW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-PWRUPIFG interrupt mask"]
+    #[doc = "Bit 2 - PWRUPIFG interrupt mask"]
     #[inline(always)]
     #[must_use]
     pub fn pwrupifg(&mut self) -> PwrupifgW<ImaskSpec> {
         PwrupifgW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-PWRDWNIFG interrupt mask"]
+    #[doc = "Bit 3 - PWRDWNIFG interrupt mask"]
     #[inline(always)]
     #[must_use]
     pub fn pwrdwnifg(&mut self) -> PwrdwnifgW<ImaskSpec> {

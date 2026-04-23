@@ -2,8 +2,7 @@
 pub type R = crate::R<BpCtrlSpec>;
 #[doc = "Register `BP_CTRL` writer"]
 pub type W = crate::W<BpCtrlSpec>;
-#[doc = "0:0\\]
-Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit.\n\nValue on reset: 0"]
+#[doc = "Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Enable {
     #[doc = "1: Breakpoint unit enabled"]
@@ -17,8 +16,7 @@ impl From<Enable> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ENABLE` reader - 0:0\\]
-Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
+#[doc = "Field `ENABLE` reader - Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
 pub type EnableR = crate::BitReader<Enable>;
 impl EnableR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl EnableR {
         *self == Enable::BkptDis
     }
 }
-#[doc = "Field `ENABLE` writer - 0:0\\]
-Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
+#[doc = "Field `ENABLE` writer - Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
 pub type EnableW<'a, REG> = crate::BitWriter<'a, REG, Enable>;
 impl<'a, REG> EnableW<'a, REG>
 where
@@ -58,61 +55,37 @@ where
         self.variant(Enable::BkptDis)
     }
 }
-#[doc = "Field `KEY` writer - 1:1\\]
-Key field. To write to the Breakpoint Control Register, you must write a 1 to this write-only bit. This bit reads as zero."]
+#[doc = "Field `KEY` writer - Key field. To write to the Breakpoint Control Register, you must write a 1 to this write-only bit. This bit reads as zero."]
 pub type KeyW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED2` reader - 3:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader;
-#[doc = "Field `NUM_CODE` reader - 7:4\\]
-Number of comparators."]
+#[doc = "Field `NUM_CODE` reader - Number of comparators."]
 pub type NumCodeR = crate::FieldReader;
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved8R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
+    #[doc = "Bit 0 - Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
     #[inline(always)]
     pub fn enable(&self) -> EnableR {
         EnableR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 2:3 - 3:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new(((self.bits >> 2) & 3) as u8)
-    }
-    #[doc = "Bits 4:7 - 7:4\\]
-Number of comparators."]
+    #[doc = "Bits 4:7 - Number of comparators."]
     #[inline(always)]
     pub fn num_code(&self) -> NumCodeR {
         NumCodeR::new(((self.bits >> 4) & 0x0f) as u8)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
+    #[doc = "Bit 0 - Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
     #[inline(always)]
     #[must_use]
     pub fn enable(&mut self) -> EnableW<BpCtrlSpec> {
         EnableW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Key field. To write to the Breakpoint Control Register, you must write a 1 to this write-only bit. This bit reads as zero."]
+    #[doc = "Bit 1 - Key field. To write to the Breakpoint Control Register, you must write a 1 to this write-only bit. This bit reads as zero."]
     #[inline(always)]
     #[must_use]
     pub fn key(&mut self) -> KeyW<BpCtrlSpec> {
         KeyW::new(self, 1)
     }
 }
-#[doc = "Use the Breakpoint Control Register to enable the Breakpoint block\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bp_ctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bp_ctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Breakpoint Control Register Use the Breakpoint Control Register to enable the Breakpoint block\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bp_ctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bp_ctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BpCtrlSpec;
 impl crate::RegisterSpec for BpCtrlSpec {
     type Ux = u32;

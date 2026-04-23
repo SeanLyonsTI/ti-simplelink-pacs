@@ -2,14 +2,13 @@
 pub type R = crate::R<TestSpec>;
 #[doc = "Register `TEST` writer"]
 pub type W = crate::W<TestSpec>;
-#[doc = "0:0\\]
-This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad.\n\nValue on reset: 0"]
+#[doc = "This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Sel {
     #[doc = "1: Output data and output enable driven based on debug sub-system inputs"]
-    High = 1,
+    Hi = 1,
     #[doc = "0: Output data and output enable managed by IOC"]
-    Low = 0,
+    Lo = 0,
 }
 impl From<Sel> for bool {
     #[inline(always)]
@@ -17,31 +16,29 @@ impl From<Sel> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SEL` reader - 0:0\\]
-This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
+#[doc = "Field `SEL` reader - This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
 pub type SelR = crate::BitReader<Sel>;
 impl SelR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Sel {
         match self.bits {
-            true => Sel::High,
-            false => Sel::Low,
+            true => Sel::Hi,
+            false => Sel::Lo,
         }
     }
     #[doc = "Output data and output enable driven based on debug sub-system inputs"]
     #[inline(always)]
-    pub fn is_high(&self) -> bool {
-        *self == Sel::High
+    pub fn is_hi(&self) -> bool {
+        *self == Sel::Hi
     }
     #[doc = "Output data and output enable managed by IOC"]
     #[inline(always)]
-    pub fn is_low(&self) -> bool {
-        *self == Sel::Low
+    pub fn is_lo(&self) -> bool {
+        *self == Sel::Lo
     }
 }
-#[doc = "Field `SEL` writer - 0:0\\]
-This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
+#[doc = "Field `SEL` writer - This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
 pub type SelW<'a, REG> = crate::BitWriter<'a, REG, Sel>;
 impl<'a, REG> SelW<'a, REG>
 where
@@ -49,35 +46,24 @@ where
 {
     #[doc = "Output data and output enable driven based on debug sub-system inputs"]
     #[inline(always)]
-    pub fn high(self) -> &'a mut crate::W<REG> {
-        self.variant(Sel::High)
+    pub fn hi(self) -> &'a mut crate::W<REG> {
+        self.variant(Sel::Hi)
     }
     #[doc = "Output data and output enable managed by IOC"]
     #[inline(always)]
-    pub fn low(self) -> &'a mut crate::W<REG> {
-        self.variant(Sel::Low)
+    pub fn lo(self) -> &'a mut crate::W<REG> {
+        self.variant(Sel::Lo)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
+    #[doc = "Bit 0 - This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
     #[inline(always)]
     pub fn sel(&self) -> SelR {
         SelR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
+    #[doc = "Bit 0 - This is used to drive SWDIO (Serial Wire DIO) output data and output enable from debug sub-system onto DIO12 (Test Data Output) pad."]
     #[inline(always)]
     #[must_use]
     pub fn sel(&mut self) -> SelW<TestSpec> {

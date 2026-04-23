@@ -2,32 +2,19 @@
 pub type R = crate::R<Retcfg1Spec>;
 #[doc = "Register `RETCFG1` writer"]
 pub type W = crate::W<Retcfg1Spec>;
-#[doc = "Field `VAL` reader - 0:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `VAL` reader - Internal. Only to be used through TI provided API."]
 pub type ValR = crate::BitReader;
-#[doc = "Field `VAL` writer - 0:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `VAL` writer - Internal. Only to be used through TI provided API."]
 pub type ValW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<Retcfg1Spec> {

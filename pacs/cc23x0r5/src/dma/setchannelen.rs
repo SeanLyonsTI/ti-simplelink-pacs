@@ -2,26 +2,20 @@
 pub type R = crate::R<SetchannelenSpec>;
 #[doc = "Register `SETCHANNELEN` writer"]
 pub type W = crate::W<SetchannelenSpec>;
-#[doc = "Field `CHNLS` reader - 7:0\\]
-Returns the enable status of the channels, or enables the corresponding channels. Read as: Bit \\[Ch\\]
+#[doc = "Field `CHNLS` reader - Returns the enable status of the channels, or enable the corresponding channels. Read as: Bit \\[Ch\\]
 = 0: Channel Ch is disabled. Bit \\[Ch\\]
 = 1: Channel Ch is enabled. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARCHANNELEN.CHNLS to disable a channel Bit \\[Ch\\]
 = 1: Enables channel Ch Writing to a bit where a uDMA channel is not implemented has no effect"]
 pub type ChnlsR = crate::FieldReader;
-#[doc = "Field `CHNLS` writer - 7:0\\]
-Returns the enable status of the channels, or enables the corresponding channels. Read as: Bit \\[Ch\\]
+#[doc = "Field `CHNLS` writer - Returns the enable status of the channels, or enable the corresponding channels. Read as: Bit \\[Ch\\]
 = 0: Channel Ch is disabled. Bit \\[Ch\\]
 = 1: Channel Ch is enabled. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARCHANNELEN.CHNLS to disable a channel Bit \\[Ch\\]
 = 1: Enables channel Ch Writing to a bit where a uDMA channel is not implemented has no effect"]
 pub type ChnlsW<'a, REG> = crate::FieldWriter<'a, REG, 8>;
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved8R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Returns the enable status of the channels, or enables the corresponding channels. Read as: Bit \\[Ch\\]
+    #[doc = "Bits 0:7 - Returns the enable status of the channels, or enable the corresponding channels. Read as: Bit \\[Ch\\]
 = 0: Channel Ch is disabled. Bit \\[Ch\\]
 = 1: Channel Ch is enabled. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARCHANNELEN.CHNLS to disable a channel Bit \\[Ch\\]
@@ -30,16 +24,9 @@ Returns the enable status of the channels, or enables the corresponding channels
     pub fn chnls(&self) -> ChnlsR {
         ChnlsR::new((self.bits & 0xff) as u8)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:7 - 7:0\\]
-Returns the enable status of the channels, or enables the corresponding channels. Read as: Bit \\[Ch\\]
+    #[doc = "Bits 0:7 - Returns the enable status of the channels, or enable the corresponding channels. Read as: Bit \\[Ch\\]
 = 0: Channel Ch is disabled. Bit \\[Ch\\]
 = 1: Channel Ch is enabled. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARCHANNELEN.CHNLS to disable a channel Bit \\[Ch\\]

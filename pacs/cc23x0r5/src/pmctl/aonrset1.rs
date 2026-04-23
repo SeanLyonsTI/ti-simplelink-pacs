@@ -2,8 +2,7 @@
 pub type R = crate::R<Aonrset1Spec>;
 #[doc = "Register `AONRSET1` writer"]
 pub type W = crate::W<Aonrset1Spec>;
-#[doc = "17:0\\]
-Write 1 to set AONRSTA1.FLAG\n\nValue on reset: 0"]
+#[doc = "Write 1 to set AONRSTA1.FLAG\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u32)]
 pub enum Flag {
@@ -22,8 +21,7 @@ impl crate::FieldSpec for Flag {
     type Ux = u32;
 }
 impl crate::IsEnum for Flag {}
-#[doc = "Field `FLAG` writer - 17:0\\]
-Write 1 to set AONRSTA1.FLAG"]
+#[doc = "Field `FLAG` writer - Write 1 to set AONRSTA1.FLAG"]
 pub type FlagW<'a, REG> = crate::FieldWriter<'a, REG, 18, Flag>;
 impl<'a, REG> FlagW<'a, REG>
 where
@@ -41,34 +39,12 @@ where
         self.variant(Flag::Noeff)
     }
 }
-#[doc = "Field `RESERVED18` reader - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved18R = crate::FieldReader<u16>;
-#[doc = "Field `RESERVED18` writer - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved18W<'a, REG> = crate::FieldWriter<'a, REG, 14, u16>;
-impl R {
-    #[doc = "Bits 18:31 - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved18(&self) -> Reserved18R {
-        Reserved18R::new(((self.bits >> 18) & 0x3fff) as u16)
-    }
-}
 impl W {
-    #[doc = "Bits 0:17 - 17:0\\]
-Write 1 to set AONRSTA1.FLAG"]
+    #[doc = "Bits 0:17 - Write 1 to set AONRSTA1.FLAG"]
     #[inline(always)]
     #[must_use]
     pub fn flag(&mut self) -> FlagW<Aonrset1Spec> {
         FlagW::new(self, 0)
-    }
-    #[doc = "Bits 18:31 - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved18(&mut self) -> Reserved18W<Aonrset1Spec> {
-        Reserved18W::new(self, 18)
     }
 }
 #[doc = "AON Register Set 1. This register sets the AON flags that can be read through AONRSTA1.FLAG.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aonrset1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`aonrset1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

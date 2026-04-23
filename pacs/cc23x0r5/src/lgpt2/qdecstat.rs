@@ -1,9 +1,6 @@
 #[doc = "Register `QDECSTAT` reader"]
 pub type R = crate::R<QdecstatSpec>;
-#[doc = "Register `QDECSTAT` writer"]
-pub type W = crate::W<QdecstatSpec>;
-#[doc = "0:0\\]
-Direction of count during QDEC mode.\n\nValue on reset: 0"]
+#[doc = "Direction of count during QDEC mode.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Qdir {
     #[doc = "1: Down (PHB leads PHA)"]
@@ -17,8 +14,7 @@ impl From<Qdir> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `QDIR` reader - 0:0\\]
-Direction of count during QDEC mode."]
+#[doc = "Field `QDIR` reader - Direction of count during QDEC mode."]
 pub type QdirR = crate::BitReader<Qdir>;
 impl QdirR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +36,7 @@ impl QdirR {
         *self == Qdir::Up
     }
 }
-#[doc = "1:1\\]
-Double transition\n\nValue on reset: 0"]
+#[doc = "Double transition\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dbltrans {
     #[doc = "1: Double transition on phase inputs."]
@@ -55,8 +50,7 @@ impl From<Dbltrans> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DBLTRANS` reader - 1:1\\]
-Double transition"]
+#[doc = "Field `DBLTRANS` reader - Double transition"]
 pub type DbltransR = crate::BitReader<Dbltrans>;
 impl DbltransR {
     #[doc = "Get enumerated values variant"]
@@ -78,43 +72,25 @@ impl DbltransR {
         *self == Dbltrans::None
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Direction of count during QDEC mode."]
+    #[doc = "Bit 0 - Direction of count during QDEC mode."]
     #[inline(always)]
     pub fn qdir(&self) -> QdirR {
         QdirR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Double transition"]
+    #[doc = "Bit 1 - Double transition"]
     #[inline(always)]
     pub fn dbltrans(&self) -> DbltransR {
         DbltransR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
-impl W {}
-#[doc = "Quadrature Decoder Status This register can be used during QDEC mode to check the status of the quadrature decoder.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`qdecstat::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`qdecstat::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Quadrature Decoder Status This register can be used during QDEC mode to check the status of the quadrature decoder.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`qdecstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct QdecstatSpec;
 impl crate::RegisterSpec for QdecstatSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`qdecstat::R`](R) reader structure"]
 impl crate::Readable for QdecstatSpec {}
-#[doc = "`write(|w| ..)` method takes [`qdecstat::W`](W) writer structure"]
-impl crate::Writable for QdecstatSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets QDECSTAT to value 0"]
 impl crate::Resettable for QdecstatSpec {
     const RESET_VALUE: u32 = 0;

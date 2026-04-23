@@ -2,32 +2,19 @@
 pub type R = crate::R<CntrSpec>;
 #[doc = "Register `CNTR` writer"]
 pub type W = crate::W<CntrSpec>;
-#[doc = "Field `VAL` reader - 23:0\\]
-Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC."]
+#[doc = "Field `VAL` reader - Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC. Writing to CNTR in other modes than QDEC is possible, but may result in unpredictable behavior."]
 pub type ValR = crate::FieldReader<u32>;
-#[doc = "Field `VAL` writer - 23:0\\]
-Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC."]
+#[doc = "Field `VAL` writer - Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC. Writing to CNTR in other modes than QDEC is possible, but may result in unpredictable behavior."]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 24, u32>;
-#[doc = "Field `RESERVED24` reader - 31:24\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved24R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:23 - 23:0\\]
-Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC."]
+    #[doc = "Bits 0:23 - Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC. Writing to CNTR in other modes than QDEC is possible, but may result in unpredictable behavior."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits & 0x00ff_ffff)
     }
-    #[doc = "Bits 24:31 - 31:24\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved24(&self) -> Reserved24R {
-        Reserved24R::new(((self.bits >> 24) & 0xff) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:23 - 23:0\\]
-Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC."]
+    #[doc = "Bits 0:23 - Current counter value. If CTL.MODE = QDEC this can be used to set the initial counter value during QDEC. Writing to CNTR in other modes than QDEC is possible, but may result in unpredictable behavior."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<CntrSpec> {

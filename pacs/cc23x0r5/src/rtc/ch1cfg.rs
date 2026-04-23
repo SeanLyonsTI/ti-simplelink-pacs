@@ -2,8 +2,7 @@
 pub type R = crate::R<Ch1cfgSpec>;
 #[doc = "Register `CH1CFG` writer"]
 pub type W = crate::W<Ch1cfgSpec>;
-#[doc = "0:0\\]
-Edge detect configuration for capture source\n\nValue on reset: 0"]
+#[doc = "Edge detect configuration for capture source\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Edge {
     #[doc = "1: Falling Edge."]
@@ -17,8 +16,7 @@ impl From<Edge> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EDGE` reader - 0:0\\]
-Edge detect configuration for capture source"]
+#[doc = "Field `EDGE` reader - Edge detect configuration for capture source"]
 pub type EdgeR = crate::BitReader<Edge>;
 impl EdgeR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl EdgeR {
         *self == Edge::Rise
     }
 }
-#[doc = "Field `EDGE` writer - 0:0\\]
-Edge detect configuration for capture source"]
+#[doc = "Field `EDGE` writer - Edge detect configuration for capture source"]
 pub type EdgeW<'a, REG> = crate::BitWriter<'a, REG, Edge>;
 impl<'a, REG> EdgeW<'a, REG>
 where
@@ -58,26 +55,15 @@ where
         self.variant(Edge::Rise)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Edge detect configuration for capture source"]
+    #[doc = "Bit 0 - Edge detect configuration for capture source"]
     #[inline(always)]
     pub fn edge(&self) -> EdgeR {
         EdgeR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Edge detect configuration for capture source"]
+    #[doc = "Bit 0 - Edge detect configuration for capture source"]
     #[inline(always)]
     #[must_use]
     pub fn edge(&mut self) -> EdgeW<Ch1cfgSpec> {

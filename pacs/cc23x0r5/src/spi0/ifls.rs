@@ -2,8 +2,7 @@
 pub type R = crate::R<IflsSpec>;
 #[doc = "Register `IFLS` writer"]
 pub type W = crate::W<IflsSpec>;
-#[doc = "2:0\\]
-Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:\n\nValue on reset: 2"]
+#[doc = "Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:\n\nValue on reset: 2"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Txsel {
@@ -34,8 +33,7 @@ impl crate::FieldSpec for Txsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Txsel {}
-#[doc = "Field `TXSEL` reader - 2:0\\]
-Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+#[doc = "Field `TXSEL` reader - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
 pub type TxselR = crate::FieldReader<Txsel>;
 impl TxselR {
     #[doc = "Get enumerated values variant"]
@@ -94,8 +92,7 @@ impl TxselR {
         *self == Txsel::LvlOff
     }
 }
-#[doc = "Field `TXSEL` writer - 2:0\\]
-Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+#[doc = "Field `TXSEL` writer - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
 pub type TxselW<'a, REG> = crate::FieldWriter<'a, REG, 3, Txsel, crate::Safe>;
 impl<'a, REG> TxselW<'a, REG>
 where
@@ -143,11 +140,7 @@ where
         self.variant(Txsel::LvlOff)
     }
 }
-#[doc = "Field `RESERVED3` reader - 7:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3R = crate::FieldReader;
-#[doc = "10:8\\]
-Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:\n\nValue on reset: 2"]
+#[doc = "Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:\n\nValue on reset: 2"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Rxsel {
@@ -178,8 +171,7 @@ impl crate::FieldSpec for Rxsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Rxsel {}
-#[doc = "Field `RXSEL` reader - 10:8\\]
-Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+#[doc = "Field `RXSEL` reader - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
 pub type RxselR = crate::FieldReader<Rxsel>;
 impl RxselR {
     #[doc = "Get enumerated values variant"]
@@ -238,8 +230,7 @@ impl RxselR {
         *self == Rxsel::LvlOff
     }
 }
-#[doc = "Field `RXSEL` writer - 10:8\\]
-Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+#[doc = "Field `RXSEL` writer - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
 pub type RxselW<'a, REG> = crate::FieldWriter<'a, REG, 3, Rxsel, crate::Safe>;
 impl<'a, REG> RxselW<'a, REG>
 where
@@ -287,45 +278,26 @@ where
         self.variant(Rxsel::LvlOff)
     }
 }
-#[doc = "Field `RESERVED11` reader - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved11R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:2 - 2:0\\]
-Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+    #[doc = "Bits 0:2 - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
     #[inline(always)]
     pub fn txsel(&self) -> TxselR {
         TxselR::new((self.bits & 7) as u8)
     }
-    #[doc = "Bits 3:7 - 7:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new(((self.bits >> 3) & 0x1f) as u8)
-    }
-    #[doc = "Bits 8:10 - 10:8\\]
-Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+    #[doc = "Bits 8:10 - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
     #[inline(always)]
     pub fn rxsel(&self) -> RxselR {
         RxselR::new(((self.bits >> 8) & 7) as u8)
     }
-    #[doc = "Bits 11:31 - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved11(&self) -> Reserved11R {
-        Reserved11R::new((self.bits >> 11) & 0x001f_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:2 - 2:0\\]
-Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+    #[doc = "Bits 0:2 - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
     #[inline(always)]
     #[must_use]
     pub fn txsel(&mut self) -> TxselW<IflsSpec> {
         TxselW::new(self, 0)
     }
-    #[doc = "Bits 8:10 - 10:8\\]
-Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+    #[doc = "Bits 8:10 - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
     #[inline(always)]
     #[must_use]
     pub fn rxsel(&mut self) -> RxselW<IflsSpec> {

@@ -2,32 +2,19 @@
 pub type R = crate::R<CtrlSpec>;
 #[doc = "Register `CTRL` writer"]
 pub type W = crate::W<CtrlSpec>;
-#[doc = "Field `RESERVED0` reader - 7:0\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved0R = crate::FieldReader;
-#[doc = "Field `BASEPTR` reader - 31:8\\]
-This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
+#[doc = "Field `BASEPTR` reader - This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
 pub type BaseptrR = crate::FieldReader<u32>;
-#[doc = "Field `BASEPTR` writer - 31:8\\]
-This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
+#[doc = "Field `BASEPTR` writer - This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
 pub type BaseptrW<'a, REG> = crate::FieldWriter<'a, REG, 24, u32>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new((self.bits & 0xff) as u8)
-    }
-    #[doc = "Bits 8:31 - 31:8\\]
-This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
+    #[doc = "Bits 8:31 - This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
     #[inline(always)]
     pub fn baseptr(&self) -> BaseptrR {
         BaseptrR::new((self.bits >> 8) & 0x00ff_ffff)
     }
 }
 impl W {
-    #[doc = "Bits 8:31 - 31:8\\]
-This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
+    #[doc = "Bits 8:31 - This register point to the base address for the primary data structures of each uDMA channel. This is not stored in module, but in system memory, thus space must be allocated for this usage when uDMA is in usage"]
     #[inline(always)]
     #[must_use]
     pub fn baseptr(&mut self) -> BaseptrW<CtrlSpec> {

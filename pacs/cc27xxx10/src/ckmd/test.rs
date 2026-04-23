@@ -1,0 +1,89 @@
+#[doc = "Register `TEST` reader"]
+pub type R = crate::R<TestSpec>;
+#[doc = "Register `TEST` writer"]
+pub type W = crate::W<TestSpec>;
+#[doc = "WDT stall enable This field is only writable if not locked. See LOCK register.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Stallen {
+    #[doc = "1: ENABLE WDT stops counting while the CPU is stopped by a debugger."]
+    En = 1,
+    #[doc = "0: DISABLE WDT continues counting while the CPU is stopped by a debugger."]
+    Dis = 0,
+}
+impl From<Stallen> for bool {
+    #[inline(always)]
+    fn from(variant: Stallen) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `STALLEN` reader - WDT stall enable This field is only writable if not locked. See LOCK register."]
+pub type StallenR = crate::BitReader<Stallen>;
+impl StallenR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Stallen {
+        match self.bits {
+            true => Stallen::En,
+            false => Stallen::Dis,
+        }
+    }
+    #[doc = "ENABLE WDT stops counting while the CPU is stopped by a debugger."]
+    #[inline(always)]
+    pub fn is_en(&self) -> bool {
+        *self == Stallen::En
+    }
+    #[doc = "DISABLE WDT continues counting while the CPU is stopped by a debugger."]
+    #[inline(always)]
+    pub fn is_dis(&self) -> bool {
+        *self == Stallen::Dis
+    }
+}
+#[doc = "Field `STALLEN` writer - WDT stall enable This field is only writable if not locked. See LOCK register."]
+pub type StallenW<'a, REG> = crate::BitWriter<'a, REG, Stallen>;
+impl<'a, REG> StallenW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "ENABLE WDT stops counting while the CPU is stopped by a debugger."]
+    #[inline(always)]
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Stallen::En)
+    }
+    #[doc = "DISABLE WDT continues counting while the CPU is stopped by a debugger."]
+    #[inline(always)]
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Stallen::Dis)
+    }
+}
+impl R {
+    #[doc = "Bit 0 - WDT stall enable This field is only writable if not locked. See LOCK register."]
+    #[inline(always)]
+    pub fn stallen(&self) -> StallenR {
+        StallenR::new((self.bits & 1) != 0)
+    }
+}
+impl W {
+    #[doc = "Bit 0 - WDT stall enable This field is only writable if not locked. See LOCK register."]
+    #[inline(always)]
+    #[must_use]
+    pub fn stallen(&mut self) -> StallenW<TestSpec> {
+        StallenW::new(self, 0)
+    }
+}
+#[doc = "WDT test mode register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`test::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`test::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct TestSpec;
+impl crate::RegisterSpec for TestSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`test::R`](R) reader structure"]
+impl crate::Readable for TestSpec {}
+#[doc = "`write(|w| ..)` method takes [`test::W`](W) writer structure"]
+impl crate::Writable for TestSpec {
+    type Safety = crate::Unsafe;
+    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+}
+#[doc = "`reset()` method sets TEST to value 0"]
+impl crate::Resettable for TestSpec {
+    const RESET_VALUE: u32 = 0;
+}

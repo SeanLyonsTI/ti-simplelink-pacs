@@ -2,8 +2,7 @@
 pub type R = crate::R<Ctl0Spec>;
 #[doc = "Register `CTL0` writer"]
 pub type W = crate::W<Ctl0Spec>;
-#[doc = "3:0\\]
-Data size select. Valid DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and shall not be used.\n\nValue on reset: 0"]
+#[doc = "Data size select. The applicable DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and must not be used.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Dss {
@@ -44,8 +43,7 @@ impl crate::FieldSpec for Dss {
     type Ux = u8;
 }
 impl crate::IsEnum for Dss {}
-#[doc = "Field `DSS` reader - 3:0\\]
-Data size select. Valid DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and shall not be used."]
+#[doc = "Field `DSS` reader - Data size select. The applicable DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and must not be used."]
 pub type DssR = crate::FieldReader<Dss>;
 impl DssR {
     #[doc = "Get enumerated values variant"]
@@ -134,8 +132,7 @@ impl DssR {
         *self == Dss::Bits4
     }
 }
-#[doc = "Field `DSS` writer - 3:0\\]
-Data size select. Valid DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and shall not be used."]
+#[doc = "Field `DSS` writer - Data size select. The applicable DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and must not be used."]
 pub type DssW<'a, REG> = crate::FieldWriter<'a, REG, 4, Dss>;
 impl<'a, REG> DssW<'a, REG>
 where
@@ -208,21 +205,17 @@ where
         self.variant(Dss::Bits4)
     }
 }
-#[doc = "Field `RESERVED4` reader - 4:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved4R = crate::BitReader;
-#[doc = "6:5\\]
-Frame format select\n\nValue on reset: 0"]
+#[doc = "Frame format select\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Frf {
-    #[doc = "3: National Microwire frame format"]
-    Mircowire = 3,
+    #[doc = "3: MICROWIRE frame format"]
+    Microwire = 3,
     #[doc = "2: TI synchronous serial frame format"]
     TiSync = 2,
-    #[doc = "1: Motorola SPI frame format (4 wire mode)"]
+    #[doc = "1: Motorola SPI frame format (4-wire mode)"]
     Motorola4wire = 1,
-    #[doc = "0: Motorola SPI frame format (3 wire mode)"]
+    #[doc = "0: Motorola SPI frame format (3-wire mode)"]
     Motorola3wire = 0,
 }
 impl From<Frf> for u8 {
@@ -235,82 +228,76 @@ impl crate::FieldSpec for Frf {
     type Ux = u8;
 }
 impl crate::IsEnum for Frf {}
-#[doc = "Field `FRF` reader - 6:5\\]
-Frame format select"]
+#[doc = "Field `FRF` reader - Frame format select"]
 pub type FrfR = crate::FieldReader<Frf>;
 impl FrfR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Frf {
         match self.bits {
-            3 => Frf::Mircowire,
+            3 => Frf::Microwire,
             2 => Frf::TiSync,
             1 => Frf::Motorola4wire,
             0 => Frf::Motorola3wire,
             _ => unreachable!(),
         }
     }
-    #[doc = "National Microwire frame format"]
+    #[doc = "MICROWIRE frame format"]
     #[inline(always)]
-    pub fn is_mircowire(&self) -> bool {
-        *self == Frf::Mircowire
+    pub fn is_microwire(&self) -> bool {
+        *self == Frf::Microwire
     }
     #[doc = "TI synchronous serial frame format"]
     #[inline(always)]
     pub fn is_ti_sync(&self) -> bool {
         *self == Frf::TiSync
     }
-    #[doc = "Motorola SPI frame format (4 wire mode)"]
+    #[doc = "Motorola SPI frame format (4-wire mode)"]
     #[inline(always)]
     pub fn is_motorola_4wire(&self) -> bool {
         *self == Frf::Motorola4wire
     }
-    #[doc = "Motorola SPI frame format (3 wire mode)"]
+    #[doc = "Motorola SPI frame format (3-wire mode)"]
     #[inline(always)]
     pub fn is_motorola_3wire(&self) -> bool {
         *self == Frf::Motorola3wire
     }
 }
-#[doc = "Field `FRF` writer - 6:5\\]
-Frame format select"]
+#[doc = "Field `FRF` writer - Frame format select"]
 pub type FrfW<'a, REG> = crate::FieldWriter<'a, REG, 2, Frf, crate::Safe>;
 impl<'a, REG> FrfW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "National Microwire frame format"]
+    #[doc = "MICROWIRE frame format"]
     #[inline(always)]
-    pub fn mircowire(self) -> &'a mut crate::W<REG> {
-        self.variant(Frf::Mircowire)
+    pub fn microwire(self) -> &'a mut crate::W<REG> {
+        self.variant(Frf::Microwire)
     }
     #[doc = "TI synchronous serial frame format"]
     #[inline(always)]
     pub fn ti_sync(self) -> &'a mut crate::W<REG> {
         self.variant(Frf::TiSync)
     }
-    #[doc = "Motorola SPI frame format (4 wire mode)"]
+    #[doc = "Motorola SPI frame format (4-wire mode)"]
     #[inline(always)]
     pub fn motorola_4wire(self) -> &'a mut crate::W<REG> {
         self.variant(Frf::Motorola4wire)
     }
-    #[doc = "Motorola SPI frame format (3 wire mode)"]
+    #[doc = "Motorola SPI frame format (3-wire mode)"]
     #[inline(always)]
     pub fn motorola_3wire(self) -> &'a mut crate::W<REG> {
         self.variant(Frf::Motorola3wire)
     }
 }
-#[doc = "Field `RESERVED7` reader - 7:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved7R = crate::BitReader;
-#[doc = "8:8\\]
-CLKOUT polarity (Motorola SPI frame format only).\n\nValue on reset: 0"]
+#[doc = "SCLK polarity (Motorola SPI frame format only).\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Spo {
-    #[doc = "1: SPI produces a steady state HIGH value on the CLKOUT"]
-    High = 1,
-    #[doc = "0: SPI produces a steady state LOW value on the CLKOUT"]
-    Low = 0,
+    #[doc = "1: SPI produces a steady state HI value on the SCLK"]
+    Hi = 1,
+    #[doc = "0: SPI produces a steady state LO value on the SCLK"]
+    Lo = 0,
 }
 impl From<Spo> for bool {
     #[inline(always)]
@@ -318,49 +305,46 @@ impl From<Spo> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SPO` reader - 8:8\\]
-CLKOUT polarity (Motorola SPI frame format only)."]
+#[doc = "Field `SPO` reader - SCLK polarity (Motorola SPI frame format only)."]
 pub type SpoR = crate::BitReader<Spo>;
 impl SpoR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Spo {
         match self.bits {
-            true => Spo::High,
-            false => Spo::Low,
+            true => Spo::Hi,
+            false => Spo::Lo,
         }
     }
-    #[doc = "SPI produces a steady state HIGH value on the CLKOUT"]
+    #[doc = "SPI produces a steady state HI value on the SCLK"]
     #[inline(always)]
-    pub fn is_high(&self) -> bool {
-        *self == Spo::High
+    pub fn is_hi(&self) -> bool {
+        *self == Spo::Hi
     }
-    #[doc = "SPI produces a steady state LOW value on the CLKOUT"]
+    #[doc = "SPI produces a steady state LO value on the SCLK"]
     #[inline(always)]
-    pub fn is_low(&self) -> bool {
-        *self == Spo::Low
+    pub fn is_lo(&self) -> bool {
+        *self == Spo::Lo
     }
 }
-#[doc = "Field `SPO` writer - 8:8\\]
-CLKOUT polarity (Motorola SPI frame format only)."]
+#[doc = "Field `SPO` writer - SCLK polarity (Motorola SPI frame format only)."]
 pub type SpoW<'a, REG> = crate::BitWriter<'a, REG, Spo>;
 impl<'a, REG> SpoW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "SPI produces a steady state HIGH value on the CLKOUT"]
+    #[doc = "SPI produces a steady state HI value on the SCLK"]
     #[inline(always)]
-    pub fn high(self) -> &'a mut crate::W<REG> {
-        self.variant(Spo::High)
+    pub fn hi(self) -> &'a mut crate::W<REG> {
+        self.variant(Spo::Hi)
     }
-    #[doc = "SPI produces a steady state LOW value on the CLKOUT"]
+    #[doc = "SPI produces a steady state LO value on the SCLK"]
     #[inline(always)]
-    pub fn low(self) -> &'a mut crate::W<REG> {
-        self.variant(Spo::Low)
+    pub fn lo(self) -> &'a mut crate::W<REG> {
+        self.variant(Spo::Lo)
     }
 }
-#[doc = "9:9\\]
-CLKOUT phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge.\n\nValue on reset: 0"]
+#[doc = "SCLK phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Sph {
     #[doc = "1: Data is captured on the second clock edge transition."]
@@ -374,8 +358,7 @@ impl From<Sph> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SPH` reader - 9:9\\]
-CLKOUT phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
+#[doc = "Field `SPH` reader - SCLK phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
 pub type SphR = crate::BitReader<Sph>;
 impl SphR {
     #[doc = "Get enumerated values variant"]
@@ -397,8 +380,7 @@ impl SphR {
         *self == Sph::First
     }
 }
-#[doc = "Field `SPH` writer - 9:9\\]
-CLKOUT phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
+#[doc = "Field `SPH` writer - SCLK phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
 pub type SphW<'a, REG> = crate::BitWriter<'a, REG, Sph>;
 impl<'a, REG> SphW<'a, REG>
 where
@@ -415,13 +397,12 @@ where
         self.variant(Sph::First)
     }
 }
-#[doc = "10:10\\]
-Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted\n\nValue on reset: 0"]
+#[doc = "Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Hwcsn {
-    #[doc = "1: HWCS Enable"]
-    Ena = 1,
-    #[doc = "0: HWCS Disable"]
+    #[doc = "1: HWCSN Enable"]
+    En = 1,
+    #[doc = "0: HWCSN Disable"]
     Dis = 0,
 }
 impl From<Hwcsn> for bool {
@@ -430,49 +411,46 @@ impl From<Hwcsn> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HWCSN` reader - 10:10\\]
-Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
+#[doc = "Field `HWCSN` reader - Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
 pub type HwcsnR = crate::BitReader<Hwcsn>;
 impl HwcsnR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Hwcsn {
         match self.bits {
-            true => Hwcsn::Ena,
+            true => Hwcsn::En,
             false => Hwcsn::Dis,
         }
     }
-    #[doc = "HWCS Enable"]
+    #[doc = "HWCSN Enable"]
     #[inline(always)]
-    pub fn is_ena(&self) -> bool {
-        *self == Hwcsn::Ena
+    pub fn is_en(&self) -> bool {
+        *self == Hwcsn::En
     }
-    #[doc = "HWCS Disable"]
+    #[doc = "HWCSN Disable"]
     #[inline(always)]
     pub fn is_dis(&self) -> bool {
         *self == Hwcsn::Dis
     }
 }
-#[doc = "Field `HWCSN` writer - 10:10\\]
-Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
+#[doc = "Field `HWCSN` writer - Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
 pub type HwcsnW<'a, REG> = crate::BitWriter<'a, REG, Hwcsn>;
 impl<'a, REG> HwcsnW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "HWCS Enable"]
+    #[doc = "HWCSN Enable"]
     #[inline(always)]
-    pub fn ena(self) -> &'a mut crate::W<REG> {
-        self.variant(Hwcsn::Ena)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Hwcsn::En)
     }
-    #[doc = "HWCS Disable"]
+    #[doc = "HWCSN Disable"]
     #[inline(always)]
     pub fn dis(self) -> &'a mut crate::W<REG> {
         self.variant(Hwcsn::Dis)
     }
 }
-#[doc = "11:11\\]
-This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed.\n\nValue on reset: 0"]
+#[doc = "This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Fiforst {
     #[doc = "1: Trigger FIFO pointers reset when written to 1."]
@@ -486,8 +464,7 @@ impl From<Fiforst> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FIFORST` reader - 11:11\\]
-This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
+#[doc = "Field `FIFORST` reader - This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
 pub type FiforstR = crate::BitReader<Fiforst>;
 impl FiforstR {
     #[doc = "Get enumerated values variant"]
@@ -509,8 +486,7 @@ impl FiforstR {
         *self == Fiforst::RstDone
     }
 }
-#[doc = "Field `FIFORST` writer - 11:11\\]
-This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
+#[doc = "Field `FIFORST` writer - This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
 pub type FiforstW<'a, REG> = crate::BitWriter<'a, REG, Fiforst>;
 impl<'a, REG> FiforstW<'a, REG>
 where
@@ -527,12 +503,11 @@ where
         self.variant(Fiforst::RstDone)
     }
 }
-#[doc = "12:12\\]
-Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0.\n\nValue on reset: 0"]
+#[doc = "Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Csclr {
     #[doc = "1: Enable automatic clear of shift register when CS goes inactive."]
-    Ena = 1,
+    En = 1,
     #[doc = "0: Disable automatic clear of shift register when CS goes inactive."]
     Dis = 0,
 }
@@ -542,22 +517,21 @@ impl From<Csclr> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CSCLR` reader - 12:12\\]
-Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
+#[doc = "Field `CSCLR` reader - Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
 pub type CsclrR = crate::BitReader<Csclr>;
 impl CsclrR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Csclr {
         match self.bits {
-            true => Csclr::Ena,
+            true => Csclr::En,
             false => Csclr::Dis,
         }
     }
     #[doc = "Enable automatic clear of shift register when CS goes inactive."]
     #[inline(always)]
-    pub fn is_ena(&self) -> bool {
-        *self == Csclr::Ena
+    pub fn is_en(&self) -> bool {
+        *self == Csclr::En
     }
     #[doc = "Disable automatic clear of shift register when CS goes inactive."]
     #[inline(always)]
@@ -565,8 +539,7 @@ impl CsclrR {
         *self == Csclr::Dis
     }
 }
-#[doc = "Field `CSCLR` writer - 12:12\\]
-Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
+#[doc = "Field `CSCLR` writer - Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
 pub type CsclrW<'a, REG> = crate::BitWriter<'a, REG, Csclr>;
 impl<'a, REG> CsclrW<'a, REG>
 where
@@ -574,8 +547,8 @@ where
 {
     #[doc = "Enable automatic clear of shift register when CS goes inactive."]
     #[inline(always)]
-    pub fn ena(self) -> &'a mut crate::W<REG> {
-        self.variant(Csclr::Ena)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Csclr::En)
     }
     #[doc = "Disable automatic clear of shift register when CS goes inactive."]
     #[inline(always)]
@@ -583,126 +556,119 @@ where
         self.variant(Csclr::Dis)
     }
 }
-#[doc = "13:13\\]
-CRC16 Endianness\n\nValue on reset: 0"]
+#[doc = "CRC16 Endianness\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum CrcEnd {
+pub enum Crcend {
     #[doc = "1: Auto-insertion of CRC16 is least-significant byte first"]
     CrcEndLsb = 1,
     #[doc = "0: Auto-insertion of CRC16 is most-significant byte first"]
     CrcEndMsb = 0,
 }
-impl From<CrcEnd> for bool {
+impl From<Crcend> for bool {
     #[inline(always)]
-    fn from(variant: CrcEnd) -> Self {
+    fn from(variant: Crcend) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CRC_END` reader - 13:13\\]
-CRC16 Endianness"]
-pub type CrcEndR = crate::BitReader<CrcEnd>;
-impl CrcEndR {
+#[doc = "Field `CRCEND` reader - CRC16 Endianness"]
+pub type CrcendR = crate::BitReader<Crcend>;
+impl CrcendR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> CrcEnd {
+    pub const fn variant(&self) -> Crcend {
         match self.bits {
-            true => CrcEnd::CrcEndLsb,
-            false => CrcEnd::CrcEndMsb,
+            true => Crcend::CrcEndLsb,
+            false => Crcend::CrcEndMsb,
         }
     }
     #[doc = "Auto-insertion of CRC16 is least-significant byte first"]
     #[inline(always)]
     pub fn is_crc_end_lsb(&self) -> bool {
-        *self == CrcEnd::CrcEndLsb
+        *self == Crcend::CrcEndLsb
     }
     #[doc = "Auto-insertion of CRC16 is most-significant byte first"]
     #[inline(always)]
     pub fn is_crc_end_msb(&self) -> bool {
-        *self == CrcEnd::CrcEndMsb
+        *self == Crcend::CrcEndMsb
     }
 }
-#[doc = "Field `CRC_END` writer - 13:13\\]
-CRC16 Endianness"]
-pub type CrcEndW<'a, REG> = crate::BitWriter<'a, REG, CrcEnd>;
-impl<'a, REG> CrcEndW<'a, REG>
+#[doc = "Field `CRCEND` writer - CRC16 Endianness"]
+pub type CrcendW<'a, REG> = crate::BitWriter<'a, REG, Crcend>;
+impl<'a, REG> CrcendW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
     #[doc = "Auto-insertion of CRC16 is least-significant byte first"]
     #[inline(always)]
     pub fn crc_end_lsb(self) -> &'a mut crate::W<REG> {
-        self.variant(CrcEnd::CrcEndLsb)
+        self.variant(Crcend::CrcEndLsb)
     }
     #[doc = "Auto-insertion of CRC16 is most-significant byte first"]
     #[inline(always)]
     pub fn crc_end_msb(self) -> &'a mut crate::W<REG> {
-        self.variant(CrcEnd::CrcEndMsb)
+        self.variant(Crcend::CrcEndMsb)
     }
 }
-#[doc = "14:14\\]
-Auto insert CRC\n\nValue on reset: 0"]
+#[doc = "Auto insert CRC\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum AutoCrc {
+pub enum Autocrc {
     #[doc = "1: Insert CRC into TXFIFO upon TXFIFO underflow"]
-    Ena = 1,
+    En = 1,
     #[doc = "0: Do not insert CRC into TXFIFO upon TXFIFO underflow"]
     Dis = 0,
 }
-impl From<AutoCrc> for bool {
+impl From<Autocrc> for bool {
     #[inline(always)]
-    fn from(variant: AutoCrc) -> Self {
+    fn from(variant: Autocrc) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `AUTO_CRC` reader - 14:14\\]
-Auto insert CRC"]
-pub type AutoCrcR = crate::BitReader<AutoCrc>;
-impl AutoCrcR {
+#[doc = "Field `AUTOCRC` reader - Auto insert CRC"]
+pub type AutocrcR = crate::BitReader<Autocrc>;
+impl AutocrcR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> AutoCrc {
+    pub const fn variant(&self) -> Autocrc {
         match self.bits {
-            true => AutoCrc::Ena,
-            false => AutoCrc::Dis,
+            true => Autocrc::En,
+            false => Autocrc::Dis,
         }
     }
     #[doc = "Insert CRC into TXFIFO upon TXFIFO underflow"]
     #[inline(always)]
-    pub fn is_ena(&self) -> bool {
-        *self == AutoCrc::Ena
+    pub fn is_en(&self) -> bool {
+        *self == Autocrc::En
     }
     #[doc = "Do not insert CRC into TXFIFO upon TXFIFO underflow"]
     #[inline(always)]
     pub fn is_dis(&self) -> bool {
-        *self == AutoCrc::Dis
+        *self == Autocrc::Dis
     }
 }
-#[doc = "Field `AUTO_CRC` writer - 14:14\\]
-Auto insert CRC"]
-pub type AutoCrcW<'a, REG> = crate::BitWriter<'a, REG, AutoCrc>;
-impl<'a, REG> AutoCrcW<'a, REG>
+#[doc = "Field `AUTOCRC` writer - Auto insert CRC"]
+pub type AutocrcW<'a, REG> = crate::BitWriter<'a, REG, Autocrc>;
+impl<'a, REG> AutocrcW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
     #[doc = "Insert CRC into TXFIFO upon TXFIFO underflow"]
     #[inline(always)]
-    pub fn ena(self) -> &'a mut crate::W<REG> {
-        self.variant(AutoCrc::Ena)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Autocrc::En)
     }
     #[doc = "Do not insert CRC into TXFIFO upon TXFIFO underflow"]
     #[inline(always)]
     pub fn dis(self) -> &'a mut crate::W<REG> {
-        self.variant(AutoCrc::Dis)
+        self.variant(Autocrc::Dis)
     }
 }
-#[doc = "15:15\\]
-CRC polynomial selection.\n\nValue on reset: 0"]
+#[doc = "CRC polynomial selection.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Crcpoly {
     #[doc = "1: Selects 16-bit CCITT CRC polynomial"]
-    Bit16 = 1,
+    Size16bit = 1,
     #[doc = "0: Selects 8-bit CCITT CRC polynomial"]
-    Bit8 = 0,
+    Size8bit = 0,
 }
 impl From<Crcpoly> for bool {
     #[inline(always)]
@@ -710,31 +676,29 @@ impl From<Crcpoly> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CRCPOLY` reader - 15:15\\]
-CRC polynomial selection."]
+#[doc = "Field `CRCPOLY` reader - CRC polynomial selection."]
 pub type CrcpolyR = crate::BitReader<Crcpoly>;
 impl CrcpolyR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Crcpoly {
         match self.bits {
-            true => Crcpoly::Bit16,
-            false => Crcpoly::Bit8,
+            true => Crcpoly::Size16bit,
+            false => Crcpoly::Size8bit,
         }
     }
     #[doc = "Selects 16-bit CCITT CRC polynomial"]
     #[inline(always)]
-    pub fn is_bit16(&self) -> bool {
-        *self == Crcpoly::Bit16
+    pub fn is_size16bit(&self) -> bool {
+        *self == Crcpoly::Size16bit
     }
     #[doc = "Selects 8-bit CCITT CRC polynomial"]
     #[inline(always)]
-    pub fn is_bit8(&self) -> bool {
-        *self == Crcpoly::Bit8
+    pub fn is_size8bit(&self) -> bool {
+        *self == Crcpoly::Size8bit
     }
 }
-#[doc = "Field `CRCPOLY` writer - 15:15\\]
-CRC polynomial selection."]
+#[doc = "Field `CRCPOLY` writer - CRC polynomial selection."]
 pub type CrcpolyW<'a, REG> = crate::BitWriter<'a, REG, Crcpoly>;
 impl<'a, REG> CrcpolyW<'a, REG>
 where
@@ -742,21 +706,20 @@ where
 {
     #[doc = "Selects 16-bit CCITT CRC polynomial"]
     #[inline(always)]
-    pub fn bit16(self) -> &'a mut crate::W<REG> {
-        self.variant(Crcpoly::Bit16)
+    pub fn size16bit(self) -> &'a mut crate::W<REG> {
+        self.variant(Crcpoly::Size16bit)
     }
     #[doc = "Selects 8-bit CCITT CRC polynomial"]
     #[inline(always)]
-    pub fn bit8(self) -> &'a mut crate::W<REG> {
-        self.variant(Crcpoly::Bit8)
+    pub fn size8bit(self) -> &'a mut crate::W<REG> {
+        self.variant(Crcpoly::Size8bit)
     }
 }
-#[doc = "16:16\\]
-General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled.\n\nValue on reset: 0"]
+#[doc = "General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Gpcrcen {
     #[doc = "1: Transmit side CRC unit is available for general purpose software use"]
-    Ena = 1,
+    En = 1,
     #[doc = "0: Transmit side CRC unit is not available for general purpose software use"]
     Dis = 0,
 }
@@ -766,22 +729,21 @@ impl From<Gpcrcen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `GPCRCEN` reader - 16:16\\]
-General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
+#[doc = "Field `GPCRCEN` reader - General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
 pub type GpcrcenR = crate::BitReader<Gpcrcen>;
 impl GpcrcenR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Gpcrcen {
         match self.bits {
-            true => Gpcrcen::Ena,
+            true => Gpcrcen::En,
             false => Gpcrcen::Dis,
         }
     }
     #[doc = "Transmit side CRC unit is available for general purpose software use"]
     #[inline(always)]
-    pub fn is_ena(&self) -> bool {
-        *self == Gpcrcen::Ena
+    pub fn is_en(&self) -> bool {
+        *self == Gpcrcen::En
     }
     #[doc = "Transmit side CRC unit is not available for general purpose software use"]
     #[inline(always)]
@@ -789,8 +751,7 @@ impl GpcrcenR {
         *self == Gpcrcen::Dis
     }
 }
-#[doc = "Field `GPCRCEN` writer - 16:16\\]
-General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
+#[doc = "Field `GPCRCEN` writer - General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
 pub type GpcrcenW<'a, REG> = crate::BitWriter<'a, REG, Gpcrcen>;
 impl<'a, REG> GpcrcenW<'a, REG>
 where
@@ -798,8 +759,8 @@ where
 {
     #[doc = "Transmit side CRC unit is available for general purpose software use"]
     #[inline(always)]
-    pub fn ena(self) -> &'a mut crate::W<REG> {
-        self.variant(Gpcrcen::Ena)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Gpcrcen::En)
     }
     #[doc = "Transmit side CRC unit is not available for general purpose software use"]
     #[inline(always)]
@@ -807,241 +768,193 @@ where
         self.variant(Gpcrcen::Dis)
     }
 }
-#[doc = "17:17\\]
-The Idle value of POCI - when TXFIFO is empty and before data is writtern into TXFIFO - can be controlled by this field.\n\nValue on reset: 0"]
+#[doc = "The Idle value of POCI - when TXFIFO is empty and before data is written into TXFIFO - can be controlled by this field.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum PociIdleval {
+pub enum Idlepoci {
     #[doc = "1: POCI outputs idle value of '1'"]
     IdleOne = 1,
     #[doc = "0: POCI output idle value of '0'"]
     IdleZero = 0,
 }
-impl From<PociIdleval> for bool {
+impl From<Idlepoci> for bool {
     #[inline(always)]
-    fn from(variant: PociIdleval) -> Self {
+    fn from(variant: Idlepoci) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `POCI_IDLEVAL` reader - 17:17\\]
-The Idle value of POCI - when TXFIFO is empty and before data is writtern into TXFIFO - can be controlled by this field."]
-pub type PociIdlevalR = crate::BitReader<PociIdleval>;
-impl PociIdlevalR {
+#[doc = "Field `IDLEPOCI` reader - The Idle value of POCI - when TXFIFO is empty and before data is written into TXFIFO - can be controlled by this field."]
+pub type IdlepociR = crate::BitReader<Idlepoci>;
+impl IdlepociR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> PociIdleval {
+    pub const fn variant(&self) -> Idlepoci {
         match self.bits {
-            true => PociIdleval::IdleOne,
-            false => PociIdleval::IdleZero,
+            true => Idlepoci::IdleOne,
+            false => Idlepoci::IdleZero,
         }
     }
     #[doc = "POCI outputs idle value of '1'"]
     #[inline(always)]
     pub fn is_idle_one(&self) -> bool {
-        *self == PociIdleval::IdleOne
+        *self == Idlepoci::IdleOne
     }
     #[doc = "POCI output idle value of '0'"]
     #[inline(always)]
     pub fn is_idle_zero(&self) -> bool {
-        *self == PociIdleval::IdleZero
+        *self == Idlepoci::IdleZero
     }
 }
-#[doc = "Field `POCI_IDLEVAL` writer - 17:17\\]
-The Idle value of POCI - when TXFIFO is empty and before data is writtern into TXFIFO - can be controlled by this field."]
-pub type PociIdlevalW<'a, REG> = crate::BitWriter<'a, REG, PociIdleval>;
-impl<'a, REG> PociIdlevalW<'a, REG>
+#[doc = "Field `IDLEPOCI` writer - The Idle value of POCI - when TXFIFO is empty and before data is written into TXFIFO - can be controlled by this field."]
+pub type IdlepociW<'a, REG> = crate::BitWriter<'a, REG, Idlepoci>;
+impl<'a, REG> IdlepociW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
     #[doc = "POCI outputs idle value of '1'"]
     #[inline(always)]
     pub fn idle_one(self) -> &'a mut crate::W<REG> {
-        self.variant(PociIdleval::IdleOne)
+        self.variant(Idlepoci::IdleOne)
     }
     #[doc = "POCI output idle value of '0'"]
     #[inline(always)]
     pub fn idle_zero(self) -> &'a mut crate::W<REG> {
-        self.variant(PociIdleval::IdleZero)
+        self.variant(Idlepoci::IdleZero)
     }
 }
-#[doc = "Field `RESERVED18` reader - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved18R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:3 - 3:0\\]
-Data size select. Valid DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and shall not be used."]
+    #[doc = "Bits 0:3 - Data size select. The applicable DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and must not be used."]
     #[inline(always)]
     pub fn dss(&self) -> DssR {
         DssR::new((self.bits & 0x0f) as u8)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new(((self.bits >> 4) & 1) != 0)
-    }
-    #[doc = "Bits 5:6 - 6:5\\]
-Frame format select"]
+    #[doc = "Bits 5:6 - Frame format select"]
     #[inline(always)]
     pub fn frf(&self) -> FrfR {
         FrfR::new(((self.bits >> 5) & 3) as u8)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved7(&self) -> Reserved7R {
-        Reserved7R::new(((self.bits >> 7) & 1) != 0)
-    }
-    #[doc = "Bit 8 - 8:8\\]
-CLKOUT polarity (Motorola SPI frame format only)."]
+    #[doc = "Bit 8 - SCLK polarity (Motorola SPI frame format only)."]
     #[inline(always)]
     pub fn spo(&self) -> SpoR {
         SpoR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bit 9 - 9:9\\]
-CLKOUT phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
+    #[doc = "Bit 9 - SCLK phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
     #[inline(always)]
     pub fn sph(&self) -> SphR {
         SphR::new(((self.bits >> 9) & 1) != 0)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
+    #[doc = "Bit 10 - Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
     #[inline(always)]
     pub fn hwcsn(&self) -> HwcsnR {
         HwcsnR::new(((self.bits >> 10) & 1) != 0)
     }
-    #[doc = "Bit 11 - 11:11\\]
-This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
+    #[doc = "Bit 11 - This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
     #[inline(always)]
     pub fn fiforst(&self) -> FiforstR {
         FiforstR::new(((self.bits >> 11) & 1) != 0)
     }
-    #[doc = "Bit 12 - 12:12\\]
-Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
+    #[doc = "Bit 12 - Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
     #[inline(always)]
     pub fn csclr(&self) -> CsclrR {
         CsclrR::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bit 13 - 13:13\\]
-CRC16 Endianness"]
+    #[doc = "Bit 13 - CRC16 Endianness"]
     #[inline(always)]
-    pub fn crc_end(&self) -> CrcEndR {
-        CrcEndR::new(((self.bits >> 13) & 1) != 0)
+    pub fn crcend(&self) -> CrcendR {
+        CrcendR::new(((self.bits >> 13) & 1) != 0)
     }
-    #[doc = "Bit 14 - 14:14\\]
-Auto insert CRC"]
+    #[doc = "Bit 14 - Auto insert CRC"]
     #[inline(always)]
-    pub fn auto_crc(&self) -> AutoCrcR {
-        AutoCrcR::new(((self.bits >> 14) & 1) != 0)
+    pub fn autocrc(&self) -> AutocrcR {
+        AutocrcR::new(((self.bits >> 14) & 1) != 0)
     }
-    #[doc = "Bit 15 - 15:15\\]
-CRC polynomial selection."]
+    #[doc = "Bit 15 - CRC polynomial selection."]
     #[inline(always)]
     pub fn crcpoly(&self) -> CrcpolyR {
         CrcpolyR::new(((self.bits >> 15) & 1) != 0)
     }
-    #[doc = "Bit 16 - 16:16\\]
-General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
+    #[doc = "Bit 16 - General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
     #[inline(always)]
     pub fn gpcrcen(&self) -> GpcrcenR {
         GpcrcenR::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bit 17 - 17:17\\]
-The Idle value of POCI - when TXFIFO is empty and before data is writtern into TXFIFO - can be controlled by this field."]
+    #[doc = "Bit 17 - The Idle value of POCI - when TXFIFO is empty and before data is written into TXFIFO - can be controlled by this field."]
     #[inline(always)]
-    pub fn poci_idleval(&self) -> PociIdlevalR {
-        PociIdlevalR::new(((self.bits >> 17) & 1) != 0)
-    }
-    #[doc = "Bits 18:31 - 31:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved18(&self) -> Reserved18R {
-        Reserved18R::new(((self.bits >> 18) & 0x3fff) as u16)
+    pub fn idlepoci(&self) -> IdlepociR {
+        IdlepociR::new(((self.bits >> 17) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bits 0:3 - 3:0\\]
-Data size select. Valid DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and shall not be used."]
+    #[doc = "Bits 0:3 - Data size select. The applicable DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and must not be used."]
     #[inline(always)]
     #[must_use]
     pub fn dss(&mut self) -> DssW<Ctl0Spec> {
         DssW::new(self, 0)
     }
-    #[doc = "Bits 5:6 - 6:5\\]
-Frame format select"]
+    #[doc = "Bits 5:6 - Frame format select"]
     #[inline(always)]
     #[must_use]
     pub fn frf(&mut self) -> FrfW<Ctl0Spec> {
         FrfW::new(self, 5)
     }
-    #[doc = "Bit 8 - 8:8\\]
-CLKOUT polarity (Motorola SPI frame format only)."]
+    #[doc = "Bit 8 - SCLK polarity (Motorola SPI frame format only)."]
     #[inline(always)]
     #[must_use]
     pub fn spo(&mut self) -> SpoW<Ctl0Spec> {
         SpoW::new(self, 8)
     }
-    #[doc = "Bit 9 - 9:9\\]
-CLKOUT phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
+    #[doc = "Bit 9 - SCLK phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
     #[inline(always)]
     #[must_use]
     pub fn sph(&mut self) -> SphW<Ctl0Spec> {
         SphW::new(self, 9)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
+    #[doc = "Bit 10 - Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
     #[inline(always)]
     #[must_use]
     pub fn hwcsn(&mut self) -> HwcsnW<Ctl0Spec> {
         HwcsnW::new(self, 10)
     }
-    #[doc = "Bit 11 - 11:11\\]
-This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
+    #[doc = "Bit 11 - This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
     #[inline(always)]
     #[must_use]
     pub fn fiforst(&mut self) -> FiforstW<Ctl0Spec> {
         FiforstW::new(self, 11)
     }
-    #[doc = "Bit 12 - 12:12\\]
-Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
+    #[doc = "Bit 12 - Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
     #[inline(always)]
     #[must_use]
     pub fn csclr(&mut self) -> CsclrW<Ctl0Spec> {
         CsclrW::new(self, 12)
     }
-    #[doc = "Bit 13 - 13:13\\]
-CRC16 Endianness"]
+    #[doc = "Bit 13 - CRC16 Endianness"]
     #[inline(always)]
     #[must_use]
-    pub fn crc_end(&mut self) -> CrcEndW<Ctl0Spec> {
-        CrcEndW::new(self, 13)
+    pub fn crcend(&mut self) -> CrcendW<Ctl0Spec> {
+        CrcendW::new(self, 13)
     }
-    #[doc = "Bit 14 - 14:14\\]
-Auto insert CRC"]
+    #[doc = "Bit 14 - Auto insert CRC"]
     #[inline(always)]
     #[must_use]
-    pub fn auto_crc(&mut self) -> AutoCrcW<Ctl0Spec> {
-        AutoCrcW::new(self, 14)
+    pub fn autocrc(&mut self) -> AutocrcW<Ctl0Spec> {
+        AutocrcW::new(self, 14)
     }
-    #[doc = "Bit 15 - 15:15\\]
-CRC polynomial selection."]
+    #[doc = "Bit 15 - CRC polynomial selection."]
     #[inline(always)]
     #[must_use]
     pub fn crcpoly(&mut self) -> CrcpolyW<Ctl0Spec> {
         CrcpolyW::new(self, 15)
     }
-    #[doc = "Bit 16 - 16:16\\]
-General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
+    #[doc = "Bit 16 - General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
     #[inline(always)]
     #[must_use]
     pub fn gpcrcen(&mut self) -> GpcrcenW<Ctl0Spec> {
         GpcrcenW::new(self, 16)
     }
-    #[doc = "Bit 17 - 17:17\\]
-The Idle value of POCI - when TXFIFO is empty and before data is writtern into TXFIFO - can be controlled by this field."]
+    #[doc = "Bit 17 - The Idle value of POCI - when TXFIFO is empty and before data is written into TXFIFO - can be controlled by this field."]
     #[inline(always)]
     #[must_use]
-    pub fn poci_idleval(&mut self) -> PociIdlevalW<Ctl0Spec> {
-        PociIdlevalW::new(self, 17)
+    pub fn idlepoci(&mut self) -> IdlepociW<Ctl0Spec> {
+        IdlepociW::new(self, 17)
     }
 }
 #[doc = "SPI control register 0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

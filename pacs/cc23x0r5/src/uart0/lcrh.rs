@@ -2,14 +2,11 @@
 pub type R = crate::R<LcrhSpec>;
 #[doc = "Register `LCRH` writer"]
 pub type W = crate::W<LcrhSpec>;
-#[doc = "Field `BRK` reader - 0:0\\]
-UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
+#[doc = "Field `BRK` reader - UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
 pub type BrkR = crate::BitReader;
-#[doc = "Field `BRK` writer - 0:0\\]
-UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
+#[doc = "Field `BRK` writer - UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
 pub type BrkW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "1:1\\]
-UART Parity Enable This bit controls generation and checking of parity bit.\n\nValue on reset: 0"]
+#[doc = "UART Parity Enable This bit controls generation and checking of parity bit.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pen {
     #[doc = "1: Parity checking and generation is enabled."]
@@ -23,8 +20,7 @@ impl From<Pen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PEN` reader - 1:1\\]
-UART Parity Enable This bit controls generation and checking of parity bit."]
+#[doc = "Field `PEN` reader - UART Parity Enable This bit controls generation and checking of parity bit."]
 pub type PenR = crate::BitReader<Pen>;
 impl PenR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +42,7 @@ impl PenR {
         *self == Pen::Dis
     }
 }
-#[doc = "Field `PEN` writer - 1:1\\]
-UART Parity Enable This bit controls generation and checking of parity bit."]
+#[doc = "Field `PEN` writer - UART Parity Enable This bit controls generation and checking of parity bit."]
 pub type PenW<'a, REG> = crate::BitWriter<'a, REG, Pen>;
 impl<'a, REG> PenW<'a, REG>
 where
@@ -64,8 +59,7 @@ where
         self.variant(Pen::Dis)
     }
 }
-#[doc = "2:2\\]
-UART Even Parity Select\n\nValue on reset: 0"]
+#[doc = "UART Even Parity Select\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Eps {
     #[doc = "1: Even parity: The UART generates or checks for an even number of 1s in the data and parity bits."]
@@ -79,8 +73,7 @@ impl From<Eps> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EPS` reader - 2:2\\]
-UART Even Parity Select"]
+#[doc = "Field `EPS` reader - UART Even Parity Select"]
 pub type EpsR = crate::BitReader<Eps>;
 impl EpsR {
     #[doc = "Get enumerated values variant"]
@@ -102,8 +95,7 @@ impl EpsR {
         *self == Eps::Odd
     }
 }
-#[doc = "Field `EPS` writer - 2:2\\]
-UART Even Parity Select"]
+#[doc = "Field `EPS` writer - UART Even Parity Select"]
 pub type EpsW<'a, REG> = crate::BitWriter<'a, REG, Eps>;
 impl<'a, REG> EpsW<'a, REG>
 where
@@ -120,14 +112,11 @@ where
         self.variant(Eps::Odd)
     }
 }
-#[doc = "Field `STP2` reader - 3:3\\]
-UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
+#[doc = "Field `STP2` reader - UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
 pub type Stp2R = crate::BitReader;
-#[doc = "Field `STP2` writer - 3:3\\]
-UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
+#[doc = "Field `STP2` writer - UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
 pub type Stp2W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "4:4\\]
-UART Enable FIFOs\n\nValue on reset: 0"]
+#[doc = "UART Enable FIFOs\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Fen {
     #[doc = "1: Transmit and receive FIFO buffers are enabled (FIFO mode)"]
@@ -141,8 +130,7 @@ impl From<Fen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `FEN` reader - 4:4\\]
-UART Enable FIFOs"]
+#[doc = "Field `FEN` reader - UART Enable FIFOs"]
 pub type FenR = crate::BitReader<Fen>;
 impl FenR {
     #[doc = "Get enumerated values variant"]
@@ -164,8 +152,7 @@ impl FenR {
         *self == Fen::Dis
     }
 }
-#[doc = "Field `FEN` writer - 4:4\\]
-UART Enable FIFOs"]
+#[doc = "Field `FEN` writer - UART Enable FIFOs"]
 pub type FenW<'a, REG> = crate::BitWriter<'a, REG, Fen>;
 impl<'a, REG> FenW<'a, REG>
 where
@@ -182,8 +169,7 @@ where
         self.variant(Fen::Dis)
     }
 }
-#[doc = "6:5\\]
-UART Word Length: These bits indicate the number of data bits transmitted or received in a frame.\n\nValue on reset: 0"]
+#[doc = "UART Word Length: These bits indicate the number of data bits transmitted or received in a frame.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Wlen {
@@ -206,8 +192,7 @@ impl crate::FieldSpec for Wlen {
     type Ux = u8;
 }
 impl crate::IsEnum for Wlen {}
-#[doc = "Field `WLEN` reader - 6:5\\]
-UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
+#[doc = "Field `WLEN` reader - UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
 pub type WlenR = crate::FieldReader<Wlen>;
 impl WlenR {
     #[doc = "Get enumerated values variant"]
@@ -242,8 +227,7 @@ impl WlenR {
         *self == Wlen::Bitl5
     }
 }
-#[doc = "Field `WLEN` writer - 6:5\\]
-UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
+#[doc = "Field `WLEN` writer - UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
 pub type WlenW<'a, REG> = crate::FieldWriter<'a, REG, 2, Wlen, crate::Safe>;
 impl<'a, REG> WlenW<'a, REG>
 where
@@ -271,124 +255,89 @@ where
         self.variant(Wlen::Bitl5)
     }
 }
-#[doc = "Field `SPS` reader - 7:7\\]
-UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
+#[doc = "Field `SPS` reader - UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
 pub type SpsR = crate::BitReader;
-#[doc = "Field `SPS` writer - 7:7\\]
-UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
+#[doc = "Field `SPS` writer - UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
 pub type SpsW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved8R = crate::FieldReader<u32>;
-#[doc = "Field `RESERVED8` writer - 31:8\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved8W<'a, REG> = crate::FieldWriter<'a, REG, 24, u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
+    #[doc = "Bit 0 - UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
     #[inline(always)]
     pub fn brk(&self) -> BrkR {
         BrkR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-UART Parity Enable This bit controls generation and checking of parity bit."]
+    #[doc = "Bit 1 - UART Parity Enable This bit controls generation and checking of parity bit."]
     #[inline(always)]
     pub fn pen(&self) -> PenR {
         PenR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-UART Even Parity Select"]
+    #[doc = "Bit 2 - UART Even Parity Select"]
     #[inline(always)]
     pub fn eps(&self) -> EpsR {
         EpsR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
+    #[doc = "Bit 3 - UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
     #[inline(always)]
     pub fn stp2(&self) -> Stp2R {
         Stp2R::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-UART Enable FIFOs"]
+    #[doc = "Bit 4 - UART Enable FIFOs"]
     #[inline(always)]
     pub fn fen(&self) -> FenR {
         FenR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bits 5:6 - 6:5\\]
-UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
+    #[doc = "Bits 5:6 - UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
     #[inline(always)]
     pub fn wlen(&self) -> WlenR {
         WlenR::new(((self.bits >> 5) & 3) as u8)
     }
-    #[doc = "Bit 7 - 7:7\\]
-UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
+    #[doc = "Bit 7 - UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
     #[inline(always)]
     pub fn sps(&self) -> SpsR {
         SpsR::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
+    #[doc = "Bit 0 - UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
     #[inline(always)]
     #[must_use]
     pub fn brk(&mut self) -> BrkW<LcrhSpec> {
         BrkW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-UART Parity Enable This bit controls generation and checking of parity bit."]
+    #[doc = "Bit 1 - UART Parity Enable This bit controls generation and checking of parity bit."]
     #[inline(always)]
     #[must_use]
     pub fn pen(&mut self) -> PenW<LcrhSpec> {
         PenW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-UART Even Parity Select"]
+    #[doc = "Bit 2 - UART Even Parity Select"]
     #[inline(always)]
     #[must_use]
     pub fn eps(&mut self) -> EpsW<LcrhSpec> {
         EpsW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
+    #[doc = "Bit 3 - UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
     #[inline(always)]
     #[must_use]
     pub fn stp2(&mut self) -> Stp2W<LcrhSpec> {
         Stp2W::new(self, 3)
     }
-    #[doc = "Bit 4 - 4:4\\]
-UART Enable FIFOs"]
+    #[doc = "Bit 4 - UART Enable FIFOs"]
     #[inline(always)]
     #[must_use]
     pub fn fen(&mut self) -> FenW<LcrhSpec> {
         FenW::new(self, 4)
     }
-    #[doc = "Bits 5:6 - 6:5\\]
-UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
+    #[doc = "Bits 5:6 - UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
     #[inline(always)]
     #[must_use]
     pub fn wlen(&mut self) -> WlenW<LcrhSpec> {
         WlenW::new(self, 5)
     }
-    #[doc = "Bit 7 - 7:7\\]
-UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
+    #[doc = "Bit 7 - UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
     #[inline(always)]
     #[must_use]
     pub fn sps(&mut self) -> SpsW<LcrhSpec> {
         SpsW::new(self, 7)
-    }
-    #[doc = "Bits 8:31 - 31:8\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved8(&mut self) -> Reserved8W<LcrhSpec> {
-        Reserved8W::new(self, 8)
     }
 }
 #[doc = "Line Control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lcrh::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lcrh::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

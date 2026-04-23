@@ -1,12 +1,6 @@
 #[doc = "Register `DESCEX1` reader"]
 pub type R = crate::R<Descex1Spec>;
-#[doc = "Register `DESCEX1` writer"]
-pub type W = crate::W<Descex1Spec>;
-#[doc = "Field `RESERVED0` reader - 7:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved0R = crate::FieldReader;
-#[doc = "15:8\\]
-System radio feature availability\n\nValue on reset: 255"]
+#[doc = "System radio feature availability\n\nValue on reset: 255"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ropt {
@@ -23,8 +17,7 @@ impl crate::FieldSpec for Ropt {
     type Ux = u8;
 }
 impl crate::IsEnum for Ropt {}
-#[doc = "Field `ROPT` reader - 15:8\\]
-System radio feature availability"]
+#[doc = "Field `ROPT` reader - System radio feature availability"]
 pub type RoptR = crate::FieldReader<Ropt>;
 impl RoptR {
     #[doc = "Get enumerated values variant"]
@@ -41,11 +34,7 @@ impl RoptR {
         *self == Ropt::Max
     }
 }
-#[doc = "Field `RESERVED16` reader - 27:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved16R = crate::FieldReader<u16>;
-#[doc = "29:28\\]
-System SRAM availability\n\nValue on reset: 3"]
+#[doc = "System SRAM availability\n\nValue on reset: 3"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Sramsz {
@@ -68,8 +57,7 @@ impl crate::FieldSpec for Sramsz {
     type Ux = u8;
 }
 impl crate::IsEnum for Sramsz {}
-#[doc = "Field `SRAMSZ` reader - 29:28\\]
-System SRAM availability"]
+#[doc = "Field `SRAMSZ` reader - System SRAM availability"]
 pub type SramszR = crate::FieldReader<Sramsz>;
 impl SramszR {
     #[doc = "Get enumerated values variant"]
@@ -104,8 +92,7 @@ impl SramszR {
         *self == Sramsz::Sz0
     }
 }
-#[doc = "31:30\\]
-System flash availability\n\nValue on reset: 3"]
+#[doc = "System flash availability\n\nValue on reset: 3"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Flashsz {
@@ -128,8 +115,7 @@ impl crate::FieldSpec for Flashsz {
     type Ux = u8;
 }
 impl crate::IsEnum for Flashsz {}
-#[doc = "Field `FLASHSZ` reader - 31:30\\]
-System flash availability"]
+#[doc = "Field `FLASHSZ` reader - System flash availability"]
 pub type FlashszR = crate::FieldReader<Flashsz>;
 impl FlashszR {
     #[doc = "Get enumerated values variant"]
@@ -165,51 +151,29 @@ impl FlashszR {
     }
 }
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new((self.bits & 0xff) as u8)
-    }
-    #[doc = "Bits 8:15 - 15:8\\]
-System radio feature availability"]
+    #[doc = "Bits 8:15 - System radio feature availability"]
     #[inline(always)]
     pub fn ropt(&self) -> RoptR {
         RoptR::new(((self.bits >> 8) & 0xff) as u8)
     }
-    #[doc = "Bits 16:27 - 27:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved16(&self) -> Reserved16R {
-        Reserved16R::new(((self.bits >> 16) & 0x0fff) as u16)
-    }
-    #[doc = "Bits 28:29 - 29:28\\]
-System SRAM availability"]
+    #[doc = "Bits 28:29 - System SRAM availability"]
     #[inline(always)]
     pub fn sramsz(&self) -> SramszR {
         SramszR::new(((self.bits >> 28) & 3) as u8)
     }
-    #[doc = "Bits 30:31 - 31:30\\]
-System flash availability"]
+    #[doc = "Bits 30:31 - System flash availability"]
     #[inline(always)]
     pub fn flashsz(&self) -> FlashszR {
         FlashszR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-impl W {}
-#[doc = "Extended Description Register 1. This register shows SVT IP availability, HW features and memory size configuration.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`descex1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Extended Description Register 1. This register shows SVT IP availability, HW features and memory size configuration.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Descex1Spec;
 impl crate::RegisterSpec for Descex1Spec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`descex1::R`](R) reader structure"]
 impl crate::Readable for Descex1Spec {}
-#[doc = "`write(|w| ..)` method takes [`descex1::W`](W) writer structure"]
-impl crate::Writable for Descex1Spec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets DESCEX1 to value 0xf000_ff00"]
 impl crate::Resettable for Descex1Spec {
     const RESET_VALUE: u32 = 0xf000_ff00;

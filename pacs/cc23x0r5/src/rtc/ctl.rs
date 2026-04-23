@@ -2,8 +2,7 @@
 pub type R = crate::R<CtlSpec>;
 #[doc = "Register `CTL` writer"]
 pub type W = crate::W<CtlSpec>;
-#[doc = "0:0\\]
-RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0\n\nValue on reset: 0"]
+#[doc = "RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rst {
     #[doc = "1: Reset the timer."]
@@ -17,8 +16,29 @@ impl From<Rst> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RST` writer - 0:0\\]
-RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
+#[doc = "Field `RST` reader - RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
+pub type RstR = crate::BitReader<Rst>;
+impl RstR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Rst {
+        match self.bits {
+            true => Rst::Clr,
+            false => Rst::Noeff,
+        }
+    }
+    #[doc = "Reset the timer."]
+    #[inline(always)]
+    pub fn is_clr(&self) -> bool {
+        *self == Rst::Clr
+    }
+    #[doc = "No effect"]
+    #[inline(always)]
+    pub fn is_noeff(&self) -> bool {
+        *self == Rst::Noeff
+    }
+}
+#[doc = "Field `RST` writer - RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
 pub type RstW<'a, REG> = crate::BitWriter<'a, REG, Rst>;
 impl<'a, REG> RstW<'a, REG>
 where
@@ -35,20 +55,15 @@ where
         self.variant(Rst::Noeff)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
+    #[doc = "Bit 0 - RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
     #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
+    pub fn rst(&self) -> RstR {
+        RstR::new((self.bits & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
+    #[doc = "Bit 0 - RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
     #[inline(always)]
     #[must_use]
     pub fn rst(&mut self) -> RstW<CtlSpec> {

@@ -2,14 +2,13 @@
 pub type R = crate::R<RefcfgSpec>;
 #[doc = "Register `REFCFG` writer"]
 pub type W = crate::W<RefcfgSpec>;
-#[doc = "0:0\\]
-Reference buffer enable\n\nValue on reset: 0"]
+#[doc = "Reference buffer enable\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Refen {
     #[doc = "1: Enable"]
-    Enable = 1,
+    En = 1,
     #[doc = "0: Disable"]
-    Disable = 0,
+    Dis = 0,
 }
 impl From<Refen> for bool {
     #[inline(always)]
@@ -17,31 +16,29 @@ impl From<Refen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `REFEN` reader - 0:0\\]
-Reference buffer enable"]
+#[doc = "Field `REFEN` reader - Reference buffer enable"]
 pub type RefenR = crate::BitReader<Refen>;
 impl RefenR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Refen {
         match self.bits {
-            true => Refen::Enable,
-            false => Refen::Disable,
+            true => Refen::En,
+            false => Refen::Dis,
         }
     }
     #[doc = "Enable"]
     #[inline(always)]
-    pub fn is_enable(&self) -> bool {
-        *self == Refen::Enable
+    pub fn is_en(&self) -> bool {
+        *self == Refen::En
     }
     #[doc = "Disable"]
     #[inline(always)]
-    pub fn is_disable(&self) -> bool {
-        *self == Refen::Disable
+    pub fn is_dis(&self) -> bool {
+        *self == Refen::Dis
     }
 }
-#[doc = "Field `REFEN` writer - 0:0\\]
-Reference buffer enable"]
+#[doc = "Field `REFEN` writer - Reference buffer enable"]
 pub type RefenW<'a, REG> = crate::BitWriter<'a, REG, Refen>;
 impl<'a, REG> RefenW<'a, REG>
 where
@@ -49,17 +46,16 @@ where
 {
     #[doc = "Enable"]
     #[inline(always)]
-    pub fn enable(self) -> &'a mut crate::W<REG> {
-        self.variant(Refen::Enable)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Refen::En)
     }
     #[doc = "Disable"]
     #[inline(always)]
-    pub fn disable(self) -> &'a mut crate::W<REG> {
-        self.variant(Refen::Disable)
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Refen::Dis)
     }
 }
-#[doc = "1:1\\]
-Configures reference buffer output voltage\n\nValue on reset: 0"]
+#[doc = "Configures reference buffer output voltage\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Refvsel {
     #[doc = "1: REFBUF generates 1.4V output"]
@@ -73,8 +69,7 @@ impl From<Refvsel> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `REFVSEL` reader - 1:1\\]
-Configures reference buffer output voltage"]
+#[doc = "Field `REFVSEL` reader - Configures reference buffer output voltage"]
 pub type RefvselR = crate::BitReader<Refvsel>;
 impl RefvselR {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl RefvselR {
         *self == Refvsel::V2p5
     }
 }
-#[doc = "Field `REFVSEL` writer - 1:1\\]
-Configures reference buffer output voltage"]
+#[doc = "Field `REFVSEL` writer - Configures reference buffer output voltage"]
 pub type RefvselW<'a, REG> = crate::BitWriter<'a, REG, Refvsel>;
 impl<'a, REG> RefvselW<'a, REG>
 where
@@ -114,14 +108,11 @@ where
         self.variant(Refvsel::V2p5)
     }
 }
-#[doc = "Field `SPARE` reader - 2:2\\]
-Spare bit"]
+#[doc = "Field `SPARE` reader - Spare bit"]
 pub type SpareR = crate::BitReader;
-#[doc = "Field `SPARE` writer - 2:2\\]
-Spare bit"]
+#[doc = "Field `SPARE` writer - Spare bit"]
 pub type SpareW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "4:3\\]
-Configures reference buffer bias current output value\n\nValue on reset: 0"]
+#[doc = "Configures reference buffer bias current output value\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ibprog {
@@ -144,8 +135,7 @@ impl crate::FieldSpec for Ibprog {
     type Ux = u8;
 }
 impl crate::IsEnum for Ibprog {}
-#[doc = "Field `IBPROG` reader - 4:3\\]
-Configures reference buffer bias current output value"]
+#[doc = "Field `IBPROG` reader - Configures reference buffer bias current output value"]
 pub type IbprogR = crate::FieldReader<Ibprog>;
 impl IbprogR {
     #[doc = "Get enumerated values variant"]
@@ -180,8 +170,7 @@ impl IbprogR {
         *self == Ibprog::Val0
     }
 }
-#[doc = "Field `IBPROG` writer - 4:3\\]
-Configures reference buffer bias current output value"]
+#[doc = "Field `IBPROG` writer - Configures reference buffer bias current output value"]
 pub type IbprogW<'a, REG> = crate::FieldWriter<'a, REG, 2, Ibprog, crate::Safe>;
 impl<'a, REG> IbprogW<'a, REG>
 where
@@ -209,65 +198,48 @@ where
         self.variant(Ibprog::Val0)
     }
 }
-#[doc = "Field `RESERVED5` reader - 31:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved5R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Reference buffer enable"]
+    #[doc = "Bit 0 - Reference buffer enable"]
     #[inline(always)]
     pub fn refen(&self) -> RefenR {
         RefenR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Configures reference buffer output voltage"]
+    #[doc = "Bit 1 - Configures reference buffer output voltage"]
     #[inline(always)]
     pub fn refvsel(&self) -> RefvselR {
         RefvselR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Spare bit"]
+    #[doc = "Bit 2 - Spare bit"]
     #[inline(always)]
     pub fn spare(&self) -> SpareR {
         SpareR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bits 3:4 - 4:3\\]
-Configures reference buffer bias current output value"]
+    #[doc = "Bits 3:4 - Configures reference buffer bias current output value"]
     #[inline(always)]
     pub fn ibprog(&self) -> IbprogR {
         IbprogR::new(((self.bits >> 3) & 3) as u8)
     }
-    #[doc = "Bits 5:31 - 31:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new((self.bits >> 5) & 0x07ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Reference buffer enable"]
+    #[doc = "Bit 0 - Reference buffer enable"]
     #[inline(always)]
     #[must_use]
     pub fn refen(&mut self) -> RefenW<RefcfgSpec> {
         RefenW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Configures reference buffer output voltage"]
+    #[doc = "Bit 1 - Configures reference buffer output voltage"]
     #[inline(always)]
     #[must_use]
     pub fn refvsel(&mut self) -> RefvselW<RefcfgSpec> {
         RefvselW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Spare bit"]
+    #[doc = "Bit 2 - Spare bit"]
     #[inline(always)]
     #[must_use]
     pub fn spare(&mut self) -> SpareW<RefcfgSpec> {
         SpareW::new(self, 2)
     }
-    #[doc = "Bits 3:4 - 4:3\\]
-Configures reference buffer bias current output value"]
+    #[doc = "Bits 3:4 - Configures reference buffer bias current output value"]
     #[inline(always)]
     #[must_use]
     pub fn ibprog(&mut self) -> IbprogW<RefcfgSpec> {

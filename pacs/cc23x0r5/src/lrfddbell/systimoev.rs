@@ -2,8 +2,7 @@
 pub type R = crate::R<SystimoevSpec>;
 #[doc = "Register `SYSTIMOEV` writer"]
 pub type W = crate::W<SystimoevSpec>;
-#[doc = "3:0\\]
-Select source of systimer output event 0 (capture source)\n\nValue on reset: 0"]
+#[doc = "Select source of systimer output event 0 (capture source)\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src0 {
@@ -44,8 +43,7 @@ impl crate::FieldSpec for Src0 {
     type Ux = u8;
 }
 impl crate::IsEnum for Src0 {}
-#[doc = "Field `SRC0` reader - 3:0\\]
-Select source of systimer output event 0 (capture source)"]
+#[doc = "Field `SRC0` reader - Select source of systimer output event 0 (capture source)"]
 pub type Src0R = crate::FieldReader<Src0>;
 impl Src0R {
     #[doc = "Get enumerated values variant"]
@@ -134,8 +132,7 @@ impl Src0R {
         *self == Src0::Dis
     }
 }
-#[doc = "Field `SRC0` writer - 3:0\\]
-Select source of systimer output event 0 (capture source)"]
+#[doc = "Field `SRC0` writer - Select source of systimer output event 0 (capture source)"]
 pub type Src0W<'a, REG> = crate::FieldWriter<'a, REG, 4, Src0>;
 impl<'a, REG> Src0W<'a, REG>
 where
@@ -208,8 +205,7 @@ where
         self.variant(Src0::Dis)
     }
 }
-#[doc = "7:4\\]
-Select source of systimer output event 1 (capture source)\n\nValue on reset: 0"]
+#[doc = "Select source of systimer output event 1 (capture source)\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src1 {
@@ -250,8 +246,7 @@ impl crate::FieldSpec for Src1 {
     type Ux = u8;
 }
 impl crate::IsEnum for Src1 {}
-#[doc = "Field `SRC1` reader - 7:4\\]
-Select source of systimer output event 1 (capture source)"]
+#[doc = "Field `SRC1` reader - Select source of systimer output event 1 (capture source)"]
 pub type Src1R = crate::FieldReader<Src1>;
 impl Src1R {
     #[doc = "Get enumerated values variant"]
@@ -340,8 +335,7 @@ impl Src1R {
         *self == Src1::Dis
     }
 }
-#[doc = "Field `SRC1` writer - 7:4\\]
-Select source of systimer output event 1 (capture source)"]
+#[doc = "Field `SRC1` writer - Select source of systimer output event 1 (capture source)"]
 pub type Src1W<'a, REG> = crate::FieldWriter<'a, REG, 4, Src1>;
 impl<'a, REG> Src1W<'a, REG>
 where
@@ -414,8 +408,7 @@ where
         self.variant(Src1::Dis)
     }
 }
-#[doc = "11:8\\]
-Select source of systimer output event 2 (capture source)\n\nValue on reset: 0"]
+#[doc = "Select source of systimer output event 2 (capture source)\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src2 {
@@ -456,8 +449,7 @@ impl crate::FieldSpec for Src2 {
     type Ux = u8;
 }
 impl crate::IsEnum for Src2 {}
-#[doc = "Field `SRC2` reader - 11:8\\]
-Select source of systimer output event 2 (capture source)"]
+#[doc = "Field `SRC2` reader - Select source of systimer output event 2 (capture source)"]
 pub type Src2R = crate::FieldReader<Src2>;
 impl Src2R {
     #[doc = "Get enumerated values variant"]
@@ -546,8 +538,7 @@ impl Src2R {
         *self == Src2::Dis
     }
 }
-#[doc = "Field `SRC2` writer - 11:8\\]
-Select source of systimer output event 2 (capture source)"]
+#[doc = "Field `SRC2` writer - Select source of systimer output event 2 (capture source)"]
 pub type Src2W<'a, REG> = crate::FieldWriter<'a, REG, 4, Src2>;
 impl<'a, REG> Src2W<'a, REG>
 where
@@ -620,52 +611,37 @@ where
         self.variant(Src2::Dis)
     }
 }
-#[doc = "Field `RESERVED12` reader - 31:12\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved12R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:3 - 3:0\\]
-Select source of systimer output event 0 (capture source)"]
+    #[doc = "Bits 0:3 - Select source of systimer output event 0 (capture source)"]
     #[inline(always)]
     pub fn src0(&self) -> Src0R {
         Src0R::new((self.bits & 0x0f) as u8)
     }
-    #[doc = "Bits 4:7 - 7:4\\]
-Select source of systimer output event 1 (capture source)"]
+    #[doc = "Bits 4:7 - Select source of systimer output event 1 (capture source)"]
     #[inline(always)]
     pub fn src1(&self) -> Src1R {
         Src1R::new(((self.bits >> 4) & 0x0f) as u8)
     }
-    #[doc = "Bits 8:11 - 11:8\\]
-Select source of systimer output event 2 (capture source)"]
+    #[doc = "Bits 8:11 - Select source of systimer output event 2 (capture source)"]
     #[inline(always)]
     pub fn src2(&self) -> Src2R {
         Src2R::new(((self.bits >> 8) & 0x0f) as u8)
     }
-    #[doc = "Bits 12:31 - 31:12\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved12(&self) -> Reserved12R {
-        Reserved12R::new((self.bits >> 12) & 0x000f_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:3 - 3:0\\]
-Select source of systimer output event 0 (capture source)"]
+    #[doc = "Bits 0:3 - Select source of systimer output event 0 (capture source)"]
     #[inline(always)]
     #[must_use]
     pub fn src0(&mut self) -> Src0W<SystimoevSpec> {
         Src0W::new(self, 0)
     }
-    #[doc = "Bits 4:7 - 7:4\\]
-Select source of systimer output event 1 (capture source)"]
+    #[doc = "Bits 4:7 - Select source of systimer output event 1 (capture source)"]
     #[inline(always)]
     #[must_use]
     pub fn src1(&mut self) -> Src1W<SystimoevSpec> {
         Src1W::new(self, 4)
     }
-    #[doc = "Bits 8:11 - 11:8\\]
-Select source of systimer output event 2 (capture source)"]
+    #[doc = "Bits 8:11 - Select source of systimer output event 2 (capture source)"]
     #[inline(always)]
     #[must_use]
     pub fn src2(&mut self) -> Src2W<SystimoevSpec> {

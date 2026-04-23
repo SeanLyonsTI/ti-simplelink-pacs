@@ -2,8 +2,7 @@
 pub type R = crate::R<Dmach6selSpec>;
 #[doc = "Register `DMACH6SEL` writer"]
 pub type W = crate::W<Dmach6selSpec>;
-#[doc = "5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior.\n\nValue on reset: 0"]
+#[doc = "Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Pubid {
@@ -130,8 +129,7 @@ impl crate::FieldSpec for Pubid {
     type Ux = u8;
 }
 impl crate::IsEnum for Pubid {}
-#[doc = "Field `PUBID` reader - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+#[doc = "Field `PUBID` reader - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
 pub type PubidR = crate::FieldReader<Pubid>;
 impl PubidR {
     #[doc = "Get enumerated values variant"]
@@ -478,8 +476,7 @@ impl PubidR {
         *self == Pubid::None
     }
 }
-#[doc = "Field `PUBID` writer - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+#[doc = "Field `PUBID` writer - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
 pub type PubidW<'a, REG> = crate::FieldWriter<'a, REG, 6, Pubid>;
 impl<'a, REG> PubidW<'a, REG>
 where
@@ -767,54 +764,30 @@ where
         self.variant(Pubid::None)
     }
 }
-#[doc = "Field `RESERVED6` reader - 15:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-pub type Reserved6R = crate::FieldReader<u16>;
-#[doc = "Field `EDGDETDIS` reader - 16:16\\]
-Edge detect disable. 0: Enabled. 1: Disabled"]
+#[doc = "Field `EDGDETDIS` reader - Edge detect disable. 0: Enabled. 1: Disabled"]
 pub type EdgdetdisR = crate::BitReader;
-#[doc = "Field `EDGDETDIS` writer - 16:16\\]
-Edge detect disable. 0: Enabled. 1: Disabled"]
+#[doc = "Field `EDGDETDIS` writer - Edge detect disable. 0: Enabled. 1: Disabled"]
 pub type EdgdetdisW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED17` reader - 31:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-pub type Reserved17R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:5 - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+    #[doc = "Bits 0:5 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
     pub fn pubid(&self) -> PubidR {
         PubidR::new((self.bits & 0x3f) as u8)
     }
-    #[doc = "Bits 6:15 - 15:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-    #[inline(always)]
-    pub fn reserved6(&self) -> Reserved6R {
-        Reserved6R::new(((self.bits >> 6) & 0x03ff) as u16)
-    }
-    #[doc = "Bit 16 - 16:16\\]
-Edge detect disable. 0: Enabled. 1: Disabled"]
+    #[doc = "Bit 16 - Edge detect disable. 0: Enabled. 1: Disabled"]
     #[inline(always)]
     pub fn edgdetdis(&self) -> EdgdetdisR {
         EdgdetdisR::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bits 17:31 - 31:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-    #[inline(always)]
-    pub fn reserved17(&self) -> Reserved17R {
-        Reserved17R::new(((self.bits >> 17) & 0x7fff) as u16)
-    }
 }
 impl W {
-    #[doc = "Bits 0:5 - 5:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+    #[doc = "Bits 0:5 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
     #[must_use]
     pub fn pubid(&mut self) -> PubidW<Dmach6selSpec> {
         PubidW::new(self, 0)
     }
-    #[doc = "Bit 16 - 16:16\\]
-Edge detect disable. 0: Enabled. 1: Disabled"]
+    #[doc = "Bit 16 - Edge detect disable. 0: Enabled. 1: Disabled"]
     #[inline(always)]
     #[must_use]
     pub fn edgdetdis(&mut self) -> EdgdetdisW<Dmach6selSpec> {

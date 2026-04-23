@@ -2,51 +2,34 @@
 pub type R = crate::R<LfincovrSpec>;
 #[doc = "Register `LFINCOVR` writer"]
 pub type W = crate::W<LfincovrSpec>;
-#[doc = "Field `LFINC` reader - 21:0\\]
-LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
+#[doc = "Field `LFINC` reader - LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
 pub type LfincR = crate::FieldReader<u32>;
-#[doc = "Field `LFINC` writer - 21:0\\]
-LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
+#[doc = "Field `LFINC` writer - LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
 pub type LfincW<'a, REG> = crate::FieldWriter<'a, REG, 22, u32>;
-#[doc = "Field `RESERVED22` reader - 30:22\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved22R = crate::FieldReader<u16>;
-#[doc = "Field `OVERRIDE` reader - 31:31\\]
-Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
+#[doc = "Field `OVERRIDE` reader - Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
 pub type OverrideR = crate::BitReader;
-#[doc = "Field `OVERRIDE` writer - 31:31\\]
-Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
+#[doc = "Field `OVERRIDE` writer - Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
 pub type OverrideW<'a, REG> = crate::BitWriter<'a, REG>;
 impl R {
-    #[doc = "Bits 0:21 - 21:0\\]
-LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
+    #[doc = "Bits 0:21 - LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
     #[inline(always)]
     pub fn lfinc(&self) -> LfincR {
         LfincR::new(self.bits & 0x003f_ffff)
     }
-    #[doc = "Bits 22:30 - 30:22\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved22(&self) -> Reserved22R {
-        Reserved22R::new(((self.bits >> 22) & 0x01ff) as u16)
-    }
-    #[doc = "Bit 31 - 31:31\\]
-Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
+    #[doc = "Bit 31 - Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
     #[inline(always)]
     pub fn override_(&self) -> OverrideR {
         OverrideR::new(((self.bits >> 31) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bits 0:21 - 21:0\\]
-LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
+    #[doc = "Bits 0:21 - LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically."]
     #[inline(always)]
     #[must_use]
     pub fn lfinc(&mut self) -> LfincW<LfincovrSpec> {
         LfincW::new(self, 0)
     }
-    #[doc = "Bit 31 - 31:31\\]
-Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
+    #[doc = "Bit 31 - Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
     #[inline(always)]
     #[must_use]
     pub fn override_(&mut self) -> OverrideW<LfincovrSpec> {

@@ -2,32 +2,19 @@
 pub type R = crate::R<NabiasctlSpec>;
 #[doc = "Register `NABIASCTL` writer"]
 pub type W = crate::W<NabiasctlSpec>;
-#[doc = "Field `EN` reader - 0:0\\]
-Enable nanoamp-bias"]
+#[doc = "Field `EN` reader - Enable nanoamp-bias"]
 pub type EnR = crate::BitReader;
-#[doc = "Field `EN` writer - 0:0\\]
-Enable nanoamp-bias"]
+#[doc = "Field `EN` writer - Enable nanoamp-bias"]
 pub type EnW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Enable nanoamp-bias"]
+    #[doc = "Bit 0 - Enable nanoamp-bias"]
     #[inline(always)]
     pub fn en(&self) -> EnR {
         EnR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Enable nanoamp-bias"]
+    #[doc = "Bit 0 - Enable nanoamp-bias"]
     #[inline(always)]
     #[must_use]
     pub fn en(&mut self) -> EnW<NabiasctlSpec> {

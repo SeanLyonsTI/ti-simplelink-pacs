@@ -2,8 +2,7 @@
 pub type R = crate::R<EmuSpec>;
 #[doc = "Register `EMU` writer"]
 pub type W = crate::W<EmuSpec>;
-#[doc = "0:0\\]
-Halt LGPT when CPU is halted in debug.\n\nValue on reset: 0"]
+#[doc = "Halt LGPT when CPU is halted in debug.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Halt {
     #[doc = "1: Enable."]
@@ -17,8 +16,7 @@ impl From<Halt> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HALT` reader - 0:0\\]
-Halt LGPT when CPU is halted in debug."]
+#[doc = "Field `HALT` reader - Halt LGPT when CPU is halted in debug."]
 pub type HaltR = crate::BitReader<Halt>;
 impl HaltR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl HaltR {
         *self == Halt::Dis
     }
 }
-#[doc = "Field `HALT` writer - 0:0\\]
-Halt LGPT when CPU is halted in debug."]
+#[doc = "Field `HALT` writer - Halt LGPT when CPU is halted in debug."]
 pub type HaltW<'a, REG> = crate::BitWriter<'a, REG, Halt>;
 impl<'a, REG> HaltW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Halt::Dis)
     }
 }
-#[doc = "1:1\\]
-Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1.\n\nValue on reset: 0"]
+#[doc = "Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ctl {
     #[doc = "1: Zero condition. The counter stops when CNTR = 0."]
@@ -73,8 +69,7 @@ impl From<Ctl> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CTL` reader - 1:1\\]
-Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
+#[doc = "Field `CTL` reader - Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
 pub type CtlR = crate::BitReader<Ctl>;
 impl CtlR {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl CtlR {
         *self == Ctl::Immediate
     }
 }
-#[doc = "Field `CTL` writer - 1:1\\]
-Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
+#[doc = "Field `CTL` writer - Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
 pub type CtlW<'a, REG> = crate::BitWriter<'a, REG, Ctl>;
 impl<'a, REG> CtlW<'a, REG>
 where
@@ -114,39 +108,26 @@ where
         self.variant(Ctl::Immediate)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Halt LGPT when CPU is halted in debug."]
+    #[doc = "Bit 0 - Halt LGPT when CPU is halted in debug."]
     #[inline(always)]
     pub fn halt(&self) -> HaltR {
         HaltR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
+    #[doc = "Bit 1 - Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
     #[inline(always)]
     pub fn ctl(&self) -> CtlR {
         CtlR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Halt LGPT when CPU is halted in debug."]
+    #[doc = "Bit 0 - Halt LGPT when CPU is halted in debug."]
     #[inline(always)]
     #[must_use]
     pub fn halt(&mut self) -> HaltW<EmuSpec> {
         HaltW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
+    #[doc = "Bit 1 - Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
     #[inline(always)]
     #[must_use]
     pub fn ctl(&mut self) -> CtlW<EmuSpec> {

@@ -2,73 +2,50 @@
 pub type R = crate::R<OutctlSpec>;
 #[doc = "Register `OUTCTL` writer"]
 pub type W = crate::W<OutctlSpec>;
-#[doc = "Field `CLROUT0` writer - 0:0\\]
-Clear output 0. Write 1 to clear output 0."]
+#[doc = "Field `CLROUT0` writer - Clear output 0. Write 1 to clear output 0."]
 pub type Clrout0W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `SETOUT0` writer - 1:1\\]
-Set output 0. Write 1 to set output 0."]
+#[doc = "Field `SETOUT0` writer - Set output 0. Write 1 to set output 0."]
 pub type Setout0W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `CLROUT1` writer - 2:2\\]
-Clear output 1. Write 1 to clear output 1."]
+#[doc = "Field `CLROUT1` writer - Clear output 1. Write 1 to clear output 1."]
 pub type Clrout1W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `SETOUT1` writer - 3:3\\]
-Set output 1. Write 1 to set output 1."]
+#[doc = "Field `SETOUT1` writer - Set output 1. Write 1 to set output 1."]
 pub type Setout1W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `CLROUT2` writer - 4:4\\]
-Clear output 2. Write 1 to clear output 2."]
+#[doc = "Field `CLROUT2` writer - Clear output 2. Write 1 to clear output 2."]
 pub type Clrout2W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `SETOUT2` writer - 5:5\\]
-Set output 2. Write 1 to set output 2."]
+#[doc = "Field `SETOUT2` writer - Set output 2. Write 1 to set output 2."]
 pub type Setout2W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED6` reader - 31:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved6R = crate::FieldReader<u32>;
-impl R {
-    #[doc = "Bits 6:31 - 31:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved6(&self) -> Reserved6R {
-        Reserved6R::new((self.bits >> 6) & 0x03ff_ffff)
-    }
-}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Clear output 0. Write 1 to clear output 0."]
+    #[doc = "Bit 0 - Clear output 0. Write 1 to clear output 0."]
     #[inline(always)]
     #[must_use]
     pub fn clrout0(&mut self) -> Clrout0W<OutctlSpec> {
         Clrout0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Set output 0. Write 1 to set output 0."]
+    #[doc = "Bit 1 - Set output 0. Write 1 to set output 0."]
     #[inline(always)]
     #[must_use]
     pub fn setout0(&mut self) -> Setout0W<OutctlSpec> {
         Setout0W::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Clear output 1. Write 1 to clear output 1."]
+    #[doc = "Bit 2 - Clear output 1. Write 1 to clear output 1."]
     #[inline(always)]
     #[must_use]
     pub fn clrout1(&mut self) -> Clrout1W<OutctlSpec> {
         Clrout1W::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Set output 1. Write 1 to set output 1."]
+    #[doc = "Bit 3 - Set output 1. Write 1 to set output 1."]
     #[inline(always)]
     #[must_use]
     pub fn setout1(&mut self) -> Setout1W<OutctlSpec> {
         Setout1W::new(self, 3)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Clear output 2. Write 1 to clear output 2."]
+    #[doc = "Bit 4 - Clear output 2. Write 1 to clear output 2."]
     #[inline(always)]
     #[must_use]
     pub fn clrout2(&mut self) -> Clrout2W<OutctlSpec> {
         Clrout2W::new(self, 4)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Set output 2. Write 1 to set output 2."]
+    #[doc = "Bit 5 - Set output 2. Write 1 to set output 2."]
     #[inline(always)]
     #[must_use]
     pub fn setout2(&mut self) -> Setout2W<OutctlSpec> {

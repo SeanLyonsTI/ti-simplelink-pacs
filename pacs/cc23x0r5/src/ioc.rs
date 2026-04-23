@@ -3,9 +3,7 @@
 pub struct RegisterBlock {
     desc: Desc,
     descex: Descex,
-    _reserved2: [u8; 0x5c],
-    dtb: Dtb,
-    _reserved3: [u8; 0x98],
+    _reserved2: [u8; 0xf8],
     ioc0: Ioc0,
     ioc1: Ioc1,
     ioc2: Ioc2,
@@ -32,7 +30,7 @@ pub struct RegisterBlock {
     ioc23: Ioc23,
     ioc24: Ioc24,
     ioc25: Ioc25,
-    _reserved29: [u8; 0x0a98],
+    _reserved28: [u8; 0x0a98],
     dtbcfg: Dtbcfg,
     dtboe: Dtboe,
     evtcfg: Evtcfg,
@@ -50,11 +48,6 @@ impl RegisterBlock {
     pub const fn descex(&self) -> &Descex {
         &self.descex
     }
-    #[doc = "0x64 - Digital Test Bus. This register is used to bring out some internal signals of the peripheral on digital test bus (DTB)."]
-    #[inline(always)]
-    pub const fn dtb(&self) -> &Dtb {
-        &self.dtb
-    }
     #[doc = "0x100 - Configuration of DIO0"]
     #[inline(always)]
     pub const fn ioc0(&self) -> &Ioc0 {
@@ -65,7 +58,7 @@ impl RegisterBlock {
     pub const fn ioc1(&self) -> &Ioc1 {
         &self.ioc1
     }
-    #[doc = "0x108 - Configuration of DIO2"]
+    #[doc = "0x108 - Selects usage of DIO2"]
     #[inline(always)]
     pub const fn ioc2(&self) -> &Ioc2 {
         &self.ioc2
@@ -175,12 +168,12 @@ impl RegisterBlock {
     pub const fn ioc23(&self) -> &Ioc23 {
         &self.ioc23
     }
-    #[doc = "0x160 - This field controls input hysteresis"]
+    #[doc = "0x160 - Configuration of DIO24"]
     #[inline(always)]
     pub const fn ioc24(&self) -> &Ioc24 {
         &self.ioc24
     }
-    #[doc = "0x164 - Configuration of DIO25"]
+    #[doc = "0x164 - Selects usage of DIO25"]
     #[inline(always)]
     pub const fn ioc25(&self) -> &Ioc25 {
         &self.ioc25
@@ -195,7 +188,7 @@ impl RegisterBlock {
     pub const fn dtboe(&self) -> &Dtboe {
         &self.dtboe
     }
-    #[doc = "0xc08 - Event configuration. This register is used to select DIO for IOC to publish event on AON event fabric. It also contains enable bit that is used to mask the event and event flag bit."]
+    #[doc = "0xc08 - Event configuration. This register is used to select DIO for IOC to publish event on ULL event fabric. It also contains enable bit that is used to mask the event and event flag bit."]
     #[inline(always)]
     pub const fn evtcfg(&self) -> &Evtcfg {
         &self.evtcfg
@@ -211,24 +204,18 @@ impl RegisterBlock {
         &self.dtbstat
     }
 }
-#[doc = "DESC (rw) register accessor: Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`desc::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
+#[doc = "DESC (r) register accessor: Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
 module"]
 #[doc(alias = "DESC")]
 pub type Desc = crate::Reg<desc::DescSpec>;
 #[doc = "Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset."]
 pub mod desc;
-#[doc = "DESCEX (rw) register accessor: Extended Description Register. This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`descex::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`]
+#[doc = "DESCEX (r) register accessor: Extended Description Register. This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`]
 module"]
 #[doc(alias = "DESCEX")]
 pub type Descex = crate::Reg<descex::DescexSpec>;
 #[doc = "Extended Description Register. This register provides configuration details of the IP to software drivers and end users."]
 pub mod descex;
-#[doc = "DTB (rw) register accessor: Digital Test Bus. This register is used to bring out some internal signals of the peripheral on digital test bus (DTB).\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtb::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtb::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtb`]
-module"]
-#[doc(alias = "DTB")]
-pub type Dtb = crate::Reg<dtb::DtbSpec>;
-#[doc = "Digital Test Bus. This register is used to bring out some internal signals of the peripheral on digital test bus (DTB)."]
-pub mod dtb;
 #[doc = "IOC0 (rw) register accessor: Configuration of DIO0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc0`]
 module"]
 #[doc(alias = "IOC0")]
@@ -241,11 +228,11 @@ module"]
 pub type Ioc1 = crate::Reg<ioc1::Ioc1Spec>;
 #[doc = "Configuration of DIO1"]
 pub mod ioc1;
-#[doc = "IOC2 (rw) register accessor: Configuration of DIO2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc2`]
+#[doc = "IOC2 (rw) register accessor: Selects usage of DIO2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc2`]
 module"]
 #[doc(alias = "IOC2")]
 pub type Ioc2 = crate::Reg<ioc2::Ioc2Spec>;
-#[doc = "Configuration of DIO2"]
+#[doc = "Selects usage of DIO2"]
 pub mod ioc2;
 #[doc = "IOC3 (rw) register accessor: Configuration of DIO3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc3`]
 module"]
@@ -373,17 +360,17 @@ module"]
 pub type Ioc23 = crate::Reg<ioc23::Ioc23Spec>;
 #[doc = "Configuration of DIO23"]
 pub mod ioc23;
-#[doc = "IOC24 (rw) register accessor: This field controls input hysteresis\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc24::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc24::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc24`]
+#[doc = "IOC24 (rw) register accessor: Configuration of DIO24\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc24::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc24::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc24`]
 module"]
 #[doc(alias = "IOC24")]
 pub type Ioc24 = crate::Reg<ioc24::Ioc24Spec>;
-#[doc = "This field controls input hysteresis"]
+#[doc = "Configuration of DIO24"]
 pub mod ioc24;
-#[doc = "IOC25 (rw) register accessor: Configuration of DIO25\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc25::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc25::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc25`]
+#[doc = "IOC25 (rw) register accessor: Selects usage of DIO25\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc25::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc25::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc25`]
 module"]
 #[doc(alias = "IOC25")]
 pub type Ioc25 = crate::Reg<ioc25::Ioc25Spec>;
-#[doc = "Configuration of DIO25"]
+#[doc = "Selects usage of DIO25"]
 pub mod ioc25;
 #[doc = "DTBCFG (rw) register accessor: DTB configuration\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbcfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtbcfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbcfg`]
 module"]
@@ -397,11 +384,11 @@ module"]
 pub type Dtboe = crate::Reg<dtboe::DtboeSpec>;
 #[doc = "DTB output enable"]
 pub mod dtboe;
-#[doc = "EVTCFG (rw) register accessor: Event configuration. This register is used to select DIO for IOC to publish event on AON event fabric. It also contains enable bit that is used to mask the event and event flag bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtcfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtcfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtcfg`]
+#[doc = "EVTCFG (rw) register accessor: Event configuration. This register is used to select DIO for IOC to publish event on ULL event fabric. It also contains enable bit that is used to mask the event and event flag bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtcfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtcfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtcfg`]
 module"]
 #[doc(alias = "EVTCFG")]
 pub type Evtcfg = crate::Reg<evtcfg::EvtcfgSpec>;
-#[doc = "Event configuration. This register is used to select DIO for IOC to publish event on AON event fabric. It also contains enable bit that is used to mask the event and event flag bit."]
+#[doc = "Event configuration. This register is used to select DIO for IOC to publish event on ULL event fabric. It also contains enable bit that is used to mask the event and event flag bit."]
 pub mod evtcfg;
 #[doc = "TEST (rw) register accessor: Test register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`test::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`test::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@test`]
 module"]
@@ -409,7 +396,7 @@ module"]
 pub type Test = crate::Reg<test::TestSpec>;
 #[doc = "Test register."]
 pub mod test;
-#[doc = "DTBSTAT (rw) register accessor: DTB status register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbstat::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtbstat::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbstat`]
+#[doc = "DTBSTAT (r) register accessor: DTB status register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbstat::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbstat`]
 module"]
 #[doc(alias = "DTBSTAT")]
 pub type Dtbstat = crate::Reg<dtbstat::DtbstatSpec>;

@@ -2,19 +2,17 @@
 pub type R = crate::R<Txfhdr32Spec>;
 #[doc = "Register `TXFHDR32` writer"]
 pub type W = crate::W<Txfhdr32Spec>;
-#[doc = "Field `DATA` writer - 31:0\\]
-This field can be used to write four bytes of header data"]
+#[doc = "Field `DATA` writer - This field can be used to write four bytes of header data into the TXFIFO"]
 pub type DataW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-This field can be used to write four bytes of header data"]
+    #[doc = "Bits 0:31 - This field can be used to write four bytes of header data into the TXFIFO"]
     #[inline(always)]
     #[must_use]
     pub fn data(&mut self) -> DataW<Txfhdr32Spec> {
         DataW::new(self, 0)
     }
 }
-#[doc = "Header update reigster for 32 bits of header data.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txfhdr32::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txfhdr32::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Header update register for 32 bits of header data into the TXFIFO.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txfhdr32::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txfhdr32::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Txfhdr32Spec;
 impl crate::RegisterSpec for Txfhdr32Spec {
     type Ux = u32;

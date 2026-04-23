@@ -2,60 +2,34 @@
 pub type R = crate::R<DbdlySpec>;
 #[doc = "Register `DBDLY` writer"]
 pub type W = crate::W<DbdlySpec>;
-#[doc = "Field `RISEDLY` reader - 11:0\\]
-Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
+#[doc = "Field `RISEDLY` reader - Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
 pub type RisedlyR = crate::FieldReader<u16>;
-#[doc = "Field `RISEDLY` writer - 11:0\\]
-Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
+#[doc = "Field `RISEDLY` writer - Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
 pub type RisedlyW<'a, REG> = crate::FieldWriter<'a, REG, 12, u16>;
-#[doc = "Field `RESERVED12` reader - 15:12\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved12R = crate::FieldReader;
-#[doc = "Field `FALLDLY` reader - 27:16\\]
-Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
+#[doc = "Field `FALLDLY` reader - Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
 pub type FalldlyR = crate::FieldReader<u16>;
-#[doc = "Field `FALLDLY` writer - 27:16\\]
-Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
+#[doc = "Field `FALLDLY` writer - Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
 pub type FalldlyW<'a, REG> = crate::FieldWriter<'a, REG, 12, u16>;
-#[doc = "Field `RESERVED28` reader - 31:28\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved28R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:11 - 11:0\\]
-Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
+    #[doc = "Bits 0:11 - Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
     #[inline(always)]
     pub fn risedly(&self) -> RisedlyR {
         RisedlyR::new((self.bits & 0x0fff) as u16)
     }
-    #[doc = "Bits 12:15 - 15:12\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved12(&self) -> Reserved12R {
-        Reserved12R::new(((self.bits >> 12) & 0x0f) as u8)
-    }
-    #[doc = "Bits 16:27 - 27:16\\]
-Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
+    #[doc = "Bits 16:27 - Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
     #[inline(always)]
     pub fn falldly(&self) -> FalldlyR {
         FalldlyR::new(((self.bits >> 16) & 0x0fff) as u16)
     }
-    #[doc = "Bits 28:31 - 31:28\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved28(&self) -> Reserved28R {
-        Reserved28R::new(((self.bits >> 28) & 0x0f) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:11 - 11:0\\]
-Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
+    #[doc = "Bits 0:11 - Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
     #[inline(always)]
     #[must_use]
     pub fn risedly(&mut self) -> RisedlyW<DbdlySpec> {
         RisedlyW::new(self, 0)
     }
-    #[doc = "Bits 16:27 - 27:16\\]
-Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
+    #[doc = "Bits 16:27 - Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
     #[inline(always)]
     #[must_use]
     pub fn falldly(&mut self) -> FalldlyW<DbdlySpec> {

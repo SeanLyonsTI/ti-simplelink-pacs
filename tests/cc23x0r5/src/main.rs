@@ -17,7 +17,6 @@ use rtt_target::rtt_init_defmt;
 #[link_section = ".ccfg"]
 pub static CCFG: Ccfg = Ccfg::new().update_crcs();
 
-
 #[entry]
 fn main() -> ! {
     rtt_init_defmt!();

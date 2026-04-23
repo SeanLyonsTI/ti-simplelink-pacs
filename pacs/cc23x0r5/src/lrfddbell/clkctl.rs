@@ -2,8 +2,7 @@
 pub type R = crate::R<ClkctlSpec>;
 #[doc = "Register `CLKCTL` writer"]
 pub type W = crate::W<ClkctlSpec>;
-#[doc = "0:0\\]
-Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock.\n\nValue on reset: 1"]
+#[doc = "Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Bridge {
     #[doc = "1: Clock is requested"]
@@ -17,8 +16,7 @@ impl From<Bridge> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `BRIDGE` reader - 0:0\\]
-Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
+#[doc = "Field `BRIDGE` reader - Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
 pub type BridgeR = crate::BitReader<Bridge>;
 impl BridgeR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl BridgeR {
         *self == Bridge::Dis
     }
 }
-#[doc = "Field `BRIDGE` writer - 0:0\\]
-Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
+#[doc = "Field `BRIDGE` writer - Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
 pub type BridgeW<'a, REG> = crate::BitWriter<'a, REG, Bridge>;
 impl<'a, REG> BridgeW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Bridge::Dis)
     }
 }
-#[doc = "1:1\\]
-Enable the clock to the PBE\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the PBE\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pbe {
     #[doc = "1: Clock is requested"]
@@ -73,8 +69,7 @@ impl From<Pbe> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBE` reader - 1:1\\]
-Enable the clock to the PBE"]
+#[doc = "Field `PBE` reader - Enable the clock to the PBE"]
 pub type PbeR = crate::BitReader<Pbe>;
 impl PbeR {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl PbeR {
         *self == Pbe::Dis
     }
 }
-#[doc = "Field `PBE` writer - 1:1\\]
-Enable the clock to the PBE"]
+#[doc = "Field `PBE` writer - Enable the clock to the PBE"]
 pub type PbeW<'a, REG> = crate::BitWriter<'a, REG, Pbe>;
 impl<'a, REG> PbeW<'a, REG>
 where
@@ -114,8 +108,7 @@ where
         self.variant(Pbe::Dis)
     }
 }
-#[doc = "2:2\\]
-Enable the clock to the Modem\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the Modem\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mdm {
     #[doc = "1: Clock is requested"]
@@ -129,8 +122,7 @@ impl From<Mdm> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MDM` reader - 2:2\\]
-Enable the clock to the Modem"]
+#[doc = "Field `MDM` reader - Enable the clock to the Modem"]
 pub type MdmR = crate::BitReader<Mdm>;
 impl MdmR {
     #[doc = "Get enumerated values variant"]
@@ -152,8 +144,7 @@ impl MdmR {
         *self == Mdm::Dis
     }
 }
-#[doc = "Field `MDM` writer - 2:2\\]
-Enable the clock to the Modem"]
+#[doc = "Field `MDM` writer - Enable the clock to the Modem"]
 pub type MdmW<'a, REG> = crate::BitWriter<'a, REG, Mdm>;
 impl<'a, REG> MdmW<'a, REG>
 where
@@ -170,8 +161,7 @@ where
         self.variant(Mdm::Dis)
     }
 }
-#[doc = "3:3\\]
-Enable the clock to the RFE\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the RFE\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rfe {
     #[doc = "1: Clock is requested"]
@@ -185,8 +175,7 @@ impl From<Rfe> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RFE` reader - 3:3\\]
-Enable the clock to the RFE"]
+#[doc = "Field `RFE` reader - Enable the clock to the RFE"]
 pub type RfeR = crate::BitReader<Rfe>;
 impl RfeR {
     #[doc = "Get enumerated values variant"]
@@ -208,8 +197,7 @@ impl RfeR {
         *self == Rfe::Dis
     }
 }
-#[doc = "Field `RFE` writer - 3:3\\]
-Enable the clock to the RFE"]
+#[doc = "Field `RFE` writer - Enable the clock to the RFE"]
 pub type RfeW<'a, REG> = crate::BitWriter<'a, REG, Rfe>;
 impl<'a, REG> RfeW<'a, REG>
 where
@@ -226,8 +214,7 @@ where
         self.variant(Rfe::Dis)
     }
 }
-#[doc = "4:4\\]
-Enable the clock to Samples2RAM\n\nValue on reset: 0"]
+#[doc = "Enable the clock to Samples2RAM\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum S2r {
     #[doc = "1: Clock is requested"]
@@ -241,8 +228,7 @@ impl From<S2r> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `S2R` reader - 4:4\\]
-Enable the clock to Samples2RAM"]
+#[doc = "Field `S2R` reader - Enable the clock to Samples2RAM"]
 pub type S2rR = crate::BitReader<S2r>;
 impl S2rR {
     #[doc = "Get enumerated values variant"]
@@ -264,8 +250,7 @@ impl S2rR {
         *self == S2r::Dis
     }
 }
-#[doc = "Field `S2R` writer - 4:4\\]
-Enable the clock to Samples2RAM"]
+#[doc = "Field `S2R` writer - Enable the clock to Samples2RAM"]
 pub type S2rW<'a, REG> = crate::BitWriter<'a, REG, S2r>;
 impl<'a, REG> S2rW<'a, REG>
 where
@@ -282,8 +267,7 @@ where
         self.variant(S2r::Dis)
     }
 }
-#[doc = "5:5\\]
-Enable the clock to the Tracer\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the Tracer\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Trc {
     #[doc = "1: Clock is requested"]
@@ -297,8 +281,7 @@ impl From<Trc> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TRC` reader - 5:5\\]
-Enable the clock to the Tracer"]
+#[doc = "Field `TRC` reader - Enable the clock to the Tracer"]
 pub type TrcR = crate::BitReader<Trc>;
 impl TrcR {
     #[doc = "Get enumerated values variant"]
@@ -320,8 +303,7 @@ impl TrcR {
         *self == Trc::Dis
     }
 }
-#[doc = "Field `TRC` writer - 5:5\\]
-Enable the clock to the Tracer"]
+#[doc = "Field `TRC` writer - Enable the clock to the Tracer"]
 pub type TrcW<'a, REG> = crate::BitWriter<'a, REG, Trc>;
 impl<'a, REG> TrcW<'a, REG>
 where
@@ -338,8 +320,7 @@ where
         self.variant(Trc::Dis)
     }
 }
-#[doc = "6:6\\]
-Enable the clock to the PBE RAM\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the PBE RAM\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pberam {
     #[doc = "1: Clock is requested"]
@@ -353,8 +334,7 @@ impl From<Pberam> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PBERAM` reader - 6:6\\]
-Enable the clock to the PBE RAM"]
+#[doc = "Field `PBERAM` reader - Enable the clock to the PBE RAM"]
 pub type PberamR = crate::BitReader<Pberam>;
 impl PberamR {
     #[doc = "Get enumerated values variant"]
@@ -376,8 +356,7 @@ impl PberamR {
         *self == Pberam::Dis
     }
 }
-#[doc = "Field `PBERAM` writer - 6:6\\]
-Enable the clock to the PBE RAM"]
+#[doc = "Field `PBERAM` writer - Enable the clock to the PBE RAM"]
 pub type PberamW<'a, REG> = crate::BitWriter<'a, REG, Pberam>;
 impl<'a, REG> PberamW<'a, REG>
 where
@@ -394,8 +373,7 @@ where
         self.variant(Pberam::Dis)
     }
 }
-#[doc = "7:7\\]
-Enable the clock to the MCE RAM\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the MCE RAM\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mceram {
     #[doc = "1: Clock is requested"]
@@ -409,8 +387,7 @@ impl From<Mceram> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MCERAM` reader - 7:7\\]
-Enable the clock to the MCE RAM"]
+#[doc = "Field `MCERAM` reader - Enable the clock to the MCE RAM"]
 pub type MceramR = crate::BitReader<Mceram>;
 impl MceramR {
     #[doc = "Get enumerated values variant"]
@@ -432,8 +409,7 @@ impl MceramR {
         *self == Mceram::Dis
     }
 }
-#[doc = "Field `MCERAM` writer - 7:7\\]
-Enable the clock to the MCE RAM"]
+#[doc = "Field `MCERAM` writer - Enable the clock to the MCE RAM"]
 pub type MceramW<'a, REG> = crate::BitWriter<'a, REG, Mceram>;
 impl<'a, REG> MceramW<'a, REG>
 where
@@ -450,8 +426,7 @@ where
         self.variant(Mceram::Dis)
     }
 }
-#[doc = "8:8\\]
-Enable the clock to the RFE RAM\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the RFE RAM\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rferam {
     #[doc = "1: Clock is requested"]
@@ -465,8 +440,7 @@ impl From<Rferam> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RFERAM` reader - 8:8\\]
-Enable the clock to the RFE RAM"]
+#[doc = "Field `RFERAM` reader - Enable the clock to the RFE RAM"]
 pub type RferamR = crate::BitReader<Rferam>;
 impl RferamR {
     #[doc = "Get enumerated values variant"]
@@ -488,8 +462,7 @@ impl RferamR {
         *self == Rferam::Dis
     }
 }
-#[doc = "Field `RFERAM` writer - 8:8\\]
-Enable the clock to the RFE RAM"]
+#[doc = "Field `RFERAM` writer - Enable the clock to the RFE RAM"]
 pub type RferamW<'a, REG> = crate::BitWriter<'a, REG, Rferam>;
 impl<'a, REG> RferamW<'a, REG>
 where
@@ -506,8 +479,7 @@ where
         self.variant(Rferam::Dis)
     }
 }
-#[doc = "9:9\\]
-Enable the clock to the DSB RAM\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the DSB RAM\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dsbram {
     #[doc = "1: Clock is requested"]
@@ -521,8 +493,7 @@ impl From<Dsbram> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DSBRAM` reader - 9:9\\]
-Enable the clock to the DSB RAM"]
+#[doc = "Field `DSBRAM` reader - Enable the clock to the DSB RAM"]
 pub type DsbramR = crate::BitReader<Dsbram>;
 impl DsbramR {
     #[doc = "Get enumerated values variant"]
@@ -544,8 +515,7 @@ impl DsbramR {
         *self == Dsbram::Dis
     }
 }
-#[doc = "Field `DSBRAM` writer - 9:9\\]
-Enable the clock to the DSB RAM"]
+#[doc = "Field `DSBRAM` writer - Enable the clock to the DSB RAM"]
 pub type DsbramW<'a, REG> = crate::BitWriter<'a, REG, Dsbram>;
 impl<'a, REG> DsbramW<'a, REG>
 where
@@ -562,8 +532,7 @@ where
         self.variant(Dsbram::Dis)
     }
 }
-#[doc = "10:10\\]
-Enable the clock to the BUFRAM\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the BUFRAM\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Bufram {
     #[doc = "1: Clock is requested"]
@@ -577,8 +546,7 @@ impl From<Bufram> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `BUFRAM` reader - 10:10\\]
-Enable the clock to the BUFRAM"]
+#[doc = "Field `BUFRAM` reader - Enable the clock to the BUFRAM"]
 pub type BuframR = crate::BitReader<Bufram>;
 impl BuframR {
     #[doc = "Get enumerated values variant"]
@@ -600,8 +568,7 @@ impl BuframR {
         *self == Bufram::Dis
     }
 }
-#[doc = "Field `BUFRAM` writer - 10:10\\]
-Enable the clock to the BUFRAM"]
+#[doc = "Field `BUFRAM` writer - Enable the clock to the BUFRAM"]
 pub type BuframW<'a, REG> = crate::BitWriter<'a, REG, Bufram>;
 impl<'a, REG> BuframW<'a, REG>
 where
@@ -618,8 +585,7 @@ where
         self.variant(Bufram::Dis)
     }
 }
-#[doc = "11:11\\]
-Enable the clock to the S2R RAM\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the S2R RAM\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum S2rram {
     #[doc = "1: Clock is requested"]
@@ -633,8 +599,7 @@ impl From<S2rram> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `S2RRAM` reader - 11:11\\]
-Enable the clock to the S2R RAM"]
+#[doc = "Field `S2RRAM` reader - Enable the clock to the S2R RAM"]
 pub type S2rramR = crate::BitReader<S2rram>;
 impl S2rramR {
     #[doc = "Get enumerated values variant"]
@@ -656,8 +621,7 @@ impl S2rramR {
         *self == S2rram::Dis
     }
 }
-#[doc = "Field `S2RRAM` writer - 11:11\\]
-Enable the clock to the S2R RAM"]
+#[doc = "Field `S2RRAM` writer - Enable the clock to the S2R RAM"]
 pub type S2rramW<'a, REG> = crate::BitWriter<'a, REG, S2rram>;
 impl<'a, REG> S2rramW<'a, REG>
 where
@@ -674,8 +638,7 @@ where
         self.variant(S2rram::Dis)
     }
 }
-#[doc = "12:12\\]
-Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running.\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mod {
     #[doc = "1: Clock is requested"]
@@ -689,8 +652,7 @@ impl From<Mod> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MOD` reader - 12:12\\]
-Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
+#[doc = "Field `MOD` reader - Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
 pub type ModR = crate::BitReader<Mod>;
 impl ModR {
     #[doc = "Get enumerated values variant"]
@@ -712,8 +674,7 @@ impl ModR {
         *self == Mod::Dis
     }
 }
-#[doc = "Field `MOD` writer - 12:12\\]
-Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
+#[doc = "Field `MOD` writer - Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
 pub type ModW<'a, REG> = crate::BitWriter<'a, REG, Mod>;
 impl<'a, REG> ModW<'a, REG>
 where
@@ -730,8 +691,7 @@ where
         self.variant(Mod::Dis)
     }
 }
-#[doc = "13:13\\]
-Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running\n\nValue on reset: 0"]
+#[doc = "Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dem {
     #[doc = "1: Clock is requested"]
@@ -745,8 +705,7 @@ impl From<Dem> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DEM` reader - 13:13\\]
-Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
+#[doc = "Field `DEM` reader - Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
 pub type DemR = crate::BitReader<Dem>;
 impl DemR {
     #[doc = "Get enumerated values variant"]
@@ -768,8 +727,7 @@ impl DemR {
         *self == Dem::Dis
     }
 }
-#[doc = "Field `DEM` writer - 13:13\\]
-Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
+#[doc = "Field `DEM` writer - Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
 pub type DemW<'a, REG> = crate::BitWriter<'a, REG, Dem>;
 impl<'a, REG> DemW<'a, REG>
 where
@@ -786,195 +744,158 @@ where
         self.variant(Dem::Dis)
     }
 }
-#[doc = "Field `RESERVED14` reader - 31:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved14R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
+    #[doc = "Bit 0 - Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
     #[inline(always)]
     pub fn bridge(&self) -> BridgeR {
         BridgeR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Enable the clock to the PBE"]
+    #[doc = "Bit 1 - Enable the clock to the PBE"]
     #[inline(always)]
     pub fn pbe(&self) -> PbeR {
         PbeR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Enable the clock to the Modem"]
+    #[doc = "Bit 2 - Enable the clock to the Modem"]
     #[inline(always)]
     pub fn mdm(&self) -> MdmR {
         MdmR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Enable the clock to the RFE"]
+    #[doc = "Bit 3 - Enable the clock to the RFE"]
     #[inline(always)]
     pub fn rfe(&self) -> RfeR {
         RfeR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Enable the clock to Samples2RAM"]
+    #[doc = "Bit 4 - Enable the clock to Samples2RAM"]
     #[inline(always)]
     pub fn s2r(&self) -> S2rR {
         S2rR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Enable the clock to the Tracer"]
+    #[doc = "Bit 5 - Enable the clock to the Tracer"]
     #[inline(always)]
     pub fn trc(&self) -> TrcR {
         TrcR::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Enable the clock to the PBE RAM"]
+    #[doc = "Bit 6 - Enable the clock to the PBE RAM"]
     #[inline(always)]
     pub fn pberam(&self) -> PberamR {
         PberamR::new(((self.bits >> 6) & 1) != 0)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Enable the clock to the MCE RAM"]
+    #[doc = "Bit 7 - Enable the clock to the MCE RAM"]
     #[inline(always)]
     pub fn mceram(&self) -> MceramR {
         MceramR::new(((self.bits >> 7) & 1) != 0)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Enable the clock to the RFE RAM"]
+    #[doc = "Bit 8 - Enable the clock to the RFE RAM"]
     #[inline(always)]
     pub fn rferam(&self) -> RferamR {
         RferamR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Enable the clock to the DSB RAM"]
+    #[doc = "Bit 9 - Enable the clock to the DSB RAM"]
     #[inline(always)]
     pub fn dsbram(&self) -> DsbramR {
         DsbramR::new(((self.bits >> 9) & 1) != 0)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Enable the clock to the BUFRAM"]
+    #[doc = "Bit 10 - Enable the clock to the BUFRAM"]
     #[inline(always)]
     pub fn bufram(&self) -> BuframR {
         BuframR::new(((self.bits >> 10) & 1) != 0)
     }
-    #[doc = "Bit 11 - 11:11\\]
-Enable the clock to the S2R RAM"]
+    #[doc = "Bit 11 - Enable the clock to the S2R RAM"]
     #[inline(always)]
     pub fn s2rram(&self) -> S2rramR {
         S2rramR::new(((self.bits >> 11) & 1) != 0)
     }
-    #[doc = "Bit 12 - 12:12\\]
-Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
+    #[doc = "Bit 12 - Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
     #[inline(always)]
     pub fn mod_(&self) -> ModR {
         ModR::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bit 13 - 13:13\\]
-Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
+    #[doc = "Bit 13 - Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
     #[inline(always)]
     pub fn dem(&self) -> DemR {
         DemR::new(((self.bits >> 13) & 1) != 0)
     }
-    #[doc = "Bits 14:31 - 31:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved14(&self) -> Reserved14R {
-        Reserved14R::new((self.bits >> 14) & 0x0003_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
+    #[doc = "Bit 0 - Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
     #[inline(always)]
     #[must_use]
     pub fn bridge(&mut self) -> BridgeW<ClkctlSpec> {
         BridgeW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Enable the clock to the PBE"]
+    #[doc = "Bit 1 - Enable the clock to the PBE"]
     #[inline(always)]
     #[must_use]
     pub fn pbe(&mut self) -> PbeW<ClkctlSpec> {
         PbeW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Enable the clock to the Modem"]
+    #[doc = "Bit 2 - Enable the clock to the Modem"]
     #[inline(always)]
     #[must_use]
     pub fn mdm(&mut self) -> MdmW<ClkctlSpec> {
         MdmW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Enable the clock to the RFE"]
+    #[doc = "Bit 3 - Enable the clock to the RFE"]
     #[inline(always)]
     #[must_use]
     pub fn rfe(&mut self) -> RfeW<ClkctlSpec> {
         RfeW::new(self, 3)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Enable the clock to Samples2RAM"]
+    #[doc = "Bit 4 - Enable the clock to Samples2RAM"]
     #[inline(always)]
     #[must_use]
     pub fn s2r(&mut self) -> S2rW<ClkctlSpec> {
         S2rW::new(self, 4)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Enable the clock to the Tracer"]
+    #[doc = "Bit 5 - Enable the clock to the Tracer"]
     #[inline(always)]
     #[must_use]
     pub fn trc(&mut self) -> TrcW<ClkctlSpec> {
         TrcW::new(self, 5)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Enable the clock to the PBE RAM"]
+    #[doc = "Bit 6 - Enable the clock to the PBE RAM"]
     #[inline(always)]
     #[must_use]
     pub fn pberam(&mut self) -> PberamW<ClkctlSpec> {
         PberamW::new(self, 6)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Enable the clock to the MCE RAM"]
+    #[doc = "Bit 7 - Enable the clock to the MCE RAM"]
     #[inline(always)]
     #[must_use]
     pub fn mceram(&mut self) -> MceramW<ClkctlSpec> {
         MceramW::new(self, 7)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Enable the clock to the RFE RAM"]
+    #[doc = "Bit 8 - Enable the clock to the RFE RAM"]
     #[inline(always)]
     #[must_use]
     pub fn rferam(&mut self) -> RferamW<ClkctlSpec> {
         RferamW::new(self, 8)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Enable the clock to the DSB RAM"]
+    #[doc = "Bit 9 - Enable the clock to the DSB RAM"]
     #[inline(always)]
     #[must_use]
     pub fn dsbram(&mut self) -> DsbramW<ClkctlSpec> {
         DsbramW::new(self, 9)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Enable the clock to the BUFRAM"]
+    #[doc = "Bit 10 - Enable the clock to the BUFRAM"]
     #[inline(always)]
     #[must_use]
     pub fn bufram(&mut self) -> BuframW<ClkctlSpec> {
         BuframW::new(self, 10)
     }
-    #[doc = "Bit 11 - 11:11\\]
-Enable the clock to the S2R RAM"]
+    #[doc = "Bit 11 - Enable the clock to the S2R RAM"]
     #[inline(always)]
     #[must_use]
     pub fn s2rram(&mut self) -> S2rramW<ClkctlSpec> {
         S2rramW::new(self, 11)
     }
-    #[doc = "Bit 12 - 12:12\\]
-Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
+    #[doc = "Bit 12 - Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
     #[inline(always)]
     #[must_use]
     pub fn mod_(&mut self) -> ModW<ClkctlSpec> {
         ModW::new(self, 12)
     }
-    #[doc = "Bit 13 - 13:13\\]
-Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
+    #[doc = "Bit 13 - Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
     #[inline(always)]
     #[must_use]
     pub fn dem(&mut self) -> DemW<ClkctlSpec> {

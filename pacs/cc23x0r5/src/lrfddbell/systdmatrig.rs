@@ -1,9 +1,6 @@
-#[doc = "Register `SYSTDMATRIG` reader"]
-pub type R = crate::R<SystdmatrigSpec>;
 #[doc = "Register `SYSTDMATRIG` writer"]
 pub type W = crate::W<SystdmatrigSpec>;
-#[doc = "0:0\\]
-Trigger a capture event on systimer event 0 from the radio\n\nValue on reset: 0"]
+#[doc = "Trigger a capture event on systimer event 0 from the radio\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Syst0 {
     #[doc = "1: Capture event triggered"]
@@ -17,8 +14,7 @@ impl From<Syst0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SYST0` writer - 0:0\\]
-Trigger a capture event on systimer event 0 from the radio"]
+#[doc = "Field `SYST0` writer - Trigger a capture event on systimer event 0 from the radio"]
 pub type Syst0W<'a, REG> = crate::BitWriter<'a, REG, Syst0>;
 impl<'a, REG> Syst0W<'a, REG>
 where
@@ -35,8 +31,7 @@ where
         self.variant(Syst0::Notrig)
     }
 }
-#[doc = "1:1\\]
-Trigger a capture event on systimer event 0 from the radio\n\nValue on reset: 0"]
+#[doc = "Trigger a capture event on systimer event 0 from the radio\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Syst1 {
     #[doc = "1: Capture event triggered"]
@@ -50,8 +45,7 @@ impl From<Syst1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SYST1` writer - 1:1\\]
-Trigger a capture event on systimer event 0 from the radio"]
+#[doc = "Field `SYST1` writer - Trigger a capture event on systimer event 0 from the radio"]
 pub type Syst1W<'a, REG> = crate::BitWriter<'a, REG, Syst1>;
 impl<'a, REG> Syst1W<'a, REG>
 where
@@ -68,8 +62,7 @@ where
         self.variant(Syst1::Notrig)
     }
 }
-#[doc = "2:2\\]
-Trigger a capture event on systimer event 0 from the radio\n\nValue on reset: 0"]
+#[doc = "Trigger a capture event on systimer event 0 from the radio\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Syst2 {
     #[doc = "1: Capture event triggered"]
@@ -83,8 +76,7 @@ impl From<Syst2> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SYST2` writer - 2:2\\]
-Trigger a capture event on systimer event 0 from the radio"]
+#[doc = "Field `SYST2` writer - Trigger a capture event on systimer event 0 from the radio"]
 pub type Syst2W<'a, REG> = crate::BitWriter<'a, REG, Syst2>;
 impl<'a, REG> Syst2W<'a, REG>
 where
@@ -101,8 +93,7 @@ where
         self.variant(Syst2::Notrig)
     }
 }
-#[doc = "3:3\\]
-Trigger a DMA request from the Radio\n\nValue on reset: 0"]
+#[doc = "Trigger a DMA request from the Radio\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dma {
     #[doc = "1: DMA request manually triggered"]
@@ -116,8 +107,7 @@ impl From<Dma> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DMA` writer - 3:3\\]
-Trigger a DMA request from the Radio"]
+#[doc = "Field `DMA` writer - Trigger a DMA request from the Radio"]
 pub type DmaW<'a, REG> = crate::BitWriter<'a, REG, Dma>;
 impl<'a, REG> DmaW<'a, REG>
 where
@@ -134,54 +124,37 @@ where
         self.variant(Dma::Notrig)
     }
 }
-#[doc = "Field `RESERVED4` reader - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved4R = crate::FieldReader<u32>;
-impl R {
-    #[doc = "Bits 4:31 - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new((self.bits >> 4) & 0x0fff_ffff)
-    }
-}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Trigger a capture event on systimer event 0 from the radio"]
+    #[doc = "Bit 0 - Trigger a capture event on systimer event 0 from the radio"]
     #[inline(always)]
     #[must_use]
     pub fn syst0(&mut self) -> Syst0W<SystdmatrigSpec> {
         Syst0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Trigger a capture event on systimer event 0 from the radio"]
+    #[doc = "Bit 1 - Trigger a capture event on systimer event 0 from the radio"]
     #[inline(always)]
     #[must_use]
     pub fn syst1(&mut self) -> Syst1W<SystdmatrigSpec> {
         Syst1W::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Trigger a capture event on systimer event 0 from the radio"]
+    #[doc = "Bit 2 - Trigger a capture event on systimer event 0 from the radio"]
     #[inline(always)]
     #[must_use]
     pub fn syst2(&mut self) -> Syst2W<SystdmatrigSpec> {
         Syst2W::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Trigger a DMA request from the Radio"]
+    #[doc = "Bit 3 - Trigger a DMA request from the Radio"]
     #[inline(always)]
     #[must_use]
     pub fn dma(&mut self) -> DmaW<SystdmatrigSpec> {
         DmaW::new(self, 3)
     }
 }
-#[doc = "Manual triggering of systimer capture event or DMA trigger This comes on top of any HW driven sources configured in SYSTIMOEV\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systdmatrig::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`systdmatrig::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "System DMA Trigger Manual triggering of systimer capture event or DMA trigger This comes on top of any HW driven sources configured in SYSTIMOEV\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`systdmatrig::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SystdmatrigSpec;
 impl crate::RegisterSpec for SystdmatrigSpec {
     type Ux = u32;
 }
-#[doc = "`read()` method returns [`systdmatrig::R`](R) reader structure"]
-impl crate::Readable for SystdmatrigSpec {}
 #[doc = "`write(|w| ..)` method takes [`systdmatrig::W`](W) writer structure"]
 impl crate::Writable for SystdmatrigSpec {
     type Safety = crate::Unsafe;

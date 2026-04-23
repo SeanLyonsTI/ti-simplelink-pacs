@@ -1,0 +1,86 @@
+#[doc = "Register `CFG` writer"]
+pub type W = crate::W<CfgSpec>;
+#[doc = "Enables the controller.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Masterenable {
+    #[doc = "1: Enables the controller"]
+    En = 1,
+    #[doc = "0: Disables the controller"]
+    Dis = 0,
+}
+impl From<Masterenable> for bool {
+    #[inline(always)]
+    fn from(variant: Masterenable) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `MASTERENABLE` writer - Enables the controller."]
+pub type MasterenableW<'a, REG> = crate::BitWriter<'a, REG, Masterenable>;
+impl<'a, REG> MasterenableW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Enables the controller"]
+    #[inline(always)]
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Masterenable::En)
+    }
+    #[doc = "Disables the controller"]
+    #[inline(always)]
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Masterenable::Dis)
+    }
+}
+#[doc = "Field `PRTOCTRL` writer - Sets the AHB-Lite bus protocol protection state by controlling the AHB signal HProt\\[3:1\\]
+as follows: Bit \\[7\\]
+Controls HProt\\[3\\]
+to indicate if a cacheable access is occurring. Bit \\[6\\]
+Controls HProt\\[2\\]
+to indicate if a bufferable access is occurring. Bit \\[5\\]
+Controls HProt\\[1\\]
+to indicate if a privileged access is occurring. When bit \\[n\\]
+= 1 then the corresponding HProt bit is high. When bit \\[n\\]
+= 0 then the corresponding HProt bit is low. This field controls HProt\\[3:1\\]
+signal for all transactions initiated by uDMA except two transactions below: - the read from the address indicated by source address pointer - the write to the address indicated by destination address pointer HProt\\[3:1\\]
+for these two exceptions can be controlled by dedicated fields in the channel configutation descriptor."]
+pub type PrtoctrlW<'a, REG> = crate::FieldWriter<'a, REG, 3>;
+impl W {
+    #[doc = "Bit 0 - Enables the controller."]
+    #[inline(always)]
+    #[must_use]
+    pub fn masterenable(&mut self) -> MasterenableW<CfgSpec> {
+        MasterenableW::new(self, 0)
+    }
+    #[doc = "Bits 5:7 - Sets the AHB-Lite bus protocol protection state by controlling the AHB signal HProt\\[3:1\\]
+as follows: Bit \\[7\\]
+Controls HProt\\[3\\]
+to indicate if a cacheable access is occurring. Bit \\[6\\]
+Controls HProt\\[2\\]
+to indicate if a bufferable access is occurring. Bit \\[5\\]
+Controls HProt\\[1\\]
+to indicate if a privileged access is occurring. When bit \\[n\\]
+= 1 then the corresponding HProt bit is high. When bit \\[n\\]
+= 0 then the corresponding HProt bit is low. This field controls HProt\\[3:1\\]
+signal for all transactions initiated by uDMA except two transactions below: - the read from the address indicated by source address pointer - the write to the address indicated by destination address pointer HProt\\[3:1\\]
+for these two exceptions can be controlled by dedicated fields in the channel configutation descriptor."]
+    #[inline(always)]
+    #[must_use]
+    pub fn prtoctrl(&mut self) -> PrtoctrlW<CfgSpec> {
+        PrtoctrlW::new(self, 5)
+    }
+}
+#[doc = "Configuration Register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfg::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct CfgSpec;
+impl crate::RegisterSpec for CfgSpec {
+    type Ux = u32;
+}
+#[doc = "`write(|w| ..)` method takes [`cfg::W`](W) writer structure"]
+impl crate::Writable for CfgSpec {
+    type Safety = crate::Unsafe;
+    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+}
+#[doc = "`reset()` method sets CFG to value 0"]
+impl crate::Resettable for CfgSpec {
+    const RESET_VALUE: u32 = 0;
+}

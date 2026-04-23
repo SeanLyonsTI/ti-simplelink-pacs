@@ -2,13 +2,12 @@
 pub type R = crate::R<Preg0Spec>;
 #[doc = "Register `PREG0` writer"]
 pub type W = crate::W<Preg0Spec>;
-#[doc = "0:0\\]
-Enable UDIGLDO\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum UdigldoEn {
-    #[doc = "1: Enable"]
+    #[doc = "1: Internal. Only to be used through TI provided API."]
     En = 1,
-    #[doc = "0: Disable"]
+    #[doc = "0: Internal. Only to be used through TI provided API."]
     Dis = 0,
 }
 impl From<UdigldoEn> for bool {
@@ -17,8 +16,7 @@ impl From<UdigldoEn> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `UDIGLDO_EN` reader - 0:0\\]
-Enable UDIGLDO"]
+#[doc = "Field `UDIGLDO_EN` reader - Internal. Only to be used through TI provided API."]
 pub type UdigldoEnR = crate::BitReader<UdigldoEn>;
 impl UdigldoEnR {
     #[doc = "Get enumerated values variant"]
@@ -29,53 +27,49 @@ impl UdigldoEnR {
             false => UdigldoEn::Dis,
         }
     }
-    #[doc = "Enable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_en(&self) -> bool {
         *self == UdigldoEn::En
     }
-    #[doc = "Disable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_dis(&self) -> bool {
         *self == UdigldoEn::Dis
     }
 }
-#[doc = "Field `UDIGLDO_EN` writer - 0:0\\]
-Enable UDIGLDO"]
+#[doc = "Field `UDIGLDO_EN` writer - Internal. Only to be used through TI provided API."]
 pub type UdigldoEnW<'a, REG> = crate::BitWriter<'a, REG, UdigldoEn>;
 impl<'a, REG> UdigldoEnW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Enable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn en(self) -> &'a mut crate::W<REG> {
         self.variant(UdigldoEn::En)
     }
-    #[doc = "Disable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn dis(self) -> &'a mut crate::W<REG> {
         self.variant(UdigldoEn::Dis)
     }
 }
-#[doc = "Field `SPARE` reader - 1:1\\]
-Spare bit"]
+#[doc = "Field `SPARE` reader - Internal. Only to be used through TI provided API."]
 pub type SpareR = crate::BitReader;
-#[doc = "Field `SPARE` writer - 1:1\\]
-Spare bit"]
+#[doc = "Field `SPARE` writer - Internal. Only to be used through TI provided API."]
 pub type SpareW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "4:2\\]
-DIGLDO ATB selection bits. This is used to enable test currents out from DIGLDO through ATEST.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum DigldoAtbsel {
-    #[doc = "4: 1/60 of output current"]
+    #[doc = "4: Internal. Only to be used through TI provided API."]
     Val4 = 4,
-    #[doc = "2: 1/120 of output current"]
+    #[doc = "2: Internal. Only to be used through TI provided API."]
     Val2 = 2,
-    #[doc = "1: 1/240 of output current"]
+    #[doc = "1: Internal. Only to be used through TI provided API."]
     Val1 = 1,
-    #[doc = "0: No currents out"]
+    #[doc = "0: Internal. Only to be used through TI provided API."]
     Val0 = 0,
 }
 impl From<DigldoAtbsel> for u8 {
@@ -88,8 +82,7 @@ impl crate::FieldSpec for DigldoAtbsel {
     type Ux = u8;
 }
 impl crate::IsEnum for DigldoAtbsel {}
-#[doc = "Field `DIGLDO_ATBSEL` reader - 4:2\\]
-DIGLDO ATB selection bits. This is used to enable test currents out from DIGLDO through ATEST."]
+#[doc = "Field `DIGLDO_ATBSEL` reader - Internal. Only to be used through TI provided API."]
 pub type DigldoAtbselR = crate::FieldReader<DigldoAtbsel>;
 impl DigldoAtbselR {
     #[doc = "Get enumerated values variant"]
@@ -103,68 +96,66 @@ impl DigldoAtbselR {
             _ => None,
         }
     }
-    #[doc = "1/60 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val4(&self) -> bool {
         *self == DigldoAtbsel::Val4
     }
-    #[doc = "1/120 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val2(&self) -> bool {
         *self == DigldoAtbsel::Val2
     }
-    #[doc = "1/240 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val1(&self) -> bool {
         *self == DigldoAtbsel::Val1
     }
-    #[doc = "No currents out"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val0(&self) -> bool {
         *self == DigldoAtbsel::Val0
     }
 }
-#[doc = "Field `DIGLDO_ATBSEL` writer - 4:2\\]
-DIGLDO ATB selection bits. This is used to enable test currents out from DIGLDO through ATEST."]
+#[doc = "Field `DIGLDO_ATBSEL` writer - Internal. Only to be used through TI provided API."]
 pub type DigldoAtbselW<'a, REG> = crate::FieldWriter<'a, REG, 3, DigldoAtbsel>;
 impl<'a, REG> DigldoAtbselW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "1/60 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val4(self) -> &'a mut crate::W<REG> {
         self.variant(DigldoAtbsel::Val4)
     }
-    #[doc = "1/120 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val2(self) -> &'a mut crate::W<REG> {
         self.variant(DigldoAtbsel::Val2)
     }
-    #[doc = "1/240 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val1(self) -> &'a mut crate::W<REG> {
         self.variant(DigldoAtbsel::Val1)
     }
-    #[doc = "No currents out"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val0(self) -> &'a mut crate::W<REG> {
         self.variant(DigldoAtbsel::Val0)
     }
 }
-#[doc = "6:5\\]
-UDIGLDO ATB selection bits. This is used to enable test currents out from UDIGLDO through ATEST.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum UdigldoAtbsel {
-    #[doc = "3: 3/10 of output current"]
+    #[doc = "3: Internal. Only to be used through TI provided API."]
     Val3 = 3,
-    #[doc = "2: 1/5 of output current"]
+    #[doc = "2: Internal. Only to be used through TI provided API."]
     Val2 = 2,
-    #[doc = "1: 1/10 of output current"]
+    #[doc = "1: Internal. Only to be used through TI provided API."]
     Val1 = 1,
-    #[doc = "0: No currents out"]
+    #[doc = "0: Internal. Only to be used through TI provided API."]
     Val0 = 0,
 }
 impl From<UdigldoAtbsel> for u8 {
@@ -177,8 +168,7 @@ impl crate::FieldSpec for UdigldoAtbsel {
     type Ux = u8;
 }
 impl crate::IsEnum for UdigldoAtbsel {}
-#[doc = "Field `UDIGLDO_ATBSEL` reader - 6:5\\]
-UDIGLDO ATB selection bits. This is used to enable test currents out from UDIGLDO through ATEST."]
+#[doc = "Field `UDIGLDO_ATBSEL` reader - Internal. Only to be used through TI provided API."]
 pub type UdigldoAtbselR = crate::FieldReader<UdigldoAtbsel>;
 impl UdigldoAtbselR {
     #[doc = "Get enumerated values variant"]
@@ -192,68 +182,66 @@ impl UdigldoAtbselR {
             _ => unreachable!(),
         }
     }
-    #[doc = "3/10 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val3(&self) -> bool {
         *self == UdigldoAtbsel::Val3
     }
-    #[doc = "1/5 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val2(&self) -> bool {
         *self == UdigldoAtbsel::Val2
     }
-    #[doc = "1/10 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val1(&self) -> bool {
         *self == UdigldoAtbsel::Val1
     }
-    #[doc = "No currents out"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_val0(&self) -> bool {
         *self == UdigldoAtbsel::Val0
     }
 }
-#[doc = "Field `UDIGLDO_ATBSEL` writer - 6:5\\]
-UDIGLDO ATB selection bits. This is used to enable test currents out from UDIGLDO through ATEST."]
+#[doc = "Field `UDIGLDO_ATBSEL` writer - Internal. Only to be used through TI provided API."]
 pub type UdigldoAtbselW<'a, REG> = crate::FieldWriter<'a, REG, 2, UdigldoAtbsel, crate::Safe>;
 impl<'a, REG> UdigldoAtbselW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "3/10 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val3(self) -> &'a mut crate::W<REG> {
         self.variant(UdigldoAtbsel::Val3)
     }
-    #[doc = "1/5 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val2(self) -> &'a mut crate::W<REG> {
         self.variant(UdigldoAtbsel::Val2)
     }
-    #[doc = "1/10 of output current"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val1(self) -> &'a mut crate::W<REG> {
         self.variant(UdigldoAtbsel::Val1)
     }
-    #[doc = "No currents out"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn val0(self) -> &'a mut crate::W<REG> {
         self.variant(UdigldoAtbsel::Val0)
     }
 }
-#[doc = "9:7\\]
-SOC LDO ATB selection bits.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum SocldoAtbsel {
-    #[doc = "4: Connect VDD_AON"]
+    #[doc = "4: Internal. Only to be used through TI provided API."]
     VddAon = 4,
-    #[doc = "2: Connect reference amplifier output in SOC LDO"]
+    #[doc = "2: Internal. Only to be used through TI provided API."]
     SocldoVrefAmpOut = 2,
-    #[doc = "1: Connect selected LDO current output"]
+    #[doc = "1: Internal. Only to be used through TI provided API."]
     SocldoItest = 1,
-    #[doc = "0: No test muxes connected"]
+    #[doc = "0: Internal. Only to be used through TI provided API."]
     Nc = 0,
 }
 impl From<SocldoAtbsel> for u8 {
@@ -266,8 +254,7 @@ impl crate::FieldSpec for SocldoAtbsel {
     type Ux = u8;
 }
 impl crate::IsEnum for SocldoAtbsel {}
-#[doc = "Field `SOCLDO_ATBSEL` reader - 9:7\\]
-SOC LDO ATB selection bits."]
+#[doc = "Field `SOCLDO_ATBSEL` reader - Internal. Only to be used through TI provided API."]
 pub type SocldoAtbselR = crate::FieldReader<SocldoAtbsel>;
 impl SocldoAtbselR {
     #[doc = "Get enumerated values variant"]
@@ -281,63 +268,61 @@ impl SocldoAtbselR {
             _ => None,
         }
     }
-    #[doc = "Connect VDD_AON"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_vdd_aon(&self) -> bool {
         *self == SocldoAtbsel::VddAon
     }
-    #[doc = "Connect reference amplifier output in SOC LDO"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_socldo_vref_amp_out(&self) -> bool {
         *self == SocldoAtbsel::SocldoVrefAmpOut
     }
-    #[doc = "Connect selected LDO current output"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_socldo_itest(&self) -> bool {
         *self == SocldoAtbsel::SocldoItest
     }
-    #[doc = "No test muxes connected"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_nc(&self) -> bool {
         *self == SocldoAtbsel::Nc
     }
 }
-#[doc = "Field `SOCLDO_ATBSEL` writer - 9:7\\]
-SOC LDO ATB selection bits."]
+#[doc = "Field `SOCLDO_ATBSEL` writer - Internal. Only to be used through TI provided API."]
 pub type SocldoAtbselW<'a, REG> = crate::FieldWriter<'a, REG, 3, SocldoAtbsel>;
 impl<'a, REG> SocldoAtbselW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "Connect VDD_AON"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn vdd_aon(self) -> &'a mut crate::W<REG> {
         self.variant(SocldoAtbsel::VddAon)
     }
-    #[doc = "Connect reference amplifier output in SOC LDO"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn socldo_vref_amp_out(self) -> &'a mut crate::W<REG> {
         self.variant(SocldoAtbsel::SocldoVrefAmpOut)
     }
-    #[doc = "Connect selected LDO current output"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn socldo_itest(self) -> &'a mut crate::W<REG> {
         self.variant(SocldoAtbsel::SocldoItest)
     }
-    #[doc = "No test muxes connected"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn nc(self) -> &'a mut crate::W<REG> {
         self.variant(SocldoAtbsel::Nc)
     }
 }
-#[doc = "10:10\\]
-SOC LDO current test mode enable bit. Needs to be enabled for DIGLDO and UDIGLDO output current testing.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum SocldoItesten {
-    #[doc = "1: Enable"]
+    #[doc = "1: Internal. Only to be used through TI provided API."]
     En = 1,
-    #[doc = "0: Disable"]
+    #[doc = "0: Internal. Only to be used through TI provided API."]
     Dis = 0,
 }
 impl From<SocldoItesten> for bool {
@@ -346,8 +331,7 @@ impl From<SocldoItesten> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SOCLDO_ITESTEN` reader - 10:10\\]
-SOC LDO current test mode enable bit. Needs to be enabled for DIGLDO and UDIGLDO output current testing."]
+#[doc = "Field `SOCLDO_ITESTEN` reader - Internal. Only to be used through TI provided API."]
 pub type SocldoItestenR = crate::BitReader<SocldoItesten>;
 impl SocldoItestenR {
     #[doc = "Get enumerated values variant"]
@@ -358,127 +342,169 @@ impl SocldoItestenR {
             false => SocldoItesten::Dis,
         }
     }
-    #[doc = "Enable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_en(&self) -> bool {
         *self == SocldoItesten::En
     }
-    #[doc = "Disable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn is_dis(&self) -> bool {
         *self == SocldoItesten::Dis
     }
 }
-#[doc = "Field `SOCLDO_ITESTEN` writer - 10:10\\]
-SOC LDO current test mode enable bit. Needs to be enabled for DIGLDO and UDIGLDO output current testing."]
+#[doc = "Field `SOCLDO_ITESTEN` writer - Internal. Only to be used through TI provided API."]
 pub type SocldoItestenW<'a, REG> = crate::BitWriter<'a, REG, SocldoItesten>;
 impl<'a, REG> SocldoItestenW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Enable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn en(self) -> &'a mut crate::W<REG> {
         self.variant(SocldoItesten::En)
     }
-    #[doc = "Disable"]
+    #[doc = "Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn dis(self) -> &'a mut crate::W<REG> {
         self.variant(SocldoItesten::Dis)
     }
 }
-#[doc = "Field `RESERVED11` reader - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved11R = crate::FieldReader<u32>;
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum LowIpeakDis {
+    #[doc = "1: Internal. Only to be used through TI provided API."]
+    Set = 1,
+    #[doc = "0: Internal. Only to be used through TI provided API."]
+    Clr = 0,
+}
+impl From<LowIpeakDis> for bool {
+    #[inline(always)]
+    fn from(variant: LowIpeakDis) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `LOW_IPEAK_DIS` reader - Internal. Only to be used through TI provided API."]
+pub type LowIpeakDisR = crate::BitReader<LowIpeakDis>;
+impl LowIpeakDisR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> LowIpeakDis {
+        match self.bits {
+            true => LowIpeakDis::Set,
+            false => LowIpeakDis::Clr,
+        }
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_set(&self) -> bool {
+        *self == LowIpeakDis::Set
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn is_clr(&self) -> bool {
+        *self == LowIpeakDis::Clr
+    }
+}
+#[doc = "Field `LOW_IPEAK_DIS` writer - Internal. Only to be used through TI provided API."]
+pub type LowIpeakDisW<'a, REG> = crate::BitWriter<'a, REG, LowIpeakDis>;
+impl<'a, REG> LowIpeakDisW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn set_(self) -> &'a mut crate::W<REG> {
+        self.variant(LowIpeakDis::Set)
+    }
+    #[doc = "Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub fn clr(self) -> &'a mut crate::W<REG> {
+        self.variant(LowIpeakDis::Clr)
+    }
+}
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Enable UDIGLDO"]
+    #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn udigldo_en(&self) -> UdigldoEnR {
         UdigldoEnR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Spare bit"]
+    #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn spare(&self) -> SpareR {
         SpareR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bits 2:4 - 4:2\\]
-DIGLDO ATB selection bits. This is used to enable test currents out from DIGLDO through ATEST."]
+    #[doc = "Bits 2:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn digldo_atbsel(&self) -> DigldoAtbselR {
         DigldoAtbselR::new(((self.bits >> 2) & 7) as u8)
     }
-    #[doc = "Bits 5:6 - 6:5\\]
-UDIGLDO ATB selection bits. This is used to enable test currents out from UDIGLDO through ATEST."]
+    #[doc = "Bits 5:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn udigldo_atbsel(&self) -> UdigldoAtbselR {
         UdigldoAtbselR::new(((self.bits >> 5) & 3) as u8)
     }
-    #[doc = "Bits 7:9 - 9:7\\]
-SOC LDO ATB selection bits."]
+    #[doc = "Bits 7:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn socldo_atbsel(&self) -> SocldoAtbselR {
         SocldoAtbselR::new(((self.bits >> 7) & 7) as u8)
     }
-    #[doc = "Bit 10 - 10:10\\]
-SOC LDO current test mode enable bit. Needs to be enabled for DIGLDO and UDIGLDO output current testing."]
+    #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn socldo_itesten(&self) -> SocldoItestenR {
         SocldoItestenR::new(((self.bits >> 10) & 1) != 0)
     }
-    #[doc = "Bits 11:31 - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
+    #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    pub fn reserved11(&self) -> Reserved11R {
-        Reserved11R::new((self.bits >> 11) & 0x001f_ffff)
+    pub fn low_ipeak_dis(&self) -> LowIpeakDisR {
+        LowIpeakDisR::new(((self.bits >> 11) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Enable UDIGLDO"]
+    #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn udigldo_en(&mut self) -> UdigldoEnW<Preg0Spec> {
         UdigldoEnW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Spare bit"]
+    #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn spare(&mut self) -> SpareW<Preg0Spec> {
         SpareW::new(self, 1)
     }
-    #[doc = "Bits 2:4 - 4:2\\]
-DIGLDO ATB selection bits. This is used to enable test currents out from DIGLDO through ATEST."]
+    #[doc = "Bits 2:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn digldo_atbsel(&mut self) -> DigldoAtbselW<Preg0Spec> {
         DigldoAtbselW::new(self, 2)
     }
-    #[doc = "Bits 5:6 - 6:5\\]
-UDIGLDO ATB selection bits. This is used to enable test currents out from UDIGLDO through ATEST."]
+    #[doc = "Bits 5:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn udigldo_atbsel(&mut self) -> UdigldoAtbselW<Preg0Spec> {
         UdigldoAtbselW::new(self, 5)
     }
-    #[doc = "Bits 7:9 - 9:7\\]
-SOC LDO ATB selection bits."]
+    #[doc = "Bits 7:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn socldo_atbsel(&mut self) -> SocldoAtbselW<Preg0Spec> {
         SocldoAtbselW::new(self, 7)
     }
-    #[doc = "Bit 10 - 10:10\\]
-SOC LDO current test mode enable bit. Needs to be enabled for DIGLDO and UDIGLDO output current testing."]
+    #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn socldo_itesten(&mut self) -> SocldoItestenW<Preg0Spec> {
         SocldoItestenW::new(self, 10)
     }
+    #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    #[must_use]
+    pub fn low_ipeak_dis(&mut self) -> LowIpeakDisW<Preg0Spec> {
+        LowIpeakDisW::new(self, 11)
+    }
 }
-#[doc = "PMU REG 0 register. Note: All bits in this register except UDIG_LDO_EN are write-protected based on global lock signal from SYS0 on production devices.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`preg0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`preg0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`preg0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`preg0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Preg0Spec;
 impl crate::RegisterSpec for Preg0Spec {
     type Ux = u32;

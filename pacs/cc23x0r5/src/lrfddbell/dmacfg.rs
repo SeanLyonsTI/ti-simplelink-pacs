@@ -2,8 +2,7 @@
 pub type R = crate::R<DmacfgSpec>;
 #[doc = "Register `DMACFG` writer"]
 pub type W = crate::W<DmacfgSpec>;
-#[doc = "0:0\\]
-Enables the DMA interface\n\nValue on reset: 0"]
+#[doc = "Enables the DMA interface\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum En {
     #[doc = "1: Enable DMA interface. The triggers are able to give activity on the interface"]
@@ -17,8 +16,7 @@ impl From<En> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EN` reader - 0:0\\]
-Enables the DMA interface"]
+#[doc = "Field `EN` reader - Enables the DMA interface"]
 pub type EnR = crate::BitReader<En>;
 impl EnR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl EnR {
         *self == En::Off
     }
 }
-#[doc = "Field `EN` writer - 0:0\\]
-Enables the DMA interface"]
+#[doc = "Field `EN` writer - Enables the DMA interface"]
 pub type EnW<'a, REG> = crate::BitWriter<'a, REG, En>;
 impl<'a, REG> EnW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(En::Off)
     }
 }
-#[doc = "2:1\\]
-Select DMA trigger source\n\nValue on reset: 0"]
+#[doc = "Select DMA trigger source\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Trigsrc {
@@ -82,8 +78,7 @@ impl crate::FieldSpec for Trigsrc {
     type Ux = u8;
 }
 impl crate::IsEnum for Trigsrc {}
-#[doc = "Field `TRIGSRC` reader - 2:1\\]
-Select DMA trigger source"]
+#[doc = "Field `TRIGSRC` reader - Select DMA trigger source"]
 pub type TrigsrcR = crate::FieldReader<Trigsrc>;
 impl TrigsrcR {
     #[doc = "Get enumerated values variant"]
@@ -118,8 +113,7 @@ impl TrigsrcR {
         *self == Trigsrc::Pbefw
     }
 }
-#[doc = "Field `TRIGSRC` writer - 2:1\\]
-Select DMA trigger source"]
+#[doc = "Field `TRIGSRC` writer - Select DMA trigger source"]
 pub type TrigsrcW<'a, REG> = crate::FieldWriter<'a, REG, 2, Trigsrc, crate::Safe>;
 impl<'a, REG> TrigsrcW<'a, REG>
 where
@@ -147,39 +141,26 @@ where
         self.variant(Trigsrc::Pbefw)
     }
 }
-#[doc = "Field `RESERVED3` reader - 31:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved3R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Enables the DMA interface"]
+    #[doc = "Bit 0 - Enables the DMA interface"]
     #[inline(always)]
     pub fn en(&self) -> EnR {
         EnR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:2 - 2:1\\]
-Select DMA trigger source"]
+    #[doc = "Bits 1:2 - Select DMA trigger source"]
     #[inline(always)]
     pub fn trigsrc(&self) -> TrigsrcR {
         TrigsrcR::new(((self.bits >> 1) & 3) as u8)
     }
-    #[doc = "Bits 3:31 - 31:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new((self.bits >> 3) & 0x1fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Enables the DMA interface"]
+    #[doc = "Bit 0 - Enables the DMA interface"]
     #[inline(always)]
     #[must_use]
     pub fn en(&mut self) -> EnW<DmacfgSpec> {
         EnW::new(self, 0)
     }
-    #[doc = "Bits 1:2 - 2:1\\]
-Select DMA trigger source"]
+    #[doc = "Bits 1:2 - Select DMA trigger source"]
     #[inline(always)]
     #[must_use]
     pub fn trigsrc(&mut self) -> TrigsrcW<DmacfgSpec> {

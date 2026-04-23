@@ -2,8 +2,7 @@
 pub type R = crate::R<ImaskSpec>;
 #[doc = "Register `IMASK` writer"]
 pub type W = crate::W<ImaskSpec>;
-#[doc = "0:0\\]
-Channel 0 Event Interrupt Mask.\n\nValue on reset: 0"]
+#[doc = "Channel 0 Event Interrupt Mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ev0 {
     #[doc = "1: Enable Interrrupt Mask"]
@@ -17,8 +16,7 @@ impl From<Ev0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EV0` reader - 0:0\\]
-Channel 0 Event Interrupt Mask."]
+#[doc = "Field `EV0` reader - Channel 0 Event Interrupt Mask."]
 pub type Ev0R = crate::BitReader<Ev0>;
 impl Ev0R {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl Ev0R {
         *self == Ev0::Dis
     }
 }
-#[doc = "Field `EV0` writer - 0:0\\]
-Channel 0 Event Interrupt Mask."]
+#[doc = "Field `EV0` writer - Channel 0 Event Interrupt Mask."]
 pub type Ev0W<'a, REG> = crate::BitWriter<'a, REG, Ev0>;
 impl<'a, REG> Ev0W<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Ev0::Dis)
     }
 }
-#[doc = "1:1\\]
-Channel 1 Event Interrupt Mask.\n\nValue on reset: 0"]
+#[doc = "Channel 1 Event Interrupt Mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ev1 {
     #[doc = "1: Enable Interrrupt Mask"]
@@ -73,8 +69,7 @@ impl From<Ev1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EV1` reader - 1:1\\]
-Channel 1 Event Interrupt Mask."]
+#[doc = "Field `EV1` reader - Channel 1 Event Interrupt Mask."]
 pub type Ev1R = crate::BitReader<Ev1>;
 impl Ev1R {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl Ev1R {
         *self == Ev1::Dis
     }
 }
-#[doc = "Field `EV1` writer - 1:1\\]
-Channel 1 Event Interrupt Mask."]
+#[doc = "Field `EV1` writer - Channel 1 Event Interrupt Mask."]
 pub type Ev1W<'a, REG> = crate::BitWriter<'a, REG, Ev1>;
 impl<'a, REG> Ev1W<'a, REG>
 where
@@ -114,39 +108,26 @@ where
         self.variant(Ev1::Dis)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Channel 0 Event Interrupt Mask."]
+    #[doc = "Bit 0 - Channel 0 Event Interrupt Mask."]
     #[inline(always)]
     pub fn ev0(&self) -> Ev0R {
         Ev0R::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Channel 1 Event Interrupt Mask."]
+    #[doc = "Bit 1 - Channel 1 Event Interrupt Mask."]
     #[inline(always)]
     pub fn ev1(&self) -> Ev1R {
         Ev1R::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Channel 0 Event Interrupt Mask."]
+    #[doc = "Bit 0 - Channel 0 Event Interrupt Mask."]
     #[inline(always)]
     #[must_use]
     pub fn ev0(&mut self) -> Ev0W<ImaskSpec> {
         Ev0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Channel 1 Event Interrupt Mask."]
+    #[doc = "Bit 1 - Channel 1 Event Interrupt Mask."]
     #[inline(always)]
     #[must_use]
     pub fn ev1(&mut self) -> Ev1W<ImaskSpec> {

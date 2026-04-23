@@ -1,50 +1,28 @@
 #[doc = "Register `TEMP` reader"]
 pub type R = crate::R<TempSpec>;
-#[doc = "Register `TEMP` writer"]
-pub type W = crate::W<TempSpec>;
-#[doc = "Field `RESERVED0` reader - 7:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved0R = crate::FieldReader;
-#[doc = "Field `INT` reader - 16:8\\]
-Integer part (signed) of temperature value. Total value = INTEGER + FRACTIONAL 2's complement encoding 0x100: Min value 0x1D8: -40C 0x1FF: -1C 0x00: 0C 0x1B: 27C 0x55: 85C 0xFF: Max value"]
+#[doc = "Field `FRAC` reader - Fractional part of temperature value. Total value = INT + FRAC The encoding is an extension of the 2's complement encoding. 00: 0.0°C 01: 0.25°C 10: 0.5°C 11: 0.75°C For example: 000000001,00 = ( 1+0,00) = 1,00 000000000,11 = ( 0+0,75) = 0,75 000000000,10 = ( 0+0,50) = 0,50 000000000,01 = ( 0+0,25) = 0,25 000000000,00 = ( 0+0,00) = 0,00 111111111,11 = (-1+0,75) = -0,25 111111111,10 = (-1+0,50) = -0,50 111111111,01 = (-1+0,25) = -0,75 111111111,00 = (-1+0,00) = -1,00 111111110,11 = (-2+0,75) = -1,25"]
+pub type FracR = crate::FieldReader;
+#[doc = "Field `INT` reader - Integer part of temperature value (signed) Total value = INT + FRAC 2's complement encoding 0x100: Min value (-256°C) 0x1D8: -40°C 0x1FF: -1°C 0x00: 0°C 0x1B: 27°C 0x55: 85°C 0xFF: Max value (255°C)"]
 pub type IntR = crate::FieldReader<u16>;
-#[doc = "Field `RESERVED17` reader - 31:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved17R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
+    #[doc = "Bits 6:7 - Fractional part of temperature value. Total value = INT + FRAC The encoding is an extension of the 2's complement encoding. 00: 0.0°C 01: 0.25°C 10: 0.5°C 11: 0.75°C For example: 000000001,00 = ( 1+0,00) = 1,00 000000000,11 = ( 0+0,75) = 0,75 000000000,10 = ( 0+0,50) = 0,50 000000000,01 = ( 0+0,25) = 0,25 000000000,00 = ( 0+0,00) = 0,00 111111111,11 = (-1+0,75) = -0,25 111111111,10 = (-1+0,50) = -0,50 111111111,01 = (-1+0,25) = -0,75 111111111,00 = (-1+0,00) = -1,00 111111110,11 = (-2+0,75) = -1,25"]
     #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new((self.bits & 0xff) as u8)
+    pub fn frac(&self) -> FracR {
+        FracR::new(((self.bits >> 6) & 3) as u8)
     }
-    #[doc = "Bits 8:16 - 16:8\\]
-Integer part (signed) of temperature value. Total value = INTEGER + FRACTIONAL 2's complement encoding 0x100: Min value 0x1D8: -40C 0x1FF: -1C 0x00: 0C 0x1B: 27C 0x55: 85C 0xFF: Max value"]
+    #[doc = "Bits 8:16 - Integer part of temperature value (signed) Total value = INT + FRAC 2's complement encoding 0x100: Min value (-256°C) 0x1D8: -40°C 0x1FF: -1°C 0x00: 0°C 0x1B: 27°C 0x55: 85°C 0xFF: Max value (255°C)"]
     #[inline(always)]
     pub fn int(&self) -> IntR {
         IntR::new(((self.bits >> 8) & 0x01ff) as u16)
     }
-    #[doc = "Bits 17:31 - 31:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved17(&self) -> Reserved17R {
-        Reserved17R::new(((self.bits >> 17) & 0x7fff) as u16)
-    }
 }
-impl W {}
-#[doc = "Temperature Last Measured Temperature in Degrees Celsius This register may be read while TEMPUPD.STAT = 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`temp::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`temp::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Last measured Temperature in Degree Celsius This register should be read when TEMPUPD.STA = 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`temp::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TempSpec;
 impl crate::RegisterSpec for TempSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`temp::R`](R) reader structure"]
 impl crate::Readable for TempSpec {}
-#[doc = "`write(|w| ..)` method takes [`temp::W`](W) writer structure"]
-impl crate::Writable for TempSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets TEMP to value 0"]
 impl crate::Resettable for TempSpec {
     const RESET_VALUE: u32 = 0;

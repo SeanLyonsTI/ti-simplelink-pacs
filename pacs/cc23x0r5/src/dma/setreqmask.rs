@@ -2,55 +2,42 @@
 pub type R = crate::R<SetreqmaskSpec>;
 #[doc = "Register `SETREQMASK` writer"]
 pub type W = crate::W<SetreqmaskSpec>;
-#[doc = "Field `CHNLS` reader - 7:0\\]
-Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
+#[doc = "Field `CHNLS` reader - Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
 = 0: External requests are enabled for channel Ch. Bit \\[Ch\\]
 = 1: External requests are disabled for channel Ch. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARREQMASK.CHNLS to enable uDMA requests. Bit \\[Ch\\]
-= 1: Disables uDMA burst request channel \\[C\\]
-and uDMA single request channel \\[C\\]
+= 1: Disables uDMA burst request channel \\[Ch\\]
+and uDMA single request channel \\[Ch\\]
 input from generating uDMA requests. Writing to a bit where a uDMA channel is not implemented has no effect"]
 pub type ChnlsR = crate::FieldReader;
-#[doc = "Field `CHNLS` writer - 7:0\\]
-Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
+#[doc = "Field `CHNLS` writer - Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
 = 0: External requests are enabled for channel Ch. Bit \\[Ch\\]
 = 1: External requests are disabled for channel Ch. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARREQMASK.CHNLS to enable uDMA requests. Bit \\[Ch\\]
-= 1: Disables uDMA burst request channel \\[C\\]
-and uDMA single request channel \\[C\\]
+= 1: Disables uDMA burst request channel \\[Ch\\]
+and uDMA single request channel \\[Ch\\]
 input from generating uDMA requests. Writing to a bit where a uDMA channel is not implemented has no effect"]
 pub type ChnlsW<'a, REG> = crate::FieldWriter<'a, REG, 8>;
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved8R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
+    #[doc = "Bits 0:7 - Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
 = 0: External requests are enabled for channel Ch. Bit \\[Ch\\]
 = 1: External requests are disabled for channel Ch. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARREQMASK.CHNLS to enable uDMA requests. Bit \\[Ch\\]
-= 1: Disables uDMA burst request channel \\[C\\]
-and uDMA single request channel \\[C\\]
+= 1: Disables uDMA burst request channel \\[Ch\\]
+and uDMA single request channel \\[Ch\\]
 input from generating uDMA requests. Writing to a bit where a uDMA channel is not implemented has no effect"]
     #[inline(always)]
     pub fn chnls(&self) -> ChnlsR {
         ChnlsR::new((self.bits & 0xff) as u8)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:7 - 7:0\\]
-Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
+    #[doc = "Bits 0:7 - Returns the burst and single request mask status, or disables the corresponding channel from generating uDMA requests. Read as: Bit \\[Ch\\]
 = 0: External requests are enabled for channel Ch. Bit \\[Ch\\]
 = 1: External requests are disabled for channel Ch. Write as: Bit \\[Ch\\]
 = 0: No effect. Use the CLEARREQMASK.CHNLS to enable uDMA requests. Bit \\[Ch\\]
-= 1: Disables uDMA burst request channel \\[C\\]
-and uDMA single request channel \\[C\\]
+= 1: Disables uDMA burst request channel \\[Ch\\]
+and uDMA single request channel \\[Ch\\]
 input from generating uDMA requests. Writing to a bit where a uDMA channel is not implemented has no effect"]
     #[inline(always)]
     #[must_use]

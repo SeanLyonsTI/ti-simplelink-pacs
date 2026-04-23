@@ -10,39 +10,55 @@ pub struct RegisterBlock {
     iclr: Iclr,
     imset: Imset,
     imclr: Imclr,
-    _reserved8: [u8; 0x24],
+    _reserved8: [u8; 0x20],
+    hfoscctl: Hfoscctl,
     hfxtctl: Hfxtctl,
-    _reserved9: [u8; 0x04],
+    _reserved10: [u8; 0x04],
     lfoscctl: Lfoscctl,
     lfxtctl: Lfxtctl,
     lfqualctl: Lfqualctl,
     lfincctl: Lfincctl,
     lfincovr: Lfincovr,
-    _reserved14: [u8; 0x04],
+    ampadcctl: Ampadcctl,
     hftrackctl: Hftrackctl,
-    _reserved15: [u8; 0x04],
+    ldoctl: Ldoctl,
     nabiasctl: Nabiasctl,
     lfmonctl: Lfmonctl,
-    _reserved17: [u8; 0x0c],
+    _reserved20: [u8; 0x0c],
     lfclksel: Lfclksel,
-    _reserved18: [u8; 0x04],
+    tdcclksel: Tdcclksel,
     adcclksel: Adcclksel,
-    _reserved19: [u8; 0x14],
+    _reserved23: [u8; 0x14],
     lfclkstat: Lfclkstat,
     hfxtstat: Hfxtstat,
-    _reserved21: [u8; 0x04],
+    ampadcstat: Ampadcstat,
     trackstat: Trackstat,
     ampstat: Ampstat,
-    _reserved23: [u8; 0x14],
+    _reserved28: [u8; 0x0c],
+    atbctl0: Atbctl0,
+    atbctl1: Atbctl1,
     dtbctl: Dtbctl,
-    _reserved24: [u8; 0x0c],
+    _reserved31: [u8; 0x04],
+    trim0: Trim0,
+    trim1: Trim1,
     hfxtinit: Hfxtinit,
     hfxttarg: Hfxttarg,
     hfxtdyn: Hfxtdyn,
     ampcfg0: Ampcfg0,
     ampcfg1: Ampcfg1,
     loopcfg: Loopcfg,
-    _reserved30: [u8; 0x01d0],
+    _reserved39: [u8; 0xd0],
+    tdcctl: Tdcctl,
+    tdcstat: Tdcstat,
+    tdcresult: Tdcresult,
+    tdcsatcfg: Tdcsatcfg,
+    tdctrigsrc: Tdctrigsrc,
+    tdctrigcnt: Tdctrigcnt,
+    tdctrigcntload: Tdctrigcntload,
+    tdctrigcntcfg: Tdctrigcntcfg,
+    tdcprectl: Tdcprectl,
+    tdcprecntr: Tdcprecntr,
+    _reserved49: [u8; 0xd8],
     wdtcnt: Wdtcnt,
     wdttest: Wdttest,
     wdtlock: Wdtlock,
@@ -89,6 +105,11 @@ registers. A flag set in this register can be cleared by writing 1 to the corres
     pub const fn imclr(&self) -> &Imclr {
         &self.imclr
     }
+    #[doc = "0x80 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn hfoscctl(&self) -> &Hfoscctl {
+        &self.hfoscctl
+    }
     #[doc = "0x84 - High frequency crystal control"]
     #[inline(always)]
     pub const fn hfxtctl(&self) -> &Hfxtctl {
@@ -119,10 +140,20 @@ registers. A flag set in this register can be cleared by writing 1 to the corres
     pub const fn lfincovr(&self) -> &Lfincovr {
         &self.lfincovr
     }
+    #[doc = "0xa0 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn ampadcctl(&self) -> &Ampadcctl {
+        &self.ampadcctl
+    }
     #[doc = "0xa4 - High frequency tracking loop control"]
     #[inline(always)]
     pub const fn hftrackctl(&self) -> &Hftrackctl {
         &self.hftrackctl
+    }
+    #[doc = "0xa8 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn ldoctl(&self) -> &Ldoctl {
+        &self.ldoctl
     }
     #[doc = "0xac - Nanoamp-bias control"]
     #[inline(always)]
@@ -139,6 +170,11 @@ registers. A flag set in this register can be cleared by writing 1 to the corres
     pub const fn lfclksel(&self) -> &Lfclksel {
         &self.lfclksel
     }
+    #[doc = "0xc4 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdcclksel(&self) -> &Tdcclksel {
+        &self.tdcclksel
+    }
     #[doc = "0xc8 - ADC clock selection"]
     #[inline(always)]
     pub const fn adcclksel(&self) -> &Adcclksel {
@@ -154,6 +190,11 @@ registers. A flag set in this register can be cleared by writing 1 to the corres
     pub const fn hfxtstat(&self) -> &Hfxtstat {
         &self.hfxtstat
     }
+    #[doc = "0xe8 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn ampadcstat(&self) -> &Ampadcstat {
+        &self.ampadcstat
+    }
     #[doc = "0xec - HFOSC tracking loop status information"]
     #[inline(always)]
     pub const fn trackstat(&self) -> &Trackstat {
@@ -164,10 +205,30 @@ registers. A flag set in this register can be cleared by writing 1 to the corres
     pub const fn ampstat(&self) -> &Ampstat {
         &self.ampstat
     }
+    #[doc = "0x100 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn atbctl0(&self) -> &Atbctl0 {
+        &self.atbctl0
+    }
+    #[doc = "0x104 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn atbctl1(&self) -> &Atbctl1 {
+        &self.atbctl1
+    }
     #[doc = "0x108 - Digital test bus mux control"]
     #[inline(always)]
     pub const fn dtbctl(&self) -> &Dtbctl {
         &self.dtbctl
+    }
+    #[doc = "0x110 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn trim0(&self) -> &Trim0 {
+        &self.trim0
+    }
+    #[doc = "0x114 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn trim1(&self) -> &Trim1 {
+        &self.trim1
     }
     #[doc = "0x118 - Initial values for HFXT ramping"]
     #[inline(always)]
@@ -199,6 +260,56 @@ registers. A flag set in this register can be cleared by writing 1 to the corres
     pub const fn loopcfg(&self) -> &Loopcfg {
         &self.loopcfg
     }
+    #[doc = "0x200 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdcctl(&self) -> &Tdcctl {
+        &self.tdcctl
+    }
+    #[doc = "0x204 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdcstat(&self) -> &Tdcstat {
+        &self.tdcstat
+    }
+    #[doc = "0x208 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdcresult(&self) -> &Tdcresult {
+        &self.tdcresult
+    }
+    #[doc = "0x20c - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdcsatcfg(&self) -> &Tdcsatcfg {
+        &self.tdcsatcfg
+    }
+    #[doc = "0x210 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdctrigsrc(&self) -> &Tdctrigsrc {
+        &self.tdctrigsrc
+    }
+    #[doc = "0x214 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdctrigcnt(&self) -> &Tdctrigcnt {
+        &self.tdctrigcnt
+    }
+    #[doc = "0x218 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdctrigcntload(&self) -> &Tdctrigcntload {
+        &self.tdctrigcntload
+    }
+    #[doc = "0x21c - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdctrigcntcfg(&self) -> &Tdctrigcntcfg {
+        &self.tdctrigcntcfg
+    }
+    #[doc = "0x220 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdcprectl(&self) -> &Tdcprectl {
+        &self.tdcprectl
+    }
+    #[doc = "0x224 - Internal. Only to be used through TI provided API."]
+    #[inline(always)]
+    pub const fn tdcprecntr(&self) -> &Tdcprecntr {
+        &self.tdcprecntr
+    }
     #[doc = "0x300 - WDT counter value register"]
     #[inline(always)]
     pub const fn wdtcnt(&self) -> &Wdtcnt {
@@ -215,7 +326,7 @@ registers. A flag set in this register can be cleared by writing 1 to the corres
         &self.wdtlock
     }
 }
-#[doc = "DESC (rw) register accessor: Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`desc::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
+#[doc = "DESC (r) register accessor: Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
 module"]
 #[doc(alias = "DESC")]
 pub type Desc = crate::Reg<desc::DescSpec>;
@@ -227,14 +338,14 @@ module"]
 pub type Imask = crate::Reg<imask::ImaskSpec>;
 #[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1."]
 pub mod imask;
-#[doc = "RIS (rw) register accessor: Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ris::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ris`]
+#[doc = "RIS (r) register accessor: Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ris`]
 module"]
 #[doc(alias = "RIS")]
 pub type Ris = crate::Reg<ris::RisSpec>;
 #[doc = "Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit."]
 pub mod ris;
-#[doc = "MIS (rw) register accessor: Masked interrupt status. This register is simply a bitwise AND of the contents of IMASK and RIS.*\\]
-registers. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mis::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mis::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mis`]
+#[doc = "MIS (r) register accessor: Masked interrupt status. This register is simply a bitwise AND of the contents of IMASK and RIS.*\\]
+registers. A flag set in this register can be cleared by writing 1 to the corresponding ICLR register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mis::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mis`]
 module"]
 #[doc(alias = "MIS")]
 pub type Mis = crate::Reg<mis::MisSpec>;
@@ -247,24 +358,30 @@ module"]
 pub type Iset = crate::Reg<iset::IsetSpec>;
 #[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set."]
 pub mod iset;
-#[doc = "ICLR (rw) register accessor: Interrupt clear register. This register allows software to clear interrupts. Writing a 1 to a bit in this register will clear the event and the corresponding RIS bit also gets cleared. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets cleared.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iclr::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iclr::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iclr`]
+#[doc = "ICLR (w) register accessor: Interrupt clear register. This register allows software to clear interrupts. Writing a 1 to a bit in this register will clear the event and the corresponding RIS bit also gets cleared. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets cleared.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iclr`]
 module"]
 #[doc(alias = "ICLR")]
 pub type Iclr = crate::Reg<iclr::IclrSpec>;
 #[doc = "Interrupt clear register. This register allows software to clear interrupts. Writing a 1 to a bit in this register will clear the event and the corresponding RIS bit also gets cleared. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets cleared."]
 pub mod iclr;
-#[doc = "IMSET (rw) register accessor: Interrupt mask set register. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imset::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imset::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imset`]
+#[doc = "IMSET (w) register accessor: Interrupt mask set register. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imset::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imset`]
 module"]
 #[doc(alias = "IMSET")]
 pub type Imset = crate::Reg<imset::ImsetSpec>;
 #[doc = "Interrupt mask set register. Writing a 1 to a bit in this register will set the corresponding IMASK bit."]
 pub mod imset;
-#[doc = "IMCLR (rw) register accessor: Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imclr::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imclr`]
+#[doc = "IMCLR (w) register accessor: Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imclr`]
 module"]
 #[doc(alias = "IMCLR")]
 pub type Imclr = crate::Reg<imclr::ImclrSpec>;
 #[doc = "Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit."]
 pub mod imclr;
+#[doc = "HFOSCCTL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfoscctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfoscctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@hfoscctl`]
+module"]
+#[doc(alias = "HFOSCCTL")]
+pub type Hfoscctl = crate::Reg<hfoscctl::HfoscctlSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod hfoscctl;
 #[doc = "HFXTCTL (rw) register accessor: High frequency crystal control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxtctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@hfxtctl`]
 module"]
 #[doc(alias = "HFXTCTL")]
@@ -301,12 +418,24 @@ module"]
 pub type Lfincovr = crate::Reg<lfincovr::LfincovrSpec>;
 #[doc = "Low frequency time increment override control"]
 pub mod lfincovr;
+#[doc = "AMPADCCTL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampadcctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ampadcctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ampadcctl`]
+module"]
+#[doc(alias = "AMPADCCTL")]
+pub type Ampadcctl = crate::Reg<ampadcctl::AmpadcctlSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod ampadcctl;
 #[doc = "HFTRACKCTL (rw) register accessor: High frequency tracking loop control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hftrackctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hftrackctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@hftrackctl`]
 module"]
 #[doc(alias = "HFTRACKCTL")]
 pub type Hftrackctl = crate::Reg<hftrackctl::HftrackctlSpec>;
 #[doc = "High frequency tracking loop control"]
 pub mod hftrackctl;
+#[doc = "LDOCTL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ldoctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ldoctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ldoctl`]
+module"]
+#[doc(alias = "LDOCTL")]
+pub type Ldoctl = crate::Reg<ldoctl::LdoctlSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod ldoctl;
 #[doc = "NABIASCTL (rw) register accessor: Nanoamp-bias control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`nabiasctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`nabiasctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@nabiasctl`]
 module"]
 #[doc(alias = "NABIASCTL")]
@@ -325,42 +454,78 @@ module"]
 pub type Lfclksel = crate::Reg<lfclksel::LfclkselSpec>;
 #[doc = "Low frequency clock selection"]
 pub mod lfclksel;
+#[doc = "TDCCLKSEL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcclksel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdcclksel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdcclksel`]
+module"]
+#[doc(alias = "TDCCLKSEL")]
+pub type Tdcclksel = crate::Reg<tdcclksel::TdcclkselSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdcclksel;
 #[doc = "ADCCLKSEL (rw) register accessor: ADC clock selection\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`adcclksel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`adcclksel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@adcclksel`]
 module"]
 #[doc(alias = "ADCCLKSEL")]
 pub type Adcclksel = crate::Reg<adcclksel::AdcclkselSpec>;
 #[doc = "ADC clock selection"]
 pub mod adcclksel;
-#[doc = "LFCLKSTAT (rw) register accessor: Low-frequency clock status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfclkstat::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfclkstat::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lfclkstat`]
+#[doc = "LFCLKSTAT (r) register accessor: Low-frequency clock status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfclkstat::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lfclkstat`]
 module"]
 #[doc(alias = "LFCLKSTAT")]
 pub type Lfclkstat = crate::Reg<lfclkstat::LfclkstatSpec>;
 #[doc = "Low-frequency clock status"]
 pub mod lfclkstat;
-#[doc = "HFXTSTAT (rw) register accessor: HFXT status information\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtstat::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxtstat::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@hfxtstat`]
+#[doc = "HFXTSTAT (r) register accessor: HFXT status information\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtstat::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@hfxtstat`]
 module"]
 #[doc(alias = "HFXTSTAT")]
 pub type Hfxtstat = crate::Reg<hfxtstat::HfxtstatSpec>;
 #[doc = "HFXT status information"]
 pub mod hfxtstat;
+#[doc = "AMPADCSTAT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampadcstat::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ampadcstat`]
+module"]
+#[doc(alias = "AMPADCSTAT")]
+pub type Ampadcstat = crate::Reg<ampadcstat::AmpadcstatSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod ampadcstat;
 #[doc = "TRACKSTAT (rw) register accessor: HFOSC tracking loop status information\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trackstat::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trackstat::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@trackstat`]
 module"]
 #[doc(alias = "TRACKSTAT")]
 pub type Trackstat = crate::Reg<trackstat::TrackstatSpec>;
 #[doc = "HFOSC tracking loop status information"]
 pub mod trackstat;
-#[doc = "AMPSTAT (rw) register accessor: HFXT Amplitude Compensation Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampstat::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ampstat::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ampstat`]
+#[doc = "AMPSTAT (r) register accessor: HFXT Amplitude Compensation Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampstat::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ampstat`]
 module"]
 #[doc(alias = "AMPSTAT")]
 pub type Ampstat = crate::Reg<ampstat::AmpstatSpec>;
 #[doc = "HFXT Amplitude Compensation Status"]
 pub mod ampstat;
+#[doc = "ATBCTL0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`atbctl0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`atbctl0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@atbctl0`]
+module"]
+#[doc(alias = "ATBCTL0")]
+pub type Atbctl0 = crate::Reg<atbctl0::Atbctl0Spec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod atbctl0;
+#[doc = "ATBCTL1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`atbctl1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`atbctl1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@atbctl1`]
+module"]
+#[doc(alias = "ATBCTL1")]
+pub type Atbctl1 = crate::Reg<atbctl1::Atbctl1Spec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod atbctl1;
 #[doc = "DTBCTL (rw) register accessor: Digital test bus mux control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtbctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbctl`]
 module"]
 #[doc(alias = "DTBCTL")]
 pub type Dtbctl = crate::Reg<dtbctl::DtbctlSpec>;
 #[doc = "Digital test bus mux control"]
 pub mod dtbctl;
+#[doc = "TRIM0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trim0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trim0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@trim0`]
+module"]
+#[doc(alias = "TRIM0")]
+pub type Trim0 = crate::Reg<trim0::Trim0Spec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod trim0;
+#[doc = "TRIM1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trim1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trim1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@trim1`]
+module"]
+#[doc(alias = "TRIM1")]
+pub type Trim1 = crate::Reg<trim1::Trim1Spec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod trim1;
 #[doc = "HFXTINIT (rw) register accessor: Initial values for HFXT ramping\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtinit::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxtinit::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@hfxtinit`]
 module"]
 #[doc(alias = "HFXTINIT")]
@@ -397,6 +562,66 @@ module"]
 pub type Loopcfg = crate::Reg<loopcfg::LoopcfgSpec>;
 #[doc = "Configuration Register for the Tracking Loop"]
 pub mod loopcfg;
+#[doc = "TDCCTL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdcctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdcctl`]
+module"]
+#[doc(alias = "TDCCTL")]
+pub type Tdcctl = crate::Reg<tdcctl::TdcctlSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdcctl;
+#[doc = "TDCSTAT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcstat::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdcstat`]
+module"]
+#[doc(alias = "TDCSTAT")]
+pub type Tdcstat = crate::Reg<tdcstat::TdcstatSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdcstat;
+#[doc = "TDCRESULT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcresult::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdcresult`]
+module"]
+#[doc(alias = "TDCRESULT")]
+pub type Tdcresult = crate::Reg<tdcresult::TdcresultSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdcresult;
+#[doc = "TDCSATCFG (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcsatcfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdcsatcfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdcsatcfg`]
+module"]
+#[doc(alias = "TDCSATCFG")]
+pub type Tdcsatcfg = crate::Reg<tdcsatcfg::TdcsatcfgSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdcsatcfg;
+#[doc = "TDCTRIGSRC (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdctrigsrc::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdctrigsrc::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdctrigsrc`]
+module"]
+#[doc(alias = "TDCTRIGSRC")]
+pub type Tdctrigsrc = crate::Reg<tdctrigsrc::TdctrigsrcSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdctrigsrc;
+#[doc = "TDCTRIGCNT (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdctrigcnt::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdctrigcnt::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdctrigcnt`]
+module"]
+#[doc(alias = "TDCTRIGCNT")]
+pub type Tdctrigcnt = crate::Reg<tdctrigcnt::TdctrigcntSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdctrigcnt;
+#[doc = "TDCTRIGCNTLOAD (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdctrigcntload::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdctrigcntload::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdctrigcntload`]
+module"]
+#[doc(alias = "TDCTRIGCNTLOAD")]
+pub type Tdctrigcntload = crate::Reg<tdctrigcntload::TdctrigcntloadSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdctrigcntload;
+#[doc = "TDCTRIGCNTCFG (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdctrigcntcfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdctrigcntcfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdctrigcntcfg`]
+module"]
+#[doc(alias = "TDCTRIGCNTCFG")]
+pub type Tdctrigcntcfg = crate::Reg<tdctrigcntcfg::TdctrigcntcfgSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdctrigcntcfg;
+#[doc = "TDCPRECTL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcprectl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdcprectl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdcprectl`]
+module"]
+#[doc(alias = "TDCPRECTL")]
+pub type Tdcprectl = crate::Reg<tdcprectl::TdcprectlSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdcprectl;
+#[doc = "TDCPRECNTR (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcprecntr::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdcprecntr::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tdcprecntr`]
+module"]
+#[doc(alias = "TDCPRECNTR")]
+pub type Tdcprecntr = crate::Reg<tdcprecntr::TdcprecntrSpec>;
+#[doc = "Internal. Only to be used through TI provided API."]
+pub mod tdcprecntr;
 #[doc = "WDTCNT (rw) register accessor: WDT counter value register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wdtcnt::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`wdtcnt::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@wdtcnt`]
 module"]
 #[doc(alias = "WDTCNT")]

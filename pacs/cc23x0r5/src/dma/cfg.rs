@@ -2,8 +2,7 @@
 pub type R = crate::R<CfgSpec>;
 #[doc = "Register `CFG` writer"]
 pub type W = crate::W<CfgSpec>;
-#[doc = "0:0\\]
-Enables the controller.\n\nValue on reset: 0"]
+#[doc = "Enables the controller.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Masterenable {
     #[doc = "1: Enables the controller"]
@@ -17,8 +16,7 @@ impl From<Masterenable> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MASTERENABLE` writer - 0:0\\]
-Enables the controller."]
+#[doc = "Field `MASTERENABLE` writer - Enables the controller."]
 pub type MasterenableW<'a, REG> = crate::BitWriter<'a, REG, Masterenable>;
 impl<'a, REG> MasterenableW<'a, REG>
 where
@@ -35,11 +33,7 @@ where
         self.variant(Masterenable::Dis)
     }
 }
-#[doc = "Field `RESERVED1` writer - 4:1\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved1W<'a, REG> = crate::FieldWriter<'a, REG, 4>;
-#[doc = "Field `PRTOCTRL` writer - 7:5\\]
-Sets the AHB-Lite bus protocol protection state by controlling the AHB signal HProt\\[3:1\\]
+#[doc = "Field `PRTOCTRL` writer - Sets the AHB-Lite bus protocol protection state by controlling the AHB signal HProt\\[3:1\\]
 as follows: Bit \\[7\\]
 Controls HProt\\[3\\]
 to indicate if a cacheable access is occurring. Bit \\[6\\]
@@ -52,26 +46,14 @@ to indicate if a privileged access is occurring. When bit \\[n\\]
 signal for all transactions initiated by uDMA except two transactions below: - the read from the address indicated by source address pointer - the write to the address indicated by destination address pointer HProt\\[3:1\\]
 for these two exceptions can be controlled by dedicated fields in the channel configutation descriptor."]
 pub type PrtoctrlW<'a, REG> = crate::FieldWriter<'a, REG, 3>;
-#[doc = "Field `RESERVED8` writer - 31:8\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved8W<'a, REG> = crate::FieldWriter<'a, REG, 24, u32>;
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Enables the controller."]
+    #[doc = "Bit 0 - Enables the controller."]
     #[inline(always)]
     #[must_use]
     pub fn masterenable(&mut self) -> MasterenableW<CfgSpec> {
         MasterenableW::new(self, 0)
     }
-    #[doc = "Bits 1:4 - 4:1\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved1(&mut self) -> Reserved1W<CfgSpec> {
-        Reserved1W::new(self, 1)
-    }
-    #[doc = "Bits 5:7 - 7:5\\]
-Sets the AHB-Lite bus protocol protection state by controlling the AHB signal HProt\\[3:1\\]
+    #[doc = "Bits 5:7 - Sets the AHB-Lite bus protocol protection state by controlling the AHB signal HProt\\[3:1\\]
 as follows: Bit \\[7\\]
 Controls HProt\\[3\\]
 to indicate if a cacheable access is occurring. Bit \\[6\\]
@@ -87,13 +69,6 @@ for these two exceptions can be controlled by dedicated fields in the channel co
     #[must_use]
     pub fn prtoctrl(&mut self) -> PrtoctrlW<CfgSpec> {
         PrtoctrlW::new(self, 5)
-    }
-    #[doc = "Bits 8:31 - 31:8\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved8(&mut self) -> Reserved8W<CfgSpec> {
-        Reserved8W::new(self, 8)
     }
 }
 #[doc = "Configuration Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

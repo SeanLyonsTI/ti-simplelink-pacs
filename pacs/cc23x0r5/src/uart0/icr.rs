@@ -2,146 +2,94 @@
 pub type R = crate::R<IcrSpec>;
 #[doc = "Register `ICR` writer"]
 pub type W = crate::W<IcrSpec>;
-#[doc = "Field `RESERVED0` writer - 0:0\\]
-Reads to this field return zero, writes to this field are ignored. Write 0."]
-pub type Reserved0W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `CTSMIC` writer - 1:1\\]
-Clear to Send (CTS) modem interrupt clear: Writing 1 to this field clears the clear to send interrupt (RIS.CTSRMIS). Writing 0 has no effect."]
-pub type CtsmicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED2` writer - 3:2\\]
-Reads to this field return zero, writes to this field are ignored. Write 0"]
-pub type Reserved2W<'a, REG> = crate::FieldWriter<'a, REG, 2>;
-#[doc = "Field `RXIC` writer - 4:4\\]
-Receive interrupt clear: Writing 1 to this field clears the receive interrupt (RIS.RXRIS). Writing 0 has no effect."]
-pub type RxicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `TXIC` writer - 5:5\\]
-Transmit interrupt clear: Writing 1 to this field clears the transmit interrupt (RIS.TXRIS). Writing 0 has no effect."]
-pub type TxicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RTIC` writer - 6:6\\]
-Receive timeout interrupt clear: Writing 1 to this field clears the receive timeout interrupt (RIS.RTRIS). Writing 0 has no effect."]
-pub type RticW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `FEIC` writer - 7:7\\]
-Framing error interrupt clear: Writing 1 to this field clears the framing error interrupt (RIS.FERIS). Writing 0 has no effect."]
-pub type FeicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `PEIC` writer - 8:8\\]
-Parity error interrupt clear: Writing 1 to this field clears the parity error interrupt (RIS.PERIS). Writing 0 has no effect."]
-pub type PeicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `BEIC` writer - 9:9\\]
-Break error interrupt clear: Writing 1 to this field clears the break error interrupt (RIS.BERIS). Writing 0 has no effect."]
-pub type BeicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `OEIC` writer - 10:10\\]
-Overrun error interrupt clear: Writing 1 to this field clears the overrun error interrupt (RIS.OERIS). Writing 0 has no effect."]
-pub type OeicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `EOTIC` writer - 11:11\\]
-End of Transmission interrupt clear: Writing 1 to this field clears the End of Transmission interrupt (RIS.EOTRIS). Writing 0 has no effect."]
-pub type EoticW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `TXDMADONEIC` writer - 12:12\\]
-Tx DMA Done interrupt clear: Writing 1 to this field clears the txdma done interrupt (RIS.TXDMADONERIS). Writing 0 has no effect."]
-pub type TxdmadoneicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RXDMADONEIC` writer - 13:13\\]
-Rx DMA Done interrupt clear: Writing 1 to this field clears the rxdma done interrupt (RIS.RXDMADONERIS). Writing 0 has no effect."]
-pub type RxdmadoneicW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED16` writer - 31:14\\]
-Reads to this field return zero, writes to this field are ignored. Read as zero, do not modify"]
-pub type Reserved16W<'a, REG> = crate::FieldWriter<'a, REG, 18, u32>;
+#[doc = "Field `CTSM` writer - Clear to Send (CTS) modem interrupt clear: Writing 1 to this field clears the clear to send interrupt (RIS.CTS). Writing 0 has no effect."]
+pub type CtsmW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `RX` writer - Receive interrupt clear: Writing 1 to this field clears the receive interrupt (RIS.RX). Writing 0 has no effect."]
+pub type RxW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `TX` writer - Transmit interrupt clear: Writing 1 to this field clears the transmit interrupt (RIS.TX). Writing 0 has no effect."]
+pub type TxW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `RT` writer - Receive timeout interrupt clear: Writing 1 to this field clears the receive timeout interrupt (RIS.RT). Writing 0 has no effect."]
+pub type RtW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `FE` writer - Framing error interrupt clear: Writing 1 to this field clears the framing error interrupt (RIS.FE). Writing 0 has no effect."]
+pub type FeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `PE` writer - Parity error interrupt clear: Writing 1 to this field clears the parity error interrupt (RIS.PE). Writing 0 has no effect."]
+pub type PeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `BE` writer - Break error interrupt clear: Writing 1 to this field clears the break error interrupt (RIS.BE). Writing 0 has no effect."]
+pub type BeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `OE` writer - Overrun error interrupt clear: Writing 1 to this field clears the overrun error interrupt (RIS.OE). Writing 0 has no effect."]
+pub type OeW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `EOT` writer - End of Transmission interrupt clear: Writing 1 to this field clears the End of Transmission interrupt (RIS.EOT). Writing 0 has no effect."]
+pub type EotW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `TXDMADONE` writer - TX DMA Done interrupt clear: Writing 1 to this field clears the TX DMA done interrupt (RIS.TXDMADONE). Writing 0 has no effect."]
+pub type TxdmadoneW<'a, REG> = crate::BitWriter<'a, REG>;
+#[doc = "Field `RXDMADONE` writer - RX DMA Done interrupt clear: Writing 1 to this field clears the RX DMA done interrupt (RIS.RXDMADONE). Writing 0 has no effect."]
+pub type RxdmadoneW<'a, REG> = crate::BitWriter<'a, REG>;
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Reads to this field return zero, writes to this field are ignored. Write 0."]
+    #[doc = "Bit 1 - Clear to Send (CTS) modem interrupt clear: Writing 1 to this field clears the clear to send interrupt (RIS.CTS). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn reserved0(&mut self) -> Reserved0W<IcrSpec> {
-        Reserved0W::new(self, 0)
+    pub fn ctsm(&mut self) -> CtsmW<IcrSpec> {
+        CtsmW::new(self, 1)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Clear to Send (CTS) modem interrupt clear: Writing 1 to this field clears the clear to send interrupt (RIS.CTSRMIS). Writing 0 has no effect."]
+    #[doc = "Bit 4 - Receive interrupt clear: Writing 1 to this field clears the receive interrupt (RIS.RX). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn ctsmic(&mut self) -> CtsmicW<IcrSpec> {
-        CtsmicW::new(self, 1)
+    pub fn rx(&mut self) -> RxW<IcrSpec> {
+        RxW::new(self, 4)
     }
-    #[doc = "Bits 2:3 - 3:2\\]
-Reads to this field return zero, writes to this field are ignored. Write 0"]
+    #[doc = "Bit 5 - Transmit interrupt clear: Writing 1 to this field clears the transmit interrupt (RIS.TX). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn reserved2(&mut self) -> Reserved2W<IcrSpec> {
-        Reserved2W::new(self, 2)
+    pub fn tx(&mut self) -> TxW<IcrSpec> {
+        TxW::new(self, 5)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Receive interrupt clear: Writing 1 to this field clears the receive interrupt (RIS.RXRIS). Writing 0 has no effect."]
+    #[doc = "Bit 6 - Receive timeout interrupt clear: Writing 1 to this field clears the receive timeout interrupt (RIS.RT). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn rxic(&mut self) -> RxicW<IcrSpec> {
-        RxicW::new(self, 4)
+    pub fn rt(&mut self) -> RtW<IcrSpec> {
+        RtW::new(self, 6)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Transmit interrupt clear: Writing 1 to this field clears the transmit interrupt (RIS.TXRIS). Writing 0 has no effect."]
+    #[doc = "Bit 7 - Framing error interrupt clear: Writing 1 to this field clears the framing error interrupt (RIS.FE). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn txic(&mut self) -> TxicW<IcrSpec> {
-        TxicW::new(self, 5)
+    pub fn fe(&mut self) -> FeW<IcrSpec> {
+        FeW::new(self, 7)
     }
-    #[doc = "Bit 6 - 6:6\\]
-Receive timeout interrupt clear: Writing 1 to this field clears the receive timeout interrupt (RIS.RTRIS). Writing 0 has no effect."]
+    #[doc = "Bit 8 - Parity error interrupt clear: Writing 1 to this field clears the parity error interrupt (RIS.PE). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn rtic(&mut self) -> RticW<IcrSpec> {
-        RticW::new(self, 6)
+    pub fn pe(&mut self) -> PeW<IcrSpec> {
+        PeW::new(self, 8)
     }
-    #[doc = "Bit 7 - 7:7\\]
-Framing error interrupt clear: Writing 1 to this field clears the framing error interrupt (RIS.FERIS). Writing 0 has no effect."]
+    #[doc = "Bit 9 - Break error interrupt clear: Writing 1 to this field clears the break error interrupt (RIS.BE). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn feic(&mut self) -> FeicW<IcrSpec> {
-        FeicW::new(self, 7)
+    pub fn be(&mut self) -> BeW<IcrSpec> {
+        BeW::new(self, 9)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Parity error interrupt clear: Writing 1 to this field clears the parity error interrupt (RIS.PERIS). Writing 0 has no effect."]
+    #[doc = "Bit 10 - Overrun error interrupt clear: Writing 1 to this field clears the overrun error interrupt (RIS.OE). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn peic(&mut self) -> PeicW<IcrSpec> {
-        PeicW::new(self, 8)
+    pub fn oe(&mut self) -> OeW<IcrSpec> {
+        OeW::new(self, 10)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Break error interrupt clear: Writing 1 to this field clears the break error interrupt (RIS.BERIS). Writing 0 has no effect."]
+    #[doc = "Bit 11 - End of Transmission interrupt clear: Writing 1 to this field clears the End of Transmission interrupt (RIS.EOT). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn beic(&mut self) -> BeicW<IcrSpec> {
-        BeicW::new(self, 9)
+    pub fn eot(&mut self) -> EotW<IcrSpec> {
+        EotW::new(self, 11)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Overrun error interrupt clear: Writing 1 to this field clears the overrun error interrupt (RIS.OERIS). Writing 0 has no effect."]
+    #[doc = "Bit 12 - TX DMA Done interrupt clear: Writing 1 to this field clears the TX DMA done interrupt (RIS.TXDMADONE). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn oeic(&mut self) -> OeicW<IcrSpec> {
-        OeicW::new(self, 10)
+    pub fn txdmadone(&mut self) -> TxdmadoneW<IcrSpec> {
+        TxdmadoneW::new(self, 12)
     }
-    #[doc = "Bit 11 - 11:11\\]
-End of Transmission interrupt clear: Writing 1 to this field clears the End of Transmission interrupt (RIS.EOTRIS). Writing 0 has no effect."]
+    #[doc = "Bit 13 - RX DMA Done interrupt clear: Writing 1 to this field clears the RX DMA done interrupt (RIS.RXDMADONE). Writing 0 has no effect."]
     #[inline(always)]
     #[must_use]
-    pub fn eotic(&mut self) -> EoticW<IcrSpec> {
-        EoticW::new(self, 11)
-    }
-    #[doc = "Bit 12 - 12:12\\]
-Tx DMA Done interrupt clear: Writing 1 to this field clears the txdma done interrupt (RIS.TXDMADONERIS). Writing 0 has no effect."]
-    #[inline(always)]
-    #[must_use]
-    pub fn txdmadoneic(&mut self) -> TxdmadoneicW<IcrSpec> {
-        TxdmadoneicW::new(self, 12)
-    }
-    #[doc = "Bit 13 - 13:13\\]
-Rx DMA Done interrupt clear: Writing 1 to this field clears the rxdma done interrupt (RIS.RXDMADONERIS). Writing 0 has no effect."]
-    #[inline(always)]
-    #[must_use]
-    pub fn rxdmadoneic(&mut self) -> RxdmadoneicW<IcrSpec> {
-        RxdmadoneicW::new(self, 13)
-    }
-    #[doc = "Bits 14:31 - 31:14\\]
-Reads to this field return zero, writes to this field are ignored. Read as zero, do not modify"]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved16(&mut self) -> Reserved16W<IcrSpec> {
-        Reserved16W::new(self, 14)
+    pub fn rxdmadone(&mut self) -> RxdmadoneW<IcrSpec> {
+        RxdmadoneW::new(self, 13)
     }
 }
 #[doc = "Interrupt Clear On a write of 1, the corresponding interrupt is cleared. A write of 0 has no effect.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`icr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`icr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

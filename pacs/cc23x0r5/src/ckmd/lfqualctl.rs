@@ -2,51 +2,34 @@
 pub type R = crate::R<LfqualctlSpec>;
 #[doc = "Register `LFQUALCTL` writer"]
 pub type W = crate::W<LfqualctlSpec>;
-#[doc = "Field `CONSEC` reader - 7:0\\]
-Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
+#[doc = "Field `CONSEC` reader - Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
 pub type ConsecR = crate::FieldReader;
-#[doc = "Field `CONSEC` writer - 7:0\\]
-Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
+#[doc = "Field `CONSEC` writer - Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
 pub type ConsecW<'a, REG> = crate::FieldWriter<'a, REG, 8>;
-#[doc = "Field `MAXERR` reader - 13:8\\]
-Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
+#[doc = "Field `MAXERR` reader - Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
 pub type MaxerrR = crate::FieldReader;
-#[doc = "Field `MAXERR` writer - 13:8\\]
-Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
+#[doc = "Field `MAXERR` writer - Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
 pub type MaxerrW<'a, REG> = crate::FieldWriter<'a, REG, 6>;
-#[doc = "Field `RESERVED14` reader - 31:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved14R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
+    #[doc = "Bits 0:7 - Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
     #[inline(always)]
     pub fn consec(&self) -> ConsecR {
         ConsecR::new((self.bits & 0xff) as u8)
     }
-    #[doc = "Bits 8:13 - 13:8\\]
-Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
+    #[doc = "Bits 8:13 - Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
     #[inline(always)]
     pub fn maxerr(&self) -> MaxerrR {
         MaxerrR::new(((self.bits >> 8) & 0x3f) as u8)
     }
-    #[doc = "Bits 14:31 - 31:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved14(&self) -> Reserved14R {
-        Reserved14R::new((self.bits >> 14) & 0x0003_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:7 - 7:0\\]
-Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
+    #[doc = "Bits 0:7 - Number of consecutive times the LFCLK period error has to be smaller than MAXERR to be considered \"good\". Setting this value to 0 will bypass clock qualification, and the \"good\" indicator will always be 1."]
     #[inline(always)]
     #[must_use]
     pub fn consec(&mut self) -> ConsecW<LfqualctlSpec> {
         ConsecW::new(self, 0)
     }
-    #[doc = "Bits 8:13 - 13:8\\]
-Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
+    #[doc = "Bits 8:13 - Maximum LFCLK period error. Value given in microseconds, 3 integer bits + 3 fractional bits."]
     #[inline(always)]
     #[must_use]
     pub fn maxerr(&mut self) -> MaxerrW<LfqualctlSpec> {

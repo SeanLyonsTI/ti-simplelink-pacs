@@ -2,116 +2,64 @@
 pub type R = crate::R<Test2Spec>;
 #[doc = "Register `TEST2` writer"]
 pub type W = crate::W<Test2Spec>;
-#[doc = "Field `RESERVED0` reader - 7:0\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved0R = crate::FieldReader;
-#[doc = "Field `MUX_TEST_SEL` reader - 8:8\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `MUX_TEST_SEL` reader - Internal. Only to be used through TI provided API."]
 pub type MuxTestSelR = crate::BitReader;
-#[doc = "Field `MUX_TEST_SEL` writer - 8:8\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `MUX_TEST_SEL` writer - Internal. Only to be used through TI provided API."]
 pub type MuxTestSelW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED9` reader - 19:9\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved9R = crate::FieldReader<u16>;
-#[doc = "Field `COMP_GAIN_TRIM` reader - 20:20\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `COMP_GAIN_TRIM` reader - Internal. Only to be used through TI provided API."]
 pub type CompGainTrimR = crate::BitReader;
-#[doc = "Field `COMP_GAIN_TRIM` writer - 20:20\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `COMP_GAIN_TRIM` writer - Internal. Only to be used through TI provided API."]
 pub type CompGainTrimW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED21` reader - 23:21\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved21R = crate::FieldReader;
-#[doc = "Field `LATCH_TRIM_EN` reader - 24:24\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `LATCH_TRIM_EN` reader - Internal. Only to be used through TI provided API."]
 pub type LatchTrimEnR = crate::BitReader;
-#[doc = "Field `LATCH_TRIM_EN` writer - 24:24\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `LATCH_TRIM_EN` writer - Internal. Only to be used through TI provided API."]
 pub type LatchTrimEnW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED25` reader - 30:25\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved25R = crate::FieldReader;
-#[doc = "Field `CDAC_OVST_EN` reader - 31:31\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `CDAC_OVST_EN` reader - Internal. Only to be used through TI provided API."]
 pub type CdacOvstEnR = crate::BitReader;
-#[doc = "Field `CDAC_OVST_EN` writer - 31:31\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `CDAC_OVST_EN` writer - Internal. Only to be used through TI provided API."]
 pub type CdacOvstEnW<'a, REG> = crate::BitWriter<'a, REG>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new((self.bits & 0xff) as u8)
-    }
-    #[doc = "Bit 8 - 8:8\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn mux_test_sel(&self) -> MuxTestSelR {
         MuxTestSelR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bits 9:19 - 19:9\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved9(&self) -> Reserved9R {
-        Reserved9R::new(((self.bits >> 9) & 0x07ff) as u16)
-    }
-    #[doc = "Bit 20 - 20:20\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn comp_gain_trim(&self) -> CompGainTrimR {
         CompGainTrimR::new(((self.bits >> 20) & 1) != 0)
     }
-    #[doc = "Bits 21:23 - 23:21\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved21(&self) -> Reserved21R {
-        Reserved21R::new(((self.bits >> 21) & 7) as u8)
-    }
-    #[doc = "Bit 24 - 24:24\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn latch_trim_en(&self) -> LatchTrimEnR {
         LatchTrimEnR::new(((self.bits >> 24) & 1) != 0)
     }
-    #[doc = "Bits 25:30 - 30:25\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved25(&self) -> Reserved25R {
-        Reserved25R::new(((self.bits >> 25) & 0x3f) as u8)
-    }
-    #[doc = "Bit 31 - 31:31\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn cdac_ovst_en(&self) -> CdacOvstEnR {
         CdacOvstEnR::new(((self.bits >> 31) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bit 8 - 8:8\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn mux_test_sel(&mut self) -> MuxTestSelW<Test2Spec> {
         MuxTestSelW::new(self, 8)
     }
-    #[doc = "Bit 20 - 20:20\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn comp_gain_trim(&mut self) -> CompGainTrimW<Test2Spec> {
         CompGainTrimW::new(self, 20)
     }
-    #[doc = "Bit 24 - 24:24\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn latch_trim_en(&mut self) -> LatchTrimEnW<Test2Spec> {
         LatchTrimEnW::new(self, 24)
     }
-    #[doc = "Bit 31 - 31:31\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn cdac_ovst_en(&mut self) -> CdacOvstEnW<Test2Spec> {

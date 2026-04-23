@@ -2,23 +2,19 @@
 pub type R = crate::R<Debug1Spec>;
 #[doc = "Register `DEBUG1` writer"]
 pub type W = crate::W<Debug1Spec>;
-#[doc = "Field `CTRL` reader - 31:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `CTRL` reader - Internal. Only to be used through TI provided API."]
 pub type CtrlR = crate::FieldReader<u32>;
-#[doc = "Field `CTRL` writer - 31:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `CTRL` writer - Internal. Only to be used through TI provided API."]
 pub type CtrlW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn ctrl(&self) -> CtrlR {
         CtrlR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn ctrl(&mut self) -> CtrlW<Debug1Spec> {

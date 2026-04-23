@@ -13,12 +13,10 @@ PAC is functioning correctly because it checks:
 
 ## Debug
 
-Probe-rs is needed for flashing the device and also running the tests
-Install it using
+Probe-rs is needed for flashing the device and also running the tests. It was
+installed via `xtask`.
 
-```bash
-cargo install probe-rs-tools@0.28.0 --locked
-```
+Run it with `cargo embed`.
 
 ## Testing
 

@@ -1,9 +1,6 @@
-#[doc = "Register `SHTDWN` reader"]
-pub type R = crate::R<ShtdwnSpec>;
 #[doc = "Register `SHTDWN` writer"]
 pub type W = crate::W<ShtdwnSpec>;
-#[doc = "15:0\\]
-Setting a valid key will trigger the device to enter SHUTDOWN mode.\n\nValue on reset: 0"]
+#[doc = "Setting a valid key will trigger the device to enter SHUTDOWN mode.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u16)]
 pub enum Key {
@@ -20,8 +17,7 @@ impl crate::FieldSpec for Key {
     type Ux = u16;
 }
 impl crate::IsEnum for Key {}
-#[doc = "Field `KEY` writer - 15:0\\]
-Setting a valid key will trigger the device to enter SHUTDOWN mode."]
+#[doc = "Field `KEY` writer - Setting a valid key will trigger the device to enter SHUTDOWN mode."]
 pub type KeyW<'a, REG> = crate::FieldWriter<'a, REG, 16, Key>;
 impl<'a, REG> KeyW<'a, REG>
 where
@@ -34,33 +30,19 @@ where
         self.variant(Key::Valid)
     }
 }
-#[doc = "Field `RESERVED16` reader - 31:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved16R = crate::FieldReader<u16>;
-impl R {
-    #[doc = "Bits 16:31 - 31:16\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved16(&self) -> Reserved16R {
-        Reserved16R::new(((self.bits >> 16) & 0xffff) as u16)
-    }
-}
 impl W {
-    #[doc = "Bits 0:15 - 15:0\\]
-Setting a valid key will trigger the device to enter SHUTDOWN mode."]
+    #[doc = "Bits 0:15 - Setting a valid key will trigger the device to enter SHUTDOWN mode."]
     #[inline(always)]
     #[must_use]
     pub fn key(&mut self) -> KeyW<ShtdwnSpec> {
         KeyW::new(self, 0)
     }
 }
-#[doc = "Shutdown Register. This register controls SHUTDOWN mode entry.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`shtdwn::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`shtdwn::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Shutdown Register. This register controls SHUTDOWN mode entry.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`shtdwn::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ShtdwnSpec;
 impl crate::RegisterSpec for ShtdwnSpec {
     type Ux = u32;
 }
-#[doc = "`read()` method returns [`shtdwn::R`](R) reader structure"]
-impl crate::Readable for ShtdwnSpec {}
 #[doc = "`write(|w| ..)` method takes [`shtdwn::W`](W) writer structure"]
 impl crate::Writable for ShtdwnSpec {
     type Safety = crate::Unsafe;

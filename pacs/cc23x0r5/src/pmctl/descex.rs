@@ -1,12 +1,6 @@
 #[doc = "Register `DESCEX` reader"]
 pub type R = crate::R<DescexSpec>;
-#[doc = "Register `DESCEX` writer"]
-pub type W = crate::W<DescexSpec>;
-#[doc = "Field `RESERVED0` reader - 25:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved0R = crate::FieldReader<u32>;
-#[doc = "26:26\\]
-LPCMP (low power comparator) IP status on device\n\nValue on reset: 1"]
+#[doc = "LPCMP (low power comparator) IP status on device\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lpcmp {
     #[doc = "1: IP is available"]
@@ -20,8 +14,7 @@ impl From<Lpcmp> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LPCMP` reader - 26:26\\]
-LPCMP (low power comparator) IP status on device"]
+#[doc = "Field `LPCMP` reader - LPCMP (low power comparator) IP status on device"]
 pub type LpcmpR = crate::BitReader<Lpcmp>;
 impl LpcmpR {
     #[doc = "Get enumerated values variant"]
@@ -43,8 +36,7 @@ impl LpcmpR {
         *self == Lpcmp::IpUnavail
     }
 }
-#[doc = "27:27\\]
-TSD (thermal shutdown) IP status on device\n\nValue on reset: 1"]
+#[doc = "TSD (thermal shutdown) IP status on device\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Tsd {
     #[doc = "1: IP is available"]
@@ -58,8 +50,7 @@ impl From<Tsd> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TSD` reader - 27:27\\]
-TSD (thermal shutdown) IP status on device"]
+#[doc = "Field `TSD` reader - TSD (thermal shutdown) IP status on device"]
 pub type TsdR = crate::BitReader<Tsd>;
 impl TsdR {
     #[doc = "Get enumerated values variant"]
@@ -81,8 +72,7 @@ impl TsdR {
         *self == Tsd::IpUnavail
     }
 }
-#[doc = "29:28\\]
-System SRAM availability\n\nValue on reset: 3"]
+#[doc = "System SRAM availability\n\nValue on reset: 3"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Sramsz {
@@ -105,8 +95,7 @@ impl crate::FieldSpec for Sramsz {
     type Ux = u8;
 }
 impl crate::IsEnum for Sramsz {}
-#[doc = "Field `SRAMSZ` reader - 29:28\\]
-System SRAM availability"]
+#[doc = "Field `SRAMSZ` reader - System SRAM availability"]
 pub type SramszR = crate::FieldReader<Sramsz>;
 impl SramszR {
     #[doc = "Get enumerated values variant"]
@@ -141,8 +130,7 @@ impl SramszR {
         *self == Sramsz::Sz0
     }
 }
-#[doc = "31:30\\]
-System flash availability\n\nValue on reset: 3"]
+#[doc = "System flash availability\n\nValue on reset: 3"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Flashsz {
@@ -165,8 +153,7 @@ impl crate::FieldSpec for Flashsz {
     type Ux = u8;
 }
 impl crate::IsEnum for Flashsz {}
-#[doc = "Field `FLASHSZ` reader - 31:30\\]
-System flash availability"]
+#[doc = "Field `FLASHSZ` reader - System flash availability"]
 pub type FlashszR = crate::FieldReader<Flashsz>;
 impl FlashszR {
     #[doc = "Get enumerated values variant"]
@@ -202,51 +189,34 @@ impl FlashszR {
     }
 }
 impl R {
-    #[doc = "Bits 0:25 - 25:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new(self.bits & 0x03ff_ffff)
-    }
-    #[doc = "Bit 26 - 26:26\\]
-LPCMP (low power comparator) IP status on device"]
+    #[doc = "Bit 26 - LPCMP (low power comparator) IP status on device"]
     #[inline(always)]
     pub fn lpcmp(&self) -> LpcmpR {
         LpcmpR::new(((self.bits >> 26) & 1) != 0)
     }
-    #[doc = "Bit 27 - 27:27\\]
-TSD (thermal shutdown) IP status on device"]
+    #[doc = "Bit 27 - TSD (thermal shutdown) IP status on device"]
     #[inline(always)]
     pub fn tsd(&self) -> TsdR {
         TsdR::new(((self.bits >> 27) & 1) != 0)
     }
-    #[doc = "Bits 28:29 - 29:28\\]
-System SRAM availability"]
+    #[doc = "Bits 28:29 - System SRAM availability"]
     #[inline(always)]
     pub fn sramsz(&self) -> SramszR {
         SramszR::new(((self.bits >> 28) & 3) as u8)
     }
-    #[doc = "Bits 30:31 - 31:30\\]
-System flash availability"]
+    #[doc = "Bits 30:31 - System flash availability"]
     #[inline(always)]
     pub fn flashsz(&self) -> FlashszR {
         FlashszR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-impl W {}
-#[doc = "Extended Description Register. This register shows ULL IP availability and memory size configuration.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`descex::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Extended Description Register. This register shows ULL IP availability and memory size configuration.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescexSpec;
 impl crate::RegisterSpec for DescexSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`descex::R`](R) reader structure"]
 impl crate::Readable for DescexSpec {}
-#[doc = "`write(|w| ..)` method takes [`descex::W`](W) writer structure"]
-impl crate::Writable for DescexSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets DESCEX to value 0xfc00_0000"]
 impl crate::Resettable for DescexSpec {
     const RESET_VALUE: u32 = 0xfc00_0000;

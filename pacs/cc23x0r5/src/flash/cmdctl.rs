@@ -2,8 +2,7 @@
 pub type R = crate::R<CmdctlSpec>;
 #[doc = "Register `CMDCTL` writer"]
 pub type W = crate::W<CmdctlSpec>;
-#[doc = "3:0\\]
-Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly via the NW hardware.\n\nValue on reset: 0"]
+#[doc = "Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly through the NW hardware.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Modesel {
@@ -40,8 +39,7 @@ impl crate::FieldSpec for Modesel {
     type Ux = u8;
 }
 impl crate::IsEnum for Modesel {}
-#[doc = "Field `MODESEL` reader - 3:0\\]
-Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly via the NW hardware."]
+#[doc = "Field `MODESEL` reader - Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly through the NW hardware."]
 pub type ModeselR = crate::FieldReader<Modesel>;
 impl ModeselR {
     #[doc = "Get enumerated values variant"]
@@ -118,8 +116,7 @@ impl ModeselR {
         *self == Modesel::Read
     }
 }
-#[doc = "Field `MODESEL` writer - 3:0\\]
-Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly via the NW hardware."]
+#[doc = "Field `MODESEL` writer - Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly through the NW hardware."]
 pub type ModeselW<'a, REG> = crate::FieldWriter<'a, REG, 4, Modesel>;
 impl<'a, REG> ModeselW<'a, REG>
 where
@@ -182,11 +179,7 @@ where
         self.variant(Modesel::Read)
     }
 }
-#[doc = "Field `RESERVED4` reader - 8:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved4R = crate::FieldReader;
-#[doc = "12:9\\]
-Bank Region A specific region ID can be written to this field to indicate to which region an operation should be applied if CMDCTL.ADDRXLATEOVR is set.\n\nValue on reset: 0"]
+#[doc = "Bank Region A specific region ID can be written to this field to indicate to which region an operation is to be applied if CMDCTL.ADDRXLATEOVR is set.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Regionsel {
@@ -209,8 +202,7 @@ impl crate::FieldSpec for Regionsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Regionsel {}
-#[doc = "Field `REGIONSEL` reader - 12:9\\]
-Bank Region A specific region ID can be written to this field to indicate to which region an operation should be applied if CMDCTL.ADDRXLATEOVR is set."]
+#[doc = "Field `REGIONSEL` reader - Bank Region A specific region ID can be written to this field to indicate to which region an operation is to be applied if CMDCTL.ADDRXLATEOVR is set."]
 pub type RegionselR = crate::FieldReader<Regionsel>;
 impl RegionselR {
     #[doc = "Get enumerated values variant"]
@@ -245,8 +237,7 @@ impl RegionselR {
         *self == Regionsel::Main
     }
 }
-#[doc = "Field `REGIONSEL` writer - 12:9\\]
-Bank Region A specific region ID can be written to this field to indicate to which region an operation should be applied if CMDCTL.ADDRXLATEOVR is set."]
+#[doc = "Field `REGIONSEL` writer - Bank Region A specific region ID can be written to this field to indicate to which region an operation is to be applied if CMDCTL.ADDRXLATEOVR is set."]
 pub type RegionselW<'a, REG> = crate::FieldWriter<'a, REG, 4, Regionsel>;
 impl<'a, REG> RegionselW<'a, REG>
 where
@@ -274,17 +265,7 @@ where
         self.variant(Regionsel::Main)
     }
 }
-#[doc = "Field `RESERVED_13` reader - 13:13\\]
-Reserved"]
-pub type Reserved13R = crate::BitReader;
-#[doc = "Field `RESERVED_13` writer - 13:13\\]
-Reserved"]
-pub type Reserved13W<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `RESERVED14` reader - 15:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved14R = crate::FieldReader;
-#[doc = "16:16\\]
-Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID.\n\nValue on reset: 0"]
+#[doc = "Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Addrxlateovr {
     #[doc = "1: Override"]
@@ -298,8 +279,7 @@ impl From<Addrxlateovr> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ADDRXLATEOVR` reader - 16:16\\]
-Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
+#[doc = "Field `ADDRXLATEOVR` reader - Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
 pub type AddrxlateovrR = crate::BitReader<Addrxlateovr>;
 impl AddrxlateovrR {
     #[doc = "Get enumerated values variant"]
@@ -321,8 +301,7 @@ impl AddrxlateovrR {
         *self == Addrxlateovr::Nooverride
     }
 }
-#[doc = "Field `ADDRXLATEOVR` writer - 16:16\\]
-Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
+#[doc = "Field `ADDRXLATEOVR` writer - Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
 pub type AddrxlateovrW<'a, REG> = crate::BitWriter<'a, REG, Addrxlateovr>;
 impl<'a, REG> AddrxlateovrW<'a, REG>
 where
@@ -339,11 +318,7 @@ where
         self.variant(Addrxlateovr::Nooverride)
     }
 }
-#[doc = "Field `RESERVED17` reader - 19:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved17R = crate::FieldReader;
-#[doc = "20:20\\]
-Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired.\n\nValue on reset: 0"]
+#[doc = "Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Sserasedis {
     #[doc = "1: Disable"]
@@ -357,8 +332,7 @@ impl From<Sserasedis> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SSERASEDIS` reader - 20:20\\]
-Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
+#[doc = "Field `SSERASEDIS` reader - Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
 pub type SserasedisR = crate::BitReader<Sserasedis>;
 impl SserasedisR {
     #[doc = "Get enumerated values variant"]
@@ -380,8 +354,7 @@ impl SserasedisR {
         *self == Sserasedis::Enable
     }
 }
-#[doc = "Field `SSERASEDIS` writer - 20:20\\]
-Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
+#[doc = "Field `SSERASEDIS` writer - Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
 pub type SserasedisW<'a, REG> = crate::BitWriter<'a, REG, Sserasedis>;
 impl<'a, REG> SserasedisW<'a, REG>
 where
@@ -398,8 +371,7 @@ where
         self.variant(Sserasedis::Enable)
     }
 }
-#[doc = "21:21\\]
-Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without doing any programming.\n\nValue on reset: 0"]
+#[doc = "Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without executing the program.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dataveren {
     #[doc = "1: Enable"]
@@ -413,8 +385,7 @@ impl From<Dataveren> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DATAVEREN` reader - 21:21\\]
-Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without doing any programming."]
+#[doc = "Field `DATAVEREN` reader - Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without executing the program."]
 pub type DataverenR = crate::BitReader<Dataveren>;
 impl DataverenR {
     #[doc = "Get enumerated values variant"]
@@ -436,8 +407,7 @@ impl DataverenR {
         *self == Dataveren::Disable
     }
 }
-#[doc = "Field `DATAVEREN` writer - 21:21\\]
-Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without doing any programming."]
+#[doc = "Field `DATAVEREN` writer - Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without executing the program."]
 pub type DataverenW<'a, REG> = crate::BitWriter<'a, REG, Dataveren>;
 impl<'a, REG> DataverenW<'a, REG>
 where
@@ -454,123 +424,63 @@ where
         self.variant(Dataveren::Disable)
     }
 }
-#[doc = "Field `RESERVED_31_22` reader - 31:22\\]
-Reserved"]
-pub type Reserved31_22R = crate::FieldReader<u16>;
-#[doc = "Field `RESERVED_31_22` writer - 31:22\\]
-Reserved"]
-pub type Reserved31_22W<'a, REG> = crate::FieldWriter<'a, REG, 10, u16>;
 impl R {
-    #[doc = "Bits 0:3 - 3:0\\]
-Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly via the NW hardware."]
+    #[doc = "Bits 0:3 - Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly through the NW hardware."]
     #[inline(always)]
     pub fn modesel(&self) -> ModeselR {
         ModeselR::new((self.bits & 0x0f) as u8)
     }
-    #[doc = "Bits 4:8 - 8:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new(((self.bits >> 4) & 0x1f) as u8)
-    }
-    #[doc = "Bits 9:12 - 12:9\\]
-Bank Region A specific region ID can be written to this field to indicate to which region an operation should be applied if CMDCTL.ADDRXLATEOVR is set."]
+    #[doc = "Bits 9:12 - Bank Region A specific region ID can be written to this field to indicate to which region an operation is to be applied if CMDCTL.ADDRXLATEOVR is set."]
     #[inline(always)]
     pub fn regionsel(&self) -> RegionselR {
         RegionselR::new(((self.bits >> 9) & 0x0f) as u8)
     }
-    #[doc = "Bit 13 - 13:13\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_13(&self) -> Reserved13R {
-        Reserved13R::new(((self.bits >> 13) & 1) != 0)
-    }
-    #[doc = "Bits 14:15 - 15:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved14(&self) -> Reserved14R {
-        Reserved14R::new(((self.bits >> 14) & 3) as u8)
-    }
-    #[doc = "Bit 16 - 16:16\\]
-Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
+    #[doc = "Bit 16 - Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
     #[inline(always)]
     pub fn addrxlateovr(&self) -> AddrxlateovrR {
         AddrxlateovrR::new(((self.bits >> 16) & 1) != 0)
     }
-    #[doc = "Bits 17:19 - 19:17\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved17(&self) -> Reserved17R {
-        Reserved17R::new(((self.bits >> 17) & 7) as u8)
-    }
-    #[doc = "Bit 20 - 20:20\\]
-Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
+    #[doc = "Bit 20 - Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
     #[inline(always)]
     pub fn sserasedis(&self) -> SserasedisR {
         SserasedisR::new(((self.bits >> 20) & 1) != 0)
     }
-    #[doc = "Bit 21 - 21:21\\]
-Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without doing any programming."]
+    #[doc = "Bit 21 - Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without executing the program."]
     #[inline(always)]
     pub fn dataveren(&self) -> DataverenR {
         DataverenR::new(((self.bits >> 21) & 1) != 0)
     }
-    #[doc = "Bits 22:31 - 31:22\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_31_22(&self) -> Reserved31_22R {
-        Reserved31_22R::new(((self.bits >> 22) & 0x03ff) as u16)
-    }
 }
 impl W {
-    #[doc = "Bits 0:3 - 3:0\\]
-Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly via the NW hardware."]
+    #[doc = "Bits 0:3 - Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly through the NW hardware."]
     #[inline(always)]
     #[must_use]
     pub fn modesel(&mut self) -> ModeselW<CmdctlSpec> {
         ModeselW::new(self, 0)
     }
-    #[doc = "Bits 9:12 - 12:9\\]
-Bank Region A specific region ID can be written to this field to indicate to which region an operation should be applied if CMDCTL.ADDRXLATEOVR is set."]
+    #[doc = "Bits 9:12 - Bank Region A specific region ID can be written to this field to indicate to which region an operation is to be applied if CMDCTL.ADDRXLATEOVR is set."]
     #[inline(always)]
     #[must_use]
     pub fn regionsel(&mut self) -> RegionselW<CmdctlSpec> {
         RegionselW::new(self, 9)
     }
-    #[doc = "Bit 13 - 13:13\\]
-Reserved"]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved_13(&mut self) -> Reserved13W<CmdctlSpec> {
-        Reserved13W::new(self, 13)
-    }
-    #[doc = "Bit 16 - 16:16\\]
-Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
+    #[doc = "Bit 16 - Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
     #[inline(always)]
     #[must_use]
     pub fn addrxlateovr(&mut self) -> AddrxlateovrW<CmdctlSpec> {
         AddrxlateovrW::new(self, 16)
     }
-    #[doc = "Bit 20 - 20:20\\]
-Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
+    #[doc = "Bit 20 - Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
     #[inline(always)]
     #[must_use]
     pub fn sserasedis(&mut self) -> SserasedisW<CmdctlSpec> {
         SserasedisW::new(self, 20)
     }
-    #[doc = "Bit 21 - 21:21\\]
-Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without doing any programming."]
+    #[doc = "Bit 21 - Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without executing the program."]
     #[inline(always)]
     #[must_use]
     pub fn dataveren(&mut self) -> DataverenW<CmdctlSpec> {
         DataverenW::new(self, 21)
-    }
-    #[doc = "Bits 22:31 - 31:22\\]
-Reserved"]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved_31_22(&mut self) -> Reserved31_22W<CmdctlSpec> {
-        Reserved31_22W::new(self, 22)
     }
 }
 #[doc = "Command Control Register This register configures specific capabilities of the state machine for related to the execution of a command. This register is blocked for writes after CMDEXEC is written to a 1 and prior to STATCMD.DONE being set by the hardware to indicate that command execution has completed.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cmdctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

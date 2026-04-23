@@ -48,7 +48,6 @@
 /// Thus, the CCFG struct's initialization must be always followed by a call to
 /// `update_crcs()`, which updates the CRCs with the current values in the struct.
 ///
-
 use bitfield_struct::bitfield;
 
 /// Special values for bootloader vector table pointer
@@ -230,7 +229,7 @@ pub struct Ccfg {
     /// Copy list applied before user application is entered. May be used by customer/SYSCFG to
     /// initialize hardware right before application is entered.
     /// Also used to pad out CCFG to correct size
-    pub hw_init_copy_list: [u32; (2048/4) - 61],
+    pub hw_init_copy_list: [u32; (2048 / 4) - 61],
     /// CRC across hwOpts through hwInitCopyList [End-180]: length 4B
     pub crc32: u32,
     /// User record (programmable also through separate SACI command), no dependencies in boot code
@@ -246,7 +245,7 @@ impl Ccfg {
             boot_cfg: BootCfg {
                 p_bldr_vtor: XCFG_BC_PBLDR_UNDEF,
                 bldr_param: SerialRomBldrParam::new()
-                    .with_bldr_enabled (false)
+                    .with_bldr_enabled(false)
                     .with_pin_trigger_enabled(false)
                     .with_pin_trigger_level(false)
                     .with_res0(0)
@@ -284,7 +283,7 @@ impl Ccfg {
                 },
                 res0: [0; 2],
             },
-            hw_init_copy_list: [0; (2048/4) - 61],
+            hw_init_copy_list: [0; (2048 / 4) - 61],
             crc32: 0x0BAD0BAD,
             user_record: UserRecord {
                 val32: [0; 31],
@@ -296,10 +295,9 @@ impl Ccfg {
                 res0: [0; 2],
                 pwd_id: [1, 1, 2, 3, 5, 8, 13, 21],
                 pwd_hash: [
-                    0x6D, 0xD7, 0xE4, 0x36, 0xEB, 0xF4, 0x31, 0xDF,
-                    0x95, 0xAE, 0x15, 0xEE, 0x03, 0xBA, 0x8E, 0xE4,
-                    0xC4, 0xC6, 0x3F, 0xD8, 0x45, 0x3F, 0x67, 0x5E,
-                    0x74, 0xD7, 0xC2, 0x01, 0x2C, 0x90, 0x58, 0xE5,
+                    0x6D, 0xD7, 0xE4, 0x36, 0xEB, 0xF4, 0x31, 0xDF, 0x95, 0xAE, 0x15, 0xEE, 0x03,
+                    0xBA, 0x8E, 0xE4, 0xC4, 0xC6, 0x3F, 0xD8, 0x45, 0x3F, 0x67, 0x5E, 0x74, 0xD7,
+                    0xC2, 0x01, 0x2C, 0x90, 0x58, 0xE5,
                 ],
                 crc32: 0x0BAD0BAD,
             },
@@ -322,11 +320,11 @@ impl Ccfg {
         let hw_bytes = unsafe {
             core::slice::from_raw_parts(
                 &self.hw_opts as *const _ as *const u8,
-                core::mem::size_of::<[u32; 2]>() +
-                core::mem::size_of::<Permissions>() +
-                core::mem::size_of::<Misc>() +
-                core::mem::size_of::<FlashProt>() +
-                core::mem::size_of::<[u32; (2048/4) - 61]>()
+                core::mem::size_of::<[u32; 2]>()
+                    + core::mem::size_of::<Permissions>()
+                    + core::mem::size_of::<Misc>()
+                    + core::mem::size_of::<FlashProt>()
+                    + core::mem::size_of::<[u32; (2048 / 4) - 61]>(),
             )
         };
         self.crc32 = Self::calc_crc32(hw_bytes);

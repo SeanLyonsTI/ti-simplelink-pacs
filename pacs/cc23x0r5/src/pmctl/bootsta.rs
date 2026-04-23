@@ -2,8 +2,7 @@
 pub type R = crate::R<BootstaSpec>;
 #[doc = "Register `BOOTSTA` writer"]
 pub type W = crate::W<BootstaSpec>;
-#[doc = "7:0\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Flag {
@@ -64,8 +63,7 @@ impl crate::FieldSpec for Flag {
     type Ux = u8;
 }
 impl crate::IsEnum for Flag {}
-#[doc = "Field `FLAG` reader - 7:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `FLAG` reader - Internal. Only to be used through TI provided API."]
 pub type FlagR = crate::FieldReader<Flag>;
 impl FlagR {
     #[doc = "Get enumerated values variant"]
@@ -214,8 +212,7 @@ impl FlagR {
         *self == Flag::BootReset
     }
 }
-#[doc = "Field `FLAG` writer - 7:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `FLAG` writer - Internal. Only to be used through TI provided API."]
 pub type FlagW<'a, REG> = crate::FieldWriter<'a, REG, 8, Flag>;
 impl<'a, REG> FlagW<'a, REG>
 where
@@ -338,26 +335,15 @@ where
         self.variant(Flag::BootReset)
     }
 }
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved8R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:7 - 7:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn flag(&self) -> FlagR {
         FlagR::new((self.bits & 0xff) as u8)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:7 - 7:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn flag(&mut self) -> FlagW<BootstaSpec> {

@@ -2,74 +2,69 @@
 pub type R = crate::R<IsetSpec>;
 #[doc = "Register `ISET` writer"]
 pub type W = crate::W<IsetSpec>;
-#[doc = "0:0\\]
-Set ECB Done interrupt\n\nValue on reset: 0"]
+#[doc = "Set AES Done interrupt\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum Ecbdone {
+pub enum Aesdone {
     #[doc = "1: Set interrupt"]
     Set = 1,
     #[doc = "0: Writing 0 has no effect"]
     Noeff = 0,
 }
-impl From<Ecbdone> for bool {
+impl From<Aesdone> for bool {
     #[inline(always)]
-    fn from(variant: Ecbdone) -> Self {
+    fn from(variant: Aesdone) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ECBDONE` writer - 0:0\\]
-Set ECB Done interrupt"]
-pub type EcbdoneW<'a, REG> = crate::BitWriter<'a, REG, Ecbdone>;
-impl<'a, REG> EcbdoneW<'a, REG>
+#[doc = "Field `AESDONE` writer - Set AES Done interrupt"]
+pub type AesdoneW<'a, REG> = crate::BitWriter<'a, REG, Aesdone>;
+impl<'a, REG> AesdoneW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
     #[doc = "Set interrupt"]
     #[inline(always)]
     pub fn set_(self) -> &'a mut crate::W<REG> {
-        self.variant(Ecbdone::Set)
+        self.variant(Aesdone::Set)
     }
     #[doc = "Writing 0 has no effect"]
     #[inline(always)]
     pub fn noeff(self) -> &'a mut crate::W<REG> {
-        self.variant(Ecbdone::Noeff)
+        self.variant(Aesdone::Noeff)
     }
 }
-#[doc = "1:1\\]
-Set ECB Start interrupt\n\nValue on reset: 0"]
+#[doc = "Set AES Start interrupt\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum Ecbstart {
+pub enum Aesstart {
     #[doc = "1: Set interrupt"]
     Set = 1,
     #[doc = "0: Writing 0 has no effect"]
     Noeff = 0,
 }
-impl From<Ecbstart> for bool {
+impl From<Aesstart> for bool {
     #[inline(always)]
-    fn from(variant: Ecbstart) -> Self {
+    fn from(variant: Aesstart) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ECBSTART` writer - 1:1\\]
-Set ECB Start interrupt"]
-pub type EcbstartW<'a, REG> = crate::BitWriter<'a, REG, Ecbstart>;
-impl<'a, REG> EcbstartW<'a, REG>
+#[doc = "Field `AESSTART` writer - Set AES Start interrupt"]
+pub type AesstartW<'a, REG> = crate::BitWriter<'a, REG, Aesstart>;
+impl<'a, REG> AesstartW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
     #[doc = "Set interrupt"]
     #[inline(always)]
     pub fn set_(self) -> &'a mut crate::W<REG> {
-        self.variant(Ecbstart::Set)
+        self.variant(Aesstart::Set)
     }
     #[doc = "Writing 0 has no effect"]
     #[inline(always)]
     pub fn noeff(self) -> &'a mut crate::W<REG> {
-        self.variant(Ecbstart::Noeff)
+        self.variant(Aesstart::Noeff)
     }
 }
-#[doc = "2:2\\]
-Set DMA Channel A Done interrupt\n\nValue on reset: 0"]
+#[doc = "Set DMA Channel A Done interrupt\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Chadone {
     #[doc = "1: Set interrupt"]
@@ -83,8 +78,29 @@ impl From<Chadone> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CHADONE` writer - 2:2\\]
-Set DMA Channel A Done interrupt"]
+#[doc = "Field `CHADONE` reader - Set DMA Channel A Done interrupt"]
+pub type ChadoneR = crate::BitReader<Chadone>;
+impl ChadoneR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Chadone {
+        match self.bits {
+            true => Chadone::Set,
+            false => Chadone::Noeff,
+        }
+    }
+    #[doc = "Set interrupt"]
+    #[inline(always)]
+    pub fn is_set(&self) -> bool {
+        *self == Chadone::Set
+    }
+    #[doc = "Writing 0 has no effect"]
+    #[inline(always)]
+    pub fn is_noeff(&self) -> bool {
+        *self == Chadone::Noeff
+    }
+}
+#[doc = "Field `CHADONE` writer - Set DMA Channel A Done interrupt"]
 pub type ChadoneW<'a, REG> = crate::BitWriter<'a, REG, Chadone>;
 impl<'a, REG> ChadoneW<'a, REG>
 where
@@ -101,8 +117,7 @@ where
         self.variant(Chadone::Noeff)
     }
 }
-#[doc = "3:3\\]
-Set DMA Channel B Done interrupt\n\nValue on reset: 0"]
+#[doc = "Set DMA Channel B Done interrupt\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Chbdone {
     #[doc = "1: Set interrupt"]
@@ -116,8 +131,29 @@ impl From<Chbdone> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CHBDONE` writer - 3:3\\]
-Set DMA Channel B Done interrupt"]
+#[doc = "Field `CHBDONE` reader - Set DMA Channel B Done interrupt"]
+pub type ChbdoneR = crate::BitReader<Chbdone>;
+impl ChbdoneR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Chbdone {
+        match self.bits {
+            true => Chbdone::Set,
+            false => Chbdone::Noeff,
+        }
+    }
+    #[doc = "Set interrupt"]
+    #[inline(always)]
+    pub fn is_set(&self) -> bool {
+        *self == Chbdone::Set
+    }
+    #[doc = "Writing 0 has no effect"]
+    #[inline(always)]
+    pub fn is_noeff(&self) -> bool {
+        *self == Chbdone::Noeff
+    }
+}
+#[doc = "Field `CHBDONE` writer - Set DMA Channel B Done interrupt"]
 pub type ChbdoneW<'a, REG> = crate::BitWriter<'a, REG, Chbdone>;
 impl<'a, REG> ChbdoneW<'a, REG>
 where
@@ -134,47 +170,45 @@ where
         self.variant(Chbdone::Noeff)
     }
 }
-#[doc = "Field `RESERVED2` writer - 31:4\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved2W<'a, REG> = crate::FieldWriter<'a, REG, 28, u32>;
+impl R {
+    #[doc = "Bit 2 - Set DMA Channel A Done interrupt"]
+    #[inline(always)]
+    pub fn chadone(&self) -> ChadoneR {
+        ChadoneR::new(((self.bits >> 2) & 1) != 0)
+    }
+    #[doc = "Bit 3 - Set DMA Channel B Done interrupt"]
+    #[inline(always)]
+    pub fn chbdone(&self) -> ChbdoneR {
+        ChbdoneR::new(((self.bits >> 3) & 1) != 0)
+    }
+}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Set ECB Done interrupt"]
+    #[doc = "Bit 0 - Set AES Done interrupt"]
     #[inline(always)]
     #[must_use]
-    pub fn ecbdone(&mut self) -> EcbdoneW<IsetSpec> {
-        EcbdoneW::new(self, 0)
+    pub fn aesdone(&mut self) -> AesdoneW<IsetSpec> {
+        AesdoneW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Set ECB Start interrupt"]
+    #[doc = "Bit 1 - Set AES Start interrupt"]
     #[inline(always)]
     #[must_use]
-    pub fn ecbstart(&mut self) -> EcbstartW<IsetSpec> {
-        EcbstartW::new(self, 1)
+    pub fn aesstart(&mut self) -> AesstartW<IsetSpec> {
+        AesstartW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Set DMA Channel A Done interrupt"]
+    #[doc = "Bit 2 - Set DMA Channel A Done interrupt"]
     #[inline(always)]
     #[must_use]
     pub fn chadone(&mut self) -> ChadoneW<IsetSpec> {
         ChadoneW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Set DMA Channel B Done interrupt"]
+    #[doc = "Bit 3 - Set DMA Channel B Done interrupt"]
     #[inline(always)]
     #[must_use]
     pub fn chbdone(&mut self) -> ChbdoneW<IsetSpec> {
         ChbdoneW::new(self, 3)
     }
-    #[doc = "Bits 4:31 - 31:4\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved2(&mut self) -> Reserved2W<IsetSpec> {
-        Reserved2W::new(self, 4)
-    }
 }
-#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Set register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IsetSpec;
 impl crate::RegisterSpec for IsetSpec {
     type Ux = u32;

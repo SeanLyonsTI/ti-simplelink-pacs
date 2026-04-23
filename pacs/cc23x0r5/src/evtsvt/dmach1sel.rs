@@ -2,8 +2,7 @@
 pub type R = crate::R<Dmach1selSpec>;
 #[doc = "Register `DMACH1SEL` writer"]
 pub type W = crate::W<Dmach1selSpec>;
-#[doc = "2:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior.\n\nValue on reset: 0"]
+#[doc = "Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ipid {
@@ -22,8 +21,7 @@ impl crate::FieldSpec for Ipid {
     type Ux = u8;
 }
 impl crate::IsEnum for Ipid {}
-#[doc = "Field `IPID` reader - 2:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+#[doc = "Field `IPID` reader - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
 pub type IpidR = crate::FieldReader<Ipid>;
 impl IpidR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +44,7 @@ impl IpidR {
         *self == Ipid::Spi0rxtrg
     }
 }
-#[doc = "Field `IPID` writer - 2:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+#[doc = "Field `IPID` writer - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
 pub type IpidW<'a, REG> = crate::FieldWriter<'a, REG, 3, Ipid>;
 impl<'a, REG> IpidW<'a, REG>
 where
@@ -65,35 +62,15 @@ where
         self.variant(Ipid::Spi0rxtrg)
     }
 }
-#[doc = "Field `RESERVED3` reader - 28:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-pub type Reserved3R = crate::FieldReader<u32>;
-#[doc = "Field `RESERVED29` reader - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved29R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:2 - 2:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+    #[doc = "Bits 0:2 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
     pub fn ipid(&self) -> IpidR {
         IpidR::new((self.bits & 7) as u8)
     }
-    #[doc = "Bits 3:28 - 28:3\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-    #[inline(always)]
-    pub fn reserved3(&self) -> Reserved3R {
-        Reserved3R::new((self.bits >> 3) & 0x03ff_ffff)
-    }
-    #[doc = "Bits 29:31 - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved29(&self) -> Reserved29R {
-        Reserved29R::new(((self.bits >> 29) & 7) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:2 - 2:0\\]
-Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
+    #[doc = "Bits 0:2 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
     #[must_use]
     pub fn ipid(&mut self) -> IpidW<Dmach1selSpec> {

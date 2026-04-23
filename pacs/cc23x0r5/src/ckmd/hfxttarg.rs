@@ -2,118 +2,94 @@
 pub type R = crate::R<HfxttargSpec>;
 #[doc = "Register `HFXTTARG` writer"]
 pub type W = crate::W<HfxttargSpec>;
-#[doc = "Field `Q1CAP` reader - 5:0\\]
-Target HFXT Q1 cap trim"]
+#[doc = "Field `Q1CAP` reader - Target HFXT Q1 cap trim"]
 pub type Q1capR = crate::FieldReader;
-#[doc = "Field `Q1CAP` writer - 5:0\\]
-Target HFXT Q1 cap trim"]
+#[doc = "Field `Q1CAP` writer - Target HFXT Q1 cap trim"]
 pub type Q1capW<'a, REG> = crate::FieldWriter<'a, REG, 6>;
-#[doc = "Field `Q2CAP` reader - 11:6\\]
-Target HFXT Q2 cap trim"]
+#[doc = "Field `Q2CAP` reader - Target HFXT Q2 cap trim"]
 pub type Q2capR = crate::FieldReader;
-#[doc = "Field `Q2CAP` writer - 11:6\\]
-Target HFXT Q2 cap trim"]
+#[doc = "Field `Q2CAP` writer - Target HFXT Q2 cap trim"]
 pub type Q2capW<'a, REG> = crate::FieldWriter<'a, REG, 6>;
-#[doc = "Field `IREF` reader - 15:12\\]
-Target HFXT IREF current"]
+#[doc = "Field `IREF` reader - Target HFXT IREF current"]
 pub type IrefR = crate::FieldReader;
-#[doc = "Field `IREF` writer - 15:12\\]
-Target HFXT IREF current"]
+#[doc = "Field `IREF` writer - Target HFXT IREF current"]
 pub type IrefW<'a, REG> = crate::FieldWriter<'a, REG, 4>;
-#[doc = "Field `IDAC` reader - 22:16\\]
-Minimum IDAC current"]
+#[doc = "Field `IDAC` reader - Minimum IDAC current"]
 pub type IdacR = crate::FieldReader;
-#[doc = "Field `IDAC` writer - 22:16\\]
-Minimum IDAC current"]
+#[doc = "Field `IDAC` writer - Minimum IDAC current"]
 pub type IdacW<'a, REG> = crate::FieldWriter<'a, REG, 7>;
-#[doc = "Field `AMPTHR` reader - 29:23\\]
-Minimum HFXT amplitude"]
+#[doc = "Field `AMPTHR` reader - Minimum HFXT amplitude"]
 pub type AmpthrR = crate::FieldReader;
-#[doc = "Field `AMPTHR` writer - 29:23\\]
-Minimum HFXT amplitude"]
+#[doc = "Field `AMPTHR` writer - Minimum HFXT amplitude"]
 pub type AmpthrW<'a, REG> = crate::FieldWriter<'a, REG, 7>;
-#[doc = "Field `AMPHYST` reader - 31:30\\]
-ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
+#[doc = "Field `AMPHYST` reader - ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
 pub type AmphystR = crate::FieldReader;
-#[doc = "Field `AMPHYST` writer - 31:30\\]
-ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
+#[doc = "Field `AMPHYST` writer - ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
 pub type AmphystW<'a, REG> = crate::FieldWriter<'a, REG, 2>;
 impl R {
-    #[doc = "Bits 0:5 - 5:0\\]
-Target HFXT Q1 cap trim"]
+    #[doc = "Bits 0:5 - Target HFXT Q1 cap trim"]
     #[inline(always)]
     pub fn q1cap(&self) -> Q1capR {
         Q1capR::new((self.bits & 0x3f) as u8)
     }
-    #[doc = "Bits 6:11 - 11:6\\]
-Target HFXT Q2 cap trim"]
+    #[doc = "Bits 6:11 - Target HFXT Q2 cap trim"]
     #[inline(always)]
     pub fn q2cap(&self) -> Q2capR {
         Q2capR::new(((self.bits >> 6) & 0x3f) as u8)
     }
-    #[doc = "Bits 12:15 - 15:12\\]
-Target HFXT IREF current"]
+    #[doc = "Bits 12:15 - Target HFXT IREF current"]
     #[inline(always)]
     pub fn iref(&self) -> IrefR {
         IrefR::new(((self.bits >> 12) & 0x0f) as u8)
     }
-    #[doc = "Bits 16:22 - 22:16\\]
-Minimum IDAC current"]
+    #[doc = "Bits 16:22 - Minimum IDAC current"]
     #[inline(always)]
     pub fn idac(&self) -> IdacR {
         IdacR::new(((self.bits >> 16) & 0x7f) as u8)
     }
-    #[doc = "Bits 23:29 - 29:23\\]
-Minimum HFXT amplitude"]
+    #[doc = "Bits 23:29 - Minimum HFXT amplitude"]
     #[inline(always)]
     pub fn ampthr(&self) -> AmpthrR {
         AmpthrR::new(((self.bits >> 23) & 0x7f) as u8)
     }
-    #[doc = "Bits 30:31 - 31:30\\]
-ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
+    #[doc = "Bits 30:31 - ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
     #[inline(always)]
     pub fn amphyst(&self) -> AmphystR {
         AmphystR::new(((self.bits >> 30) & 3) as u8)
     }
 }
 impl W {
-    #[doc = "Bits 0:5 - 5:0\\]
-Target HFXT Q1 cap trim"]
+    #[doc = "Bits 0:5 - Target HFXT Q1 cap trim"]
     #[inline(always)]
     #[must_use]
     pub fn q1cap(&mut self) -> Q1capW<HfxttargSpec> {
         Q1capW::new(self, 0)
     }
-    #[doc = "Bits 6:11 - 11:6\\]
-Target HFXT Q2 cap trim"]
+    #[doc = "Bits 6:11 - Target HFXT Q2 cap trim"]
     #[inline(always)]
     #[must_use]
     pub fn q2cap(&mut self) -> Q2capW<HfxttargSpec> {
         Q2capW::new(self, 6)
     }
-    #[doc = "Bits 12:15 - 15:12\\]
-Target HFXT IREF current"]
+    #[doc = "Bits 12:15 - Target HFXT IREF current"]
     #[inline(always)]
     #[must_use]
     pub fn iref(&mut self) -> IrefW<HfxttargSpec> {
         IrefW::new(self, 12)
     }
-    #[doc = "Bits 16:22 - 22:16\\]
-Minimum IDAC current"]
+    #[doc = "Bits 16:22 - Minimum IDAC current"]
     #[inline(always)]
     #[must_use]
     pub fn idac(&mut self) -> IdacW<HfxttargSpec> {
         IdacW::new(self, 16)
     }
-    #[doc = "Bits 23:29 - 29:23\\]
-Minimum HFXT amplitude"]
+    #[doc = "Bits 23:29 - Minimum HFXT amplitude"]
     #[inline(always)]
     #[must_use]
     pub fn ampthr(&mut self) -> AmpthrW<HfxttargSpec> {
         AmpthrW::new(self, 23)
     }
-    #[doc = "Bits 30:31 - 31:30\\]
-ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
+    #[doc = "Bits 30:31 - ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
     #[inline(always)]
     #[must_use]
     pub fn amphyst(&mut self) -> AmphystW<HfxttargSpec> {

@@ -2,8 +2,7 @@
 pub type R = crate::R<IrgenSpec>;
 #[doc = "Register `IRGEN` writer"]
 pub type W = crate::W<IrgenSpec>;
-#[doc = "0:0\\]
-Control\n\nValue on reset: 0"]
+#[doc = "Control\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ctl {
     #[doc = "1: Enable."]
@@ -17,8 +16,7 @@ impl From<Ctl> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `CTL` reader - 0:0\\]
-Control"]
+#[doc = "Field `CTL` reader - Control"]
 pub type CtlR = crate::BitReader<Ctl>;
 impl CtlR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl CtlR {
         *self == Ctl::Dis
     }
 }
-#[doc = "Field `CTL` writer - 0:0\\]
-Control"]
+#[doc = "Field `CTL` writer - Control"]
 pub type CtlW<'a, REG> = crate::BitWriter<'a, REG, Ctl>;
 impl<'a, REG> CtlW<'a, REG>
 where
@@ -58,26 +55,15 @@ where
         self.variant(Ctl::Dis)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Control"]
+    #[doc = "Bit 0 - Control"]
     #[inline(always)]
     pub fn ctl(&self) -> CtlR {
         CtlR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Control"]
+    #[doc = "Bit 0 - Control"]
     #[inline(always)]
     #[must_use]
     pub fn ctl(&mut self) -> CtlW<IrgenSpec> {

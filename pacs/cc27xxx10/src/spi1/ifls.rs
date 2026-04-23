@@ -1,0 +1,245 @@
+#[doc = "Register `IFLS` reader"]
+pub type R = crate::R<IflsSpec>;
+#[doc = "Register `IFLS` writer"]
+pub type W = crate::W<IflsSpec>;
+#[doc = "Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:\n\nValue on reset: 2"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Txsel {
+    #[doc = "7: Trigger when TX FIFO has $gt;= 1 byte free"]
+    Level1 = 7,
+    #[doc = "5: TX FIFO is empty"]
+    LvlEmpty = 5,
+    #[doc = "3: TX FIFO $lt;= 1/4 empty"]
+    Lvl1_4 = 3,
+    #[doc = "2: TX FIFO $lt;= 1/2 empty (default)"]
+    Lvl1_2 = 2,
+    #[doc = "1: TX FIFO $lt;= 3/4 empty"]
+    Lvl3_4 = 1,
+}
+impl From<Txsel> for u8 {
+    #[inline(always)]
+    fn from(variant: Txsel) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Txsel {
+    type Ux = u8;
+}
+impl crate::IsEnum for Txsel {}
+#[doc = "Field `TXSEL` reader - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+pub type TxselR = crate::FieldReader<Txsel>;
+impl TxselR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Txsel> {
+        match self.bits {
+            7 => Some(Txsel::Level1),
+            5 => Some(Txsel::LvlEmpty),
+            3 => Some(Txsel::Lvl1_4),
+            2 => Some(Txsel::Lvl1_2),
+            1 => Some(Txsel::Lvl3_4),
+            _ => None,
+        }
+    }
+    #[doc = "Trigger when TX FIFO has $gt;= 1 byte free"]
+    #[inline(always)]
+    pub fn is_level_1(&self) -> bool {
+        *self == Txsel::Level1
+    }
+    #[doc = "TX FIFO is empty"]
+    #[inline(always)]
+    pub fn is_lvl_empty(&self) -> bool {
+        *self == Txsel::LvlEmpty
+    }
+    #[doc = "TX FIFO $lt;= 1/4 empty"]
+    #[inline(always)]
+    pub fn is_lvl_1_4(&self) -> bool {
+        *self == Txsel::Lvl1_4
+    }
+    #[doc = "TX FIFO $lt;= 1/2 empty (default)"]
+    #[inline(always)]
+    pub fn is_lvl_1_2(&self) -> bool {
+        *self == Txsel::Lvl1_2
+    }
+    #[doc = "TX FIFO $lt;= 3/4 empty"]
+    #[inline(always)]
+    pub fn is_lvl_3_4(&self) -> bool {
+        *self == Txsel::Lvl3_4
+    }
+}
+#[doc = "Field `TXSEL` writer - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+pub type TxselW<'a, REG> = crate::FieldWriter<'a, REG, 3, Txsel>;
+impl<'a, REG> TxselW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u8>,
+{
+    #[doc = "Trigger when TX FIFO has $gt;= 1 byte free"]
+    #[inline(always)]
+    pub fn level_1(self) -> &'a mut crate::W<REG> {
+        self.variant(Txsel::Level1)
+    }
+    #[doc = "TX FIFO is empty"]
+    #[inline(always)]
+    pub fn lvl_empty(self) -> &'a mut crate::W<REG> {
+        self.variant(Txsel::LvlEmpty)
+    }
+    #[doc = "TX FIFO $lt;= 1/4 empty"]
+    #[inline(always)]
+    pub fn lvl_1_4(self) -> &'a mut crate::W<REG> {
+        self.variant(Txsel::Lvl1_4)
+    }
+    #[doc = "TX FIFO $lt;= 1/2 empty (default)"]
+    #[inline(always)]
+    pub fn lvl_1_2(self) -> &'a mut crate::W<REG> {
+        self.variant(Txsel::Lvl1_2)
+    }
+    #[doc = "TX FIFO $lt;= 3/4 empty"]
+    #[inline(always)]
+    pub fn lvl_3_4(self) -> &'a mut crate::W<REG> {
+        self.variant(Txsel::Lvl3_4)
+    }
+}
+#[doc = "Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:\n\nValue on reset: 2"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Rxsel {
+    #[doc = "7: Trigger when RX FIFO contains $gt;= 1 byte"]
+    Level1 = 7,
+    #[doc = "5: RX FIFO is full"]
+    LvlFull = 5,
+    #[doc = "3: RX FIFO $gt;= 3/4 full"]
+    Lvl3_4 = 3,
+    #[doc = "2: RX FIFO $gt;= 1/2 full (default)"]
+    Lvl1_2 = 2,
+    #[doc = "1: RX FIFO $gt;= 1/4 full"]
+    Lvl1_4 = 1,
+}
+impl From<Rxsel> for u8 {
+    #[inline(always)]
+    fn from(variant: Rxsel) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Rxsel {
+    type Ux = u8;
+}
+impl crate::IsEnum for Rxsel {}
+#[doc = "Field `RXSEL` reader - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+pub type RxselR = crate::FieldReader<Rxsel>;
+impl RxselR {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Rxsel> {
+        match self.bits {
+            7 => Some(Rxsel::Level1),
+            5 => Some(Rxsel::LvlFull),
+            3 => Some(Rxsel::Lvl3_4),
+            2 => Some(Rxsel::Lvl1_2),
+            1 => Some(Rxsel::Lvl1_4),
+            _ => None,
+        }
+    }
+    #[doc = "Trigger when RX FIFO contains $gt;= 1 byte"]
+    #[inline(always)]
+    pub fn is_level_1(&self) -> bool {
+        *self == Rxsel::Level1
+    }
+    #[doc = "RX FIFO is full"]
+    #[inline(always)]
+    pub fn is_lvl_full(&self) -> bool {
+        *self == Rxsel::LvlFull
+    }
+    #[doc = "RX FIFO $gt;= 3/4 full"]
+    #[inline(always)]
+    pub fn is_lvl_3_4(&self) -> bool {
+        *self == Rxsel::Lvl3_4
+    }
+    #[doc = "RX FIFO $gt;= 1/2 full (default)"]
+    #[inline(always)]
+    pub fn is_lvl_1_2(&self) -> bool {
+        *self == Rxsel::Lvl1_2
+    }
+    #[doc = "RX FIFO $gt;= 1/4 full"]
+    #[inline(always)]
+    pub fn is_lvl_1_4(&self) -> bool {
+        *self == Rxsel::Lvl1_4
+    }
+}
+#[doc = "Field `RXSEL` writer - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+pub type RxselW<'a, REG> = crate::FieldWriter<'a, REG, 3, Rxsel>;
+impl<'a, REG> RxselW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u8>,
+{
+    #[doc = "Trigger when RX FIFO contains $gt;= 1 byte"]
+    #[inline(always)]
+    pub fn level_1(self) -> &'a mut crate::W<REG> {
+        self.variant(Rxsel::Level1)
+    }
+    #[doc = "RX FIFO is full"]
+    #[inline(always)]
+    pub fn lvl_full(self) -> &'a mut crate::W<REG> {
+        self.variant(Rxsel::LvlFull)
+    }
+    #[doc = "RX FIFO $gt;= 3/4 full"]
+    #[inline(always)]
+    pub fn lvl_3_4(self) -> &'a mut crate::W<REG> {
+        self.variant(Rxsel::Lvl3_4)
+    }
+    #[doc = "RX FIFO $gt;= 1/2 full (default)"]
+    #[inline(always)]
+    pub fn lvl_1_2(self) -> &'a mut crate::W<REG> {
+        self.variant(Rxsel::Lvl1_2)
+    }
+    #[doc = "RX FIFO $gt;= 1/4 full"]
+    #[inline(always)]
+    pub fn lvl_1_4(self) -> &'a mut crate::W<REG> {
+        self.variant(Rxsel::Lvl1_4)
+    }
+}
+impl R {
+    #[doc = "Bits 0:2 - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+    #[inline(always)]
+    pub fn txsel(&self) -> TxselR {
+        TxselR::new((self.bits & 7) as u8)
+    }
+    #[doc = "Bits 8:10 - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+    #[inline(always)]
+    pub fn rxsel(&self) -> RxselR {
+        RxselR::new(((self.bits >> 8) & 7) as u8)
+    }
+}
+impl W {
+    #[doc = "Bits 0:2 - Transmit FIFO Level Select. The trigger points for the transmit interrupt are as follows:"]
+    #[inline(always)]
+    #[must_use]
+    pub fn txsel(&mut self) -> TxselW<IflsSpec> {
+        TxselW::new(self, 0)
+    }
+    #[doc = "Bits 8:10 - Receive FIFO Level Select. The trigger points for the receive interrupt are as follows:"]
+    #[inline(always)]
+    #[must_use]
+    pub fn rxsel(&mut self) -> RxselW<IflsSpec> {
+        RxselW::new(self, 8)
+    }
+}
+#[doc = "Interrupt FIFO level select register. This register can be used to define the levels at which the RIS.TX, RIS.RX flags are triggered. The interrupts are generated based on FIFO level. Out of reset, the IFLS.TXSEL and IFLS.RXSEL bits are configured so that the FIFOs trigger an interrupt at the half-way mark.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifls::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifls::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct IflsSpec;
+impl crate::RegisterSpec for IflsSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`ifls::R`](R) reader structure"]
+impl crate::Readable for IflsSpec {}
+#[doc = "`write(|w| ..)` method takes [`ifls::W`](W) writer structure"]
+impl crate::Writable for IflsSpec {
+    type Safety = crate::Unsafe;
+    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
+}
+#[doc = "`reset()` method sets IFLS to value 0x0202"]
+impl crate::Resettable for IflsSpec {
+    const RESET_VALUE: u32 = 0x0202;
+}

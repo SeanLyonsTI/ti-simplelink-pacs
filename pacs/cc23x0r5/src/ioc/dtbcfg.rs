@@ -2,140 +2,15 @@
 pub type R = crate::R<DtbcfgSpec>;
 #[doc = "Register `DTBCFG` writer"]
 pub type W = crate::W<DtbcfgSpec>;
-#[doc = "4:0\\]
-SVT DTB Mux selection\n\nValue on reset: 0"]
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-#[repr(u8)]
-pub enum Svtsel {
-    #[doc = "31: Maximum value"]
-    Maximum = 31,
-    #[doc = "0: Minimum value"]
-    Minimum = 0,
-}
-impl From<Svtsel> for u8 {
-    #[inline(always)]
-    fn from(variant: Svtsel) -> Self {
-        variant as _
-    }
-}
-impl crate::FieldSpec for Svtsel {
-    type Ux = u8;
-}
-impl crate::IsEnum for Svtsel {}
-#[doc = "Field `SVTSEL` reader - 4:0\\]
-SVT DTB Mux selection"]
-pub type SvtselR = crate::FieldReader<Svtsel>;
-impl SvtselR {
-    #[doc = "Get enumerated values variant"]
-    #[inline(always)]
-    pub const fn variant(&self) -> Option<Svtsel> {
-        match self.bits {
-            31 => Some(Svtsel::Maximum),
-            0 => Some(Svtsel::Minimum),
-            _ => None,
-        }
-    }
-    #[doc = "Maximum value"]
-    #[inline(always)]
-    pub fn is_maximum(&self) -> bool {
-        *self == Svtsel::Maximum
-    }
-    #[doc = "Minimum value"]
-    #[inline(always)]
-    pub fn is_minimum(&self) -> bool {
-        *self == Svtsel::Minimum
-    }
-}
-#[doc = "Field `SVTSEL` writer - 4:0\\]
-SVT DTB Mux selection"]
-pub type SvtselW<'a, REG> = crate::FieldWriter<'a, REG, 5, Svtsel>;
-impl<'a, REG> SvtselW<'a, REG>
-where
-    REG: crate::Writable + crate::RegisterSpec,
-    REG::Ux: From<u8>,
-{
-    #[doc = "Maximum value"]
-    #[inline(always)]
-    pub fn maximum(self) -> &'a mut crate::W<REG> {
-        self.variant(Svtsel::Maximum)
-    }
-    #[doc = "Minimum value"]
-    #[inline(always)]
-    pub fn minimum(self) -> &'a mut crate::W<REG> {
-        self.variant(Svtsel::Minimum)
-    }
-}
-#[doc = "Field `RESERVED5` reader - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved5R = crate::FieldReader;
-#[doc = "12:8\\]
-ULL DTB Mux selection\n\nValue on reset: 0"]
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-#[repr(u8)]
-pub enum Ullsel {
-    #[doc = "31: Maximum value"]
-    Maximum = 31,
-    #[doc = "0: Minimum value"]
-    Minimum = 0,
-}
-impl From<Ullsel> for u8 {
-    #[inline(always)]
-    fn from(variant: Ullsel) -> Self {
-        variant as _
-    }
-}
-impl crate::FieldSpec for Ullsel {
-    type Ux = u8;
-}
-impl crate::IsEnum for Ullsel {}
-#[doc = "Field `ULLSEL` reader - 12:8\\]
-ULL DTB Mux selection"]
-pub type UllselR = crate::FieldReader<Ullsel>;
-impl UllselR {
-    #[doc = "Get enumerated values variant"]
-    #[inline(always)]
-    pub const fn variant(&self) -> Option<Ullsel> {
-        match self.bits {
-            31 => Some(Ullsel::Maximum),
-            0 => Some(Ullsel::Minimum),
-            _ => None,
-        }
-    }
-    #[doc = "Maximum value"]
-    #[inline(always)]
-    pub fn is_maximum(&self) -> bool {
-        *self == Ullsel::Maximum
-    }
-    #[doc = "Minimum value"]
-    #[inline(always)]
-    pub fn is_minimum(&self) -> bool {
-        *self == Ullsel::Minimum
-    }
-}
-#[doc = "Field `ULLSEL` writer - 12:8\\]
-ULL DTB Mux selection"]
-pub type UllselW<'a, REG> = crate::FieldWriter<'a, REG, 5, Ullsel>;
-impl<'a, REG> UllselW<'a, REG>
-where
-    REG: crate::Writable + crate::RegisterSpec,
-    REG::Ux: From<u8>,
-{
-    #[doc = "Maximum value"]
-    #[inline(always)]
-    pub fn maximum(self) -> &'a mut crate::W<REG> {
-        self.variant(Ullsel::Maximum)
-    }
-    #[doc = "Minimum value"]
-    #[inline(always)]
-    pub fn minimum(self) -> &'a mut crate::W<REG> {
-        self.variant(Ullsel::Minimum)
-    }
-}
-#[doc = "Field `RESERVED13` reader - 15:13\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved13R = crate::FieldReader;
-#[doc = "18:16\\]
-Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13.\n\nValue on reset: 0"]
+#[doc = "Field `SVTSEL` reader - SVT DTB Mux selection"]
+pub type SvtselR = crate::FieldReader;
+#[doc = "Field `SVTSEL` writer - SVT DTB Mux selection"]
+pub type SvtselW<'a, REG> = crate::FieldWriter<'a, REG, 5>;
+#[doc = "Field `ULLSEL` reader - ULL DTB Mux selection"]
+pub type UllselR = crate::FieldReader;
+#[doc = "Field `ULLSEL` writer - ULL DTB Mux selection"]
+pub type UllselW<'a, REG> = crate::FieldWriter<'a, REG, 5>;
+#[doc = "Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Padsel {
@@ -168,8 +43,7 @@ impl crate::FieldSpec for Padsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Padsel {}
-#[doc = "Field `PADSEL` reader - 18:16\\]
-Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
+#[doc = "Field `PADSEL` reader - Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
 pub type PadselR = crate::FieldReader<Padsel>;
 impl PadselR {
     #[doc = "Get enumerated values variant"]
@@ -222,8 +96,7 @@ selected"]
         *self == Padsel::Dtb15to13
     }
 }
-#[doc = "Field `PADSEL` writer - 18:16\\]
-Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
+#[doc = "Field `PADSEL` writer - Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
 pub type PadselW<'a, REG> = crate::FieldWriter<'a, REG, 3, Padsel>;
 impl<'a, REG> PadselW<'a, REG>
 where
@@ -267,11 +140,7 @@ selected"]
         self.variant(Padsel::Dtb15to13)
     }
 }
-#[doc = "Field `RESERVED19` reader - 22:19\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved19R = crate::FieldReader;
-#[doc = "23:23\\]
-This bit is used to divide DTB\\[0\\]
+#[doc = "This bit is used to divide DTB\\[0\\]
 output by 8.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dtb0div {
@@ -287,8 +156,7 @@ impl From<Dtb0div> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DTB0DIV` reader - 23:23\\]
-This bit is used to divide DTB\\[0\\]
+#[doc = "Field `DTB0DIV` reader - This bit is used to divide DTB\\[0\\]
 output by 8."]
 pub type Dtb0divR = crate::BitReader<Dtb0div>;
 impl Dtb0divR {
@@ -312,8 +180,7 @@ output by 8"]
         *self == Dtb0div::Dis
     }
 }
-#[doc = "Field `DTB0DIV` writer - 23:23\\]
-This bit is used to divide DTB\\[0\\]
+#[doc = "Field `DTB0DIV` writer - This bit is used to divide DTB\\[0\\]
 output by 8."]
 pub type Dtb0divW<'a, REG> = crate::BitWriter<'a, REG, Dtb0div>;
 impl<'a, REG> Dtb0divW<'a, REG>
@@ -332,84 +199,49 @@ output by 8"]
         self.variant(Dtb0div::Dis)
     }
 }
-#[doc = "Field `RESERVED24` reader - 31:24\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved24R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:4 - 4:0\\]
-SVT DTB Mux selection"]
+    #[doc = "Bits 0:4 - SVT DTB Mux selection"]
     #[inline(always)]
     pub fn svtsel(&self) -> SvtselR {
         SvtselR::new((self.bits & 0x1f) as u8)
     }
-    #[doc = "Bits 5:7 - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new(((self.bits >> 5) & 7) as u8)
-    }
-    #[doc = "Bits 8:12 - 12:8\\]
-ULL DTB Mux selection"]
+    #[doc = "Bits 8:12 - ULL DTB Mux selection"]
     #[inline(always)]
     pub fn ullsel(&self) -> UllselR {
         UllselR::new(((self.bits >> 8) & 0x1f) as u8)
     }
-    #[doc = "Bits 13:15 - 15:13\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved13(&self) -> Reserved13R {
-        Reserved13R::new(((self.bits >> 13) & 7) as u8)
-    }
-    #[doc = "Bits 16:18 - 18:16\\]
-Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
+    #[doc = "Bits 16:18 - Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
     #[inline(always)]
     pub fn padsel(&self) -> PadselR {
         PadselR::new(((self.bits >> 16) & 7) as u8)
     }
-    #[doc = "Bits 19:22 - 22:19\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved19(&self) -> Reserved19R {
-        Reserved19R::new(((self.bits >> 19) & 0x0f) as u8)
-    }
-    #[doc = "Bit 23 - 23:23\\]
-This bit is used to divide DTB\\[0\\]
+    #[doc = "Bit 23 - This bit is used to divide DTB\\[0\\]
 output by 8."]
     #[inline(always)]
     pub fn dtb0div(&self) -> Dtb0divR {
         Dtb0divR::new(((self.bits >> 23) & 1) != 0)
     }
-    #[doc = "Bits 24:31 - 31:24\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved24(&self) -> Reserved24R {
-        Reserved24R::new(((self.bits >> 24) & 0xff) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:4 - 4:0\\]
-SVT DTB Mux selection"]
+    #[doc = "Bits 0:4 - SVT DTB Mux selection"]
     #[inline(always)]
     #[must_use]
     pub fn svtsel(&mut self) -> SvtselW<DtbcfgSpec> {
         SvtselW::new(self, 0)
     }
-    #[doc = "Bits 8:12 - 12:8\\]
-ULL DTB Mux selection"]
+    #[doc = "Bits 8:12 - ULL DTB Mux selection"]
     #[inline(always)]
     #[must_use]
     pub fn ullsel(&mut self) -> UllselW<DtbcfgSpec> {
         UllselW::new(self, 8)
     }
-    #[doc = "Bits 16:18 - 18:16\\]
-Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
+    #[doc = "Bits 16:18 - Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
     #[inline(always)]
     #[must_use]
     pub fn padsel(&mut self) -> PadselW<DtbcfgSpec> {
         PadselW::new(self, 16)
     }
-    #[doc = "Bit 23 - 23:23\\]
-This bit is used to divide DTB\\[0\\]
+    #[doc = "Bit 23 - This bit is used to divide DTB\\[0\\]
 output by 8."]
     #[inline(always)]
     #[must_use]

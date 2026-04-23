@@ -1,0 +1,176 @@
+#[doc = "Register `MIS` reader"]
+pub type R = crate::R<MisSpec>;
+#[doc = "Field `HFXTGOOD` reader - HFXT good indication. Indicates that HFXT started correctly. The frequency is not necessarily good enough for radio operation. This is only a one-time check at HFXT startup."]
+pub type HfxtgoodR = crate::BitReader;
+#[doc = "Field `HFXTFAULT` reader - HFXT fault indication. Indicates that HFXT did not start correctly, or its frequency is too low. HFXT will not recover from this fault and has to be restarted. This is only a one-time check at HFXT startup."]
+pub type HfxtfaultR = crate::BitReader;
+#[doc = "Field `HFXTAMPGOOD` reader - HFXT amplitude good indication."]
+pub type HfxtampgoodR = crate::BitReader;
+#[doc = "Field `TRACKREFLOSS` reader - Clock loss indication from the tracking loop. Indicates that the selected reference clock of the tracking loop is lost."]
+pub type TrackreflossR = crate::BitReader;
+#[doc = "Field `TRACKREFOOR` reader - Out-of-range indication from the tracking loop. Indicates that the selected reference clock frequency of the tracking loop is out-of-range."]
+pub type TrackrefoorR = crate::BitReader;
+#[doc = "Field `ADCCOMPUPD` reader - HFXT-ADC comparison update event. Indicates that the HFXT-ADC comparison is done."]
+pub type AdccompupdR = crate::BitReader;
+#[doc = "Field `ADCBIASUPD` reader - HFXT-ADC BIAS measurement update event. Indicates that the HFXT-ADC BIAS measurement is done."]
+pub type AdcbiasupdR = crate::BitReader;
+#[doc = "Field `ADCPEAKUPD` reader - HFXT-ADC PEAK measurement update event. Indicates that the HFXT-ADC PEAK measurement is done."]
+pub type AdcpeakupdR = crate::BitReader;
+#[doc = "Field `TDCDONE` reader - TDC done event. Indicates that the TDC measurement is done."]
+pub type TdcdoneR = crate::BitReader;
+#[doc = "Field `LFINCUPD` reader - LFINC updated. Indicates that a new LFINC measurement value is available in LFCLKSTAT.LFINC."]
+pub type LfincupdR = crate::BitReader;
+#[doc = "Field `LFCLKGOOD` reader - LF clock good. Indicates that the LF clock is good, according to the configuration in LFQUALCTL."]
+pub type LfclkgoodR = crate::BitReader;
+#[doc = "Field `LFCLKOOR` reader - LF clock period out-of-range. Indicates that a LF clock period was measured to be out-of-range, according to LFQUALCTL.MAXERR."]
+pub type LfclkoorR = crate::BitReader;
+#[doc = "Field `LFCLKLOSS` reader - LF clock is lost. Indicates that no LF clock edge occured for ~49us (~1.6 times nominal period). The system will automatically fall-back to generating LFTICK based on CLKULL, to avoid timing corruption. Note that this signal is NOT related to the analog LF clock-loss detector which can reset the device during STANDBY."]
+pub type LfclklossR = crate::BitReader;
+#[doc = "Field `PRELFEDGE` reader - Pre-LF clock edge detect. Indicates that a positive edge occured on the selected pre-LF clock CLKSEL.PRELFCLK' Can be used by software to confirm that a LF clock source is running and within the expected frequency, before selecting it as the main LF clock source."]
+pub type PrelfedgeR = crate::BitReader;
+#[doc = "Field `AMPCTRLATTARG` reader - HFXT Amplitude compensation - controls at target Indicates that the control values configured in HFXTTARG or HFXTDYN are reached. Applies to Q1CAP, Q2CAP and IREF."]
+pub type AmpctrlattargR = crate::BitReader;
+#[doc = "Field `AMPSETTLED` reader - HFXT Amplitude compensation - settled Indicates that the amplitude compensation FSM has reached the SETTLED or TCXOMODE state, and the controls configured in HFXTTARG or HFXTDYN are reached."]
+pub type AmpsettledR = crate::BitReader;
+#[doc = "Field `LFGEARRSTRT` reader - LFINC filter gearing restart. Indicates that the LFINC filter restarted gearing. Subsequent LFINC estimates may have higher variation."]
+pub type LfgearrstrtR = crate::BitReader;
+#[doc = "Field `LFTICK` reader - 32kHz TICK to RTC and WDT. Either derived from selected LFCLK or generated from CLKULL in absence of LFCLK."]
+pub type LftickR = crate::BitReader;
+#[doc = "Field `TRACKREFAFOOR` reader - Out-of-range indication from the AFOSC tracking loop. Indicates that the reference clock frequency of AFOSC tracking loop is out-of-range."]
+pub type TrackrefafoorR = crate::BitReader;
+#[doc = "Field `AFOSCGOOD` reader - AFOSC good indication."]
+pub type AfoscgoodR = crate::BitReader;
+#[doc = "Field `SYSUNDERCLOCKED` reader - Indicates system frequency has been lowered. It will be set only if HFTRACKCTL.UNDERCLK is appropriately configured and HFOSC tracking loop is not running."]
+pub type SysunderclockedR = crate::BitReader;
+#[doc = "Field `LFGEARRSTRTLIM` reader - Indicates that the LFINC filter gearing mechanism has restarted more than LFINCCTL2.GEARRSTRTLIM"]
+pub type LfgearrstrtlimR = crate::BitReader;
+#[doc = "Field `HFOSCSETTLED` reader - Indicates that HFOSC has settled, based on LOOPCFG.SETTLED_TARGET and LOOPCFG1.SETTLEIRQ"]
+pub type HfoscsettledR = crate::BitReader;
+impl R {
+    #[doc = "Bit 0 - HFXT good indication. Indicates that HFXT started correctly. The frequency is not necessarily good enough for radio operation. This is only a one-time check at HFXT startup."]
+    #[inline(always)]
+    pub fn hfxtgood(&self) -> HfxtgoodR {
+        HfxtgoodR::new((self.bits & 1) != 0)
+    }
+    #[doc = "Bit 1 - HFXT fault indication. Indicates that HFXT did not start correctly, or its frequency is too low. HFXT will not recover from this fault and has to be restarted. This is only a one-time check at HFXT startup."]
+    #[inline(always)]
+    pub fn hfxtfault(&self) -> HfxtfaultR {
+        HfxtfaultR::new(((self.bits >> 1) & 1) != 0)
+    }
+    #[doc = "Bit 2 - HFXT amplitude good indication."]
+    #[inline(always)]
+    pub fn hfxtampgood(&self) -> HfxtampgoodR {
+        HfxtampgoodR::new(((self.bits >> 2) & 1) != 0)
+    }
+    #[doc = "Bit 3 - Clock loss indication from the tracking loop. Indicates that the selected reference clock of the tracking loop is lost."]
+    #[inline(always)]
+    pub fn trackrefloss(&self) -> TrackreflossR {
+        TrackreflossR::new(((self.bits >> 3) & 1) != 0)
+    }
+    #[doc = "Bit 4 - Out-of-range indication from the tracking loop. Indicates that the selected reference clock frequency of the tracking loop is out-of-range."]
+    #[inline(always)]
+    pub fn trackrefoor(&self) -> TrackrefoorR {
+        TrackrefoorR::new(((self.bits >> 4) & 1) != 0)
+    }
+    #[doc = "Bit 5 - HFXT-ADC comparison update event. Indicates that the HFXT-ADC comparison is done."]
+    #[inline(always)]
+    pub fn adccompupd(&self) -> AdccompupdR {
+        AdccompupdR::new(((self.bits >> 5) & 1) != 0)
+    }
+    #[doc = "Bit 6 - HFXT-ADC BIAS measurement update event. Indicates that the HFXT-ADC BIAS measurement is done."]
+    #[inline(always)]
+    pub fn adcbiasupd(&self) -> AdcbiasupdR {
+        AdcbiasupdR::new(((self.bits >> 6) & 1) != 0)
+    }
+    #[doc = "Bit 7 - HFXT-ADC PEAK measurement update event. Indicates that the HFXT-ADC PEAK measurement is done."]
+    #[inline(always)]
+    pub fn adcpeakupd(&self) -> AdcpeakupdR {
+        AdcpeakupdR::new(((self.bits >> 7) & 1) != 0)
+    }
+    #[doc = "Bit 8 - TDC done event. Indicates that the TDC measurement is done."]
+    #[inline(always)]
+    pub fn tdcdone(&self) -> TdcdoneR {
+        TdcdoneR::new(((self.bits >> 8) & 1) != 0)
+    }
+    #[doc = "Bit 9 - LFINC updated. Indicates that a new LFINC measurement value is available in LFCLKSTAT.LFINC."]
+    #[inline(always)]
+    pub fn lfincupd(&self) -> LfincupdR {
+        LfincupdR::new(((self.bits >> 9) & 1) != 0)
+    }
+    #[doc = "Bit 10 - LF clock good. Indicates that the LF clock is good, according to the configuration in LFQUALCTL."]
+    #[inline(always)]
+    pub fn lfclkgood(&self) -> LfclkgoodR {
+        LfclkgoodR::new(((self.bits >> 10) & 1) != 0)
+    }
+    #[doc = "Bit 11 - LF clock period out-of-range. Indicates that a LF clock period was measured to be out-of-range, according to LFQUALCTL.MAXERR."]
+    #[inline(always)]
+    pub fn lfclkoor(&self) -> LfclkoorR {
+        LfclkoorR::new(((self.bits >> 11) & 1) != 0)
+    }
+    #[doc = "Bit 12 - LF clock is lost. Indicates that no LF clock edge occured for ~49us (~1.6 times nominal period). The system will automatically fall-back to generating LFTICK based on CLKULL, to avoid timing corruption. Note that this signal is NOT related to the analog LF clock-loss detector which can reset the device during STANDBY."]
+    #[inline(always)]
+    pub fn lfclkloss(&self) -> LfclklossR {
+        LfclklossR::new(((self.bits >> 12) & 1) != 0)
+    }
+    #[doc = "Bit 13 - Pre-LF clock edge detect. Indicates that a positive edge occured on the selected pre-LF clock CLKSEL.PRELFCLK' Can be used by software to confirm that a LF clock source is running and within the expected frequency, before selecting it as the main LF clock source."]
+    #[inline(always)]
+    pub fn prelfedge(&self) -> PrelfedgeR {
+        PrelfedgeR::new(((self.bits >> 13) & 1) != 0)
+    }
+    #[doc = "Bit 14 - HFXT Amplitude compensation - controls at target Indicates that the control values configured in HFXTTARG or HFXTDYN are reached. Applies to Q1CAP, Q2CAP and IREF."]
+    #[inline(always)]
+    pub fn ampctrlattarg(&self) -> AmpctrlattargR {
+        AmpctrlattargR::new(((self.bits >> 14) & 1) != 0)
+    }
+    #[doc = "Bit 15 - HFXT Amplitude compensation - settled Indicates that the amplitude compensation FSM has reached the SETTLED or TCXOMODE state, and the controls configured in HFXTTARG or HFXTDYN are reached."]
+    #[inline(always)]
+    pub fn ampsettled(&self) -> AmpsettledR {
+        AmpsettledR::new(((self.bits >> 15) & 1) != 0)
+    }
+    #[doc = "Bit 16 - LFINC filter gearing restart. Indicates that the LFINC filter restarted gearing. Subsequent LFINC estimates may have higher variation."]
+    #[inline(always)]
+    pub fn lfgearrstrt(&self) -> LfgearrstrtR {
+        LfgearrstrtR::new(((self.bits >> 16) & 1) != 0)
+    }
+    #[doc = "Bit 17 - 32kHz TICK to RTC and WDT. Either derived from selected LFCLK or generated from CLKULL in absence of LFCLK."]
+    #[inline(always)]
+    pub fn lftick(&self) -> LftickR {
+        LftickR::new(((self.bits >> 17) & 1) != 0)
+    }
+    #[doc = "Bit 18 - Out-of-range indication from the AFOSC tracking loop. Indicates that the reference clock frequency of AFOSC tracking loop is out-of-range."]
+    #[inline(always)]
+    pub fn trackrefafoor(&self) -> TrackrefafoorR {
+        TrackrefafoorR::new(((self.bits >> 18) & 1) != 0)
+    }
+    #[doc = "Bit 19 - AFOSC good indication."]
+    #[inline(always)]
+    pub fn afoscgood(&self) -> AfoscgoodR {
+        AfoscgoodR::new(((self.bits >> 19) & 1) != 0)
+    }
+    #[doc = "Bit 20 - Indicates system frequency has been lowered. It will be set only if HFTRACKCTL.UNDERCLK is appropriately configured and HFOSC tracking loop is not running."]
+    #[inline(always)]
+    pub fn sysunderclocked(&self) -> SysunderclockedR {
+        SysunderclockedR::new(((self.bits >> 20) & 1) != 0)
+    }
+    #[doc = "Bit 22 - Indicates that the LFINC filter gearing mechanism has restarted more than LFINCCTL2.GEARRSTRTLIM"]
+    #[inline(always)]
+    pub fn lfgearrstrtlim(&self) -> LfgearrstrtlimR {
+        LfgearrstrtlimR::new(((self.bits >> 22) & 1) != 0)
+    }
+    #[doc = "Bit 23 - Indicates that HFOSC has settled, based on LOOPCFG.SETTLED_TARGET and LOOPCFG1.SETTLEIRQ"]
+    #[inline(always)]
+    pub fn hfoscsettled(&self) -> HfoscsettledR {
+        HfoscsettledR::new(((self.bits >> 23) & 1) != 0)
+    }
+}
+#[doc = "Masked interrupt flag register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mis::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct MisSpec;
+impl crate::RegisterSpec for MisSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`mis::R`](R) reader structure"]
+impl crate::Readable for MisSpec {}
+#[doc = "`reset()` method sets MIS to value 0"]
+impl crate::Resettable for MisSpec {
+    const RESET_VALUE: u32 = 0;
+}

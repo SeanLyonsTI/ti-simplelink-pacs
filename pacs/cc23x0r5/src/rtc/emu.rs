@@ -2,8 +2,7 @@
 pub type R = crate::R<EmuSpec>;
 #[doc = "Register `EMU` writer"]
 pub type W = crate::W<EmuSpec>;
-#[doc = "0:0\\]
-Halt control.\n\nValue on reset: 0"]
+#[doc = "Halt control.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Halt {
     #[doc = "1: Freeze option. The IP freezes functionality when the core halted input is asserted, and resumes when it is deasserted. The freeze can either be immediate or after the IP has reached a boundary from where it can resume without corruption."]
@@ -17,8 +16,7 @@ impl From<Halt> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HALT` reader - 0:0\\]
-Halt control."]
+#[doc = "Field `HALT` reader - Halt control."]
 pub type HaltR = crate::BitReader<Halt>;
 impl HaltR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl HaltR {
         *self == Halt::Run
     }
 }
-#[doc = "Field `HALT` writer - 0:0\\]
-Halt control."]
+#[doc = "Field `HALT` writer - Halt control."]
 pub type HaltW<'a, REG> = crate::BitWriter<'a, REG, Halt>;
 impl<'a, REG> HaltW<'a, REG>
 where
@@ -58,26 +55,15 @@ where
         self.variant(Halt::Run)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Halt control."]
+    #[doc = "Bit 0 - Halt control."]
     #[inline(always)]
     pub fn halt(&self) -> HaltR {
         HaltR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Halt control."]
+    #[doc = "Bit 0 - Halt control."]
     #[inline(always)]
     #[must_use]
     pub fn halt(&mut self) -> HaltW<EmuSpec> {

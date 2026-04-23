@@ -2,9 +2,7 @@
 pub type R = crate::R<RxctlSpec>;
 #[doc = "Register `RXCTL` writer"]
 pub type W = crate::W<RxctlSpec>;
-#[doc = "0:0\\]
-Indicates whether the device has written a word to the RXD register, which can be read by the host: RXDSTA is automatically set upon write to RXD and automatically cleared upon read from \\[SWD_TAP::SECAP.RXD.*\\]
-or RXD.\n\nValue on reset: 0"]
+#[doc = "Indicates whether the device has written a word to the RXD register, which can be read by the host: RXDSTA is automatically set upon write to RXD and automatically cleared upon read from RXD register of SECAP or RXD.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rxdsta {
     #[doc = "1: The RXD register contains a new SACI response word from the device, which can be read by the host."]
@@ -18,9 +16,7 @@ impl From<Rxdsta> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RXDSTA` reader - 0:0\\]
-Indicates whether the device has written a word to the RXD register, which can be read by the host: RXDSTA is automatically set upon write to RXD and automatically cleared upon read from \\[SWD_TAP::SECAP.RXD.*\\]
-or RXD."]
+#[doc = "Field `RXDSTA` reader - Indicates whether the device has written a word to the RXD register, which can be read by the host: RXDSTA is automatically set upon write to RXD and automatically cleared upon read from RXD register of SECAP or RXD."]
 pub type RxdstaR = crate::BitReader<Rxdsta>;
 impl RxdstaR {
     #[doc = "Get enumerated values variant"]
@@ -42,39 +38,24 @@ impl RxdstaR {
         *self == Rxdsta::Empty
     }
 }
-#[doc = "Field `FLAGS` reader - 7:1\\]
-Software defined flags that are used by the SACI protocol (device to host)."]
+#[doc = "Field `FLAGS` reader - Software defined flags that are used by the SACI protocol (device to host)."]
 pub type FlagsR = crate::FieldReader;
-#[doc = "Field `FLAGS` writer - 7:1\\]
-Software defined flags that are used by the SACI protocol (device to host)."]
+#[doc = "Field `FLAGS` writer - Software defined flags that are used by the SACI protocol (device to host)."]
 pub type FlagsW<'a, REG> = crate::FieldWriter<'a, REG, 7>;
-#[doc = "Field `RESERVED8` reader - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved8R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Indicates whether the device has written a word to the RXD register, which can be read by the host: RXDSTA is automatically set upon write to RXD and automatically cleared upon read from \\[SWD_TAP::SECAP.RXD.*\\]
-or RXD."]
+    #[doc = "Bit 0 - Indicates whether the device has written a word to the RXD register, which can be read by the host: RXDSTA is automatically set upon write to RXD and automatically cleared upon read from RXD register of SECAP or RXD."]
     #[inline(always)]
     pub fn rxdsta(&self) -> RxdstaR {
         RxdstaR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:7 - 7:1\\]
-Software defined flags that are used by the SACI protocol (device to host)."]
+    #[doc = "Bits 1:7 - Software defined flags that are used by the SACI protocol (device to host)."]
     #[inline(always)]
     pub fn flags(&self) -> FlagsR {
         FlagsR::new(((self.bits >> 1) & 0x7f) as u8)
     }
-    #[doc = "Bits 8:31 - 31:8\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved8(&self) -> Reserved8R {
-        Reserved8R::new((self.bits >> 8) & 0x00ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 1:7 - 7:1\\]
-Software defined flags that are used by the SACI protocol (device to host)."]
+    #[doc = "Bits 1:7 - Software defined flags that are used by the SACI protocol (device to host)."]
     #[inline(always)]
     #[must_use]
     pub fn flags(&mut self) -> FlagsW<RxctlSpec> {

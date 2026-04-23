@@ -2,8 +2,7 @@
 pub type R = crate::R<CtlSpec>;
 #[doc = "Register `CTL` writer"]
 pub type W = crate::W<CtlSpec>;
-#[doc = "2:0\\]
-Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG.\n\nValue on reset: 0"]
+#[doc = "Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Mode {
@@ -34,8 +33,7 @@ impl crate::FieldSpec for Mode {
     type Ux = u8;
 }
 impl crate::IsEnum for Mode {}
-#[doc = "Field `MODE` reader - 2:0\\]
-Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
+#[doc = "Field `MODE` reader - Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
 pub type ModeR = crate::FieldReader<Mode>;
 impl ModeR {
     #[doc = "Get enumerated values variant"]
@@ -94,8 +92,7 @@ impl ModeR {
         *self == Mode::Dis
     }
 }
-#[doc = "Field `MODE` writer - 2:0\\]
-Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
+#[doc = "Field `MODE` writer - Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
 pub type ModeW<'a, REG> = crate::FieldWriter<'a, REG, 3, Mode, crate::Safe>;
 impl<'a, REG> ModeW<'a, REG>
 where
@@ -143,8 +140,9 @@ where
         self.variant(Mode::Dis)
     }
 }
-#[doc = "4:3\\]
-Compare direction. This bit field controls the direction the counter must have in order to set the RIS compare interrupts.\n\nValue on reset: 0"]
+#[doc = "Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
+channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
+is configured to a compare action.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Cmpdir {
@@ -165,8 +163,9 @@ impl crate::FieldSpec for Cmpdir {
     type Ux = u8;
 }
 impl crate::IsEnum for Cmpdir {}
-#[doc = "Field `CMPDIR` reader - 4:3\\]
-Compare direction. This bit field controls the direction the counter must have in order to set the RIS compare interrupts."]
+#[doc = "Field `CMPDIR` reader - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
+channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
+is configured to a compare action."]
 pub type CmpdirR = crate::FieldReader<Cmpdir>;
 impl CmpdirR {
     #[doc = "Get enumerated values variant"]
@@ -195,8 +194,9 @@ impl CmpdirR {
         *self == Cmpdir::Both
     }
 }
-#[doc = "Field `CMPDIR` writer - 4:3\\]
-Compare direction. This bit field controls the direction the counter must have in order to set the RIS compare interrupts."]
+#[doc = "Field `CMPDIR` writer - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
+channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
+is configured to a compare action."]
 pub type CmpdirW<'a, REG> = crate::FieldWriter<'a, REG, 2, Cmpdir>;
 impl<'a, REG> CmpdirW<'a, REG>
 where
@@ -219,8 +219,7 @@ where
         self.variant(Cmpdir::Both)
     }
 }
-#[doc = "5:5\\]
-Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set.\n\nValue on reset: 0"]
+#[doc = "Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Intp {
     #[doc = "1: RIS.TGT and RIS.ZERO are set one timer clock cycle after CNTR = TARGET/ZERO."]
@@ -234,8 +233,7 @@ impl From<Intp> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `INTP` reader - 5:5\\]
-Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
+#[doc = "Field `INTP` reader - Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
 pub type IntpR = crate::BitReader<Intp>;
 impl IntpR {
     #[doc = "Get enumerated values variant"]
@@ -257,8 +255,7 @@ impl IntpR {
         *self == Intp::Early
     }
 }
-#[doc = "Field `INTP` writer - 5:5\\]
-Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
+#[doc = "Field `INTP` writer - Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
 pub type IntpW<'a, REG> = crate::BitWriter<'a, REG, Intp>;
 impl<'a, REG> IntpW<'a, REG>
 where
@@ -275,11 +272,7 @@ where
         self.variant(Intp::Early)
     }
 }
-#[doc = "Field `RESERVED6` reader - 7:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved6R = crate::FieldReader;
-#[doc = "8:8\\]
-Channel 0 reset.\n\nValue on reset: 0"]
+#[doc = "Channel 0 reset.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum C0rst {
     #[doc = "1: Reset C0CC, PC0CC, and C0CFG."]
@@ -293,8 +286,7 @@ impl From<C0rst> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `C0RST` writer - 8:8\\]
-Channel 0 reset."]
+#[doc = "Field `C0RST` writer - Channel 0 reset."]
 pub type C0rstW<'a, REG> = crate::BitWriter<'a, REG, C0rst>;
 impl<'a, REG> C0rstW<'a, REG>
 where
@@ -311,8 +303,7 @@ where
         self.variant(C0rst::Noeff)
     }
 }
-#[doc = "9:9\\]
-Channel 1 reset.\n\nValue on reset: 0"]
+#[doc = "Channel 1 reset.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum C1rst {
     #[doc = "1: Reset C1CC, PC1CC, and C1CFG."]
@@ -326,8 +317,7 @@ impl From<C1rst> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `C1RST` writer - 9:9\\]
-Channel 1 reset."]
+#[doc = "Field `C1RST` writer - Channel 1 reset."]
 pub type C1rstW<'a, REG> = crate::BitWriter<'a, REG, C1rst>;
 impl<'a, REG> C1rstW<'a, REG>
 where
@@ -344,8 +334,7 @@ where
         self.variant(C1rst::Noeff)
     }
 }
-#[doc = "10:10\\]
-Channel 2 reset.\n\nValue on reset: 0"]
+#[doc = "Channel 2 reset.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum C2rst {
     #[doc = "1: Reset C2CC, PC2CC, and C2CFG."]
@@ -359,8 +348,7 @@ impl From<C2rst> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `C2RST` writer - 10:10\\]
-Channel 2 reset."]
+#[doc = "Field `C2RST` writer - Channel 2 reset."]
 pub type C2rstW<'a, REG> = crate::BitWriter<'a, REG, C2rst>;
 impl<'a, REG> C2rstW<'a, REG>
 where
@@ -377,79 +365,59 @@ where
         self.variant(C2rst::Noeff)
     }
 }
-#[doc = "Field `RESERVED11` reader - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved11R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:2 - 2:0\\]
-Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
+    #[doc = "Bits 0:2 - Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
     #[inline(always)]
     pub fn mode(&self) -> ModeR {
         ModeR::new((self.bits & 7) as u8)
     }
-    #[doc = "Bits 3:4 - 4:3\\]
-Compare direction. This bit field controls the direction the counter must have in order to set the RIS compare interrupts."]
+    #[doc = "Bits 3:4 - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
+channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
+is configured to a compare action."]
     #[inline(always)]
     pub fn cmpdir(&self) -> CmpdirR {
         CmpdirR::new(((self.bits >> 3) & 3) as u8)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
+    #[doc = "Bit 5 - Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
     #[inline(always)]
     pub fn intp(&self) -> IntpR {
         IntpR::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bits 6:7 - 7:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved6(&self) -> Reserved6R {
-        Reserved6R::new(((self.bits >> 6) & 3) as u8)
-    }
-    #[doc = "Bits 11:31 - 31:11\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved11(&self) -> Reserved11R {
-        Reserved11R::new((self.bits >> 11) & 0x001f_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:2 - 2:0\\]
-Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
+    #[doc = "Bits 0:2 - Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
     #[inline(always)]
     #[must_use]
     pub fn mode(&mut self) -> ModeW<CtlSpec> {
         ModeW::new(self, 0)
     }
-    #[doc = "Bits 3:4 - 4:3\\]
-Compare direction. This bit field controls the direction the counter must have in order to set the RIS compare interrupts."]
+    #[doc = "Bits 3:4 - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
+channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
+is configured to a compare action."]
     #[inline(always)]
     #[must_use]
     pub fn cmpdir(&mut self) -> CmpdirW<CtlSpec> {
         CmpdirW::new(self, 3)
     }
-    #[doc = "Bit 5 - 5:5\\]
-Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
+    #[doc = "Bit 5 - Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
     #[inline(always)]
     #[must_use]
     pub fn intp(&mut self) -> IntpW<CtlSpec> {
         IntpW::new(self, 5)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Channel 0 reset."]
+    #[doc = "Bit 8 - Channel 0 reset."]
     #[inline(always)]
     #[must_use]
     pub fn c0rst(&mut self) -> C0rstW<CtlSpec> {
         C0rstW::new(self, 8)
     }
-    #[doc = "Bit 9 - 9:9\\]
-Channel 1 reset."]
+    #[doc = "Bit 9 - Channel 1 reset."]
     #[inline(always)]
     #[must_use]
     pub fn c1rst(&mut self) -> C1rstW<CtlSpec> {
         C1rstW::new(self, 9)
     }
-    #[doc = "Bit 10 - 10:10\\]
-Channel 2 reset."]
+    #[doc = "Bit 10 - Channel 2 reset."]
     #[inline(always)]
     #[must_use]
     pub fn c2rst(&mut self) -> C2rstW<CtlSpec> {

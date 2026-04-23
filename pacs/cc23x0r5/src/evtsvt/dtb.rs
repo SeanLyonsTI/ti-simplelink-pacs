@@ -2,8 +2,7 @@
 pub type R = crate::R<DtbSpec>;
 #[doc = "Register `DTB` writer"]
 pub type W = crate::W<DtbSpec>;
-#[doc = "1:0\\]
-Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value.\n\nValue on reset: 0"]
+#[doc = "Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Sel {
@@ -20,8 +19,7 @@ impl crate::FieldSpec for Sel {
     type Ux = u8;
 }
 impl crate::IsEnum for Sel {}
-#[doc = "Field `SEL` reader - 1:0\\]
-Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
+#[doc = "Field `SEL` reader - Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
 pub type SelR = crate::FieldReader<Sel>;
 impl SelR {
     #[doc = "Get enumerated values variant"]
@@ -38,8 +36,7 @@ impl SelR {
         *self == Sel::Dis
     }
 }
-#[doc = "Field `SEL` writer - 1:0\\]
-Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
+#[doc = "Field `SEL` writer - Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
 pub type SelW<'a, REG> = crate::FieldWriter<'a, REG, 2, Sel>;
 impl<'a, REG> SelW<'a, REG>
 where
@@ -52,33 +49,22 @@ where
         self.variant(Sel::Dis)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
+    #[doc = "Bits 0:1 - Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
     #[inline(always)]
     pub fn sel(&self) -> SelR {
         SelR::new((self.bits & 3) as u8)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior"]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:1 - 1:0\\]
-Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
+    #[doc = "Bits 0:1 - Digital test bus selection mux control. Non-zero select values output a 16 bit selected group of signals per value."]
     #[inline(always)]
     #[must_use]
     pub fn sel(&mut self) -> SelW<DtbSpec> {
         SelW::new(self, 0)
     }
 }
-#[doc = "Digital test bus control register. This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtb::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtb::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Digital test bus control This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtb::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtb::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DtbSpec;
 impl crate::RegisterSpec for DtbSpec {
     type Ux = u32;

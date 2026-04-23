@@ -2,23 +2,19 @@
 pub type R = crate::R<Buf0Spec>;
 #[doc = "Register `BUF0` writer"]
 pub type W = crate::W<Buf0Spec>;
-#[doc = "Field `VAL` reader - 31:0\\]
-Value of BUF\\[31:0\\]"]
+#[doc = "Field `VAL` reader - Value of BUF\\[31:0\\]"]
 pub type ValR = crate::FieldReader<u32>;
-#[doc = "Field `VAL` writer - 31:0\\]
-Value of BUF\\[31:0\\]"]
+#[doc = "Field `VAL` writer - Value of BUF\\[31:0\\]"]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-Value of BUF\\[31:0\\]"]
+    #[doc = "Bits 0:31 - Value of BUF\\[31:0\\]"]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-Value of BUF\\[31:0\\]"]
+    #[doc = "Bits 0:31 - Value of BUF\\[31:0\\]"]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<Buf0Spec> {

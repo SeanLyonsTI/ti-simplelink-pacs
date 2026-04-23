@@ -1,9 +1,6 @@
-#[doc = "Register `IMCLR` reader"]
-pub type R = crate::R<ImclrSpec>;
 #[doc = "Register `IMCLR` writer"]
 pub type W = crate::W<ImclrSpec>;
-#[doc = "0:0\\]
-Clears Channel 0 event interrupt mask.\n\nValue on reset: 0"]
+#[doc = "Clears Channel 0 event interrupt mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ev0 {
     #[doc = "1: Clear Interrupt Mask"]
@@ -17,8 +14,7 @@ impl From<Ev0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EV0` writer - 0:0\\]
-Clears Channel 0 event interrupt mask."]
+#[doc = "Field `EV0` writer - Clears Channel 0 event interrupt mask."]
 pub type Ev0W<'a, REG> = crate::BitWriter<'a, REG, Ev0>;
 impl<'a, REG> Ev0W<'a, REG>
 where
@@ -35,8 +31,7 @@ where
         self.variant(Ev0::NoEff)
     }
 }
-#[doc = "1:1\\]
-Clears Channel 1 event interrupt mask.\n\nValue on reset: 0"]
+#[doc = "Clears Channel 1 event interrupt mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ev1 {
     #[doc = "1: Clear Interrupt Mask"]
@@ -50,8 +45,7 @@ impl From<Ev1> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `EV1` writer - 1:1\\]
-Clears Channel 1 event interrupt mask."]
+#[doc = "Field `EV1` writer - Clears Channel 1 event interrupt mask."]
 pub type Ev1W<'a, REG> = crate::BitWriter<'a, REG, Ev1>;
 impl<'a, REG> Ev1W<'a, REG>
 where
@@ -68,40 +62,25 @@ where
         self.variant(Ev1::NoEff)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
-impl R {
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
-}
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Clears Channel 0 event interrupt mask."]
+    #[doc = "Bit 0 - Clears Channel 0 event interrupt mask."]
     #[inline(always)]
     #[must_use]
     pub fn ev0(&mut self) -> Ev0W<ImclrSpec> {
         Ev0W::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Clears Channel 1 event interrupt mask."]
+    #[doc = "Bit 1 - Clears Channel 1 event interrupt mask."]
     #[inline(always)]
     #[must_use]
     pub fn ev1(&mut self) -> Ev1W<ImclrSpec> {
         Ev1W::new(self, 1)
     }
 }
-#[doc = "Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imclr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImclrSpec;
 impl crate::RegisterSpec for ImclrSpec {
     type Ux = u32;
 }
-#[doc = "`read()` method returns [`imclr::R`](R) reader structure"]
-impl crate::Readable for ImclrSpec {}
 #[doc = "`write(|w| ..)` method takes [`imclr::W`](W) writer structure"]
 impl crate::Writable for ImclrSpec {
     type Safety = crate::Unsafe;

@@ -2,8 +2,7 @@
 pub type R = crate::R<StartcfgSpec>;
 #[doc = "Register `STARTCFG` writer"]
 pub type W = crate::W<StartcfgSpec>;
-#[doc = "1:0\\]
-LGPT start\n\nValue on reset: 0"]
+#[doc = "LGPT start\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Lgpt0 {
@@ -20,8 +19,7 @@ impl crate::FieldSpec for Lgpt0 {
     type Ux = u8;
 }
 impl crate::IsEnum for Lgpt0 {}
-#[doc = "Field `LGPT0` reader - 1:0\\]
-LGPT start"]
+#[doc = "Field `LGPT0` reader - LGPT start"]
 pub type Lgpt0R = crate::FieldReader<Lgpt0>;
 impl Lgpt0R {
     #[doc = "Get enumerated values variant"]
@@ -38,8 +36,7 @@ impl Lgpt0R {
         *self == Lgpt0::EvSync
     }
 }
-#[doc = "Field `LGPT0` writer - 1:0\\]
-LGPT start"]
+#[doc = "Field `LGPT0` writer - LGPT start"]
 pub type Lgpt0W<'a, REG> = crate::FieldWriter<'a, REG, 2, Lgpt0>;
 impl<'a, REG> Lgpt0W<'a, REG>
 where
@@ -52,26 +49,15 @@ where
         self.variant(Lgpt0::EvSync)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-LGPT start"]
+    #[doc = "Bits 0:1 - LGPT start"]
     #[inline(always)]
     pub fn lgpt0(&self) -> Lgpt0R {
         Lgpt0R::new((self.bits & 3) as u8)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:1 - 1:0\\]
-LGPT start"]
+    #[doc = "Bits 0:1 - LGPT start"]
     #[inline(always)]
     #[must_use]
     pub fn lgpt0(&mut self) -> Lgpt0W<StartcfgSpec> {

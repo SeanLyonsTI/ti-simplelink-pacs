@@ -2,30 +2,26 @@
 pub type R = crate::R<Tmute0Spec>;
 #[doc = "Register `TMUTE0` writer"]
 pub type W = crate::W<Tmute0Spec>;
-#[doc = "Field `CDACL` reader - 31:0\\]
-SOCADC: Lower 32 bits of CDAC trim. These bits are used in DTC."]
+#[doc = "Field `CDACL` reader - Internal. Only to be used through TI provided API."]
 pub type CdaclR = crate::FieldReader<u32>;
-#[doc = "Field `CDACL` writer - 31:0\\]
-SOCADC: Lower 32 bits of CDAC trim. These bits are used in DTC."]
+#[doc = "Field `CDACL` writer - Internal. Only to be used through TI provided API."]
 pub type CdaclW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
 impl R {
-    #[doc = "Bits 0:31 - 31:0\\]
-SOCADC: Lower 32 bits of CDAC trim. These bits are used in DTC."]
+    #[doc = "Bits 0:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     pub fn cdacl(&self) -> CdaclR {
         CdaclR::new(self.bits)
     }
 }
 impl W {
-    #[doc = "Bits 0:31 - 31:0\\]
-SOCADC: Lower 32 bits of CDAC trim. These bits are used in DTC."]
+    #[doc = "Bits 0:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
     #[must_use]
     pub fn cdacl(&mut self) -> CdaclW<Tmute0Spec> {
         CdaclW::new(self, 0)
     }
 }
-#[doc = "TMUTE0 trim Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Tmute0Spec;
 impl crate::RegisterSpec for Tmute0Spec {
     type Ux = u32;

@@ -2,8 +2,7 @@
 pub type R = crate::R<IflsSpec>;
 #[doc = "Register `IFLS` writer"]
 pub type W = crate::W<IflsSpec>;
-#[doc = "2:0\\]
-Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved.\n\nValue on reset: 2"]
+#[doc = "Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved.\n\nValue on reset: 2"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Txsel {
@@ -24,8 +23,7 @@ impl crate::FieldSpec for Txsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Txsel {}
-#[doc = "Field `TXSEL` reader - 2:0\\]
-Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
+#[doc = "Field `TXSEL` reader - Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
 pub type TxselR = crate::FieldReader<Txsel>;
 impl TxselR {
     #[doc = "Get enumerated values variant"]
@@ -54,8 +52,7 @@ impl TxselR {
         *self == Txsel::Quarter
     }
 }
-#[doc = "Field `TXSEL` writer - 2:0\\]
-Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
+#[doc = "Field `TXSEL` writer - Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
 pub type TxselW<'a, REG> = crate::FieldWriter<'a, REG, 3, Txsel>;
 impl<'a, REG> TxselW<'a, REG>
 where
@@ -78,8 +75,7 @@ where
         self.variant(Txsel::Quarter)
     }
 }
-#[doc = "5:3\\]
-Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved.\n\nValue on reset: 2"]
+#[doc = "Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved.\n\nValue on reset: 2"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Rxsel {
@@ -100,8 +96,7 @@ impl crate::FieldSpec for Rxsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Rxsel {}
-#[doc = "Field `RXSEL` reader - 5:3\\]
-Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
+#[doc = "Field `RXSEL` reader - Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
 pub type RxselR = crate::FieldReader<Rxsel>;
 impl RxselR {
     #[doc = "Get enumerated values variant"]
@@ -130,8 +125,7 @@ impl RxselR {
         *self == Rxsel::Quarter
     }
 }
-#[doc = "Field `RXSEL` writer - 5:3\\]
-Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
+#[doc = "Field `RXSEL` writer - Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
 pub type RxselW<'a, REG> = crate::FieldWriter<'a, REG, 3, Rxsel>;
 impl<'a, REG> RxselW<'a, REG>
 where
@@ -154,53 +148,30 @@ where
         self.variant(Rxsel::Quarter)
     }
 }
-#[doc = "Field `RESERVED6` reader - 31:6\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved6R = crate::FieldReader<u32>;
-#[doc = "Field `RESERVED6` writer - 31:6\\]
-Reads to this field return zero, writes to this field are ignored."]
-pub type Reserved6W<'a, REG> = crate::FieldWriter<'a, REG, 26, u32>;
 impl R {
-    #[doc = "Bits 0:2 - 2:0\\]
-Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
+    #[doc = "Bits 0:2 - Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
     #[inline(always)]
     pub fn txsel(&self) -> TxselR {
         TxselR::new((self.bits & 7) as u8)
     }
-    #[doc = "Bits 3:5 - 5:3\\]
-Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
+    #[doc = "Bits 3:5 - Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
     #[inline(always)]
     pub fn rxsel(&self) -> RxselR {
         RxselR::new(((self.bits >> 3) & 7) as u8)
     }
-    #[doc = "Bits 6:31 - 31:6\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    pub fn reserved6(&self) -> Reserved6R {
-        Reserved6R::new((self.bits >> 6) & 0x03ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:2 - 2:0\\]
-Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
+    #[doc = "Bits 0:2 - Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
     #[inline(always)]
     #[must_use]
     pub fn txsel(&mut self) -> TxselW<IflsSpec> {
         TxselW::new(self, 0)
     }
-    #[doc = "Bits 3:5 - 5:3\\]
-Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
+    #[doc = "Bits 3:5 - Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
     #[inline(always)]
     #[must_use]
     pub fn rxsel(&mut self) -> RxselW<IflsSpec> {
         RxselW::new(self, 3)
-    }
-    #[doc = "Bits 6:31 - 31:6\\]
-Reads to this field return zero, writes to this field are ignored."]
-    #[inline(always)]
-    #[must_use]
-    pub fn reserved6(&mut self) -> Reserved6W<IflsSpec> {
-        Reserved6W::new(self, 6)
     }
 }
 #[doc = "Interrupt FIFO Level Select\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifls::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifls::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]

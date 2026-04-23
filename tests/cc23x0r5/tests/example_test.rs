@@ -6,7 +6,6 @@ use cc23x0r5_pac::ccfg::Ccfg;
 #[allow(unused_imports)]
 use cortex_m_rt::exception;
 
-
 #[used]
 #[no_mangle]
 #[link_section = ".ccfg"]
@@ -16,9 +15,7 @@ pub static CCFG: Ccfg = Ccfg::new().update_crcs();
 /// Note: you can also inline this method in the attribute. e.g. `#[embedded_test::tests(setup=rtt_target::rtt_init_log!())]`
 fn setup_log() {
     rtt_target::rtt_init_defmt!();
-
 }
-
 
 #[cfg(test)]
 #[embedded_test::tests(setup=crate::setup_log())]
@@ -34,7 +31,6 @@ mod tests {
     // Initiailize the SYSTIM peripheral ensure it's ticking
     #[test]
     fn check_systim(state: Peripherals) {
-
         // Initialize the SYSTIM peripheral
         let systim = state.systim;
         let running = systim.status().read().val().bit();

@@ -2,8 +2,7 @@
 pub type R = crate::R<AdcclkselSpec>;
 #[doc = "Register `ADCCLKSEL` writer"]
 pub type W = crate::W<AdcclkselSpec>;
-#[doc = "1:0\\]
-Select ADC clock source Change only while ADC is disabled.\n\nValue on reset: 0"]
+#[doc = "Select ADC clock source Change only while ADC is disabled.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Src {
@@ -22,8 +21,7 @@ impl crate::FieldSpec for Src {
     type Ux = u8;
 }
 impl crate::IsEnum for Src {}
-#[doc = "Field `SRC` reader - 1:0\\]
-Select ADC clock source Change only while ADC is disabled."]
+#[doc = "Field `SRC` reader - Select ADC clock source Change only while ADC is disabled."]
 pub type SrcR = crate::FieldReader<Src>;
 impl SrcR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +44,7 @@ impl SrcR {
         *self == Src::Clksvt
     }
 }
-#[doc = "Field `SRC` writer - 1:0\\]
-Select ADC clock source Change only while ADC is disabled."]
+#[doc = "Field `SRC` writer - Select ADC clock source Change only while ADC is disabled."]
 pub type SrcW<'a, REG> = crate::FieldWriter<'a, REG, 2, Src>;
 impl<'a, REG> SrcW<'a, REG>
 where
@@ -65,26 +62,15 @@ where
         self.variant(Src::Clksvt)
     }
 }
-#[doc = "Field `RESERVED2` reader - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved2R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Select ADC clock source Change only while ADC is disabled."]
+    #[doc = "Bits 0:1 - Select ADC clock source Change only while ADC is disabled."]
     #[inline(always)]
     pub fn src(&self) -> SrcR {
         SrcR::new((self.bits & 3) as u8)
     }
-    #[doc = "Bits 2:31 - 31:2\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved2(&self) -> Reserved2R {
-        Reserved2R::new((self.bits >> 2) & 0x3fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:1 - 1:0\\]
-Select ADC clock source Change only while ADC is disabled."]
+    #[doc = "Bits 0:1 - Select ADC clock source Change only while ADC is disabled."]
     #[inline(always)]
     #[must_use]
     pub fn src(&mut self) -> SrcW<AdcclkselSpec> {

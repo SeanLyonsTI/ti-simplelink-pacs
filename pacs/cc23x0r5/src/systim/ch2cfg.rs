@@ -2,8 +2,7 @@
 pub type R = crate::R<Ch2cfgSpec>;
 #[doc = "Register `CH2CFG` writer"]
 pub type W = crate::W<Ch2cfgSpec>;
-#[doc = "0:0\\]
-Decides the channel mode.\n\nValue on reset: 0"]
+#[doc = "Decides the channel mode.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Mode {
     #[doc = "1: channel is in capture mode"]
@@ -17,8 +16,7 @@ impl From<Mode> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MODE` reader - 0:0\\]
-Decides the channel mode."]
+#[doc = "Field `MODE` reader - Decides the channel mode."]
 pub type ModeR = crate::BitReader<Mode>;
 impl ModeR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl ModeR {
         *self == Mode::Dis
     }
 }
-#[doc = "Field `MODE` writer - 0:0\\]
-Decides the channel mode."]
+#[doc = "Field `MODE` writer - Decides the channel mode."]
 pub type ModeW<'a, REG> = crate::BitWriter<'a, REG, Mode>;
 impl<'a, REG> ModeW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Mode::Dis)
     }
 }
-#[doc = "2:1\\]
-Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function\n\nValue on reset: 0"]
+#[doc = "Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Inp {
@@ -80,8 +76,7 @@ impl crate::FieldSpec for Inp {
     type Ux = u8;
 }
 impl crate::IsEnum for Inp {}
-#[doc = "Field `INP` reader - 2:1\\]
-Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
+#[doc = "Field `INP` reader - Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
 pub type InpR = crate::FieldReader<Inp>;
 impl InpR {
     #[doc = "Get enumerated values variant"]
@@ -110,8 +105,7 @@ impl InpR {
         *self == Inp::Rise
     }
 }
-#[doc = "Field `INP` writer - 2:1\\]
-Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
+#[doc = "Field `INP` writer - Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
 pub type InpW<'a, REG> = crate::FieldWriter<'a, REG, 2, Inp>;
 impl<'a, REG> InpW<'a, REG>
 where
@@ -134,8 +128,7 @@ where
         self.variant(Inp::Rise)
     }
 }
-#[doc = "3:3\\]
-When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in One shot capture mode. Rearm is only valid for capture mode.\n\nValue on reset: 0"]
+#[doc = "When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in one shot capture mode. Rearm is only valid for capture mode.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rearm {
     #[doc = "1: Re arm is enabled"]
@@ -149,8 +142,7 @@ impl From<Rearm> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `REARM` reader - 3:3\\]
-When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in One shot capture mode. Rearm is only valid for capture mode."]
+#[doc = "Field `REARM` reader - When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in one shot capture mode. Rearm is only valid for capture mode."]
 pub type RearmR = crate::BitReader<Rearm>;
 impl RearmR {
     #[doc = "Get enumerated values variant"]
@@ -172,8 +164,7 @@ impl RearmR {
         *self == Rearm::Dis
     }
 }
-#[doc = "Field `REARM` writer - 3:3\\]
-When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in One shot capture mode. Rearm is only valid for capture mode."]
+#[doc = "Field `REARM` writer - When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in one shot capture mode. Rearm is only valid for capture mode."]
 pub type RearmW<'a, REG> = crate::BitWriter<'a, REG, Rearm>;
 impl<'a, REG> RearmW<'a, REG>
 where
@@ -190,52 +181,37 @@ where
         self.variant(Rearm::Dis)
     }
 }
-#[doc = "Field `RESERVED4` reader - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved4R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Decides the channel mode."]
+    #[doc = "Bit 0 - Decides the channel mode."]
     #[inline(always)]
     pub fn mode(&self) -> ModeR {
         ModeR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:2 - 2:1\\]
-Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
+    #[doc = "Bits 1:2 - Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
     #[inline(always)]
     pub fn inp(&self) -> InpR {
         InpR::new(((self.bits >> 1) & 3) as u8)
     }
-    #[doc = "Bit 3 - 3:3\\]
-When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in One shot capture mode. Rearm is only valid for capture mode."]
+    #[doc = "Bit 3 - When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in one shot capture mode. Rearm is only valid for capture mode."]
     #[inline(always)]
     pub fn rearm(&self) -> RearmR {
         RearmR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bits 4:31 - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new((self.bits >> 4) & 0x0fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Decides the channel mode."]
+    #[doc = "Bit 0 - Decides the channel mode."]
     #[inline(always)]
     #[must_use]
     pub fn mode(&mut self) -> ModeW<Ch2cfgSpec> {
         ModeW::new(self, 0)
     }
-    #[doc = "Bits 1:2 - 2:1\\]
-Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
+    #[doc = "Bits 1:2 - Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
     #[inline(always)]
     #[must_use]
     pub fn inp(&mut self) -> InpW<Ch2cfgSpec> {
         InpW::new(self, 1)
     }
-    #[doc = "Bit 3 - 3:3\\]
-When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in One shot capture mode. Rearm is only valid for capture mode."]
+    #[doc = "Bit 3 - When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in one shot capture mode. Rearm is only valid for capture mode."]
     #[inline(always)]
     #[must_use]
     pub fn rearm(&mut self) -> RearmW<Ch2cfgSpec> {

@@ -2,13 +2,12 @@
 pub type R = crate::R<DbgctlSpec>;
 #[doc = "Register `DBGCTL` writer"]
 pub type W = crate::W<DbgctlSpec>;
-#[doc = "0:0\\]
-This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without icemelter trigger for debug purpose.\n\nValue on reset: 0"]
+#[doc = "This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without IceMelter trigger for debug purpose.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Swdovr {
-    #[doc = "1: Force 1 or debug enable mode in which SWD connection is established bypassing ICEMelter sequence"]
+    #[doc = "1: Force 1 or debug enable mode in which SWD connection is established bypassing IceMelter sequence"]
     Dbgena = 1,
-    #[doc = "0: Transparent mode in which SWD connection is established via ICEMelter Sequence."]
+    #[doc = "0: Transparent mode in which SWD connection is established via IceMelter Sequence."]
     Trnsprt = 0,
 }
 impl From<Swdovr> for bool {
@@ -17,8 +16,7 @@ impl From<Swdovr> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SWDOVR` reader - 0:0\\]
-This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without icemelter trigger for debug purpose."]
+#[doc = "Field `SWDOVR` reader - This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without IceMelter trigger for debug purpose."]
 pub type SwdovrR = crate::BitReader<Swdovr>;
 impl SwdovrR {
     #[doc = "Get enumerated values variant"]
@@ -29,37 +27,35 @@ impl SwdovrR {
             false => Swdovr::Trnsprt,
         }
     }
-    #[doc = "Force 1 or debug enable mode in which SWD connection is established bypassing ICEMelter sequence"]
+    #[doc = "Force 1 or debug enable mode in which SWD connection is established bypassing IceMelter sequence"]
     #[inline(always)]
     pub fn is_dbgena(&self) -> bool {
         *self == Swdovr::Dbgena
     }
-    #[doc = "Transparent mode in which SWD connection is established via ICEMelter Sequence."]
+    #[doc = "Transparent mode in which SWD connection is established via IceMelter Sequence."]
     #[inline(always)]
     pub fn is_trnsprt(&self) -> bool {
         *self == Swdovr::Trnsprt
     }
 }
-#[doc = "Field `SWDOVR` writer - 0:0\\]
-This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without icemelter trigger for debug purpose."]
+#[doc = "Field `SWDOVR` writer - This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without IceMelter trigger for debug purpose."]
 pub type SwdovrW<'a, REG> = crate::BitWriter<'a, REG, Swdovr>;
 impl<'a, REG> SwdovrW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Force 1 or debug enable mode in which SWD connection is established bypassing ICEMelter sequence"]
+    #[doc = "Force 1 or debug enable mode in which SWD connection is established bypassing IceMelter sequence"]
     #[inline(always)]
     pub fn dbgena(self) -> &'a mut crate::W<REG> {
         self.variant(Swdovr::Dbgena)
     }
-    #[doc = "Transparent mode in which SWD connection is established via ICEMelter Sequence."]
+    #[doc = "Transparent mode in which SWD connection is established via IceMelter Sequence."]
     #[inline(always)]
     pub fn trnsprt(self) -> &'a mut crate::W<REG> {
         self.variant(Swdovr::Trnsprt)
     }
 }
-#[doc = "1:1\\]
-This bit field specifies the status of SWD MODE for connection.\n\nValue on reset: 0"]
+#[doc = "This bit field specifies the status of SWD MODE for connection.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Swdsel {
     #[doc = "1: debug connection enabled."]
@@ -73,8 +69,7 @@ impl From<Swdsel> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SWDSEL` reader - 1:1\\]
-This bit field specifies the status of SWD MODE for connection."]
+#[doc = "Field `SWDSEL` reader - This bit field specifies the status of SWD MODE for connection."]
 pub type SwdselR = crate::BitReader<Swdsel>;
 impl SwdselR {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl SwdselR {
         *self == Swdsel::Dis
     }
 }
-#[doc = "2:2\\]
-This bit field specifies the status of JTAG MODE for TEST TAP.\n\nValue on reset: 0"]
+#[doc = "This bit field specifies the status of JTAG MODE for TEST TAP.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Jtagsel {
     #[doc = "1: TEST TAP enabled"]
@@ -111,8 +105,7 @@ impl From<Jtagsel> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `JTAGSEL` reader - 2:2\\]
-This bit field specifies the status of JTAG MODE for TEST TAP."]
+#[doc = "Field `JTAGSEL` reader - This bit field specifies the status of JTAG MODE for TEST TAP."]
 pub type JtagselR = crate::BitReader<Jtagsel>;
 impl JtagselR {
     #[doc = "Get enumerated values variant"]
@@ -134,8 +127,7 @@ impl JtagselR {
         *self == Jtagsel::Dis
     }
 }
-#[doc = "3:3\\]
-This bit field specify the status of syspwrupack from pmctl.\n\nValue on reset: 0"]
+#[doc = "This bit field specify the status of syspwrupack from pmctl.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Syspwrupack {
     #[doc = "1: syspwrupreq is acknowledged"]
@@ -149,8 +141,7 @@ impl From<Syspwrupack> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SYSPWRUPACK` reader - 3:3\\]
-This bit field specify the status of syspwrupack from pmctl."]
+#[doc = "Field `SYSPWRUPACK` reader - This bit field specify the status of syspwrupack from pmctl."]
 pub type SyspwrupackR = crate::BitReader<Syspwrupack>;
 impl SyspwrupackR {
     #[doc = "Get enumerated values variant"]
@@ -172,8 +163,7 @@ impl SyspwrupackR {
         *self == Syspwrupack::Dis
     }
 }
-#[doc = "4:4\\]
-This bit field specifies the status of dbgpwrupack from pmctl.\n\nValue on reset: 0"]
+#[doc = "This bit field specifies the status of dbgpwrupack from pmctl.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dbgpwrupack {
     #[doc = "1: dbgpwrupreq is acknowledged."]
@@ -187,8 +177,7 @@ impl From<Dbgpwrupack> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `DBGPWRUPACK` reader - 4:4\\]
-This bit field specifies the status of dbgpwrupack from pmctl."]
+#[doc = "Field `DBGPWRUPACK` reader - This bit field specifies the status of dbgpwrupack from pmctl."]
 pub type DbgpwrupackR = crate::BitReader<Dbgpwrupack>;
 impl DbgpwrupackR {
     #[doc = "Get enumerated values variant"]
@@ -210,8 +199,7 @@ impl DbgpwrupackR {
         *self == Dbgpwrupack::Dis
     }
 }
-#[doc = "5:5\\]
-This bit is used to enable connection between SWD pads and IceMelter\n\nValue on reset: 1"]
+#[doc = "This bit is used to enable connection between SWD pads and IceMelter (wakeup circuit used for detecting debug probe)\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Swdcen {
     #[doc = "1: Connection enabled"]
@@ -225,8 +213,7 @@ impl From<Swdcen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SWDCEN` reader - 5:5\\]
-This bit is used to enable connection between SWD pads and IceMelter"]
+#[doc = "Field `SWDCEN` reader - This bit is used to enable connection between SWD pads and IceMelter (wakeup circuit used for detecting debug probe)"]
 pub type SwdcenR = crate::BitReader<Swdcen>;
 impl SwdcenR {
     #[doc = "Get enumerated values variant"]
@@ -248,8 +235,7 @@ impl SwdcenR {
         *self == Swdcen::Dis
     }
 }
-#[doc = "Field `SWDCEN` writer - 5:5\\]
-This bit is used to enable connection between SWD pads and IceMelter"]
+#[doc = "Field `SWDCEN` writer - This bit is used to enable connection between SWD pads and IceMelter (wakeup circuit used for detecting debug probe)"]
 pub type SwdcenW<'a, REG> = crate::BitWriter<'a, REG, Swdcen>;
 impl<'a, REG> SwdcenW<'a, REG>
 where
@@ -266,63 +252,46 @@ where
         self.variant(Swdcen::Dis)
     }
 }
-#[doc = "Field `RESERVED6` reader - 31:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved6R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without icemelter trigger for debug purpose."]
+    #[doc = "Bit 0 - This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without IceMelter trigger for debug purpose."]
     #[inline(always)]
     pub fn swdovr(&self) -> SwdovrR {
         SwdovrR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-This bit field specifies the status of SWD MODE for connection."]
+    #[doc = "Bit 1 - This bit field specifies the status of SWD MODE for connection."]
     #[inline(always)]
     pub fn swdsel(&self) -> SwdselR {
         SwdselR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-This bit field specifies the status of JTAG MODE for TEST TAP."]
+    #[doc = "Bit 2 - This bit field specifies the status of JTAG MODE for TEST TAP."]
     #[inline(always)]
     pub fn jtagsel(&self) -> JtagselR {
         JtagselR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-This bit field specify the status of syspwrupack from pmctl."]
+    #[doc = "Bit 3 - This bit field specify the status of syspwrupack from pmctl."]
     #[inline(always)]
     pub fn syspwrupack(&self) -> SyspwrupackR {
         SyspwrupackR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-This bit field specifies the status of dbgpwrupack from pmctl."]
+    #[doc = "Bit 4 - This bit field specifies the status of dbgpwrupack from pmctl."]
     #[inline(always)]
     pub fn dbgpwrupack(&self) -> DbgpwrupackR {
         DbgpwrupackR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-This bit is used to enable connection between SWD pads and IceMelter"]
+    #[doc = "Bit 5 - This bit is used to enable connection between SWD pads and IceMelter (wakeup circuit used for detecting debug probe)"]
     #[inline(always)]
     pub fn swdcen(&self) -> SwdcenR {
         SwdcenR::new(((self.bits >> 5) & 1) != 0)
     }
-    #[doc = "Bits 6:31 - 31:6\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved6(&self) -> Reserved6R {
-        Reserved6R::new((self.bits >> 6) & 0x03ff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without icemelter trigger for debug purpose."]
+    #[doc = "Bit 0 - This bit is used for connecting to IO pads to SWCLK/IO on SW-DP through a software request and establish SWD connection without IceMelter trigger for debug purpose."]
     #[inline(always)]
     #[must_use]
     pub fn swdovr(&mut self) -> SwdovrW<DbgctlSpec> {
         SwdovrW::new(self, 0)
     }
-    #[doc = "Bit 5 - 5:5\\]
-This bit is used to enable connection between SWD pads and IceMelter"]
+    #[doc = "Bit 5 - This bit is used to enable connection between SWD pads and IceMelter (wakeup circuit used for detecting debug probe)"]
     #[inline(always)]
     #[must_use]
     pub fn swdcen(&mut self) -> SwdcenW<DbgctlSpec> {

@@ -2,8 +2,7 @@
 pub type R = crate::R<Ctl1Spec>;
 #[doc = "Register `CTL1` writer"]
 pub type W = crate::W<Ctl1Spec>;
-#[doc = "0:0\\]
-Sample trigger source\n\nValue on reset: 0"]
+#[doc = "Sample trigger source\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Trigsrc {
     #[doc = "1: Hardware event trigger"]
@@ -17,8 +16,7 @@ impl From<Trigsrc> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TRIGSRC` reader - 0:0\\]
-Sample trigger source"]
+#[doc = "Field `TRIGSRC` reader - Sample trigger source"]
 pub type TrigsrcR = crate::BitReader<Trigsrc>;
 impl TrigsrcR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl TrigsrcR {
         *self == Trigsrc::Software
     }
 }
-#[doc = "Field `TRIGSRC` writer - 0:0\\]
-Sample trigger source"]
+#[doc = "Field `TRIGSRC` writer - Sample trigger source"]
 pub type TrigsrcW<'a, REG> = crate::BitWriter<'a, REG, Trigsrc>;
 impl<'a, REG> TrigsrcW<'a, REG>
 where
@@ -58,11 +55,7 @@ where
         self.variant(Trigsrc::Software)
     }
 }
-#[doc = "Field `RESERVED1` reader - 7:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader;
-#[doc = "8:8\\]
-Start of conversion\n\nValue on reset: 0"]
+#[doc = "Start of conversion\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Sc {
     #[doc = "1: When SAMPMODE is set to MANUAL, setting this bit will start the sample phase. Sample phase will last as long as this bit is set. When SAMPMODE is set to AUTO, setting this bit will trigger the timer based sample time."]
@@ -76,8 +69,7 @@ impl From<Sc> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SC` reader - 8:8\\]
-Start of conversion"]
+#[doc = "Field `SC` reader - Start of conversion"]
 pub type ScR = crate::BitReader<Sc>;
 impl ScR {
     #[doc = "Get enumerated values variant"]
@@ -99,8 +91,7 @@ impl ScR {
         *self == Sc::Stop
     }
 }
-#[doc = "Field `SC` writer - 8:8\\]
-Start of conversion"]
+#[doc = "Field `SC` writer - Start of conversion"]
 pub type ScW<'a, REG> = crate::BitWriter<'a, REG, Sc>;
 impl<'a, REG> ScW<'a, REG>
 where
@@ -117,11 +108,7 @@ where
         self.variant(Sc::Stop)
     }
 }
-#[doc = "Field `RESERVED9` reader - 15:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved9R = crate::FieldReader;
-#[doc = "17:16\\]
-Conversion sequence mode\n\nValue on reset: 0"]
+#[doc = "Conversion sequence mode\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Conseq {
@@ -144,8 +131,7 @@ impl crate::FieldSpec for Conseq {
     type Ux = u8;
 }
 impl crate::IsEnum for Conseq {}
-#[doc = "Field `CONSEQ` reader - 17:16\\]
-Conversion sequence mode"]
+#[doc = "Field `CONSEQ` reader - Conversion sequence mode"]
 pub type ConseqR = crate::FieldReader<Conseq>;
 impl ConseqR {
     #[doc = "Get enumerated values variant"]
@@ -180,8 +166,7 @@ impl ConseqR {
         *self == Conseq::Single
     }
 }
-#[doc = "Field `CONSEQ` writer - 17:16\\]
-Conversion sequence mode"]
+#[doc = "Field `CONSEQ` writer - Conversion sequence mode"]
 pub type ConseqW<'a, REG> = crate::FieldWriter<'a, REG, 2, Conseq, crate::Safe>;
 impl<'a, REG> ConseqW<'a, REG>
 where
@@ -209,11 +194,7 @@ where
         self.variant(Conseq::Single)
     }
 }
-#[doc = "Field `RESERVED18` reader - 19:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved18R = crate::FieldReader;
-#[doc = "20:20\\]
-Sample mode. This bit selects the source of the sampling signal. MANUAL option is not valid when TRIGSRC is selected as hardware event trigger.\n\nValue on reset: 0"]
+#[doc = "Sample mode. This bit selects the source of the sampling signal. MANUAL option is not applicable when TRIGSRC is selected as hardware event trigger.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Sampmode {
     #[doc = "1: Software trigger is used as sample signal"]
@@ -227,8 +208,7 @@ impl From<Sampmode> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `SAMPMODE` reader - 20:20\\]
-Sample mode. This bit selects the source of the sampling signal. MANUAL option is not valid when TRIGSRC is selected as hardware event trigger."]
+#[doc = "Field `SAMPMODE` reader - Sample mode. This bit selects the source of the sampling signal. MANUAL option is not applicable when TRIGSRC is selected as hardware event trigger."]
 pub type SampmodeR = crate::BitReader<Sampmode>;
 impl SampmodeR {
     #[doc = "Get enumerated values variant"]
@@ -250,8 +230,7 @@ impl SampmodeR {
         *self == Sampmode::Auto
     }
 }
-#[doc = "Field `SAMPMODE` writer - 20:20\\]
-Sample mode. This bit selects the source of the sampling signal. MANUAL option is not valid when TRIGSRC is selected as hardware event trigger."]
+#[doc = "Field `SAMPMODE` writer - Sample mode. This bit selects the source of the sampling signal. MANUAL option is not applicable when TRIGSRC is selected as hardware event trigger."]
 pub type SampmodeW<'a, REG> = crate::BitWriter<'a, REG, Sampmode>;
 impl<'a, REG> SampmodeW<'a, REG>
 where
@@ -268,83 +247,48 @@ where
         self.variant(Sampmode::Auto)
     }
 }
-#[doc = "Field `RESERVED21` reader - 31:21\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved21R = crate::FieldReader<u16>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Sample trigger source"]
+    #[doc = "Bit 0 - Sample trigger source"]
     #[inline(always)]
     pub fn trigsrc(&self) -> TrigsrcR {
         TrigsrcR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:7 - 7:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new(((self.bits >> 1) & 0x7f) as u8)
-    }
-    #[doc = "Bit 8 - 8:8\\]
-Start of conversion"]
+    #[doc = "Bit 8 - Start of conversion"]
     #[inline(always)]
     pub fn sc(&self) -> ScR {
         ScR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bits 9:15 - 15:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved9(&self) -> Reserved9R {
-        Reserved9R::new(((self.bits >> 9) & 0x7f) as u8)
-    }
-    #[doc = "Bits 16:17 - 17:16\\]
-Conversion sequence mode"]
+    #[doc = "Bits 16:17 - Conversion sequence mode"]
     #[inline(always)]
     pub fn conseq(&self) -> ConseqR {
         ConseqR::new(((self.bits >> 16) & 3) as u8)
     }
-    #[doc = "Bits 18:19 - 19:18\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved18(&self) -> Reserved18R {
-        Reserved18R::new(((self.bits >> 18) & 3) as u8)
-    }
-    #[doc = "Bit 20 - 20:20\\]
-Sample mode. This bit selects the source of the sampling signal. MANUAL option is not valid when TRIGSRC is selected as hardware event trigger."]
+    #[doc = "Bit 20 - Sample mode. This bit selects the source of the sampling signal. MANUAL option is not applicable when TRIGSRC is selected as hardware event trigger."]
     #[inline(always)]
     pub fn sampmode(&self) -> SampmodeR {
         SampmodeR::new(((self.bits >> 20) & 1) != 0)
     }
-    #[doc = "Bits 21:31 - 31:21\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved21(&self) -> Reserved21R {
-        Reserved21R::new(((self.bits >> 21) & 0x07ff) as u16)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Sample trigger source"]
+    #[doc = "Bit 0 - Sample trigger source"]
     #[inline(always)]
     #[must_use]
     pub fn trigsrc(&mut self) -> TrigsrcW<Ctl1Spec> {
         TrigsrcW::new(self, 0)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Start of conversion"]
+    #[doc = "Bit 8 - Start of conversion"]
     #[inline(always)]
     #[must_use]
     pub fn sc(&mut self) -> ScW<Ctl1Spec> {
         ScW::new(self, 8)
     }
-    #[doc = "Bits 16:17 - 17:16\\]
-Conversion sequence mode"]
+    #[doc = "Bits 16:17 - Conversion sequence mode"]
     #[inline(always)]
     #[must_use]
     pub fn conseq(&mut self) -> ConseqW<Ctl1Spec> {
         ConseqW::new(self, 16)
     }
-    #[doc = "Bit 20 - 20:20\\]
-Sample mode. This bit selects the source of the sampling signal. MANUAL option is not valid when TRIGSRC is selected as hardware event trigger."]
+    #[doc = "Bit 20 - Sample mode. This bit selects the source of the sampling signal. MANUAL option is not applicable when TRIGSRC is selected as hardware event trigger."]
     #[inline(always)]
     #[must_use]
     pub fn sampmode(&mut self) -> SampmodeW<Ctl1Spec> {

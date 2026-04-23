@@ -2,8 +2,7 @@
 pub type R = crate::R<WdttestSpec>;
 #[doc = "Register `WDTTEST` writer"]
 pub type W = crate::W<WdttestSpec>;
-#[doc = "0:0\\]
-WDT stall enable This field is only writable if not locked. See WDTLOCK register.\n\nValue on reset: 0"]
+#[doc = "WDT stall enable This field is only writable if not locked. See WDTLOCK register.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Stallen {
     #[doc = "1: ENABLE WDT stops counting while the CPU is stopped by a debugger."]
@@ -17,8 +16,7 @@ impl From<Stallen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `STALLEN` reader - 0:0\\]
-WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
+#[doc = "Field `STALLEN` reader - WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
 pub type StallenR = crate::BitReader<Stallen>;
 impl StallenR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl StallenR {
         *self == Stallen::Dis
     }
 }
-#[doc = "Field `STALLEN` writer - 0:0\\]
-WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
+#[doc = "Field `STALLEN` writer - WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
 pub type StallenW<'a, REG> = crate::BitWriter<'a, REG, Stallen>;
 impl<'a, REG> StallenW<'a, REG>
 where
@@ -58,26 +55,15 @@ where
         self.variant(Stallen::Dis)
     }
 }
-#[doc = "Field `RESERVED1` reader - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved1R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
+    #[doc = "Bit 0 - WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
     #[inline(always)]
     pub fn stallen(&self) -> StallenR {
         StallenR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:31 - 31:1\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new((self.bits >> 1) & 0x7fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
+    #[doc = "Bit 0 - WDT stall enable This field is only writable if not locked. See WDTLOCK register."]
     #[inline(always)]
     #[must_use]
     pub fn stallen(&mut self) -> StallenW<WdttestSpec> {

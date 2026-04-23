@@ -2,8 +2,7 @@
 pub type R = crate::R<IsetSpec>;
 #[doc = "Register `ISET` writer"]
 pub type W = crate::W<IsetSpec>;
-#[doc = "0:0\\]
-Sets TXIFG in RIS register\n\nValue on reset: 0"]
+#[doc = "Sets TXIFG in RIS register\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Txifg {
     #[doc = "1: Set interrupt"]
@@ -17,8 +16,7 @@ impl From<Txifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TXIFG` reader - 0:0\\]
-Sets TXIFG in RIS register"]
+#[doc = "Field `TXIFG` reader - Sets TXIFG in RIS register"]
 pub type TxifgR = crate::BitReader<Txifg>;
 impl TxifgR {
     #[doc = "Get enumerated values variant"]
@@ -40,8 +38,7 @@ impl TxifgR {
         *self == Txifg::Noeff
     }
 }
-#[doc = "Field `TXIFG` writer - 0:0\\]
-Sets TXIFG in RIS register"]
+#[doc = "Field `TXIFG` writer - Sets TXIFG in RIS register"]
 pub type TxifgW<'a, REG> = crate::BitWriter<'a, REG, Txifg>;
 impl<'a, REG> TxifgW<'a, REG>
 where
@@ -58,8 +55,7 @@ where
         self.variant(Txifg::Noeff)
     }
 }
-#[doc = "1:1\\]
-Sets RXIFG in RIS register\n\nValue on reset: 0"]
+#[doc = "Sets RXIFG in RIS register\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Rxifg {
     #[doc = "1: Set interrupt"]
@@ -73,8 +69,7 @@ impl From<Rxifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `RXIFG` reader - 1:1\\]
-Sets RXIFG in RIS register"]
+#[doc = "Field `RXIFG` reader - Sets RXIFG in RIS register"]
 pub type RxifgR = crate::BitReader<Rxifg>;
 impl RxifgR {
     #[doc = "Get enumerated values variant"]
@@ -96,8 +91,7 @@ impl RxifgR {
         *self == Rxifg::Noeff
     }
 }
-#[doc = "Field `RXIFG` writer - 1:1\\]
-Sets RXIFG in RIS register"]
+#[doc = "Field `RXIFG` writer - Sets RXIFG in RIS register"]
 pub type RxifgW<'a, REG> = crate::BitWriter<'a, REG, Rxifg>;
 impl<'a, REG> RxifgW<'a, REG>
 where
@@ -114,8 +108,7 @@ where
         self.variant(Rxifg::Noeff)
     }
 }
-#[doc = "2:2\\]
-Sets PWRUPIFG in RIS register\n\nValue on reset: 0"]
+#[doc = "Sets PWRUPIFG in RIS register\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pwrupifg {
     #[doc = "1: Set interrupt"]
@@ -129,8 +122,7 @@ impl From<Pwrupifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PWRUPIFG` reader - 2:2\\]
-Sets PWRUPIFG in RIS register"]
+#[doc = "Field `PWRUPIFG` reader - Sets PWRUPIFG in RIS register"]
 pub type PwrupifgR = crate::BitReader<Pwrupifg>;
 impl PwrupifgR {
     #[doc = "Get enumerated values variant"]
@@ -152,8 +144,7 @@ impl PwrupifgR {
         *self == Pwrupifg::Noeff
     }
 }
-#[doc = "Field `PWRUPIFG` writer - 2:2\\]
-Sets PWRUPIFG in RIS register"]
+#[doc = "Field `PWRUPIFG` writer - Sets PWRUPIFG in RIS register"]
 pub type PwrupifgW<'a, REG> = crate::BitWriter<'a, REG, Pwrupifg>;
 impl<'a, REG> PwrupifgW<'a, REG>
 where
@@ -170,8 +161,7 @@ where
         self.variant(Pwrupifg::Noeff)
     }
 }
-#[doc = "3:3\\]
-Sets PWRDWNIFG in RIS register\n\nValue on reset: 0"]
+#[doc = "Sets PWRDWNIFG in RIS register\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Pwrdwnifg {
     #[doc = "1: Set interrupt"]
@@ -185,8 +175,7 @@ impl From<Pwrdwnifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `PWRDWNIFG` reader - 3:3\\]
-Sets PWRDWNIFG in RIS register"]
+#[doc = "Field `PWRDWNIFG` reader - Sets PWRDWNIFG in RIS register"]
 pub type PwrdwnifgR = crate::BitReader<Pwrdwnifg>;
 impl PwrdwnifgR {
     #[doc = "Get enumerated values variant"]
@@ -208,8 +197,7 @@ impl PwrdwnifgR {
         *self == Pwrdwnifg::Noeff
     }
 }
-#[doc = "Field `PWRDWNIFG` writer - 3:3\\]
-Sets PWRDWNIFG in RIS register"]
+#[doc = "Field `PWRDWNIFG` writer - Sets PWRDWNIFG in RIS register"]
 pub type PwrdwnifgW<'a, REG> = crate::BitWriter<'a, REG, Pwrdwnifg>;
 impl<'a, REG> PwrdwnifgW<'a, REG>
 where
@@ -226,72 +214,55 @@ where
         self.variant(Pwrdwnifg::Noeff)
     }
 }
-#[doc = "Field `RESERVED4` reader - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved4R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Sets TXIFG in RIS register"]
+    #[doc = "Bit 0 - Sets TXIFG in RIS register"]
     #[inline(always)]
     pub fn txifg(&self) -> TxifgR {
         TxifgR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Sets RXIFG in RIS register"]
+    #[doc = "Bit 1 - Sets RXIFG in RIS register"]
     #[inline(always)]
     pub fn rxifg(&self) -> RxifgR {
         RxifgR::new(((self.bits >> 1) & 1) != 0)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Sets PWRUPIFG in RIS register"]
+    #[doc = "Bit 2 - Sets PWRUPIFG in RIS register"]
     #[inline(always)]
     pub fn pwrupifg(&self) -> PwrupifgR {
         PwrupifgR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Sets PWRDWNIFG in RIS register"]
+    #[doc = "Bit 3 - Sets PWRDWNIFG in RIS register"]
     #[inline(always)]
     pub fn pwrdwnifg(&self) -> PwrdwnifgR {
         PwrdwnifgR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bits 4:31 - 31:4\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved4(&self) -> Reserved4R {
-        Reserved4R::new((self.bits >> 4) & 0x0fff_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Sets TXIFG in RIS register"]
+    #[doc = "Bit 0 - Sets TXIFG in RIS register"]
     #[inline(always)]
     #[must_use]
     pub fn txifg(&mut self) -> TxifgW<IsetSpec> {
         TxifgW::new(self, 0)
     }
-    #[doc = "Bit 1 - 1:1\\]
-Sets RXIFG in RIS register"]
+    #[doc = "Bit 1 - Sets RXIFG in RIS register"]
     #[inline(always)]
     #[must_use]
     pub fn rxifg(&mut self) -> RxifgW<IsetSpec> {
         RxifgW::new(self, 1)
     }
-    #[doc = "Bit 2 - 2:2\\]
-Sets PWRUPIFG in RIS register"]
+    #[doc = "Bit 2 - Sets PWRUPIFG in RIS register"]
     #[inline(always)]
     #[must_use]
     pub fn pwrupifg(&mut self) -> PwrupifgW<IsetSpec> {
         PwrupifgW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Sets PWRDWNIFG in RIS register"]
+    #[doc = "Bit 3 - Sets PWRDWNIFG in RIS register"]
     #[inline(always)]
     #[must_use]
     pub fn pwrdwnifg(&mut self) -> PwrdwnifgW<IsetSpec> {
         PwrdwnifgW::new(self, 3)
     }
 }
-#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt set register. This register can be used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IsetSpec;
 impl crate::RegisterSpec for IsetSpec {
     type Ux = u32;

@@ -1,9 +1,6 @@
 #[doc = "Register `STATADDR` reader"]
 pub type R = crate::R<StataddrSpec>;
-#[doc = "Register `STATADDR` writer"]
-pub type W = crate::W<StataddrSpec>;
-#[doc = "15:0\\]
-Current Bank Address A bank offset address is stored in this register.\n\nValue on reset: 0"]
+#[doc = "Current Bank Address A bank offset address is stored in this register.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u16)]
 pub enum Bankaddr {
@@ -22,8 +19,7 @@ impl crate::FieldSpec for Bankaddr {
     type Ux = u16;
 }
 impl crate::IsEnum for Bankaddr {}
-#[doc = "Field `BANKADDR` reader - 15:0\\]
-Current Bank Address A bank offset address is stored in this register."]
+#[doc = "Field `BANKADDR` reader - Current Bank Address A bank offset address is stored in this register."]
 pub type BankaddrR = crate::FieldReader<Bankaddr>;
 impl BankaddrR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +42,7 @@ impl BankaddrR {
         *self == Bankaddr::Minimum
     }
 }
-#[doc = "20:16\\]
-Current Region ID A region indicator is stored in this register which represents the current flash region on which the state machine is operating.\n\nValue on reset: 1"]
+#[doc = "Current Region ID A region indicator is stored in this register which represents the current flash region on which the state machine is operating.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Regionid {
@@ -70,8 +65,7 @@ impl crate::FieldSpec for Regionid {
     type Ux = u8;
 }
 impl crate::IsEnum for Regionid {}
-#[doc = "Field `REGIONID` reader - 20:16\\]
-Current Region ID A region indicator is stored in this register which represents the current flash region on which the state machine is operating."]
+#[doc = "Field `REGIONID` reader - Current Region ID A region indicator is stored in this register which represents the current flash region on which the state machine is operating."]
 pub type RegionidR = crate::FieldReader<Regionid>;
 impl RegionidR {
     #[doc = "Get enumerated values variant"]
@@ -106,8 +100,7 @@ impl RegionidR {
         *self == Regionid::Main
     }
 }
-#[doc = "25:21\\]
-Current Bank ID A bank indicator is stored in this register which represents the current bank on which the state machine is operating. There is 1 bit per bank.\n\nValue on reset: 1"]
+#[doc = "Current Bank ID A bank indicator is stored in this register which represents the current bank on which the state machine is operating. There is 1 bit per bank.\n\nValue on reset: 1"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Bankid {
@@ -132,8 +125,7 @@ impl crate::FieldSpec for Bankid {
     type Ux = u8;
 }
 impl crate::IsEnum for Bankid {}
-#[doc = "Field `BANKID` reader - 25:21\\]
-Current Bank ID A bank indicator is stored in this register which represents the current bank on which the state machine is operating. There is 1 bit per bank."]
+#[doc = "Field `BANKID` reader - Current Bank ID A bank indicator is stored in this register which represents the current bank on which the state machine is operating. There is 1 bit per bank."]
 pub type BankidR = crate::FieldReader<Bankid>;
 impl BankidR {
     #[doc = "Get enumerated values variant"]
@@ -174,49 +166,30 @@ impl BankidR {
         *self == Bankid::Bank0
     }
 }
-#[doc = "Field `RESERVED_31_26` reader - 31:26\\]
-Reserved"]
-pub type Reserved31_26R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:15 - 15:0\\]
-Current Bank Address A bank offset address is stored in this register."]
+    #[doc = "Bits 0:15 - Current Bank Address A bank offset address is stored in this register."]
     #[inline(always)]
     pub fn bankaddr(&self) -> BankaddrR {
         BankaddrR::new((self.bits & 0xffff) as u16)
     }
-    #[doc = "Bits 16:20 - 20:16\\]
-Current Region ID A region indicator is stored in this register which represents the current flash region on which the state machine is operating."]
+    #[doc = "Bits 16:20 - Current Region ID A region indicator is stored in this register which represents the current flash region on which the state machine is operating."]
     #[inline(always)]
     pub fn regionid(&self) -> RegionidR {
         RegionidR::new(((self.bits >> 16) & 0x1f) as u8)
     }
-    #[doc = "Bits 21:25 - 25:21\\]
-Current Bank ID A bank indicator is stored in this register which represents the current bank on which the state machine is operating. There is 1 bit per bank."]
+    #[doc = "Bits 21:25 - Current Bank ID A bank indicator is stored in this register which represents the current bank on which the state machine is operating. There is 1 bit per bank."]
     #[inline(always)]
     pub fn bankid(&self) -> BankidR {
         BankidR::new(((self.bits >> 21) & 0x1f) as u8)
     }
-    #[doc = "Bits 26:31 - 31:26\\]
-Reserved"]
-    #[inline(always)]
-    pub fn reserved_31_26(&self) -> Reserved31_26R {
-        Reserved31_26R::new(((self.bits >> 26) & 0x3f) as u8)
-    }
 }
-impl W {}
-#[doc = "Current Address Counter Value Read only register giving read access to the state machine current address. A bank id, region id and address are stored in this register and are incremented as necessary during execution of a command.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stataddr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`stataddr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Current Address Counter Value Read only register giving read access to the state machine current address. A bank id, region id and address are stored in this register and are incremented as necessary during execution of a command.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stataddr::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StataddrSpec;
 impl crate::RegisterSpec for StataddrSpec {
     type Ux = u32;
 }
 #[doc = "`read()` method returns [`stataddr::R`](R) reader structure"]
 impl crate::Readable for StataddrSpec {}
-#[doc = "`write(|w| ..)` method takes [`stataddr::W`](W) writer structure"]
-impl crate::Writable for StataddrSpec {
-    type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-}
 #[doc = "`reset()` method sets STATADDR to value 0x0021_0000"]
 impl crate::Resettable for StataddrSpec {
     const RESET_VALUE: u32 = 0x0021_0000;

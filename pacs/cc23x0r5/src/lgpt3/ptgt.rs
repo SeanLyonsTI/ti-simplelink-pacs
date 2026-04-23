@@ -2,32 +2,19 @@
 pub type R = crate::R<PtgtSpec>;
 #[doc = "Register `PTGT` writer"]
 pub type W = crate::W<PtgtSpec>;
-#[doc = "Field `VAL` reader - 23:0\\]
-The pipleline target value."]
+#[doc = "Field `VAL` reader - The pipleline target value."]
 pub type ValR = crate::FieldReader<u32>;
-#[doc = "Field `VAL` writer - 23:0\\]
-The pipleline target value."]
+#[doc = "Field `VAL` writer - The pipleline target value."]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 24, u32>;
-#[doc = "Field `RESERVED24` reader - 31:24\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved24R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:23 - 23:0\\]
-The pipleline target value."]
+    #[doc = "Bits 0:23 - The pipleline target value."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits & 0x00ff_ffff)
     }
-    #[doc = "Bits 24:31 - 31:24\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved24(&self) -> Reserved24R {
-        Reserved24R::new(((self.bits >> 24) & 0xff) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:23 - 23:0\\]
-The pipleline target value."]
+    #[doc = "Bits 0:23 - The pipleline target value."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<PtgtSpec> {

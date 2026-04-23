@@ -2,11 +2,7 @@
 pub type R = crate::R<Imask1Spec>;
 #[doc = "Register `IMASK1` writer"]
 pub type W = crate::W<Imask1Spec>;
-#[doc = "Field `RESERVED0` reader - 1:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved0R = crate::FieldReader;
-#[doc = "2:2\\]
-Raw interrupt flag for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1.\n\nValue on reset: 0"]
+#[doc = "High threshold compare interrupt mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Highifg {
     #[doc = "1: Interrupt is pending."]
@@ -20,8 +16,7 @@ impl From<Highifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `HIGHIFG` reader - 2:2\\]
-Raw interrupt flag for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+#[doc = "Field `HIGHIFG` reader - High threshold compare interrupt mask."]
 pub type HighifgR = crate::BitReader<Highifg>;
 impl HighifgR {
     #[doc = "Get enumerated values variant"]
@@ -43,8 +38,7 @@ impl HighifgR {
         *self == Highifg::Clr
     }
 }
-#[doc = "Field `HIGHIFG` writer - 2:2\\]
-Raw interrupt flag for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+#[doc = "Field `HIGHIFG` writer - High threshold compare interrupt mask."]
 pub type HighifgW<'a, REG> = crate::BitWriter<'a, REG, Highifg>;
 impl<'a, REG> HighifgW<'a, REG>
 where
@@ -61,8 +55,7 @@ where
         self.variant(Highifg::Clr)
     }
 }
-#[doc = "3:3\\]
-Raw interrupt flag for the MEMRESx result register being below than the WCLOWx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1.\n\nValue on reset: 0"]
+#[doc = "Low threshold compare interrupt mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lowifg {
     #[doc = "1: Interrupt is pending."]
@@ -76,8 +69,7 @@ impl From<Lowifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LOWIFG` reader - 3:3\\]
-Raw interrupt flag for the MEMRESx result register being below than the WCLOWx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+#[doc = "Field `LOWIFG` reader - Low threshold compare interrupt mask."]
 pub type LowifgR = crate::BitReader<Lowifg>;
 impl LowifgR {
     #[doc = "Get enumerated values variant"]
@@ -99,8 +91,7 @@ impl LowifgR {
         *self == Lowifg::Clr
     }
 }
-#[doc = "Field `LOWIFG` writer - 3:3\\]
-Raw interrupt flag for the MEMRESx result register being below than the WCLOWx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+#[doc = "Field `LOWIFG` writer - Low threshold compare interrupt mask."]
 pub type LowifgW<'a, REG> = crate::BitWriter<'a, REG, Lowifg>;
 impl<'a, REG> LowifgW<'a, REG>
 where
@@ -117,8 +108,7 @@ where
         self.variant(Lowifg::Clr)
     }
 }
-#[doc = "4:4\\]
-Mask INIFG in MIS_EX register.\n\nValue on reset: 0"]
+#[doc = "In-range comparator interrupt mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Inifg {
     #[doc = "1: Interrupt is pending."]
@@ -132,8 +122,7 @@ impl From<Inifg> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `INIFG` reader - 4:4\\]
-Mask INIFG in MIS_EX register."]
+#[doc = "Field `INIFG` reader - In-range comparator interrupt mask."]
 pub type InifgR = crate::BitReader<Inifg>;
 impl InifgR {
     #[doc = "Get enumerated values variant"]
@@ -155,8 +144,7 @@ impl InifgR {
         *self == Inifg::Clr
     }
 }
-#[doc = "Field `INIFG` writer - 4:4\\]
-Mask INIFG in MIS_EX register."]
+#[doc = "Field `INIFG` writer - In-range comparator interrupt mask."]
 pub type InifgW<'a, REG> = crate::BitWriter<'a, REG, Inifg>;
 impl<'a, REG> InifgW<'a, REG>
 where
@@ -173,11 +161,7 @@ where
         self.variant(Inifg::Clr)
     }
 }
-#[doc = "Field `RESERVED5` reader - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved5R = crate::FieldReader;
-#[doc = "8:8\\]
-Raw interrupt status for MEMRES0. This bit is set to 1 when MEMRES0 is loaded with a new conversion result. Reading MEMRES0 register will clear this bit, or when the corresponding bit in ICLR is set to 1\n\nValue on reset: 0"]
+#[doc = "MEMRES0 conversion result interrupt mask.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Memresifg0 {
     #[doc = "1: A new data is ready to be read."]
@@ -191,8 +175,7 @@ impl From<Memresifg0> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `MEMRESIFG0` reader - 8:8\\]
-Raw interrupt status for MEMRES0. This bit is set to 1 when MEMRES0 is loaded with a new conversion result. Reading MEMRES0 register will clear this bit, or when the corresponding bit in ICLR is set to 1"]
+#[doc = "Field `MEMRESIFG0` reader - MEMRES0 conversion result interrupt mask."]
 pub type Memresifg0R = crate::BitReader<Memresifg0>;
 impl Memresifg0R {
     #[doc = "Get enumerated values variant"]
@@ -214,8 +197,7 @@ impl Memresifg0R {
         *self == Memresifg0::Clr
     }
 }
-#[doc = "Field `MEMRESIFG0` writer - 8:8\\]
-Raw interrupt status for MEMRES0. This bit is set to 1 when MEMRES0 is loaded with a new conversion result. Reading MEMRES0 register will clear this bit, or when the corresponding bit in ICLR is set to 1"]
+#[doc = "Field `MEMRESIFG0` writer - MEMRES0 conversion result interrupt mask."]
 pub type Memresifg0W<'a, REG> = crate::BitWriter<'a, REG, Memresifg0>;
 impl<'a, REG> Memresifg0W<'a, REG>
 where
@@ -232,84 +214,55 @@ where
         self.variant(Memresifg0::Clr)
     }
 }
-#[doc = "Field `RESERVED9` reader - 31:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved9R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:1 - 1:0\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved0(&self) -> Reserved0R {
-        Reserved0R::new((self.bits & 3) as u8)
-    }
-    #[doc = "Bit 2 - 2:2\\]
-Raw interrupt flag for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+    #[doc = "Bit 2 - High threshold compare interrupt mask."]
     #[inline(always)]
     pub fn highifg(&self) -> HighifgR {
         HighifgR::new(((self.bits >> 2) & 1) != 0)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Raw interrupt flag for the MEMRESx result register being below than the WCLOWx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+    #[doc = "Bit 3 - Low threshold compare interrupt mask."]
     #[inline(always)]
     pub fn lowifg(&self) -> LowifgR {
         LowifgR::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Mask INIFG in MIS_EX register."]
+    #[doc = "Bit 4 - In-range comparator interrupt mask."]
     #[inline(always)]
     pub fn inifg(&self) -> InifgR {
         InifgR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bits 5:7 - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new(((self.bits >> 5) & 7) as u8)
-    }
-    #[doc = "Bit 8 - 8:8\\]
-Raw interrupt status for MEMRES0. This bit is set to 1 when MEMRES0 is loaded with a new conversion result. Reading MEMRES0 register will clear this bit, or when the corresponding bit in ICLR is set to 1"]
+    #[doc = "Bit 8 - MEMRES0 conversion result interrupt mask."]
     #[inline(always)]
     pub fn memresifg0(&self) -> Memresifg0R {
         Memresifg0R::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bits 9:31 - 31:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved9(&self) -> Reserved9R {
-        Reserved9R::new((self.bits >> 9) & 0x007f_ffff)
-    }
 }
 impl W {
-    #[doc = "Bit 2 - 2:2\\]
-Raw interrupt flag for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+    #[doc = "Bit 2 - High threshold compare interrupt mask."]
     #[inline(always)]
     #[must_use]
     pub fn highifg(&mut self) -> HighifgW<Imask1Spec> {
         HighifgW::new(self, 2)
     }
-    #[doc = "Bit 3 - 3:3\\]
-Raw interrupt flag for the MEMRESx result register being below than the WCLOWx threshold of the window comparator. This bit is reset to 0 by IIDX read or when corresponding bit in ICLR_EX is set to 1."]
+    #[doc = "Bit 3 - Low threshold compare interrupt mask."]
     #[inline(always)]
     #[must_use]
     pub fn lowifg(&mut self) -> LowifgW<Imask1Spec> {
         LowifgW::new(self, 3)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Mask INIFG in MIS_EX register."]
+    #[doc = "Bit 4 - In-range comparator interrupt mask."]
     #[inline(always)]
     #[must_use]
     pub fn inifg(&mut self) -> InifgW<Imask1Spec> {
         InifgW::new(self, 4)
     }
-    #[doc = "Bit 8 - 8:8\\]
-Raw interrupt status for MEMRES0. This bit is set to 1 when MEMRES0 is loaded with a new conversion result. Reading MEMRES0 register will clear this bit, or when the corresponding bit in ICLR is set to 1"]
+    #[doc = "Bit 8 - MEMRES0 conversion result interrupt mask."]
     #[inline(always)]
     #[must_use]
     pub fn memresifg0(&mut self) -> Memresifg0W<Imask1Spec> {
         Memresifg0W::new(self, 8)
     }
 }
-#[doc = "Interrupt Mask. If a bit is set, then corresponding interrupt is un-masked. Un-masking the interrupt causes the raw interrupt to be visible in IIDX, as well as MIS.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS0 to MIS0 when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Imask1Spec;
 impl crate::RegisterSpec for Imask1Spec {
     type Ux = u32;

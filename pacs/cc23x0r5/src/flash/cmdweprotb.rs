@@ -2,8 +2,7 @@
 pub type R = crate::R<CmdweprotbSpec>;
 #[doc = "Register `CMDWEPROTB` writer"]
 pub type W = crate::W<CmdweprotbSpec>;
-#[doc = "27:0\\]
-Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register.\n\nValue on reset: 268435455"]
+#[doc = "Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register.\n\nValue on reset: 268435455"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u32)]
 pub enum Val {
@@ -22,8 +21,7 @@ impl crate::FieldSpec for Val {
     type Ux = u32;
 }
 impl crate::IsEnum for Val {}
-#[doc = "Field `VAL` reader - 27:0\\]
-Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
+#[doc = "Field `VAL` reader - Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
 pub type ValR = crate::FieldReader<Val>;
 impl ValR {
     #[doc = "Get enumerated values variant"]
@@ -46,8 +44,7 @@ impl ValR {
         *self == Val::Minimum
     }
 }
-#[doc = "Field `VAL` writer - 27:0\\]
-Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
+#[doc = "Field `VAL` writer - Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
 pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 28, Val>;
 impl<'a, REG> ValW<'a, REG>
 where
@@ -65,26 +62,15 @@ where
         self.variant(Val::Minimum)
     }
 }
-#[doc = "Field `RESERVED28` reader - 31:28\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved28R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:27 - 27:0\\]
-Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
+    #[doc = "Bits 0:27 - Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
     #[inline(always)]
     pub fn val(&self) -> ValR {
         ValR::new(self.bits & 0x0fff_ffff)
     }
-    #[doc = "Bits 28:31 - 31:28\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved28(&self) -> Reserved28R {
-        Reserved28R::new(((self.bits >> 28) & 0x0f) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:27 - 27:0\\]
-Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
+    #[doc = "Bits 0:27 - Each bit protects a group of 8 sectors. When a bit is 1, the associated 8 sectors in the flash will be protected from program and erase. A maximum of 256 sectors can be protected with this register."]
     #[inline(always)]
     #[must_use]
     pub fn val(&mut self) -> ValW<CmdweprotbSpec> {

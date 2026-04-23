@@ -2,8 +2,7 @@
 pub type R = crate::R<HftrackctlSpec>;
 #[doc = "Register `HFTRACKCTL` writer"]
 pub type W = crate::W<HftrackctlSpec>;
-#[doc = "25:0\\]
-Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations.\n\nValue on reset: 4194304"]
+#[doc = "Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations.\n\nValue on reset: 4194304"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u32)]
 pub enum Ratio {
@@ -24,8 +23,7 @@ impl crate::FieldSpec for Ratio {
     type Ux = u32;
 }
 impl crate::IsEnum for Ratio {}
-#[doc = "Field `RATIO` reader - 25:0\\]
-Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
+#[doc = "Field `RATIO` reader - Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
 pub type RatioR = crate::FieldReader<Ratio>;
 impl RatioR {
     #[doc = "Get enumerated values variant"]
@@ -54,8 +52,7 @@ impl RatioR {
         *self == Ratio::Ref48m
     }
 }
-#[doc = "Field `RATIO` writer - 25:0\\]
-Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
+#[doc = "Field `RATIO` writer - Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
 pub type RatioW<'a, REG> = crate::FieldWriter<'a, REG, 26, Ratio>;
 impl<'a, REG> RatioW<'a, REG>
 where
@@ -78,8 +75,7 @@ where
         self.variant(Ratio::Ref48m)
     }
 }
-#[doc = "27:26\\]
-Select the reference clock for the tracking loop. Change only while the tracking loop is disabled.\n\nValue on reset: 0"]
+#[doc = "Select the reference clock for the tracking loop. Change only while the tracking loop is disabled.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Refclk {
@@ -100,8 +96,7 @@ impl crate::FieldSpec for Refclk {
     type Ux = u8;
 }
 impl crate::IsEnum for Refclk {}
-#[doc = "Field `REFCLK` reader - 27:26\\]
-Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
+#[doc = "Field `REFCLK` reader - Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
 pub type RefclkR = crate::FieldReader<Refclk>;
 impl RefclkR {
     #[doc = "Get enumerated values variant"]
@@ -130,8 +125,7 @@ impl RefclkR {
         *self == Refclk::Hfxt
     }
 }
-#[doc = "Field `REFCLK` writer - 27:26\\]
-Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
+#[doc = "Field `REFCLK` writer - Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
 pub type RefclkW<'a, REG> = crate::FieldWriter<'a, REG, 2, Refclk>;
 impl<'a, REG> RefclkW<'a, REG>
 where
@@ -154,77 +148,56 @@ where
         self.variant(Refclk::Hfxt)
     }
 }
-#[doc = "Field `RESERVED28` reader - 29:28\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved28R = crate::FieldReader;
-#[doc = "Field `DSMBYP` reader - 30:30\\]
-Bypass Delta-Sigma-Modulation of fine trim."]
+#[doc = "Field `DSMBYP` reader - Bypass Delta-Sigma-Modulation of fine trim."]
 pub type DsmbypR = crate::BitReader;
-#[doc = "Field `DSMBYP` writer - 30:30\\]
-Bypass Delta-Sigma-Modulation of fine trim."]
+#[doc = "Field `DSMBYP` writer - Bypass Delta-Sigma-Modulation of fine trim."]
 pub type DsmbypW<'a, REG> = crate::BitWriter<'a, REG>;
-#[doc = "Field `EN` reader - 31:31\\]
-Enable tracking loop."]
+#[doc = "Field `EN` reader - Enable tracking loop."]
 pub type EnR = crate::BitReader;
-#[doc = "Field `EN` writer - 31:31\\]
-Enable tracking loop."]
+#[doc = "Field `EN` writer - Enable tracking loop."]
 pub type EnW<'a, REG> = crate::BitWriter<'a, REG>;
 impl R {
-    #[doc = "Bits 0:25 - 25:0\\]
-Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
+    #[doc = "Bits 0:25 - Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
     #[inline(always)]
     pub fn ratio(&self) -> RatioR {
         RatioR::new(self.bits & 0x03ff_ffff)
     }
-    #[doc = "Bits 26:27 - 27:26\\]
-Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
+    #[doc = "Bits 26:27 - Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
     #[inline(always)]
     pub fn refclk(&self) -> RefclkR {
         RefclkR::new(((self.bits >> 26) & 3) as u8)
     }
-    #[doc = "Bits 28:29 - 29:28\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved28(&self) -> Reserved28R {
-        Reserved28R::new(((self.bits >> 28) & 3) as u8)
-    }
-    #[doc = "Bit 30 - 30:30\\]
-Bypass Delta-Sigma-Modulation of fine trim."]
+    #[doc = "Bit 30 - Bypass Delta-Sigma-Modulation of fine trim."]
     #[inline(always)]
     pub fn dsmbyp(&self) -> DsmbypR {
         DsmbypR::new(((self.bits >> 30) & 1) != 0)
     }
-    #[doc = "Bit 31 - 31:31\\]
-Enable tracking loop."]
+    #[doc = "Bit 31 - Enable tracking loop."]
     #[inline(always)]
     pub fn en(&self) -> EnR {
         EnR::new(((self.bits >> 31) & 1) != 0)
     }
 }
 impl W {
-    #[doc = "Bits 0:25 - 25:0\\]
-Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
+    #[doc = "Bits 0:25 - Reference clock ratio. RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
     #[inline(always)]
     #[must_use]
     pub fn ratio(&mut self) -> RatioW<HftrackctlSpec> {
         RatioW::new(self, 0)
     }
-    #[doc = "Bits 26:27 - 27:26\\]
-Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
+    #[doc = "Bits 26:27 - Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
     #[inline(always)]
     #[must_use]
     pub fn refclk(&mut self) -> RefclkW<HftrackctlSpec> {
         RefclkW::new(self, 26)
     }
-    #[doc = "Bit 30 - 30:30\\]
-Bypass Delta-Sigma-Modulation of fine trim."]
+    #[doc = "Bit 30 - Bypass Delta-Sigma-Modulation of fine trim."]
     #[inline(always)]
     #[must_use]
     pub fn dsmbyp(&mut self) -> DsmbypW<HftrackctlSpec> {
         DsmbypW::new(self, 30)
     }
-    #[doc = "Bit 31 - 31:31\\]
-Enable tracking loop."]
+    #[doc = "Bit 31 - Enable tracking loop."]
     #[inline(always)]
     #[must_use]
     pub fn en(&mut self) -> EnW<HftrackctlSpec> {

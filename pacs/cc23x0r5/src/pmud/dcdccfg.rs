@@ -2,14 +2,13 @@
 pub type R = crate::R<DcdccfgSpec>;
 #[doc = "Register `DCDCCFG` writer"]
 pub type W = crate::W<DcdccfgSpec>;
-#[doc = "0:0\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "This bit is used to enable DCDC load meter. Software can obtain DCDC load meter value from DCDCSTAT regiser and adjust IPEAK setting in SYS0.TDCDC register accordingly.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Lmen {
-    #[doc = "1: Internal. Only to be used through TI provided API."]
-    Enable = 1,
-    #[doc = "0: Internal. Only to be used through TI provided API."]
-    Disable = 0,
+    #[doc = "1: Enable"]
+    En = 1,
+    #[doc = "0: Disable"]
+    Dis = 0,
 }
 impl From<Lmen> for bool {
     #[inline(always)]
@@ -17,58 +16,52 @@ impl From<Lmen> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `LMEN` reader - 0:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `LMEN` reader - This bit is used to enable DCDC load meter. Software can obtain DCDC load meter value from DCDCSTAT regiser and adjust IPEAK setting in SYS0.TDCDC register accordingly."]
 pub type LmenR = crate::BitReader<Lmen>;
 impl LmenR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Lmen {
         match self.bits {
-            true => Lmen::Enable,
-            false => Lmen::Disable,
+            true => Lmen::En,
+            false => Lmen::Dis,
         }
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Enable"]
     #[inline(always)]
-    pub fn is_enable(&self) -> bool {
-        *self == Lmen::Enable
+    pub fn is_en(&self) -> bool {
+        *self == Lmen::En
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Disable"]
     #[inline(always)]
-    pub fn is_disable(&self) -> bool {
-        *self == Lmen::Disable
+    pub fn is_dis(&self) -> bool {
+        *self == Lmen::Dis
     }
 }
-#[doc = "Field `LMEN` writer - 0:0\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `LMEN` writer - This bit is used to enable DCDC load meter. Software can obtain DCDC load meter value from DCDCSTAT regiser and adjust IPEAK setting in SYS0.TDCDC register accordingly."]
 pub type LmenW<'a, REG> = crate::BitWriter<'a, REG, Lmen>;
 impl<'a, REG> LmenW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Enable"]
     #[inline(always)]
-    pub fn enable(self) -> &'a mut crate::W<REG> {
-        self.variant(Lmen::Enable)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Lmen::En)
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Disable"]
     #[inline(always)]
-    pub fn disable(self) -> &'a mut crate::W<REG> {
-        self.variant(Lmen::Disable)
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Lmen::Dis)
     }
 }
-#[doc = "Field `RESERVED1` reader - 3:1\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved1R = crate::FieldReader;
-#[doc = "4:4\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
+#[doc = "This bit is used to enable adaptive IPEAK adjustment scheme in hardware. When this bit is set, DCDC IPEAK value is automatically adjusted to suitable value by sensing the DCDC load meter output for better DCDC operational efficiency.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum AdpIpeakEn {
-    #[doc = "1: Internal. Only to be used through TI provided API."]
-    Enable = 1,
-    #[doc = "0: Internal. Only to be used through TI provided API."]
-    Disable = 0,
+    #[doc = "1: Enable"]
+    En = 1,
+    #[doc = "0: Disable"]
+    Dis = 0,
 }
 impl From<AdpIpeakEn> for bool {
     #[inline(always)]
@@ -76,263 +69,102 @@ impl From<AdpIpeakEn> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ADP_IPEAK_EN` reader - 4:4\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `ADP_IPEAK_EN` reader - This bit is used to enable adaptive IPEAK adjustment scheme in hardware. When this bit is set, DCDC IPEAK value is automatically adjusted to suitable value by sensing the DCDC load meter output for better DCDC operational efficiency."]
 pub type AdpIpeakEnR = crate::BitReader<AdpIpeakEn>;
 impl AdpIpeakEnR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> AdpIpeakEn {
         match self.bits {
-            true => AdpIpeakEn::Enable,
-            false => AdpIpeakEn::Disable,
+            true => AdpIpeakEn::En,
+            false => AdpIpeakEn::Dis,
         }
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Enable"]
     #[inline(always)]
-    pub fn is_enable(&self) -> bool {
-        *self == AdpIpeakEn::Enable
+    pub fn is_en(&self) -> bool {
+        *self == AdpIpeakEn::En
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Disable"]
     #[inline(always)]
-    pub fn is_disable(&self) -> bool {
-        *self == AdpIpeakEn::Disable
+    pub fn is_dis(&self) -> bool {
+        *self == AdpIpeakEn::Dis
     }
 }
-#[doc = "Field `ADP_IPEAK_EN` writer - 4:4\\]
-Internal. Only to be used through TI provided API."]
+#[doc = "Field `ADP_IPEAK_EN` writer - This bit is used to enable adaptive IPEAK adjustment scheme in hardware. When this bit is set, DCDC IPEAK value is automatically adjusted to suitable value by sensing the DCDC load meter output for better DCDC operational efficiency."]
 pub type AdpIpeakEnW<'a, REG> = crate::BitWriter<'a, REG, AdpIpeakEn>;
 impl<'a, REG> AdpIpeakEnW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Enable"]
     #[inline(always)]
-    pub fn enable(self) -> &'a mut crate::W<REG> {
-        self.variant(AdpIpeakEn::Enable)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(AdpIpeakEn::En)
     }
-    #[doc = "Internal. Only to be used through TI provided API."]
+    #[doc = "Disable"]
     #[inline(always)]
-    pub fn disable(self) -> &'a mut crate::W<REG> {
-        self.variant(AdpIpeakEn::Disable)
-    }
-}
-#[doc = "Field `RESERVED5` reader - 7:5\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved5R = crate::FieldReader;
-#[doc = "14:8\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-#[repr(u8)]
-pub enum LmLowth {
-    #[doc = "127: Internal. Only to be used through TI provided API."]
-    Max = 127,
-    #[doc = "0: Internal. Only to be used through TI provided API."]
-    Min = 0,
-}
-impl From<LmLowth> for u8 {
-    #[inline(always)]
-    fn from(variant: LmLowth) -> Self {
-        variant as _
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(AdpIpeakEn::Dis)
     }
 }
-impl crate::FieldSpec for LmLowth {
-    type Ux = u8;
-}
-impl crate::IsEnum for LmLowth {}
-#[doc = "Field `LM_LOWTH` reader - 14:8\\]
-Internal. Only to be used through TI provided API."]
-pub type LmLowthR = crate::FieldReader<LmLowth>;
-impl LmLowthR {
-    #[doc = "Get enumerated values variant"]
-    #[inline(always)]
-    pub const fn variant(&self) -> Option<LmLowth> {
-        match self.bits {
-            127 => Some(LmLowth::Max),
-            0 => Some(LmLowth::Min),
-            _ => None,
-        }
-    }
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn is_max(&self) -> bool {
-        *self == LmLowth::Max
-    }
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn is_min(&self) -> bool {
-        *self == LmLowth::Min
-    }
-}
-#[doc = "Field `LM_LOWTH` writer - 14:8\\]
-Internal. Only to be used through TI provided API."]
-pub type LmLowthW<'a, REG> = crate::FieldWriter<'a, REG, 7, LmLowth>;
-impl<'a, REG> LmLowthW<'a, REG>
-where
-    REG: crate::Writable + crate::RegisterSpec,
-    REG::Ux: From<u8>,
-{
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn max(self) -> &'a mut crate::W<REG> {
-        self.variant(LmLowth::Max)
-    }
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn min(self) -> &'a mut crate::W<REG> {
-        self.variant(LmLowth::Min)
-    }
-}
-#[doc = "Field `RESERVED15` reader - 15:15\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved15R = crate::BitReader;
-#[doc = "22:16\\]
-Internal. Only to be used through TI provided API.\n\nValue on reset: 0"]
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-#[repr(u8)]
-pub enum LmHighth {
-    #[doc = "127: Internal. Only to be used through TI provided API."]
-    Max = 127,
-    #[doc = "0: Internal. Only to be used through TI provided API."]
-    Min = 0,
-}
-impl From<LmHighth> for u8 {
-    #[inline(always)]
-    fn from(variant: LmHighth) -> Self {
-        variant as _
-    }
-}
-impl crate::FieldSpec for LmHighth {
-    type Ux = u8;
-}
-impl crate::IsEnum for LmHighth {}
-#[doc = "Field `LM_HIGHTH` reader - 22:16\\]
-Internal. Only to be used through TI provided API."]
-pub type LmHighthR = crate::FieldReader<LmHighth>;
-impl LmHighthR {
-    #[doc = "Get enumerated values variant"]
-    #[inline(always)]
-    pub const fn variant(&self) -> Option<LmHighth> {
-        match self.bits {
-            127 => Some(LmHighth::Max),
-            0 => Some(LmHighth::Min),
-            _ => None,
-        }
-    }
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn is_max(&self) -> bool {
-        *self == LmHighth::Max
-    }
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn is_min(&self) -> bool {
-        *self == LmHighth::Min
-    }
-}
-#[doc = "Field `LM_HIGHTH` writer - 22:16\\]
-Internal. Only to be used through TI provided API."]
-pub type LmHighthW<'a, REG> = crate::FieldWriter<'a, REG, 7, LmHighth>;
-impl<'a, REG> LmHighthW<'a, REG>
-where
-    REG: crate::Writable + crate::RegisterSpec,
-    REG::Ux: From<u8>,
-{
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn max(self) -> &'a mut crate::W<REG> {
-        self.variant(LmHighth::Max)
-    }
-    #[doc = "Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn min(self) -> &'a mut crate::W<REG> {
-        self.variant(LmHighth::Min)
-    }
-}
-#[doc = "Field `RESERVED23` reader - 31:23\\]
-Internal. Only to be used through TI provided API."]
-pub type Reserved23R = crate::FieldReader<u16>;
+#[doc = "Field `LM_LOWTH` reader - DCDC load meter low threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
+pub type LmLowthR = crate::FieldReader;
+#[doc = "Field `LM_LOWTH` writer - DCDC load meter low threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
+pub type LmLowthW<'a, REG> = crate::FieldWriter<'a, REG, 7>;
+#[doc = "Field `LM_HIGHTH` reader - DCDC load meter high threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
+pub type LmHighthR = crate::FieldReader;
+#[doc = "Field `LM_HIGHTH` writer - DCDC load meter high threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
+pub type LmHighthW<'a, REG> = crate::FieldWriter<'a, REG, 7>;
 impl R {
-    #[doc = "Bit 0 - 0:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 0 - This bit is used to enable DCDC load meter. Software can obtain DCDC load meter value from DCDCSTAT regiser and adjust IPEAK setting in SYS0.TDCDC register accordingly."]
     #[inline(always)]
     pub fn lmen(&self) -> LmenR {
         LmenR::new((self.bits & 1) != 0)
     }
-    #[doc = "Bits 1:3 - 3:1\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved1(&self) -> Reserved1R {
-        Reserved1R::new(((self.bits >> 1) & 7) as u8)
-    }
-    #[doc = "Bit 4 - 4:4\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 4 - This bit is used to enable adaptive IPEAK adjustment scheme in hardware. When this bit is set, DCDC IPEAK value is automatically adjusted to suitable value by sensing the DCDC load meter output for better DCDC operational efficiency."]
     #[inline(always)]
     pub fn adp_ipeak_en(&self) -> AdpIpeakEnR {
         AdpIpeakEnR::new(((self.bits >> 4) & 1) != 0)
     }
-    #[doc = "Bits 5:7 - 7:5\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new(((self.bits >> 5) & 7) as u8)
-    }
-    #[doc = "Bits 8:14 - 14:8\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 8:14 - DCDC load meter low threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
     #[inline(always)]
     pub fn lm_lowth(&self) -> LmLowthR {
         LmLowthR::new(((self.bits >> 8) & 0x7f) as u8)
     }
-    #[doc = "Bit 15 - 15:15\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved15(&self) -> Reserved15R {
-        Reserved15R::new(((self.bits >> 15) & 1) != 0)
-    }
-    #[doc = "Bits 16:22 - 22:16\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 16:22 - DCDC load meter high threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
     #[inline(always)]
     pub fn lm_highth(&self) -> LmHighthR {
         LmHighthR::new(((self.bits >> 16) & 0x7f) as u8)
     }
-    #[doc = "Bits 23:31 - 31:23\\]
-Internal. Only to be used through TI provided API."]
-    #[inline(always)]
-    pub fn reserved23(&self) -> Reserved23R {
-        Reserved23R::new(((self.bits >> 23) & 0x01ff) as u16)
-    }
 }
 impl W {
-    #[doc = "Bit 0 - 0:0\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 0 - This bit is used to enable DCDC load meter. Software can obtain DCDC load meter value from DCDCSTAT regiser and adjust IPEAK setting in SYS0.TDCDC register accordingly."]
     #[inline(always)]
     #[must_use]
     pub fn lmen(&mut self) -> LmenW<DcdccfgSpec> {
         LmenW::new(self, 0)
     }
-    #[doc = "Bit 4 - 4:4\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bit 4 - This bit is used to enable adaptive IPEAK adjustment scheme in hardware. When this bit is set, DCDC IPEAK value is automatically adjusted to suitable value by sensing the DCDC load meter output for better DCDC operational efficiency."]
     #[inline(always)]
     #[must_use]
     pub fn adp_ipeak_en(&mut self) -> AdpIpeakEnW<DcdccfgSpec> {
         AdpIpeakEnW::new(self, 4)
     }
-    #[doc = "Bits 8:14 - 14:8\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 8:14 - DCDC load meter low threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
     #[inline(always)]
     #[must_use]
     pub fn lm_lowth(&mut self) -> LmLowthW<DcdccfgSpec> {
         LmLowthW::new(self, 8)
     }
-    #[doc = "Bits 16:22 - 22:16\\]
-Internal. Only to be used through TI provided API."]
+    #[doc = "Bits 16:22 - DCDC load meter high threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
     #[inline(always)]
     #[must_use]
     pub fn lm_highth(&mut self) -> LmHighthW<DcdccfgSpec> {
         LmHighthW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dcdccfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dcdccfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DCDC configuration register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dcdccfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dcdccfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DcdccfgSpec;
 impl crate::RegisterSpec for DcdccfgSpec {
     type Ux = u32;

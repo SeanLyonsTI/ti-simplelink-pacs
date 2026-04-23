@@ -2,43 +2,10 @@
 pub type R = crate::R<Memctl3Spec>;
 #[doc = "Register `MEMCTL3` writer"]
 pub type W = crate::W<Memctl3Spec>;
-#[doc = "4:0\\]
-Input channel select.\n\nValue on reset: 0"]
+#[doc = "Input channel select.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Chansel {
-    #[doc = "31: Selects channel 31"]
-    Chan31 = 31,
-    #[doc = "30: Selects channel 30"]
-    Chan30 = 30,
-    #[doc = "29: Selects channel 29"]
-    Chan29 = 29,
-    #[doc = "28: Selects channel 28"]
-    Chan28 = 28,
-    #[doc = "27: Selects channel 27"]
-    Chan27 = 27,
-    #[doc = "26: Selects channel 26"]
-    Chan26 = 26,
-    #[doc = "25: Selects channel 25"]
-    Chan25 = 25,
-    #[doc = "24: Selects channel 24"]
-    Chan24 = 24,
-    #[doc = "23: Selects channel 23"]
-    Chan23 = 23,
-    #[doc = "22: Selects channel 22"]
-    Chan22 = 22,
-    #[doc = "21: Selects channel 21"]
-    Chan21 = 21,
-    #[doc = "20: Selects channel 20"]
-    Chan20 = 20,
-    #[doc = "19: Selects channel 19"]
-    Chan19 = 19,
-    #[doc = "18: Selects channel 18"]
-    Chan18 = 18,
-    #[doc = "17: Selects channel 17"]
-    Chan17 = 17,
-    #[doc = "16: Selects channel 16"]
-    Chan16 = 16,
     #[doc = "15: Selects channel 15"]
     Chan15 = 15,
     #[doc = "14: Selects channel 14"]
@@ -82,128 +49,31 @@ impl crate::FieldSpec for Chansel {
     type Ux = u8;
 }
 impl crate::IsEnum for Chansel {}
-#[doc = "Field `CHANSEL` reader - 4:0\\]
-Input channel select."]
+#[doc = "Field `CHANSEL` reader - Input channel select."]
 pub type ChanselR = crate::FieldReader<Chansel>;
 impl ChanselR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> Chansel {
+    pub const fn variant(&self) -> Option<Chansel> {
         match self.bits {
-            31 => Chansel::Chan31,
-            30 => Chansel::Chan30,
-            29 => Chansel::Chan29,
-            28 => Chansel::Chan28,
-            27 => Chansel::Chan27,
-            26 => Chansel::Chan26,
-            25 => Chansel::Chan25,
-            24 => Chansel::Chan24,
-            23 => Chansel::Chan23,
-            22 => Chansel::Chan22,
-            21 => Chansel::Chan21,
-            20 => Chansel::Chan20,
-            19 => Chansel::Chan19,
-            18 => Chansel::Chan18,
-            17 => Chansel::Chan17,
-            16 => Chansel::Chan16,
-            15 => Chansel::Chan15,
-            14 => Chansel::Chan14,
-            13 => Chansel::Chan13,
-            12 => Chansel::Chan12,
-            11 => Chansel::Chan11,
-            10 => Chansel::Chan10,
-            9 => Chansel::Chan9,
-            8 => Chansel::Chan8,
-            7 => Chansel::Chan7,
-            6 => Chansel::Chan6,
-            5 => Chansel::Chan5,
-            4 => Chansel::Chan4,
-            3 => Chansel::Chan3,
-            2 => Chansel::Chan2,
-            1 => Chansel::Chan1,
-            0 => Chansel::Chan0,
-            _ => unreachable!(),
+            15 => Some(Chansel::Chan15),
+            14 => Some(Chansel::Chan14),
+            13 => Some(Chansel::Chan13),
+            12 => Some(Chansel::Chan12),
+            11 => Some(Chansel::Chan11),
+            10 => Some(Chansel::Chan10),
+            9 => Some(Chansel::Chan9),
+            8 => Some(Chansel::Chan8),
+            7 => Some(Chansel::Chan7),
+            6 => Some(Chansel::Chan6),
+            5 => Some(Chansel::Chan5),
+            4 => Some(Chansel::Chan4),
+            3 => Some(Chansel::Chan3),
+            2 => Some(Chansel::Chan2),
+            1 => Some(Chansel::Chan1),
+            0 => Some(Chansel::Chan0),
+            _ => None,
         }
-    }
-    #[doc = "Selects channel 31"]
-    #[inline(always)]
-    pub fn is_chan_31(&self) -> bool {
-        *self == Chansel::Chan31
-    }
-    #[doc = "Selects channel 30"]
-    #[inline(always)]
-    pub fn is_chan_30(&self) -> bool {
-        *self == Chansel::Chan30
-    }
-    #[doc = "Selects channel 29"]
-    #[inline(always)]
-    pub fn is_chan_29(&self) -> bool {
-        *self == Chansel::Chan29
-    }
-    #[doc = "Selects channel 28"]
-    #[inline(always)]
-    pub fn is_chan_28(&self) -> bool {
-        *self == Chansel::Chan28
-    }
-    #[doc = "Selects channel 27"]
-    #[inline(always)]
-    pub fn is_chan_27(&self) -> bool {
-        *self == Chansel::Chan27
-    }
-    #[doc = "Selects channel 26"]
-    #[inline(always)]
-    pub fn is_chan_26(&self) -> bool {
-        *self == Chansel::Chan26
-    }
-    #[doc = "Selects channel 25"]
-    #[inline(always)]
-    pub fn is_chan_25(&self) -> bool {
-        *self == Chansel::Chan25
-    }
-    #[doc = "Selects channel 24"]
-    #[inline(always)]
-    pub fn is_chan_24(&self) -> bool {
-        *self == Chansel::Chan24
-    }
-    #[doc = "Selects channel 23"]
-    #[inline(always)]
-    pub fn is_chan_23(&self) -> bool {
-        *self == Chansel::Chan23
-    }
-    #[doc = "Selects channel 22"]
-    #[inline(always)]
-    pub fn is_chan_22(&self) -> bool {
-        *self == Chansel::Chan22
-    }
-    #[doc = "Selects channel 21"]
-    #[inline(always)]
-    pub fn is_chan_21(&self) -> bool {
-        *self == Chansel::Chan21
-    }
-    #[doc = "Selects channel 20"]
-    #[inline(always)]
-    pub fn is_chan_20(&self) -> bool {
-        *self == Chansel::Chan20
-    }
-    #[doc = "Selects channel 19"]
-    #[inline(always)]
-    pub fn is_chan_19(&self) -> bool {
-        *self == Chansel::Chan19
-    }
-    #[doc = "Selects channel 18"]
-    #[inline(always)]
-    pub fn is_chan_18(&self) -> bool {
-        *self == Chansel::Chan18
-    }
-    #[doc = "Selects channel 17"]
-    #[inline(always)]
-    pub fn is_chan_17(&self) -> bool {
-        *self == Chansel::Chan17
-    }
-    #[doc = "Selects channel 16"]
-    #[inline(always)]
-    pub fn is_chan_16(&self) -> bool {
-        *self == Chansel::Chan16
     }
     #[doc = "Selects channel 15"]
     #[inline(always)]
@@ -286,94 +156,13 @@ impl ChanselR {
         *self == Chansel::Chan0
     }
 }
-#[doc = "Field `CHANSEL` writer - 4:0\\]
-Input channel select."]
-pub type ChanselW<'a, REG> = crate::FieldWriter<'a, REG, 5, Chansel, crate::Safe>;
+#[doc = "Field `CHANSEL` writer - Input channel select."]
+pub type ChanselW<'a, REG> = crate::FieldWriter<'a, REG, 5, Chansel>;
 impl<'a, REG> ChanselW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "Selects channel 31"]
-    #[inline(always)]
-    pub fn chan_31(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan31)
-    }
-    #[doc = "Selects channel 30"]
-    #[inline(always)]
-    pub fn chan_30(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan30)
-    }
-    #[doc = "Selects channel 29"]
-    #[inline(always)]
-    pub fn chan_29(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan29)
-    }
-    #[doc = "Selects channel 28"]
-    #[inline(always)]
-    pub fn chan_28(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan28)
-    }
-    #[doc = "Selects channel 27"]
-    #[inline(always)]
-    pub fn chan_27(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan27)
-    }
-    #[doc = "Selects channel 26"]
-    #[inline(always)]
-    pub fn chan_26(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan26)
-    }
-    #[doc = "Selects channel 25"]
-    #[inline(always)]
-    pub fn chan_25(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan25)
-    }
-    #[doc = "Selects channel 24"]
-    #[inline(always)]
-    pub fn chan_24(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan24)
-    }
-    #[doc = "Selects channel 23"]
-    #[inline(always)]
-    pub fn chan_23(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan23)
-    }
-    #[doc = "Selects channel 22"]
-    #[inline(always)]
-    pub fn chan_22(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan22)
-    }
-    #[doc = "Selects channel 21"]
-    #[inline(always)]
-    pub fn chan_21(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan21)
-    }
-    #[doc = "Selects channel 20"]
-    #[inline(always)]
-    pub fn chan_20(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan20)
-    }
-    #[doc = "Selects channel 19"]
-    #[inline(always)]
-    pub fn chan_19(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan19)
-    }
-    #[doc = "Selects channel 18"]
-    #[inline(always)]
-    pub fn chan_18(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan18)
-    }
-    #[doc = "Selects channel 17"]
-    #[inline(always)]
-    pub fn chan_17(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan17)
-    }
-    #[doc = "Selects channel 16"]
-    #[inline(always)]
-    pub fn chan_16(self) -> &'a mut crate::W<REG> {
-        self.variant(Chansel::Chan16)
-    }
     #[doc = "Selects channel 15"]
     #[inline(always)]
     pub fn chan_15(self) -> &'a mut crate::W<REG> {
@@ -455,11 +244,7 @@ where
         self.variant(Chansel::Chan0)
     }
 }
-#[doc = "Field `RESERVED5` reader - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved5R = crate::FieldReader;
-#[doc = "9:8\\]
-Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF.\n\nValue on reset: 0"]
+#[doc = "Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Vrsel {
@@ -480,8 +265,7 @@ impl crate::FieldSpec for Vrsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Vrsel {}
-#[doc = "Field `VRSEL` reader - 9:8\\]
-Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+#[doc = "Field `VRSEL` reader - Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
 pub type VrselR = crate::FieldReader<Vrsel>;
 impl VrselR {
     #[doc = "Get enumerated values variant"]
@@ -510,8 +294,7 @@ impl VrselR {
         *self == Vrsel::Vdds
     }
 }
-#[doc = "Field `VRSEL` writer - 9:8\\]
-Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+#[doc = "Field `VRSEL` writer - Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
 pub type VrselW<'a, REG> = crate::FieldWriter<'a, REG, 2, Vrsel>;
 impl<'a, REG> VrselW<'a, REG>
 where
@@ -534,11 +317,7 @@ where
         self.variant(Vrsel::Vdds)
     }
 }
-#[doc = "Field `RESERVED10` reader - 11:10\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved10R = crate::FieldReader;
-#[doc = "12:12\\]
-Selects the source of sample timer period between SCOMP0 and SCOMP1.\n\nValue on reset: 0"]
+#[doc = "Selects the source of sample timer period between SCOMP0 and SCOMP1.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Stime {
     #[doc = "1: Select SCOMP1"]
@@ -552,8 +331,7 @@ impl From<Stime> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `STIME` reader - 12:12\\]
-Selects the source of sample timer period between SCOMP0 and SCOMP1."]
+#[doc = "Field `STIME` reader - Selects the source of sample timer period between SCOMP0 and SCOMP1."]
 pub type StimeR = crate::BitReader<Stime>;
 impl StimeR {
     #[doc = "Get enumerated values variant"]
@@ -575,8 +353,7 @@ impl StimeR {
         *self == Stime::SelScomp0
     }
 }
-#[doc = "Field `STIME` writer - 12:12\\]
-Selects the source of sample timer period between SCOMP0 and SCOMP1."]
+#[doc = "Field `STIME` writer - Selects the source of sample timer period between SCOMP0 and SCOMP1."]
 pub type StimeW<'a, REG> = crate::BitWriter<'a, REG, Stime>;
 impl<'a, REG> StimeW<'a, REG>
 where
@@ -593,76 +370,66 @@ where
         self.variant(Stime::SelScomp0)
     }
 }
-#[doc = "Field `RESERVED13` reader - 23:13\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved13R = crate::FieldReader<u16>;
-#[doc = "24:24\\]
-Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions.\n\nValue on reset: 0"]
+#[doc = "Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub enum Trig {
+pub enum Trg {
     #[doc = "1: Next conversion requires a trigger"]
     TriggerNext = 1,
     #[doc = "0: Next conversion is automatic"]
     AutoNext = 0,
 }
-impl From<Trig> for bool {
+impl From<Trg> for bool {
     #[inline(always)]
-    fn from(variant: Trig) -> Self {
+    fn from(variant: Trg) -> Self {
         variant as u8 != 0
     }
 }
-#[doc = "Field `TRIG` reader - 24:24\\]
-Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
-pub type TrigR = crate::BitReader<Trig>;
-impl TrigR {
+#[doc = "Field `TRG` reader - Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
+pub type TrgR = crate::BitReader<Trg>;
+impl TrgR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> Trig {
+    pub const fn variant(&self) -> Trg {
         match self.bits {
-            true => Trig::TriggerNext,
-            false => Trig::AutoNext,
+            true => Trg::TriggerNext,
+            false => Trg::AutoNext,
         }
     }
     #[doc = "Next conversion requires a trigger"]
     #[inline(always)]
     pub fn is_trigger_next(&self) -> bool {
-        *self == Trig::TriggerNext
+        *self == Trg::TriggerNext
     }
     #[doc = "Next conversion is automatic"]
     #[inline(always)]
     pub fn is_auto_next(&self) -> bool {
-        *self == Trig::AutoNext
+        *self == Trg::AutoNext
     }
 }
-#[doc = "Field `TRIG` writer - 24:24\\]
-Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
-pub type TrigW<'a, REG> = crate::BitWriter<'a, REG, Trig>;
-impl<'a, REG> TrigW<'a, REG>
+#[doc = "Field `TRG` writer - Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
+pub type TrgW<'a, REG> = crate::BitWriter<'a, REG, Trg>;
+impl<'a, REG> TrgW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
 {
     #[doc = "Next conversion requires a trigger"]
     #[inline(always)]
     pub fn trigger_next(self) -> &'a mut crate::W<REG> {
-        self.variant(Trig::TriggerNext)
+        self.variant(Trg::TriggerNext)
     }
     #[doc = "Next conversion is automatic"]
     #[inline(always)]
     pub fn auto_next(self) -> &'a mut crate::W<REG> {
-        self.variant(Trig::AutoNext)
+        self.variant(Trg::AutoNext)
     }
 }
-#[doc = "Field `RESERVED25` reader - 27:25\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved25R = crate::FieldReader;
-#[doc = "28:28\\]
-Enable window comparator.\n\nValue on reset: 0"]
+#[doc = "Enable window comparator.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Wincomp {
     #[doc = "1: Enable"]
-    Enable = 1,
+    En = 1,
     #[doc = "0: Disable"]
-    Disable = 0,
+    Dis = 0,
 }
 impl From<Wincomp> for bool {
     #[inline(always)]
@@ -670,31 +437,29 @@ impl From<Wincomp> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `WINCOMP` reader - 28:28\\]
-Enable window comparator."]
+#[doc = "Field `WINCOMP` reader - Enable window comparator."]
 pub type WincompR = crate::BitReader<Wincomp>;
 impl WincompR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
     pub const fn variant(&self) -> Wincomp {
         match self.bits {
-            true => Wincomp::Enable,
-            false => Wincomp::Disable,
+            true => Wincomp::En,
+            false => Wincomp::Dis,
         }
     }
     #[doc = "Enable"]
     #[inline(always)]
-    pub fn is_enable(&self) -> bool {
-        *self == Wincomp::Enable
+    pub fn is_en(&self) -> bool {
+        *self == Wincomp::En
     }
     #[doc = "Disable"]
     #[inline(always)]
-    pub fn is_disable(&self) -> bool {
-        *self == Wincomp::Disable
+    pub fn is_dis(&self) -> bool {
+        *self == Wincomp::Dis
     }
 }
-#[doc = "Field `WINCOMP` writer - 28:28\\]
-Enable window comparator."]
+#[doc = "Field `WINCOMP` writer - Enable window comparator."]
 pub type WincompW<'a, REG> = crate::BitWriter<'a, REG, Wincomp>;
 impl<'a, REG> WincompW<'a, REG>
 where
@@ -702,111 +467,68 @@ where
 {
     #[doc = "Enable"]
     #[inline(always)]
-    pub fn enable(self) -> &'a mut crate::W<REG> {
-        self.variant(Wincomp::Enable)
+    pub fn en(self) -> &'a mut crate::W<REG> {
+        self.variant(Wincomp::En)
     }
     #[doc = "Disable"]
     #[inline(always)]
-    pub fn disable(self) -> &'a mut crate::W<REG> {
-        self.variant(Wincomp::Disable)
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Wincomp::Dis)
     }
 }
-#[doc = "Field `RESERVED29` reader - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved29R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:4 - 4:0\\]
-Input channel select."]
+    #[doc = "Bits 0:4 - Input channel select."]
     #[inline(always)]
     pub fn chansel(&self) -> ChanselR {
         ChanselR::new((self.bits & 0x1f) as u8)
     }
-    #[doc = "Bits 5:7 - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new(((self.bits >> 5) & 7) as u8)
-    }
-    #[doc = "Bits 8:9 - 9:8\\]
-Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+    #[doc = "Bits 8:9 - Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
     #[inline(always)]
     pub fn vrsel(&self) -> VrselR {
         VrselR::new(((self.bits >> 8) & 3) as u8)
     }
-    #[doc = "Bits 10:11 - 11:10\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved10(&self) -> Reserved10R {
-        Reserved10R::new(((self.bits >> 10) & 3) as u8)
-    }
-    #[doc = "Bit 12 - 12:12\\]
-Selects the source of sample timer period between SCOMP0 and SCOMP1."]
+    #[doc = "Bit 12 - Selects the source of sample timer period between SCOMP0 and SCOMP1."]
     #[inline(always)]
     pub fn stime(&self) -> StimeR {
         StimeR::new(((self.bits >> 12) & 1) != 0)
     }
-    #[doc = "Bits 13:23 - 23:13\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
+    #[doc = "Bit 24 - Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
     #[inline(always)]
-    pub fn reserved13(&self) -> Reserved13R {
-        Reserved13R::new(((self.bits >> 13) & 0x07ff) as u16)
+    pub fn trg(&self) -> TrgR {
+        TrgR::new(((self.bits >> 24) & 1) != 0)
     }
-    #[doc = "Bit 24 - 24:24\\]
-Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
-    #[inline(always)]
-    pub fn trig(&self) -> TrigR {
-        TrigR::new(((self.bits >> 24) & 1) != 0)
-    }
-    #[doc = "Bits 25:27 - 27:25\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved25(&self) -> Reserved25R {
-        Reserved25R::new(((self.bits >> 25) & 7) as u8)
-    }
-    #[doc = "Bit 28 - 28:28\\]
-Enable window comparator."]
+    #[doc = "Bit 28 - Enable window comparator."]
     #[inline(always)]
     pub fn wincomp(&self) -> WincompR {
         WincompR::new(((self.bits >> 28) & 1) != 0)
     }
-    #[doc = "Bits 29:31 - 31:29\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved29(&self) -> Reserved29R {
-        Reserved29R::new(((self.bits >> 29) & 7) as u8)
-    }
 }
 impl W {
-    #[doc = "Bits 0:4 - 4:0\\]
-Input channel select."]
+    #[doc = "Bits 0:4 - Input channel select."]
     #[inline(always)]
     #[must_use]
     pub fn chansel(&mut self) -> ChanselW<Memctl3Spec> {
         ChanselW::new(self, 0)
     }
-    #[doc = "Bits 8:9 - 9:8\\]
-Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+    #[doc = "Bits 8:9 - Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
     #[inline(always)]
     #[must_use]
     pub fn vrsel(&mut self) -> VrselW<Memctl3Spec> {
         VrselW::new(self, 8)
     }
-    #[doc = "Bit 12 - 12:12\\]
-Selects the source of sample timer period between SCOMP0 and SCOMP1."]
+    #[doc = "Bit 12 - Selects the source of sample timer period between SCOMP0 and SCOMP1."]
     #[inline(always)]
     #[must_use]
     pub fn stime(&mut self) -> StimeW<Memctl3Spec> {
         StimeW::new(self, 12)
     }
-    #[doc = "Bit 24 - 24:24\\]
-Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
+    #[doc = "Bit 24 - Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
     #[inline(always)]
     #[must_use]
-    pub fn trig(&mut self) -> TrigW<Memctl3Spec> {
-        TrigW::new(self, 24)
+    pub fn trg(&mut self) -> TrgW<Memctl3Spec> {
+        TrgW::new(self, 24)
     }
-    #[doc = "Bit 28 - 28:28\\]
-Enable window comparator."]
+    #[doc = "Bit 28 - Enable window comparator."]
     #[inline(always)]
     #[must_use]
     pub fn wincomp(&mut self) -> WincompW<Memctl3Spec> {

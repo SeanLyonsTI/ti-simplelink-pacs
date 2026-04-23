@@ -2,43 +2,10 @@
 pub type R = crate::R<Ctl3Spec>;
 #[doc = "Register `CTL3` writer"]
 pub type W = crate::W<Ctl3Spec>;
-#[doc = "4:0\\]
-ASC channel select\n\nValue on reset: 0"]
+#[doc = "ASC channel select\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ascchsel {
-    #[doc = "31: Selects channel 31"]
-    Chan31 = 31,
-    #[doc = "30: Selects channel 30"]
-    Chan30 = 30,
-    #[doc = "29: Selects channel 29"]
-    Chan29 = 29,
-    #[doc = "28: Selects channel 28"]
-    Chan28 = 28,
-    #[doc = "27: Selects channel 27"]
-    Chan27 = 27,
-    #[doc = "26: Selects channel 26"]
-    Chan26 = 26,
-    #[doc = "25: Selects channel 25"]
-    Chan25 = 25,
-    #[doc = "24: Selects channel 24"]
-    Chan24 = 24,
-    #[doc = "23: Selects channel 23"]
-    Chan23 = 23,
-    #[doc = "22: Selects channel 22"]
-    Chan22 = 22,
-    #[doc = "21: Selects channel 21"]
-    Chan21 = 21,
-    #[doc = "20: Selects channel 20"]
-    Chan20 = 20,
-    #[doc = "19: Selects channel 19"]
-    Chan19 = 19,
-    #[doc = "18: Selects channel 18"]
-    Chan18 = 18,
-    #[doc = "17: Selects channel 17"]
-    Chan17 = 17,
-    #[doc = "16: Selects channel 16"]
-    Chan16 = 16,
     #[doc = "15: Selects channel 15"]
     Chan15 = 15,
     #[doc = "14: Selects channel 14"]
@@ -82,128 +49,31 @@ impl crate::FieldSpec for Ascchsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Ascchsel {}
-#[doc = "Field `ASCCHSEL` reader - 4:0\\]
-ASC channel select"]
+#[doc = "Field `ASCCHSEL` reader - ASC channel select"]
 pub type AscchselR = crate::FieldReader<Ascchsel>;
 impl AscchselR {
     #[doc = "Get enumerated values variant"]
     #[inline(always)]
-    pub const fn variant(&self) -> Ascchsel {
+    pub const fn variant(&self) -> Option<Ascchsel> {
         match self.bits {
-            31 => Ascchsel::Chan31,
-            30 => Ascchsel::Chan30,
-            29 => Ascchsel::Chan29,
-            28 => Ascchsel::Chan28,
-            27 => Ascchsel::Chan27,
-            26 => Ascchsel::Chan26,
-            25 => Ascchsel::Chan25,
-            24 => Ascchsel::Chan24,
-            23 => Ascchsel::Chan23,
-            22 => Ascchsel::Chan22,
-            21 => Ascchsel::Chan21,
-            20 => Ascchsel::Chan20,
-            19 => Ascchsel::Chan19,
-            18 => Ascchsel::Chan18,
-            17 => Ascchsel::Chan17,
-            16 => Ascchsel::Chan16,
-            15 => Ascchsel::Chan15,
-            14 => Ascchsel::Chan14,
-            13 => Ascchsel::Chan13,
-            12 => Ascchsel::Chan12,
-            11 => Ascchsel::Chan11,
-            10 => Ascchsel::Chan10,
-            9 => Ascchsel::Chan9,
-            8 => Ascchsel::Chan8,
-            7 => Ascchsel::Chan7,
-            6 => Ascchsel::Chan6,
-            5 => Ascchsel::Chan5,
-            4 => Ascchsel::Chan4,
-            3 => Ascchsel::Chan3,
-            2 => Ascchsel::Chan2,
-            1 => Ascchsel::Chan1,
-            0 => Ascchsel::Chan0,
-            _ => unreachable!(),
+            15 => Some(Ascchsel::Chan15),
+            14 => Some(Ascchsel::Chan14),
+            13 => Some(Ascchsel::Chan13),
+            12 => Some(Ascchsel::Chan12),
+            11 => Some(Ascchsel::Chan11),
+            10 => Some(Ascchsel::Chan10),
+            9 => Some(Ascchsel::Chan9),
+            8 => Some(Ascchsel::Chan8),
+            7 => Some(Ascchsel::Chan7),
+            6 => Some(Ascchsel::Chan6),
+            5 => Some(Ascchsel::Chan5),
+            4 => Some(Ascchsel::Chan4),
+            3 => Some(Ascchsel::Chan3),
+            2 => Some(Ascchsel::Chan2),
+            1 => Some(Ascchsel::Chan1),
+            0 => Some(Ascchsel::Chan0),
+            _ => None,
         }
-    }
-    #[doc = "Selects channel 31"]
-    #[inline(always)]
-    pub fn is_chan_31(&self) -> bool {
-        *self == Ascchsel::Chan31
-    }
-    #[doc = "Selects channel 30"]
-    #[inline(always)]
-    pub fn is_chan_30(&self) -> bool {
-        *self == Ascchsel::Chan30
-    }
-    #[doc = "Selects channel 29"]
-    #[inline(always)]
-    pub fn is_chan_29(&self) -> bool {
-        *self == Ascchsel::Chan29
-    }
-    #[doc = "Selects channel 28"]
-    #[inline(always)]
-    pub fn is_chan_28(&self) -> bool {
-        *self == Ascchsel::Chan28
-    }
-    #[doc = "Selects channel 27"]
-    #[inline(always)]
-    pub fn is_chan_27(&self) -> bool {
-        *self == Ascchsel::Chan27
-    }
-    #[doc = "Selects channel 26"]
-    #[inline(always)]
-    pub fn is_chan_26(&self) -> bool {
-        *self == Ascchsel::Chan26
-    }
-    #[doc = "Selects channel 25"]
-    #[inline(always)]
-    pub fn is_chan_25(&self) -> bool {
-        *self == Ascchsel::Chan25
-    }
-    #[doc = "Selects channel 24"]
-    #[inline(always)]
-    pub fn is_chan_24(&self) -> bool {
-        *self == Ascchsel::Chan24
-    }
-    #[doc = "Selects channel 23"]
-    #[inline(always)]
-    pub fn is_chan_23(&self) -> bool {
-        *self == Ascchsel::Chan23
-    }
-    #[doc = "Selects channel 22"]
-    #[inline(always)]
-    pub fn is_chan_22(&self) -> bool {
-        *self == Ascchsel::Chan22
-    }
-    #[doc = "Selects channel 21"]
-    #[inline(always)]
-    pub fn is_chan_21(&self) -> bool {
-        *self == Ascchsel::Chan21
-    }
-    #[doc = "Selects channel 20"]
-    #[inline(always)]
-    pub fn is_chan_20(&self) -> bool {
-        *self == Ascchsel::Chan20
-    }
-    #[doc = "Selects channel 19"]
-    #[inline(always)]
-    pub fn is_chan_19(&self) -> bool {
-        *self == Ascchsel::Chan19
-    }
-    #[doc = "Selects channel 18"]
-    #[inline(always)]
-    pub fn is_chan_18(&self) -> bool {
-        *self == Ascchsel::Chan18
-    }
-    #[doc = "Selects channel 17"]
-    #[inline(always)]
-    pub fn is_chan_17(&self) -> bool {
-        *self == Ascchsel::Chan17
-    }
-    #[doc = "Selects channel 16"]
-    #[inline(always)]
-    pub fn is_chan_16(&self) -> bool {
-        *self == Ascchsel::Chan16
     }
     #[doc = "Selects channel 15"]
     #[inline(always)]
@@ -286,94 +156,13 @@ impl AscchselR {
         *self == Ascchsel::Chan0
     }
 }
-#[doc = "Field `ASCCHSEL` writer - 4:0\\]
-ASC channel select"]
-pub type AscchselW<'a, REG> = crate::FieldWriter<'a, REG, 5, Ascchsel, crate::Safe>;
+#[doc = "Field `ASCCHSEL` writer - ASC channel select"]
+pub type AscchselW<'a, REG> = crate::FieldWriter<'a, REG, 5, Ascchsel>;
 impl<'a, REG> AscchselW<'a, REG>
 where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "Selects channel 31"]
-    #[inline(always)]
-    pub fn chan_31(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan31)
-    }
-    #[doc = "Selects channel 30"]
-    #[inline(always)]
-    pub fn chan_30(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan30)
-    }
-    #[doc = "Selects channel 29"]
-    #[inline(always)]
-    pub fn chan_29(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan29)
-    }
-    #[doc = "Selects channel 28"]
-    #[inline(always)]
-    pub fn chan_28(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan28)
-    }
-    #[doc = "Selects channel 27"]
-    #[inline(always)]
-    pub fn chan_27(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan27)
-    }
-    #[doc = "Selects channel 26"]
-    #[inline(always)]
-    pub fn chan_26(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan26)
-    }
-    #[doc = "Selects channel 25"]
-    #[inline(always)]
-    pub fn chan_25(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan25)
-    }
-    #[doc = "Selects channel 24"]
-    #[inline(always)]
-    pub fn chan_24(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan24)
-    }
-    #[doc = "Selects channel 23"]
-    #[inline(always)]
-    pub fn chan_23(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan23)
-    }
-    #[doc = "Selects channel 22"]
-    #[inline(always)]
-    pub fn chan_22(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan22)
-    }
-    #[doc = "Selects channel 21"]
-    #[inline(always)]
-    pub fn chan_21(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan21)
-    }
-    #[doc = "Selects channel 20"]
-    #[inline(always)]
-    pub fn chan_20(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan20)
-    }
-    #[doc = "Selects channel 19"]
-    #[inline(always)]
-    pub fn chan_19(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan19)
-    }
-    #[doc = "Selects channel 18"]
-    #[inline(always)]
-    pub fn chan_18(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan18)
-    }
-    #[doc = "Selects channel 17"]
-    #[inline(always)]
-    pub fn chan_17(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan17)
-    }
-    #[doc = "Selects channel 16"]
-    #[inline(always)]
-    pub fn chan_16(self) -> &'a mut crate::W<REG> {
-        self.variant(Ascchsel::Chan16)
-    }
     #[doc = "Selects channel 15"]
     #[inline(always)]
     pub fn chan_15(self) -> &'a mut crate::W<REG> {
@@ -455,11 +244,7 @@ where
         self.variant(Ascchsel::Chan0)
     }
 }
-#[doc = "Field `RESERVED5` reader - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved5R = crate::FieldReader;
-#[doc = "8:8\\]
-ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation.\n\nValue on reset: 0"]
+#[doc = "ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Ascstime {
     #[doc = "1: Select SCOMP1"]
@@ -473,8 +258,7 @@ impl From<Ascstime> for bool {
         variant as u8 != 0
     }
 }
-#[doc = "Field `ASCSTIME` reader - 8:8\\]
-ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
+#[doc = "Field `ASCSTIME` reader - ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
 pub type AscstimeR = crate::BitReader<Ascstime>;
 impl AscstimeR {
     #[doc = "Get enumerated values variant"]
@@ -496,8 +280,7 @@ impl AscstimeR {
         *self == Ascstime::SelScomp0
     }
 }
-#[doc = "Field `ASCSTIME` writer - 8:8\\]
-ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
+#[doc = "Field `ASCSTIME` writer - ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
 pub type AscstimeW<'a, REG> = crate::BitWriter<'a, REG, Ascstime>;
 impl<'a, REG> AscstimeW<'a, REG>
 where
@@ -514,11 +297,7 @@ where
         self.variant(Ascstime::SelScomp0)
     }
 }
-#[doc = "Field `RESERVED9` reader - 11:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved9R = crate::FieldReader;
-#[doc = "13:12\\]
-Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF.\n\nValue on reset: 0"]
+#[doc = "Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Ascvrsel {
@@ -539,8 +318,7 @@ impl crate::FieldSpec for Ascvrsel {
     type Ux = u8;
 }
 impl crate::IsEnum for Ascvrsel {}
-#[doc = "Field `ASCVRSEL` reader - 13:12\\]
-Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+#[doc = "Field `ASCVRSEL` reader - Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
 pub type AscvrselR = crate::FieldReader<Ascvrsel>;
 impl AscvrselR {
     #[doc = "Get enumerated values variant"]
@@ -569,8 +347,7 @@ impl AscvrselR {
         *self == Ascvrsel::Vdds
     }
 }
-#[doc = "Field `ASCVRSEL` writer - 13:12\\]
-Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+#[doc = "Field `ASCVRSEL` writer - Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
 pub type AscvrselW<'a, REG> = crate::FieldWriter<'a, REG, 2, Ascvrsel>;
 impl<'a, REG> AscvrselW<'a, REG>
 where
@@ -593,64 +370,37 @@ where
         self.variant(Ascvrsel::Vdds)
     }
 }
-#[doc = "Field `RESERVED14` reader - 31:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-pub type Reserved14R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:4 - 4:0\\]
-ASC channel select"]
+    #[doc = "Bits 0:4 - ASC channel select"]
     #[inline(always)]
     pub fn ascchsel(&self) -> AscchselR {
         AscchselR::new((self.bits & 0x1f) as u8)
     }
-    #[doc = "Bits 5:7 - 7:5\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved5(&self) -> Reserved5R {
-        Reserved5R::new(((self.bits >> 5) & 7) as u8)
-    }
-    #[doc = "Bit 8 - 8:8\\]
-ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
+    #[doc = "Bit 8 - ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
     #[inline(always)]
     pub fn ascstime(&self) -> AscstimeR {
         AscstimeR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bits 9:11 - 11:9\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved9(&self) -> Reserved9R {
-        Reserved9R::new(((self.bits >> 9) & 7) as u8)
-    }
-    #[doc = "Bits 12:13 - 13:12\\]
-Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+    #[doc = "Bits 12:13 - Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
     #[inline(always)]
     pub fn ascvrsel(&self) -> AscvrselR {
         AscvrselR::new(((self.bits >> 12) & 3) as u8)
     }
-    #[doc = "Bits 14:31 - 31:14\\]
-Software should not rely on the value of a reserved. Writing any other value than the reset value may result in undefined behavior."]
-    #[inline(always)]
-    pub fn reserved14(&self) -> Reserved14R {
-        Reserved14R::new((self.bits >> 14) & 0x0003_ffff)
-    }
 }
 impl W {
-    #[doc = "Bits 0:4 - 4:0\\]
-ASC channel select"]
+    #[doc = "Bits 0:4 - ASC channel select"]
     #[inline(always)]
     #[must_use]
     pub fn ascchsel(&mut self) -> AscchselW<Ctl3Spec> {
         AscchselW::new(self, 0)
     }
-    #[doc = "Bit 8 - 8:8\\]
-ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
+    #[doc = "Bit 8 - ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
     #[inline(always)]
     #[must_use]
     pub fn ascstime(&mut self) -> AscstimeW<Ctl3Spec> {
         AscstimeW::new(self, 8)
     }
-    #[doc = "Bits 12:13 - 13:12\\]
-Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
+    #[doc = "Bits 12:13 - Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
     #[inline(always)]
     #[must_use]
     pub fn ascvrsel(&mut self) -> AscvrselW<Ctl3Spec> {
