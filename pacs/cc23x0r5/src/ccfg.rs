@@ -206,7 +206,7 @@ pub struct DebugCfg {
     pub pwd_id: [u8; 8],
     /// Password hash
     pub pwd_hash: [u8; 32],
-    /// Reserved
+    /// CRC32 of the previous fields in debugCfg
     pub crc32: u32,
 }
 
