@@ -52,12 +52,12 @@
 use bitfield_struct::bitfield;
 
 /// Special values for bootloader vector table pointer
-pub const CCFG_BC_PBLDR_USE_FCFG: *const () = 0xFFFFFFF0 as *const ();
-pub const XCFG_BC_PBLDR_FORBID: *const () = 0xFFFFFFFC as *const ();
-pub const XCFG_BC_PBLDR_UNDEF: *const () = 0xFFFFFFFF as *const ();
+pub const CCFG_BC_PBLDR_USE_FCFG: u32 = 0xFFFFFFF0;
+pub const XCFG_BC_PBLDR_FORBID: u32 = 0xFFFFFFFC;
+pub const XCFG_BC_PBLDR_UNDEF: u32 = 0xFFFFFFFF;
 
 /// Special values for application vector table pointer
-pub const CCFG_BC_PAPP_NONE: *const () = 0xFFFFFFFF as *const ();
+pub const CCFG_BC_PAPP_NONE: u32 = 0xFFFFFFFF;
 
 #[bitfield(u32)]
 pub struct SerialRomBldrParam {
@@ -87,19 +87,16 @@ pub struct SerialRomBldrParam {
 /// Bootloader/application configuration \[0\]: length 16B
 #[repr(C)]
 pub struct BootCfg {
-    /// Pointer to user bootloader vector table
-    pub p_bldr_vtor: *const (),
+    /// Address of the user bootloader vector table, or a special value
+    pub p_bldr_vtor: u32,
     /// Parameter passed to bootloader
     pub bldr_param: SerialRomBldrParam,
-    /// Pointer to application VTOR table
-    pub p_app_vtor: *const (),
+    /// Address of the application vector table. A number, not a symbol, so
+    /// that update_crcs() can run at compile time.
+    pub p_app_vtor: u32,
     /// CRC32 checksum
     pub crc32: u32,
 }
-
-// Safety: BootCfg is a compile-time constant and can be safely shared between threads
-unsafe impl Send for BootCfg {}
-unsafe impl Sync for BootCfg {}
 
 /// Device permissions \[24\]: length 4 B
 /// This is maximally-restrictive combined with similar field in FCFG
@@ -258,7 +255,7 @@ impl Ccfg {
                     .with_res1(0)
                     .with_serial_io_cfg_index(0)
                     .with_res2(0),
-                p_app_vtor: core::ptr::null(),
+                p_app_vtor: 0,
                 crc32: 0x0BAD0BAD,
             },
             hw_opts: [0xFFFFFFFF; 2],
