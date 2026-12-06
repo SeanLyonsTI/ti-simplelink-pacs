@@ -175,6 +175,8 @@ pub struct ChipEraseRetain {
     /// Set bits (sectors 0-31, 1/bit) define what a chip erase command can optionally retain
     pub main_sectors_0_31: u32,
     /// Set bits (sectors 32-255, 8/bit) define what a chip erase command can optionally retain
+    /// Bits 31:28 must be 1, as SysConfig sets them. Otherwise the SACI chip erase that
+    /// retains sectors fails.
     pub main_sectors_32_255: u32,
 }
 
@@ -279,7 +281,7 @@ impl Ccfg {
                 res: 0xFFFFFFFF,
                 chip_erase_retain: ChipEraseRetain {
                     main_sectors_0_31: 0,
-                    main_sectors_32_255: 0,
+                    main_sectors_32_255: 0xF0000000,
                 },
                 res0: [0; 2],
             },
