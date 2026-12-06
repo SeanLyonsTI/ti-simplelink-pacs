@@ -1,0 +1,89 @@
+name: Publish
+
+# Push a tag such as v0.4.0 on main to publish every PAC at that version to
+# crates.io. It uses crates.io trusted publishing, so no token is stored.
+# Trusted publishing only works for a crate that already exists: publish a
+# new crate by hand first, then add this workflow as its trusted publisher.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+# A second tag waits for the first release to finish
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  verify:
+    name: Check and build
+    # Building runs dependency build scripts and proc macros, so it happens
+    # here, on a runner that never has the token
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # All history, to check that the tag is on main
+          fetch-depth: 0
+      - run: rustup toolchain install
+      - name: Check the tag matches the workspace version
+        run: |
+          version=$(cargo metadata --no-deps --format-version 1 \
+            | jq -r '.packages[] | select(.name == "cc23x0r5_pac") | .version')
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match version $version"
+            exit 1
+          fi
+      - name: Check the tag is on main
+        run: |
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then
+            echo "Tag $GITHUB_REF_NAME is not on main"
+            exit 1
+          fi
+      - name: Build the packages
+        run: |
+          cargo package -p cc23x0r5_pac --target thumbv6m-none-eabi
+          cargo package -p cc27xxx10_pac --target thumbv8m.main-none-eabihf
+
+  publish:
+    name: Publish to crates.io
+    needs: verify
+    # A fresh runner that builds nothing, so no third-party code runs where
+    # the token is
+    runs-on: ubuntu-latest
+    # Gates releases: required reviewers, v* tags only
+    environment: crates-io
+    permissions:
+      contents: read # to check out the repo
+      id-token: write # for crates-io-auth-action to prove to crates.io where it runs
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      # A token that lasts about 30 minutes and is revoked when the job ends
+      - uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
+        id: auth
+      # Skips a PAC whose version is already out, so a rerun finishes a
+      # release that failed halfway
+      - name: Publish the PACs
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+        run: |
+          version=${GITHUB_REF_NAME#v}
+          for pac in cc23x0r5_pac cc27xxx10_pac; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' \
+              -A "ti-simplelink-pacs publish workflow" \
+              "https://crates.io/api/v1/crates/$pac/$version")
+            case $code in
+              200) echo "$pac $version is already on crates.io" ;;
+              404) cargo publish -p "$pac" --no-verify ;;
+              *) echo "crates.io answered $code for $pac $version"; exit 1 ;;
+            esac
+          done
