@@ -276,6 +276,8 @@ pub struct Ccfg {
 }
 
 impl Ccfg {
+    // No Default: the value is built in a const context and needs update_crcs()
+    #[allow(clippy::new_without_default)]
     pub const fn new() -> Self {
         Ccfg {
             boot_cfg: BootCfg {
@@ -290,7 +292,7 @@ impl Ccfg {
                     .with_res1(0)
                     .with_serial_io_cfg_index(0)
                     .with_res2(0),
-                p_app_vtor: 0x00000000 as *const (),
+                p_app_vtor: core::ptr::null(),
                 // CRC32 - will be calculated by update_crcs()
                 crc32: 0x00000000,
             },

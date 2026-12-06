@@ -332,6 +332,8 @@ pub struct Scfg {
 }
 
 impl Scfg {
+    // No Default: the value is built in a const context and needs update_crcs()
+    #[allow(clippy::new_without_default)]
     pub const fn new() -> Self {
         Scfg {
             // HSM config - all 0xFF (undefined public key hash)
