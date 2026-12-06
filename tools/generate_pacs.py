@@ -22,22 +22,23 @@ def svd2rust(svd_file_path: str, device_name: str):
     # We don't want to run cargo init if the pac already exists
     if not os.path.exists("Cargo.toml"):
         subprocess.run(
-            ["cargo", "init", "--lib", "--vcs=none", f"--name={device_name}_pac"]
+            ["cargo", "init", "--lib", "--vcs=none", f"--name={device_name}_pac"],
+            check=True,
         )
 
     # Generate the PAC using SVD to Rust.
     # This also generates device.x with interrupt vectors and build.rs
-    subprocess.run(["svd2rust", "-i", Path(svd_file_path).as_posix(), "-o", ".", "--reexport-interrupt"])
+    subprocess.run(["svd2rust", "-i", Path(svd_file_path).as_posix(), "-o", ".", "--reexport-interrupt"], check=True)
 
     # Remove generated src dir, we will make it again later
     shutil.rmtree("./src", ignore_errors=True)
 
     # Run form on generated output
-    subprocess.run(["form", "-i", "lib.rs", "-o", "src"])
+    subprocess.run(["form", "-i", "lib.rs", "-o", "src"], check=True)
     # Delete unnecessary files
     Path("./lib.rs").unlink()
     # Run code formatting on generated output
-    subprocess.run(["cargo", "fmt"])
+    subprocess.run(["cargo", "fmt"], check=True)
 
 
 def add_ccfg(ccfg_path: str):
@@ -154,6 +155,9 @@ def app():
         if scfg_path.exists():
             add_scfg(scfg_path.as_posix())
             print(f"  Added SCFG definitions for {device_name}")
+
+        # Format again so the copied CCFG/SCFG files match the rest of the crate
+        subprocess.run(["cargo", "fmt"], check=True)
 
         # Change back to the original directory, preserving state
         os.chdir(old_path)
