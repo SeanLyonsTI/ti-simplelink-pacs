@@ -1,6 +1,7 @@
-/// A struct that represents the CCFG flash region for CC27xx devices
-/// This struct is used to initialize the CCFG region at application compile time
-/// Details about the CCFG region can be found in the TRM, in the Device Configuration chapter.
+//! A struct that represents the CCFG flash region for CC27xx devices
+//! This struct is used to initialize the CCFG region at application compile time
+//! Details about the CCFG region can be found in the TRM, in the Device Configuration chapter.
+
 use bitfield_struct::bitfield;
 
 // Flash sector size constant (2KB for CC27xx)
@@ -102,7 +103,7 @@ pub struct SerialRomBldrParam {
     pub res2: u8,
 }
 
-/// Bootloader/application configuration [0]: length 16B
+/// Bootloader/application configuration \[0\]: length 16B
 #[repr(C)]
 pub struct BootCfg {
     /// Pointer to user bootloader vector table
@@ -119,7 +120,7 @@ pub struct BootCfg {
 unsafe impl Send for BootCfg {}
 unsafe impl Sync for BootCfg {}
 
-/// Device permissions [24]: length 4 B
+/// Device permissions \[24\]: length 4 B
 /// This is maximally-restrictive combined with similar fields in FCFG and SCFG
 #[bitfield(u32)]
 pub struct Permissions {
@@ -149,7 +150,7 @@ pub struct Permissions {
     pub allow_debug_port: u8,
 }
 
-/// Miscellaneous fields [28]: length 4B
+/// Miscellaneous fields \[28\]: length 4B
 #[bitfield(u32)]
 pub struct Misc {
     /// SACI timeout exponent (0=infinite, else (2^saciTimeoutExp)*64 ms)
@@ -206,7 +207,7 @@ pub struct ChipEraseRetain {
     pub main_sectors_256_511: u32,
 }
 
-/// Flash protection [32]: length 32 B
+/// Flash protection \[32\]: length 32 B
 /// This is maximally-restrictive combined with similar field in FCFG
 #[repr(C)]
 pub struct FlashProt {
@@ -248,19 +249,19 @@ pub struct DebugCfg {
 /// the linker file.
 #[repr(C)]
 pub struct Ccfg {
-    /// Bootloader/application configuration [0]: length 16B
+    /// Bootloader/application configuration \[0\]: length 16B
     pub boot_cfg: BootCfg,
-    /// Reserved [16]: length 8 B
+    /// Reserved \[16\]: length 8 B
     pub res0: [u32; 2],
-    /// Device permissions [24]: length 4 B
+    /// Device permissions \[24\]: length 4 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub permissions: Permissions,
-    /// Miscellaneous fields [28]: length 4B
+    /// Miscellaneous fields \[28\]: length 4B
     pub misc: Misc,
-    /// Flash protection [32]: length 32 B
+    /// Flash protection \[32\]: length 32 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub flash_prot: FlashProt,
-    /// Optional HW initialization copy-list [64]: length x B
+    /// Optional HW initialization copy-list \[64\]: length x B
     /// Copy list applied before user application is entered. May be used by customer/SYSCFG to
     /// initialize hardware right before application is entered.
     /// Also used to pad out CCFG to correct size

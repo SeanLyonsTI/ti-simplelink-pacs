@@ -1,53 +1,53 @@
-/// A struct that represents the CCFG flash region
-/// This struct is used to initialize the CCFG region at application compile time
-/// Details about the CCFG region can be found in the \
-/// [TRM](https://www.ti.com/lit/ug/swcu193/swcu193.pdf), in the Device Configuration chapter.
-///
-/// # Initialization
-///
-/// Since this struct must go in flash, it should be initialized as `pub static`.
-/// Its values should be constant initialized.
-///
-/// The used (`#[used]`) attribute is used to ensure that the CCFG struct is not optimized out by the linker.
-/// Since the CCFG struct is read by the boot ROM and other critical parts of the
-/// chip, it has a specific address, at the end of flash. To control placement of the struct in flash,
-/// the `#[link_section = ".ccfg"]` attribute must be used.
-///
-/// Finally, name mangling should be avoided with the `#[no_mangle]` attribute.
-///
-/// # Example
-///
-/// The following example will initialize the CCFG with default values.
-/// Note that the `Default` trait cannot be used because the CCFG must be
-/// constant initialized.
-/// ```
-/// #[used]
-/// #[no_mangle]
-/// #[link_section = ".ccfg"]
-/// pub static CCFG: Ccfg = Ccfg::new().update_crcs();
-/// ```
-///
-/// The linker script must also be updated, add this at the end of the file:
-///
-/// ```ld
-/// SECTIONS
-/// {
-///     .ccfg :
-///     {
-///         KEEP(*(.ccfg));
-///     } > FLASH_CCFG
-/// }
-/// ```
-///
-/// # CRCs
-///
-/// There are CRCs which are computed over certain fields of the CCFG.
-/// These CRCs are used by the boot ROM to validate the CCFG is correct and valid.
-/// If the CRCs are not correct, the device may not boot properly.
-///
-/// Thus, the CCFG struct's initialization must be always followed by a call to
-/// `update_crcs()`, which updates the CRCs with the current values in the struct.
-///
+//! A struct that represents the CCFG flash region
+//! This struct is used to initialize the CCFG region at application compile time
+//! Details about the CCFG region can be found in the \
+//! [TRM](https://www.ti.com/lit/ug/swcu193/swcu193.pdf), in the Device Configuration chapter.
+//!
+//! # Initialization
+//!
+//! Since this struct must go in flash, it should be initialized as `pub static`.
+//! Its values should be constant initialized.
+//!
+//! The used (`#[used]`) attribute is used to ensure that the CCFG struct is not optimized out by the linker.
+//! Since the CCFG struct is read by the boot ROM and other critical parts of the
+//! chip, it has a specific address, at the end of flash. To control placement of the struct in flash,
+//! the `#[link_section = ".ccfg"]` attribute must be used.
+//!
+//! Finally, name mangling should be avoided with the `#[no_mangle]` attribute.
+//!
+//! # Example
+//!
+//! The following example will initialize the CCFG with default values.
+//! Note that the `Default` trait cannot be used because the CCFG must be
+//! constant initialized.
+//! ```ignore
+//! #[used]
+//! #[no_mangle]
+//! #[link_section = ".ccfg"]
+//! pub static CCFG: Ccfg = Ccfg::new().update_crcs();
+//! ```
+//!
+//! The linker script must also be updated, add this at the end of the file:
+//!
+//! ```ld
+//! SECTIONS
+//! {
+//!     .ccfg :
+//!     {
+//!         KEEP(*(.ccfg));
+//!     } > FLASH_CCFG
+//! }
+//! ```
+//!
+//! # CRCs
+//!
+//! There are CRCs which are computed over certain fields of the CCFG.
+//! These CRCs are used by the boot ROM to validate the CCFG is correct and valid.
+//! If the CRCs are not correct, the device may not boot properly.
+//!
+//! Thus, the CCFG struct's initialization must be always followed by a call to
+//! `update_crcs()`, which updates the CRCs with the current values in the struct.
+//!
 
 use bitfield_struct::bitfield;
 
@@ -84,7 +84,7 @@ pub struct SerialRomBldrParam {
     pub res2: u8,
 }
 
-/// Bootloader/application configuration [0]: length 16B
+/// Bootloader/application configuration \[0\]: length 16B
 #[repr(C)]
 pub struct BootCfg {
     /// Pointer to user bootloader vector table
@@ -101,7 +101,7 @@ pub struct BootCfg {
 unsafe impl Send for BootCfg {}
 unsafe impl Sync for BootCfg {}
 
-/// Device permissions [24]: length 4 B
+/// Device permissions \[24\]: length 4 B
 /// This is maximally-restrictive combined with similar field in FCFG
 #[bitfield(u32)]
 pub struct Permissions {
@@ -131,7 +131,7 @@ pub struct Permissions {
     pub allow_debug_port: u8,
 }
 
-/// Miscellaneous fields [28]: length 4B
+/// Miscellaneous fields \[28\]: length 4B
 #[bitfield(u32)]
 pub struct Misc {
     /// SACI timeout exponent (0=infinite, else (2^saciTimeoutExp)*64 ms)
@@ -145,7 +145,7 @@ pub struct Misc {
     pub res0: u32,
 }
 
-/// Flash protection [32]: length 32 B
+/// Flash protection \[32\]: length 32 B
 /// This is maximally-restrictive combined with similar field in FCFG
 #[repr(C)]
 pub struct FlashProt {
@@ -216,19 +216,19 @@ pub struct DebugCfg {
 /// the linker file.
 #[repr(C)]
 pub struct Ccfg {
-    /// Bootloader/application configuration [0]: length 16B
+    /// Bootloader/application configuration \[0\]: length 16B
     pub boot_cfg: BootCfg,
-    /// HW options [16]: length 8 B
+    /// HW options \[16\]: length 8 B
     pub hw_opts: [u32; 2],
-    /// Device permissions [24]: length 4 B
+    /// Device permissions \[24\]: length 4 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub permissions: Permissions,
-    /// Miscellaneous fields [28]: length 4B
+    /// Miscellaneous fields \[28\]: length 4B
     pub misc: Misc,
-    /// Flash protection [32]: length 32 B
+    /// Flash protection \[32\]: length 32 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub flash_prot: FlashProt,
-    /// Optional HW initialization copy-list [64]: length x B
+    /// Optional HW initialization copy-list \[64\]: length x B
     /// Copy list applied before user application is entered. May be used by customer/SYSCFG to
     /// initialize hardware right before application is entered.
     /// Also used to pad out CCFG to correct size

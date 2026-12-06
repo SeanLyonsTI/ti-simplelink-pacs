@@ -1,19 +1,20 @@
-/// A struct that represents the SCFG flash region for CC27xx devices
-/// This struct is used to initialize the SCFG region at application compile time
-/// Details about the SCFG region can be found in the TRM, in the Device Configuration chapter.
-/// SCFG is a new addition for CC27xx devices, providing secure configuration options.
-///
-/// The SCFG structure is 1024 bytes total with the following layout:
-/// - [0x000-0x01F]: HSM config - publicKeyHash (32 bytes)
-/// - [0x020-0x077]: Debug auth config (88 bytes)
-/// - [0x078-0x0A3]: Flash config (44 bytes)
-/// - [0x0A4-0x0CF]: Secure boot config (44 bytes)
-/// - [0x0D0-0x0D7]: Permissions (8 bytes)
-/// - [0x0D8-0x0DB]: EM sensor config (4 bytes)
-/// - [0x0DC]: Boot seed offset (1 byte)
-/// - [0x0DD-0x0E3]: Reserved (7 bytes)
-/// - [0x0E4-0x0E7]: CRC32 (4 bytes)
-/// - [0x0E8-0x3FF]: Key ring config (792 bytes)
+//! A struct that represents the SCFG flash region for CC27xx devices
+//! This struct is used to initialize the SCFG region at application compile time
+//! Details about the SCFG region can be found in the TRM, in the Device Configuration chapter.
+//! SCFG is a new addition for CC27xx devices, providing secure configuration options.
+//!
+//! The SCFG structure is 1024 bytes total with the following layout:
+//! - `0x000-0x01F`: HSM config - publicKeyHash (32 bytes)
+//! - `0x020-0x077`: Debug auth config (88 bytes)
+//! - `0x078-0x0A3`: Flash config (44 bytes)
+//! - `0x0A4-0x0CF`: Secure boot config (44 bytes)
+//! - `0x0D0-0x0D7`: Permissions (8 bytes)
+//! - `0x0D8-0x0DB`: EM sensor config (4 bytes)
+//! - `0x0DC`: Boot seed offset (1 byte)
+//! - `0x0DD-0x0E3`: Reserved (7 bytes)
+//! - `0x0E4-0x0E7`: CRC32 (4 bytes)
+//! - `0x0E8-0x3FF`: Key ring config (792 bytes)
+
 use bitfield_struct::bitfield;
 
 /// Permission values for SCFG fields
@@ -129,7 +130,7 @@ pub enum KeyEntryStatus {
 /// Number of key entries in key ring
 pub const SCFG_KEY_HASH_RING_NUM: usize = 18;
 
-/// HSM configuration [0x00]: length 32 bytes
+/// HSM configuration \[0x00\]: length 32 bytes
 /// Contains SHA-256 hash of customer owned public RSA key
 #[repr(C)]
 pub struct HsmCfg {
@@ -156,7 +157,7 @@ pub struct ChallengeVector {
     pub device_const: u32,
 }
 
-/// Debug auth config [0x20]: length 88 bytes
+/// Debug auth config \[0x20\]: length 88 bytes
 #[repr(C)]
 pub struct DebugAuthCfg {
     /// Secure key (40 bytes)
@@ -187,7 +188,7 @@ pub struct FlashLayout {
     pub bldr_slot: FlashSlot,
 }
 
-/// Flash config [0x78]: length 44 bytes
+/// Flash config \[0x78\]: length 44 bytes
 #[repr(C)]
 pub struct FlashCfg {
     /// Flash layout (40 bytes)
@@ -207,7 +208,7 @@ pub struct PolicyCfg {
     pub mode: u32,
 }
 
-/// Secure boot config [0xA4]: length 44 bytes
+/// Secure boot config \[0xA4\]: length 44 bytes
 #[repr(C)]
 pub struct SecBootCfg {
     /// Secure boot policy config (12 bytes)
@@ -216,7 +217,7 @@ pub struct SecBootCfg {
     pub key_update_key_hash: [u8; 32],
 }
 
-/// Device permissions [0xD0]: length 8 bytes
+/// Device permissions \[0xD0\]: length 8 bytes
 /// This is maximally-restrictive combined with similar field in FCFG & CCFG
 #[bitfield(u32)]
 pub struct Permissions {
@@ -293,7 +294,7 @@ impl KeyRingEntry {
     }
 }
 
-/// Key ring config [0xE8]: length 792 bytes
+/// Key ring config \[0xE8\]: length 792 bytes
 #[repr(C)]
 pub struct KeyRingCfg {
     /// Key entries (18 entries of 44 bytes each = 792 bytes)
@@ -320,7 +321,7 @@ pub struct Scfg {
     pub permissions_ext: PermissionsExt,
     /// EM sensor config [0xD8-0xDB]: 4 bytes
     pub em_sensor_cfg: u32,
-    /// Boot seed offset [0xDC]: 1 byte
+    /// Boot seed offset \[0xDC\]: 1 byte
     pub boot_seed_offset: u8,
     /// Reserved [0xDD-0xE3]: 7 bytes
     pub res0: [u8; 7],
