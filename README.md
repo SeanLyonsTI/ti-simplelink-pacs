@@ -59,7 +59,8 @@ Install other Rust deps using Cargo:
 cargo xtask install-deps
 ```
 
-This will install svd2rust and form, which are used to generate the PACS.
+This installs svd2rust and form, which generate the PACs, and probe-rs, which
+flashes and tests the examples, each at the version this repo needs.
 
 ### Updating PACs
 

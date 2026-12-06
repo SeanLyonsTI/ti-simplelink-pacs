@@ -13,8 +13,8 @@ PAC is functioning correctly because it checks:
 
 ## Debug
 
-Probe-rs is needed for flashing the device and also running the tests. It was
-installed via `xtask`.
+Probe-rs is needed for flashing the device and also running the tests.
+`cargo xtask install-deps` installs the right version.
 
 Run it with `cargo embed`.
 

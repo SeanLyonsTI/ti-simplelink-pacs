@@ -52,8 +52,18 @@ fn install_deps() -> Result<(), DynError> {
         .stdout(io::stdout())
         .stderr(io::stdout()))?;
 
+    // No probe-rs release supports CC27xx yet. Use master at this commit or
+    // later until one does.
     run(Command::new("cargo")
-        .args(["install", "probe-rs-tools@0.32.0", "--locked"])
+        .args([
+            "install",
+            "probe-rs-tools",
+            "--git",
+            "https://github.com/probe-rs/probe-rs",
+            "--rev",
+            "dd4c54de440981a225c63391a56dc26b745367ed",
+            "--locked",
+        ])
         .stdout(io::stdout())
         .stderr(io::stdout()))?;
 

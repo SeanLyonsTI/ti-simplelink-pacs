@@ -1,12 +1,6 @@
-[target.thumbv8m.main-none-eabihf]
-# OpenOCD-based runner for CC27xxx10 (probe-rs does not support this device)
-# Uses TI's OpenOCD fork: https://github.com/TexasInstruments/ti-openocd
-runner = [
-  "sh", "-c",
-  "openocd -f board/ti_lp_em_cc2745r10.cfg -c \"program $1 reset exit\"", "--"
-]
-
 [target.'cfg(all(target_arch = "arm", target_os = "none"))']
+# `cargo run` flashes and runs on the LaunchPad with probe-rs
+runner = "probe-rs run --chip CC2745R10Q1 --protocol swd"
 
 rustflags = [
   # Previously, the linker arguments --nmagic and -Tlink.x were set here.
