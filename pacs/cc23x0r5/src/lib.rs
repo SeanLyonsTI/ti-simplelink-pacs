@@ -4,7 +4,7 @@
 #![no_std]
 #![cfg_attr(docsrs, feature(doc_cfg))]
 #[doc = r"Number available in the NVIC for configuring priority"]
-pub const NVIC_PRIO_BITS: u8 = 3;
+pub const NVIC_PRIO_BITS: u8 = 2;
 #[cfg(feature = "rt")]
 pub use self::Interrupt as interrupt;
 #[cfg(feature = "rt")]
