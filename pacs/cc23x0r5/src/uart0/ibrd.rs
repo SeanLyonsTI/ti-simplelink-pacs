@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - The integer baud rate divisor: The baud rate divisor is calculated using the formula below: Baud rate divisor = (UART reference clock frequency) / (16 * Baud rate) Baud rate divisor must be minimum 1 and maximum 65535. That is, DIVINT=0 does not give a valid baud rate. Similarly, if DIVINT=0xFFFF, any non-zero values in FBRD.DIVFRAC will be illegal. Refer to Section 19.1.5 for an example calculation. A valid value must be written to this field before the UART can be used for RX or TX operations."]
     #[inline(always)]
-    #[must_use]
-    pub fn divint(&mut self) -> DivintW<IbrdSpec> {
+    pub fn divint(&mut self) -> DivintW<'_, IbrdSpec> {
         DivintW::new(self, 0)
     }
 }
-#[doc = "Integer Baud-Rate Divisor If this register is modified while trasmission or reception is on-going, the baudrate will not be updated until transmission or reception of the current character is complete.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ibrd::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ibrd::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Integer Baud-Rate Divisor If this register is modified while trasmission or reception is on-going, the baudrate will not be updated until transmission or reception of the current character is complete.\n\nYou can [`read`](crate::Reg::read) this register and get [`ibrd::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ibrd::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IbrdSpec;
 impl crate::RegisterSpec for IbrdSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for IbrdSpec {}
 #[doc = "`write(|w| ..)` method takes [`ibrd::W`](W) writer structure"]
 impl crate::Writable for IbrdSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IBRD to value 0"]
-impl crate::Resettable for IbrdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IbrdSpec {}

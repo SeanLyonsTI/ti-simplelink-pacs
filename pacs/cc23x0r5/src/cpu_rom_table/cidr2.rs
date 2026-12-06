@@ -2,19 +2,17 @@
 pub type R = crate::R<Cidr2Spec>;
 #[doc = "Register `CIDR2` writer"]
 pub type W = crate::W<Cidr2Spec>;
-#[doc = "Field `PRMBL_2` reader - Contains bits \\[23:16\\]
-of the component identification"]
+#[doc = "Field `PRMBL_2` reader - Contains bits \\[23:16\\] of the component identification"]
 pub type Prmbl2R = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:7 - Contains bits \\[23:16\\]
-of the component identification"]
+    #[doc = "Bits 0:7 - Contains bits \\[23:16\\] of the component identification"]
     #[inline(always)]
     pub fn prmbl_2(&self) -> Prmbl2R {
         Prmbl2R::new((self.bits & 0xff) as u8)
     }
 }
 impl W {}
-#[doc = "Component ID Register 2 A component identification register, that indicates that the identification registers are present.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cidr2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cidr2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Component ID Register 2 A component identification register, that indicates that the identification registers are present.\n\nYou can [`read`](crate::Reg::read) this register and get [`cidr2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cidr2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cidr2Spec;
 impl crate::RegisterSpec for Cidr2Spec {
     type Ux = u32;
@@ -24,8 +22,6 @@ impl crate::Readable for Cidr2Spec {}
 #[doc = "`write(|w| ..)` method takes [`cidr2::W`](W) writer structure"]
 impl crate::Writable for Cidr2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CIDR2 to value 0x05"]
 impl crate::Resettable for Cidr2Spec {

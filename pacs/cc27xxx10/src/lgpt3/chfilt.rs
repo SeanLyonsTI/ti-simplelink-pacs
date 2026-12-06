@@ -107,18 +107,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Channel filter mode"]
     #[inline(always)]
-    #[must_use]
-    pub fn mode(&mut self) -> ModeW<ChfiltSpec> {
+    pub fn mode(&mut self) -> ModeW<'_, ChfiltSpec> {
         ModeW::new(self, 0)
     }
     #[doc = "Bits 8:15 - The input of the channel filter is passed to the edge detection logic after LOAD + 1 consecutive equal samples."]
     #[inline(always)]
-    #[must_use]
-    pub fn load(&mut self) -> LoadW<ChfiltSpec> {
+    pub fn load(&mut self) -> LoadW<'_, ChfiltSpec> {
         LoadW::new(self, 8)
     }
 }
-#[doc = "Channel Input Filter This register is used to configure the filter on the channel inputs. The configuration is for all inputs. The filter is enabled when a channel is in capture mode. The input to the filter is passed to the edge detection logic if LOAD + 1 consecutive input samples are equal. The filter functions as a down counter, counting down every input sample. If two consecutive samples are unequal, the filter counter restarts from LOAD. If the filter counter reaches zero, the input signal is valid and passed to the edge detection logic. The channel filter should only be configured while the CTL.MODE = DIS. Configuring the filter while the timer is running can result in unexpected behavior.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`chfilt::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`chfilt::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Channel Input Filter This register is used to configure the filter on the channel inputs. The configuration is for all inputs. The filter is enabled when a channel is in capture mode. The input to the filter is passed to the edge detection logic if LOAD + 1 consecutive input samples are equal. The filter functions as a down counter, counting down every input sample. If two consecutive samples are unequal, the filter counter restarts from LOAD. If the filter counter reaches zero, the input signal is valid and passed to the edge detection logic. The channel filter should only be configured while the CTL.MODE = DIS. Configuring the filter while the timer is running can result in unexpected behavior.\n\nYou can [`read`](crate::Reg::read) this register and get [`chfilt::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`chfilt::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ChfiltSpec;
 impl crate::RegisterSpec for ChfiltSpec {
     type Ux = u32;
@@ -128,10 +126,6 @@ impl crate::Readable for ChfiltSpec {}
 #[doc = "`write(|w| ..)` method takes [`chfilt::W`](W) writer structure"]
 impl crate::Writable for ChfiltSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CHFILT to value 0"]
-impl crate::Resettable for ChfiltSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ChfiltSpec {}

@@ -32,18 +32,16 @@ impl R {
 impl W {
     #[doc = "Bit 1 - Serial VBUS Timeout Flag. Write 1 to set."]
     #[inline(always)]
-    #[must_use]
-    pub fn svbus_timeout(&mut self) -> SvbusTimeoutW<McanerrErrStat3Spec> {
+    pub fn svbus_timeout(&mut self) -> SvbusTimeoutW<'_, McanerrErrStat3Spec> {
         SvbusTimeoutW::new(self, 1)
     }
     #[doc = "Bit 9 - Write 1 to clear the Serial VBUS Timeout Flag"]
     #[inline(always)]
-    #[must_use]
-    pub fn clr_svbus_timeout(&mut self) -> ClrSvbusTimeoutW<McanerrErrStat3Spec> {
+    pub fn clr_svbus_timeout(&mut self) -> ClrSvbusTimeoutW<'_, McanerrErrStat3Spec> {
         ClrSvbusTimeoutW::new(self, 9)
     }
 }
-#[doc = "This register is accessed through the ECC aggregator via an internal serial bus. To access, the appropriate procedure must be first followed in the MCAN ECC Vector Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanerr_err_stat3::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcanerr_err_stat3::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is accessed through the ECC aggregator via an internal serial bus. To access, the appropriate procedure must be first followed in the MCAN ECC Vector Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanerr_err_stat3::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcanerr_err_stat3::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanerrErrStat3Spec;
 impl crate::RegisterSpec for McanerrErrStat3Spec {
     type Ux = u32;
@@ -53,10 +51,6 @@ impl crate::Readable for McanerrErrStat3Spec {}
 #[doc = "`write(|w| ..)` method takes [`mcanerr_err_stat3::W`](W) writer structure"]
 impl crate::Writable for McanerrErrStat3Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCANERR_ERR_STAT3 to value 0"]
-impl crate::Resettable for McanerrErrStat3Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanerrErrStat3Spec {}

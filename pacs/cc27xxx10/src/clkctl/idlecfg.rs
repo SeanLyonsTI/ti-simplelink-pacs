@@ -65,12 +65,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Flash LDO configuration in SLEEP/IDLE mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode(&mut self) -> ModeW<IdlecfgSpec> {
+    pub fn mode(&mut self) -> ModeW<'_, IdlecfgSpec> {
         ModeW::new(self, 0)
     }
 }
-#[doc = "IDLE Configuration Register. This register contains flash LDO configuration for IDLE mode.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`idlecfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`idlecfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "IDLE Configuration Register. This register contains flash LDO configuration for IDLE mode.\n\nYou can [`read`](crate::Reg::read) this register and get [`idlecfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`idlecfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IdlecfgSpec;
 impl crate::RegisterSpec for IdlecfgSpec {
     type Ux = u32;
@@ -80,10 +79,6 @@ impl crate::Readable for IdlecfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`idlecfg::W`](W) writer structure"]
 impl crate::Writable for IdlecfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IDLECFG to value 0"]
-impl crate::Resettable for IdlecfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IdlecfgSpec {}

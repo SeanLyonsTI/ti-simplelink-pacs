@@ -371,7 +371,7 @@ impl R {
         FailmiscR::new(((self.bits >> 12) & 1) != 0)
     }
 }
-#[doc = "Command Status Register This register contains status regarding completion and errors of command execution.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`statcmd::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Status Register This register contains status regarding completion and errors of command execution.\n\nYou can [`read`](crate::Reg::read) this register and get [`statcmd::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StatcmdSpec;
 impl crate::RegisterSpec for StatcmdSpec {
     type Ux = u32;
@@ -379,6 +379,4 @@ impl crate::RegisterSpec for StatcmdSpec {
 #[doc = "`read()` method returns [`statcmd::R`](R) reader structure"]
 impl crate::Readable for StatcmdSpec {}
 #[doc = "`reset()` method sets STATCMD to value 0"]
-impl crate::Resettable for StatcmdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StatcmdSpec {}

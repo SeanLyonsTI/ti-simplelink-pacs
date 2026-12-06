@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 2:14 - FE0 Rx Buf x Base adddress (14:2). Address should be compited based on the 14-bit RBSA (Rx buffer start address) + offset (depending on Rx buffer element index value and data length code (DLC) for all the buffer elements before the Rx buffer element (x))"]
     #[inline(always)]
-    #[must_use]
-    pub fn base_addr(&mut self) -> BaseAddrW<RxdmaTtoFe0BaSpec> {
+    pub fn base_addr(&mut self) -> BaseAddrW<'_, RxdmaTtoFe0BaSpec> {
         BaseAddrW::new(self, 2)
     }
 }
-#[doc = "Rx buffer (index x) base address. $lt;Internal: Absolute address within MCAN IP: 0x7938$gt; Applicable to Rx buffer DMA two-to-one mode mapped to FE001 trigger: $gt;$gt; LS bits 0:1 in this MMR are reserved and read as '0' as the MCAN SRAM is 4 byte data addressable. $gt;$gt; Index x is selected using MCANSS_DMAn_CTL.RX_FE_TTO_SEL bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxdma_tto_fe0_ba::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rxdma_tto_fe0_ba::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Rx buffer (index x) base address. $lt;Internal: Absolute address within MCAN IP: 0x7938$gt; Applicable to Rx buffer DMA two-to-one mode mapped to FE001 trigger: $gt;$gt; LS bits 0:1 in this MMR are reserved and read as '0' as the MCAN SRAM is 4 byte data addressable. $gt;$gt; Index x is selected using MCANSS_DMAn_CTL.RX_FE_TTO_SEL bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxdma_tto_fe0_ba::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rxdma_tto_fe0_ba::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxdmaTtoFe0BaSpec;
 impl crate::RegisterSpec for RxdmaTtoFe0BaSpec {
     type Ux = u32;
@@ -87,10 +86,6 @@ impl crate::Readable for RxdmaTtoFe0BaSpec {}
 #[doc = "`write(|w| ..)` method takes [`rxdma_tto_fe0_ba::W`](W) writer structure"]
 impl crate::Writable for RxdmaTtoFe0BaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RXDMA_TTO_FE0_BA to value 0"]
-impl crate::Resettable for RxdmaTtoFe0BaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxdmaTtoFe0BaSpec {}

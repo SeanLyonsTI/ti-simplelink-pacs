@@ -335,54 +335,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Cache Enable. This bit is used to enable the cache. Disabling the cache will flush it"]
     #[inline(always)]
-    #[must_use]
-    pub fn cchen(&mut self) -> CchenW<CchctlSpec> {
+    pub fn cchen(&mut self) -> CchenW<'_, CchctlSpec> {
         CchenW::new(self, 0)
     }
     #[doc = "Bit 3 - Cache Flush. This bit is used to flush the cache on code bus Interface. This bit is self clearing. Writing 0 to this bit has no affect"]
     #[inline(always)]
-    #[must_use]
-    pub fn cchflush(&mut self) -> CchflushW<CchctlSpec> {
+    pub fn cchflush(&mut self) -> CchflushW<'_, CchctlSpec> {
         CchflushW::new(self, 3)
     }
     #[doc = "Bit 4 - Line Buffer Enable. This bit is used to enable the Line buffer on system bus Interface. Disabling the Line buffer will flush it"]
     #[inline(always)]
-    #[must_use]
-    pub fn linen(&mut self) -> LinenW<CchctlSpec> {
+    pub fn linen(&mut self) -> LinenW<'_, CchctlSpec> {
         LinenW::new(self, 4)
     }
     #[doc = "Bit 5 - Line Buffer Flush. This bit is used to flush the Line buffer on system bus Interface. This bit is self clearing. Writing 0 to this bit has no affect"]
     #[inline(always)]
-    #[must_use]
-    pub fn linflush(&mut self) -> LinflushW<CchctlSpec> {
+    pub fn linflush(&mut self) -> LinflushW<'_, CchctlSpec> {
         LinflushW::new(self, 5)
     }
     #[doc = "Bit 6 - Replacement policy for Cache."]
     #[inline(always)]
-    #[must_use]
-    pub fn rpolicy(&mut self) -> RpolicyW<CchctlSpec> {
+    pub fn rpolicy(&mut self) -> RpolicyW<'_, CchctlSpec> {
         RpolicyW::new(self, 6)
     }
     #[doc = "Bit 7 - Cache Hit/Miss Count Enable."]
     #[inline(always)]
-    #[must_use]
-    pub fn cnten(&mut self) -> CntenW<CchctlSpec> {
+    pub fn cnten(&mut self) -> CntenW<'_, CchctlSpec> {
         CntenW::new(self, 7)
     }
     #[doc = "Bit 8 - Cache Hit/Miss Count Clear. Writing 0 to this bit has no affect"]
     #[inline(always)]
-    #[must_use]
-    pub fn cntclr(&mut self) -> CntclrW<CchctlSpec> {
+    pub fn cntclr(&mut self) -> CntclrW<'_, CchctlSpec> {
         CntclrW::new(self, 8)
     }
     #[doc = "Bit 16 - Cache Flush for HSM Cache. This bit is used to flush the cache on HSM bus Interface. This bit is self clearing"]
     #[inline(always)]
-    #[must_use]
-    pub fn hchflush(&mut self) -> HchflushW<CchctlSpec> {
+    pub fn hchflush(&mut self) -> HchflushW<'_, CchctlSpec> {
         HchflushW::new(self, 16)
     }
 }
-#[doc = "Cache Control Register. This register is used for cache control on code bus Interface. This register can only be written when CCHSTA.BUSY is 0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cchctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cchctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Cache Control Register. This register is used for cache control on code bus Interface. This register can only be written when CCHSTA.BUSY is 0\n\nYou can [`read`](crate::Reg::read) this register and get [`cchctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cchctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CchctlSpec;
 impl crate::RegisterSpec for CchctlSpec {
     type Ux = u32;
@@ -392,8 +384,6 @@ impl crate::Readable for CchctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`cchctl::W`](W) writer structure"]
 impl crate::Writable for CchctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CCHCTL to value 0x91"]
 impl crate::Resettable for CchctlSpec {

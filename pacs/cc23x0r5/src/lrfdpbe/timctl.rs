@@ -485,54 +485,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en0(&mut self) -> En0W<TimctlSpec> {
+    pub fn en0(&mut self) -> En0W<'_, TimctlSpec> {
         En0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn src0(&mut self) -> Src0W<TimctlSpec> {
+    pub fn src0(&mut self) -> Src0W<'_, TimctlSpec> {
         Src0W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn encpt0(&mut self) -> Encpt0W<TimctlSpec> {
+    pub fn encpt0(&mut self) -> Encpt0W<'_, TimctlSpec> {
         Encpt0W::new(self, 2)
     }
     #[doc = "Bits 3:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cptsrc0(&mut self) -> Cptsrc0W<TimctlSpec> {
+    pub fn cptsrc0(&mut self) -> Cptsrc0W<'_, TimctlSpec> {
         Cptsrc0W::new(self, 3)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en1(&mut self) -> En1W<TimctlSpec> {
+    pub fn en1(&mut self) -> En1W<'_, TimctlSpec> {
         En1W::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn src1(&mut self) -> Src1W<TimctlSpec> {
+    pub fn src1(&mut self) -> Src1W<'_, TimctlSpec> {
         Src1W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn encpt1(&mut self) -> Encpt1W<TimctlSpec> {
+    pub fn encpt1(&mut self) -> Encpt1W<'_, TimctlSpec> {
         Encpt1W::new(self, 10)
     }
     #[doc = "Bits 11:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cptsrc1(&mut self) -> Cptsrc1W<TimctlSpec> {
+    pub fn cptsrc1(&mut self) -> Cptsrc1W<'_, TimctlSpec> {
         Cptsrc1W::new(self, 11)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`timctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`timctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TimctlSpec;
 impl crate::RegisterSpec for TimctlSpec {
     type Ux = u32;
@@ -542,10 +534,6 @@ impl crate::Readable for TimctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`timctl::W`](W) writer structure"]
 impl crate::Writable for TimctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TIMCTL to value 0"]
-impl crate::Resettable for TimctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TimctlSpec {}

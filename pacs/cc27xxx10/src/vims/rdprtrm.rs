@@ -25,18 +25,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - FCFG read protection configuration. Last 512 bytes of CCFG can be protected with granularity of 16Bytes. This register is sticky 0"]
     #[inline(always)]
-    #[must_use]
-    pub fn fcfg(&mut self) -> FcfgW<RdprtrmSpec> {
+    pub fn fcfg(&mut self) -> FcfgW<'_, RdprtrmSpec> {
         FcfgW::new(self, 0)
     }
     #[doc = "Bit 7 - SCFG read protection configuration. This field is sticky 0"]
     #[inline(always)]
-    #[must_use]
-    pub fn scfg(&mut self) -> ScfgW<RdprtrmSpec> {
+    pub fn scfg(&mut self) -> ScfgW<'_, RdprtrmSpec> {
         ScfgW::new(self, 7)
     }
 }
-#[doc = "Read Protect Trim\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rdprtrm::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rdprtrm::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Read Protect Trim\n\nYou can [`read`](crate::Reg::read) this register and get [`rdprtrm::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rdprtrm::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RdprtrmSpec;
 impl crate::RegisterSpec for RdprtrmSpec {
     type Ux = u32;
@@ -46,8 +44,6 @@ impl crate::Readable for RdprtrmSpec {}
 #[doc = "`write(|w| ..)` method takes [`rdprtrm::W`](W) writer structure"]
 impl crate::Writable for RdprtrmSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RDPRTRM to value 0xbf"]
 impl crate::Resettable for RdprtrmSpec {

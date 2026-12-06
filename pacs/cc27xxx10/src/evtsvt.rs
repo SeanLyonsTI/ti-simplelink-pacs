@@ -469,464 +469,387 @@ impl RegisterBlock {
         &self.dmach9sel
     }
 }
-#[doc = "DESC (r) register accessor: Description This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
-module"]
+#[doc = "DESC (r) register accessor: Description This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`] module"]
 #[doc(alias = "DESC")]
 pub type Desc = crate::Reg<desc::DescSpec>;
 #[doc = "Description This register provides IP module ID, revision information, instance index and standard MMR registers offset."]
 pub mod desc;
-#[doc = "DESCEX (r) register accessor: Extended Description This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`]
-module"]
+#[doc = "DESCEX (r) register accessor: Extended Description This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`] module"]
 #[doc(alias = "DESCEX")]
 pub type Descex = crate::Reg<descex::DescexSpec>;
 #[doc = "Extended Description This register provides configuration details of the IP to software drivers and end users."]
 pub mod descex;
-#[doc = "DTB (rw) register accessor: Digital test bus control This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtb::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtb::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtb`]
-module"]
+#[doc = "DTB (rw) register accessor: Digital test bus control This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtb::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtb::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtb`] module"]
 #[doc(alias = "DTB")]
 pub type Dtb = crate::Reg<dtb::DtbSpec>;
 #[doc = "Digital test bus control This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value."]
 pub mod dtb;
-#[doc = "NMI (rw) register accessor: CPU NMI Interrupt Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`nmi::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`nmi::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@nmi`]
-module"]
+#[doc = "NMI (rw) register accessor: CPU NMI Interrupt Register\n\nYou can [`read`](crate::Reg::read) this register and get [`nmi::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`nmi::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@nmi`] module"]
 #[doc(alias = "NMI")]
 pub type Nmi = crate::Reg<nmi::NmiSpec>;
 #[doc = "CPU NMI Interrupt Register"]
 pub mod nmi;
-#[doc = "CPUIRQ0SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq0sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq0sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq0sel`]
-module"]
+#[doc = "CPUIRQ0SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ0\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq0sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq0sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq0sel`] module"]
 #[doc(alias = "CPUIRQ0SEL")]
 pub type Cpuirq0sel = crate::Reg<cpuirq0sel::Cpuirq0selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ0"]
 pub mod cpuirq0sel;
-#[doc = "CPUIRQ1SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq1sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq1sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq1sel`]
-module"]
+#[doc = "CPUIRQ1SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ1\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq1sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq1sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq1sel`] module"]
 #[doc(alias = "CPUIRQ1SEL")]
 pub type Cpuirq1sel = crate::Reg<cpuirq1sel::Cpuirq1selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ1"]
 pub mod cpuirq1sel;
-#[doc = "CPUIRQ2SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq2sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq2sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq2sel`]
-module"]
+#[doc = "CPUIRQ2SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ2\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq2sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq2sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq2sel`] module"]
 #[doc(alias = "CPUIRQ2SEL")]
 pub type Cpuirq2sel = crate::Reg<cpuirq2sel::Cpuirq2selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ2"]
 pub mod cpuirq2sel;
-#[doc = "CPUIRQ3SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq3sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq3sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq3sel`]
-module"]
+#[doc = "CPUIRQ3SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ3\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq3sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq3sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq3sel`] module"]
 #[doc(alias = "CPUIRQ3SEL")]
 pub type Cpuirq3sel = crate::Reg<cpuirq3sel::Cpuirq3selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ3"]
 pub mod cpuirq3sel;
-#[doc = "CPUIRQ4SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ4\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq4sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq4sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq4sel`]
-module"]
+#[doc = "CPUIRQ4SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ4\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq4sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq4sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq4sel`] module"]
 #[doc(alias = "CPUIRQ4SEL")]
 pub type Cpuirq4sel = crate::Reg<cpuirq4sel::Cpuirq4selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ4"]
 pub mod cpuirq4sel;
-#[doc = "CPUIRQ5SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ5\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq5sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq5sel`]
-module"]
+#[doc = "CPUIRQ5SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ5\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq5sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq5sel`] module"]
 #[doc(alias = "CPUIRQ5SEL")]
 pub type Cpuirq5sel = crate::Reg<cpuirq5sel::Cpuirq5selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ5"]
 pub mod cpuirq5sel;
-#[doc = "CPUIRQ6SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ6\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq6sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq6sel`]
-module"]
+#[doc = "CPUIRQ6SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ6\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq6sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq6sel`] module"]
 #[doc(alias = "CPUIRQ6SEL")]
 pub type Cpuirq6sel = crate::Reg<cpuirq6sel::Cpuirq6selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ6"]
 pub mod cpuirq6sel;
-#[doc = "CPUIRQ7SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ7\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq7sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq7sel`]
-module"]
+#[doc = "CPUIRQ7SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ7\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq7sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq7sel`] module"]
 #[doc(alias = "CPUIRQ7SEL")]
 pub type Cpuirq7sel = crate::Reg<cpuirq7sel::Cpuirq7selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ7"]
 pub mod cpuirq7sel;
-#[doc = "CPUIRQ8SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ8\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq8sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq8sel`]
-module"]
+#[doc = "CPUIRQ8SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ8\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq8sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq8sel`] module"]
 #[doc(alias = "CPUIRQ8SEL")]
 pub type Cpuirq8sel = crate::Reg<cpuirq8sel::Cpuirq8selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ8"]
 pub mod cpuirq8sel;
-#[doc = "CPUIRQ9SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ9\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq9sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq9sel`]
-module"]
+#[doc = "CPUIRQ9SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ9\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq9sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq9sel`] module"]
 #[doc(alias = "CPUIRQ9SEL")]
 pub type Cpuirq9sel = crate::Reg<cpuirq9sel::Cpuirq9selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ9"]
 pub mod cpuirq9sel;
-#[doc = "CPUIRQ10SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ10\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq10sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq10sel`]
-module"]
+#[doc = "CPUIRQ10SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ10\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq10sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq10sel`] module"]
 #[doc(alias = "CPUIRQ10SEL")]
 pub type Cpuirq10sel = crate::Reg<cpuirq10sel::Cpuirq10selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ10"]
 pub mod cpuirq10sel;
-#[doc = "CPUIRQ11SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ11\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq11sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq11sel`]
-module"]
+#[doc = "CPUIRQ11SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ11\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq11sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq11sel`] module"]
 #[doc(alias = "CPUIRQ11SEL")]
 pub type Cpuirq11sel = crate::Reg<cpuirq11sel::Cpuirq11selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ11"]
 pub mod cpuirq11sel;
-#[doc = "CPUIRQ12SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ12\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq12sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq12sel`]
-module"]
+#[doc = "CPUIRQ12SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ12\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq12sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq12sel`] module"]
 #[doc(alias = "CPUIRQ12SEL")]
 pub type Cpuirq12sel = crate::Reg<cpuirq12sel::Cpuirq12selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ12"]
 pub mod cpuirq12sel;
-#[doc = "CPUIRQ13SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ13\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq13sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq13sel`]
-module"]
+#[doc = "CPUIRQ13SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ13\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq13sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq13sel`] module"]
 #[doc(alias = "CPUIRQ13SEL")]
 pub type Cpuirq13sel = crate::Reg<cpuirq13sel::Cpuirq13selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ13"]
 pub mod cpuirq13sel;
-#[doc = "CPUIRQ14SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ14\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq14sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq14sel`]
-module"]
+#[doc = "CPUIRQ14SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ14\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq14sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq14sel`] module"]
 #[doc(alias = "CPUIRQ14SEL")]
 pub type Cpuirq14sel = crate::Reg<cpuirq14sel::Cpuirq14selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ14"]
 pub mod cpuirq14sel;
-#[doc = "CPUIRQ15SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ15\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq15sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq15sel`]
-module"]
+#[doc = "CPUIRQ15SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ15\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq15sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq15sel`] module"]
 #[doc(alias = "CPUIRQ15SEL")]
 pub type Cpuirq15sel = crate::Reg<cpuirq15sel::Cpuirq15selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ15"]
 pub mod cpuirq15sel;
-#[doc = "CPUIRQ16SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ16\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq16sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq16sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq16sel`]
-module"]
+#[doc = "CPUIRQ16SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ16\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq16sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq16sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq16sel`] module"]
 #[doc(alias = "CPUIRQ16SEL")]
 pub type Cpuirq16sel = crate::Reg<cpuirq16sel::Cpuirq16selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ16"]
 pub mod cpuirq16sel;
-#[doc = "CPUIRQ17SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ17\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq17sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq17sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq17sel`]
-module"]
+#[doc = "CPUIRQ17SEL (rw) register accessor: Output Selection for CPU Interrupt CPUIRQ17\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq17sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq17sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq17sel`] module"]
 #[doc(alias = "CPUIRQ17SEL")]
 pub type Cpuirq17sel = crate::Reg<cpuirq17sel::Cpuirq17selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ17"]
 pub mod cpuirq17sel;
-#[doc = "CPUIRQ18SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ18\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq18sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq18sel`]
-module"]
+#[doc = "CPUIRQ18SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ18\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq18sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq18sel`] module"]
 #[doc(alias = "CPUIRQ18SEL")]
 pub type Cpuirq18sel = crate::Reg<cpuirq18sel::Cpuirq18selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ18"]
 pub mod cpuirq18sel;
-#[doc = "CPUIRQ19SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ19\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq19sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq19sel`]
-module"]
+#[doc = "CPUIRQ19SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ19\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq19sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq19sel`] module"]
 #[doc(alias = "CPUIRQ19SEL")]
 pub type Cpuirq19sel = crate::Reg<cpuirq19sel::Cpuirq19selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ19"]
 pub mod cpuirq19sel;
-#[doc = "CPUIRQ20SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ20\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq20sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq20sel`]
-module"]
+#[doc = "CPUIRQ20SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ20\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq20sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq20sel`] module"]
 #[doc(alias = "CPUIRQ20SEL")]
 pub type Cpuirq20sel = crate::Reg<cpuirq20sel::Cpuirq20selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ20"]
 pub mod cpuirq20sel;
-#[doc = "CPUIRQ21SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ21\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq21sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq21sel`]
-module"]
+#[doc = "CPUIRQ21SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ21\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq21sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq21sel`] module"]
 #[doc(alias = "CPUIRQ21SEL")]
 pub type Cpuirq21sel = crate::Reg<cpuirq21sel::Cpuirq21selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ21"]
 pub mod cpuirq21sel;
-#[doc = "CPUIRQ22SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ22\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq22sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq22sel`]
-module"]
+#[doc = "CPUIRQ22SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ22\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq22sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq22sel`] module"]
 #[doc(alias = "CPUIRQ22SEL")]
 pub type Cpuirq22sel = crate::Reg<cpuirq22sel::Cpuirq22selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ22"]
 pub mod cpuirq22sel;
-#[doc = "CPUIRQ23SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ23\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq23sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq23sel`]
-module"]
+#[doc = "CPUIRQ23SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ23\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq23sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq23sel`] module"]
 #[doc(alias = "CPUIRQ23SEL")]
 pub type Cpuirq23sel = crate::Reg<cpuirq23sel::Cpuirq23selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ23"]
 pub mod cpuirq23sel;
-#[doc = "CPUIRQ24SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ24\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq24sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq24sel`]
-module"]
+#[doc = "CPUIRQ24SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ24\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq24sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq24sel`] module"]
 #[doc(alias = "CPUIRQ24SEL")]
 pub type Cpuirq24sel = crate::Reg<cpuirq24sel::Cpuirq24selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ24"]
 pub mod cpuirq24sel;
-#[doc = "CPUIRQ25SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ25\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq25sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq25sel`]
-module"]
+#[doc = "CPUIRQ25SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ25\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq25sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq25sel`] module"]
 #[doc(alias = "CPUIRQ25SEL")]
 pub type Cpuirq25sel = crate::Reg<cpuirq25sel::Cpuirq25selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ25"]
 pub mod cpuirq25sel;
-#[doc = "CPUIRQ26SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ26\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq26sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq26sel`]
-module"]
+#[doc = "CPUIRQ26SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ26\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq26sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq26sel`] module"]
 #[doc(alias = "CPUIRQ26SEL")]
 pub type Cpuirq26sel = crate::Reg<cpuirq26sel::Cpuirq26selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ26"]
 pub mod cpuirq26sel;
-#[doc = "CPUIRQ27SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ27\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq27sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq27sel`]
-module"]
+#[doc = "CPUIRQ27SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ27\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq27sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq27sel`] module"]
 #[doc(alias = "CPUIRQ27SEL")]
 pub type Cpuirq27sel = crate::Reg<cpuirq27sel::Cpuirq27selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ27"]
 pub mod cpuirq27sel;
-#[doc = "CPUIRQ28SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ28\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq28sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq28sel`]
-module"]
+#[doc = "CPUIRQ28SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ28\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq28sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq28sel`] module"]
 #[doc(alias = "CPUIRQ28SEL")]
 pub type Cpuirq28sel = crate::Reg<cpuirq28sel::Cpuirq28selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ28"]
 pub mod cpuirq28sel;
-#[doc = "CPUIRQ29SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ29\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq29sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq29sel`]
-module"]
+#[doc = "CPUIRQ29SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ29\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq29sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq29sel`] module"]
 #[doc(alias = "CPUIRQ29SEL")]
 pub type Cpuirq29sel = crate::Reg<cpuirq29sel::Cpuirq29selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ29"]
 pub mod cpuirq29sel;
-#[doc = "CPUIRQ30SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ30\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq30sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq30sel`]
-module"]
+#[doc = "CPUIRQ30SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ30\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq30sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq30sel`] module"]
 #[doc(alias = "CPUIRQ30SEL")]
 pub type Cpuirq30sel = crate::Reg<cpuirq30sel::Cpuirq30selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ30"]
 pub mod cpuirq30sel;
-#[doc = "CPUIRQ31SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ31\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq31sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq31sel`]
-module"]
+#[doc = "CPUIRQ31SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ31\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq31sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq31sel`] module"]
 #[doc(alias = "CPUIRQ31SEL")]
 pub type Cpuirq31sel = crate::Reg<cpuirq31sel::Cpuirq31selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ31"]
 pub mod cpuirq31sel;
-#[doc = "CPUIRQ32SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ32\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq32sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq32sel`]
-module"]
+#[doc = "CPUIRQ32SEL (r) register accessor: Output Selection for CPU Interrupt CPUIRQ32\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq32sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cpuirq32sel`] module"]
 #[doc(alias = "CPUIRQ32SEL")]
 pub type Cpuirq32sel = crate::Reg<cpuirq32sel::Cpuirq32selSpec>;
 #[doc = "Output Selection for CPU Interrupt CPUIRQ32"]
 pub mod cpuirq32sel;
-#[doc = "SYSTIMC0SEL (r) register accessor: Output Selection for SYSTIMC0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimc0sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc0sel`]
-module"]
+#[doc = "SYSTIMC0SEL (r) register accessor: Output Selection for SYSTIMC0\n\nYou can [`read`](crate::Reg::read) this register and get [`systimc0sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc0sel`] module"]
 #[doc(alias = "SYSTIMC0SEL")]
 pub type Systimc0sel = crate::Reg<systimc0sel::Systimc0selSpec>;
 #[doc = "Output Selection for SYSTIMC0"]
 pub mod systimc0sel;
-#[doc = "SYSTIMC1SEL (rw) register accessor: Output Selection for SYSTIMC1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimc1sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`systimc1sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc1sel`]
-module"]
+#[doc = "SYSTIMC1SEL (rw) register accessor: Output Selection for SYSTIMC1\n\nYou can [`read`](crate::Reg::read) this register and get [`systimc1sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`systimc1sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc1sel`] module"]
 #[doc(alias = "SYSTIMC1SEL")]
 pub type Systimc1sel = crate::Reg<systimc1sel::Systimc1selSpec>;
 #[doc = "Output Selection for SYSTIMC1"]
 pub mod systimc1sel;
-#[doc = "SYSTIMC2SEL (r) register accessor: Output Selection for SYSTIMC2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimc2sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc2sel`]
-module"]
+#[doc = "SYSTIMC2SEL (r) register accessor: Output Selection for SYSTIMC2\n\nYou can [`read`](crate::Reg::read) this register and get [`systimc2sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc2sel`] module"]
 #[doc(alias = "SYSTIMC2SEL")]
 pub type Systimc2sel = crate::Reg<systimc2sel::Systimc2selSpec>;
 #[doc = "Output Selection for SYSTIMC2"]
 pub mod systimc2sel;
-#[doc = "SYSTIMC3SEL (r) register accessor: Output Selection for SYSTIMC3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimc3sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc3sel`]
-module"]
+#[doc = "SYSTIMC3SEL (r) register accessor: Output Selection for SYSTIMC3\n\nYou can [`read`](crate::Reg::read) this register and get [`systimc3sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc3sel`] module"]
 #[doc(alias = "SYSTIMC3SEL")]
 pub type Systimc3sel = crate::Reg<systimc3sel::Systimc3selSpec>;
 #[doc = "Output Selection for SYSTIMC3"]
 pub mod systimc3sel;
-#[doc = "SYSTIMC4SEL (r) register accessor: Output Selection for SYSTIMC4\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimc4sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc4sel`]
-module"]
+#[doc = "SYSTIMC4SEL (r) register accessor: Output Selection for SYSTIMC4\n\nYou can [`read`](crate::Reg::read) this register and get [`systimc4sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc4sel`] module"]
 #[doc(alias = "SYSTIMC4SEL")]
 pub type Systimc4sel = crate::Reg<systimc4sel::Systimc4selSpec>;
 #[doc = "Output Selection for SYSTIMC4"]
 pub mod systimc4sel;
-#[doc = "SYSTIMC5SEL (rw) register accessor: Output Selection for SYSTIMC5\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimc5sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`systimc5sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc5sel`]
-module"]
+#[doc = "SYSTIMC5SEL (rw) register accessor: Output Selection for SYSTIMC5\n\nYou can [`read`](crate::Reg::read) this register and get [`systimc5sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`systimc5sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimc5sel`] module"]
 #[doc(alias = "SYSTIMC5SEL")]
 pub type Systimc5sel = crate::Reg<systimc5sel::Systimc5selSpec>;
 #[doc = "Output Selection for SYSTIMC5"]
 pub mod systimc5sel;
-#[doc = "ADCTRGSEL (rw) register accessor: Output Selection for ADCTRG\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`adctrgsel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`adctrgsel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@adctrgsel`]
-module"]
+#[doc = "ADCTRGSEL (rw) register accessor: Output Selection for ADCTRG\n\nYou can [`read`](crate::Reg::read) this register and get [`adctrgsel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`adctrgsel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@adctrgsel`] module"]
 #[doc(alias = "ADCTRGSEL")]
 pub type Adctrgsel = crate::Reg<adctrgsel::AdctrgselSpec>;
 #[doc = "Output Selection for ADCTRG"]
 pub mod adctrgsel;
-#[doc = "LGPTSYNCSEL (rw) register accessor: Output Selection for LGPTSYNC\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgptsyncsel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgptsyncsel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgptsyncsel`]
-module"]
+#[doc = "LGPTSYNCSEL (rw) register accessor: Output Selection for LGPTSYNC\n\nYou can [`read`](crate::Reg::read) this register and get [`lgptsyncsel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgptsyncsel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgptsyncsel`] module"]
 #[doc(alias = "LGPTSYNCSEL")]
 pub type Lgptsyncsel = crate::Reg<lgptsyncsel::LgptsyncselSpec>;
 #[doc = "Output Selection for LGPTSYNC"]
 pub mod lgptsyncsel;
-#[doc = "LGPT0IN0SEL (rw) register accessor: Output Selection for LGPT0IN0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt0in0sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt0in0sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0in0sel`]
-module"]
+#[doc = "LGPT0IN0SEL (rw) register accessor: Output Selection for LGPT0IN0\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt0in0sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt0in0sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0in0sel`] module"]
 #[doc(alias = "LGPT0IN0SEL")]
 pub type Lgpt0in0sel = crate::Reg<lgpt0in0sel::Lgpt0in0selSpec>;
 #[doc = "Output Selection for LGPT0IN0"]
 pub mod lgpt0in0sel;
-#[doc = "LGPT0IN1SEL (rw) register accessor: Output Selection for LGPT0IN1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt0in1sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt0in1sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0in1sel`]
-module"]
+#[doc = "LGPT0IN1SEL (rw) register accessor: Output Selection for LGPT0IN1\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt0in1sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt0in1sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0in1sel`] module"]
 #[doc(alias = "LGPT0IN1SEL")]
 pub type Lgpt0in1sel = crate::Reg<lgpt0in1sel::Lgpt0in1selSpec>;
 #[doc = "Output Selection for LGPT0IN1"]
 pub mod lgpt0in1sel;
-#[doc = "LGPT0IN2SEL (rw) register accessor: Output Selection for LGPT0IN2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt0in2sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt0in2sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0in2sel`]
-module"]
+#[doc = "LGPT0IN2SEL (rw) register accessor: Output Selection for LGPT0IN2\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt0in2sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt0in2sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0in2sel`] module"]
 #[doc(alias = "LGPT0IN2SEL")]
 pub type Lgpt0in2sel = crate::Reg<lgpt0in2sel::Lgpt0in2selSpec>;
 #[doc = "Output Selection for LGPT0IN2"]
 pub mod lgpt0in2sel;
-#[doc = "LGPT0TENSEL (rw) register accessor: Output Selection for LGPT0TEN\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt0tensel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt0tensel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0tensel`]
-module"]
+#[doc = "LGPT0TENSEL (rw) register accessor: Output Selection for LGPT0TEN\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt0tensel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt0tensel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt0tensel`] module"]
 #[doc(alias = "LGPT0TENSEL")]
 pub type Lgpt0tensel = crate::Reg<lgpt0tensel::Lgpt0tenselSpec>;
 #[doc = "Output Selection for LGPT0TEN"]
 pub mod lgpt0tensel;
-#[doc = "LGPT1IN0SEL (rw) register accessor: Output Selection for LGPT1IN0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt1in0sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt1in0sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1in0sel`]
-module"]
+#[doc = "LGPT1IN0SEL (rw) register accessor: Output Selection for LGPT1IN0\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt1in0sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt1in0sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1in0sel`] module"]
 #[doc(alias = "LGPT1IN0SEL")]
 pub type Lgpt1in0sel = crate::Reg<lgpt1in0sel::Lgpt1in0selSpec>;
 #[doc = "Output Selection for LGPT1IN0"]
 pub mod lgpt1in0sel;
-#[doc = "LGPT1IN1SEL (rw) register accessor: Output Selection for LGPT1IN1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt1in1sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt1in1sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1in1sel`]
-module"]
+#[doc = "LGPT1IN1SEL (rw) register accessor: Output Selection for LGPT1IN1\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt1in1sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt1in1sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1in1sel`] module"]
 #[doc(alias = "LGPT1IN1SEL")]
 pub type Lgpt1in1sel = crate::Reg<lgpt1in1sel::Lgpt1in1selSpec>;
 #[doc = "Output Selection for LGPT1IN1"]
 pub mod lgpt1in1sel;
-#[doc = "LGPT1IN2SEL (rw) register accessor: Output Selection for LGPT1IN2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt1in2sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt1in2sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1in2sel`]
-module"]
+#[doc = "LGPT1IN2SEL (rw) register accessor: Output Selection for LGPT1IN2\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt1in2sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt1in2sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1in2sel`] module"]
 #[doc(alias = "LGPT1IN2SEL")]
 pub type Lgpt1in2sel = crate::Reg<lgpt1in2sel::Lgpt1in2selSpec>;
 #[doc = "Output Selection for LGPT1IN2"]
 pub mod lgpt1in2sel;
-#[doc = "LGPT1TENSEL (rw) register accessor: Output Selection for LGPT1TEN\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt1tensel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt1tensel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1tensel`]
-module"]
+#[doc = "LGPT1TENSEL (rw) register accessor: Output Selection for LGPT1TEN\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt1tensel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt1tensel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt1tensel`] module"]
 #[doc(alias = "LGPT1TENSEL")]
 pub type Lgpt1tensel = crate::Reg<lgpt1tensel::Lgpt1tenselSpec>;
 #[doc = "Output Selection for LGPT1TEN"]
 pub mod lgpt1tensel;
-#[doc = "LGPT2IN0SEL (rw) register accessor: Output Selection for LGPT2IN0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt2in0sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt2in0sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2in0sel`]
-module"]
+#[doc = "LGPT2IN0SEL (rw) register accessor: Output Selection for LGPT2IN0\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt2in0sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt2in0sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2in0sel`] module"]
 #[doc(alias = "LGPT2IN0SEL")]
 pub type Lgpt2in0sel = crate::Reg<lgpt2in0sel::Lgpt2in0selSpec>;
 #[doc = "Output Selection for LGPT2IN0"]
 pub mod lgpt2in0sel;
-#[doc = "LGPT2IN1SEL (rw) register accessor: Output Selection for LGPT2IN1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt2in1sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt2in1sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2in1sel`]
-module"]
+#[doc = "LGPT2IN1SEL (rw) register accessor: Output Selection for LGPT2IN1\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt2in1sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt2in1sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2in1sel`] module"]
 #[doc(alias = "LGPT2IN1SEL")]
 pub type Lgpt2in1sel = crate::Reg<lgpt2in1sel::Lgpt2in1selSpec>;
 #[doc = "Output Selection for LGPT2IN1"]
 pub mod lgpt2in1sel;
-#[doc = "LGPT2IN2SEL (rw) register accessor: Output Selection for LGPT2IN2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt2in2sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt2in2sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2in2sel`]
-module"]
+#[doc = "LGPT2IN2SEL (rw) register accessor: Output Selection for LGPT2IN2\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt2in2sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt2in2sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2in2sel`] module"]
 #[doc(alias = "LGPT2IN2SEL")]
 pub type Lgpt2in2sel = crate::Reg<lgpt2in2sel::Lgpt2in2selSpec>;
 #[doc = "Output Selection for LGPT2IN2"]
 pub mod lgpt2in2sel;
-#[doc = "LGPT2TENSEL (rw) register accessor: Output Selection for LGPT2TEN\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt2tensel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt2tensel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2tensel`]
-module"]
+#[doc = "LGPT2TENSEL (rw) register accessor: Output Selection for LGPT2TEN\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt2tensel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt2tensel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt2tensel`] module"]
 #[doc(alias = "LGPT2TENSEL")]
 pub type Lgpt2tensel = crate::Reg<lgpt2tensel::Lgpt2tenselSpec>;
 #[doc = "Output Selection for LGPT2TEN"]
 pub mod lgpt2tensel;
-#[doc = "LGPT3IN0SEL (rw) register accessor: Output Selection for LGPT3IN0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt3in0sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt3in0sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3in0sel`]
-module"]
+#[doc = "LGPT3IN0SEL (rw) register accessor: Output Selection for LGPT3IN0\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt3in0sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt3in0sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3in0sel`] module"]
 #[doc(alias = "LGPT3IN0SEL")]
 pub type Lgpt3in0sel = crate::Reg<lgpt3in0sel::Lgpt3in0selSpec>;
 #[doc = "Output Selection for LGPT3IN0"]
 pub mod lgpt3in0sel;
-#[doc = "LGPT3IN1SEL (rw) register accessor: Output Selection for LGPT3IN1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt3in1sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt3in1sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3in1sel`]
-module"]
+#[doc = "LGPT3IN1SEL (rw) register accessor: Output Selection for LGPT3IN1\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt3in1sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt3in1sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3in1sel`] module"]
 #[doc(alias = "LGPT3IN1SEL")]
 pub type Lgpt3in1sel = crate::Reg<lgpt3in1sel::Lgpt3in1selSpec>;
 #[doc = "Output Selection for LGPT3IN1"]
 pub mod lgpt3in1sel;
-#[doc = "LGPT3IN2SEL (rw) register accessor: Output Selection for LGPT3IN2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt3in2sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt3in2sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3in2sel`]
-module"]
+#[doc = "LGPT3IN2SEL (rw) register accessor: Output Selection for LGPT3IN2\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt3in2sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt3in2sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3in2sel`] module"]
 #[doc(alias = "LGPT3IN2SEL")]
 pub type Lgpt3in2sel = crate::Reg<lgpt3in2sel::Lgpt3in2selSpec>;
 #[doc = "Output Selection for LGPT3IN2"]
 pub mod lgpt3in2sel;
-#[doc = "LGPT3TENSEL (rw) register accessor: Output Selection for LGPT3TEN\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lgpt3tensel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lgpt3tensel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3tensel`]
-module"]
+#[doc = "LGPT3TENSEL (rw) register accessor: Output Selection for LGPT3TEN\n\nYou can [`read`](crate::Reg::read) this register and get [`lgpt3tensel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lgpt3tensel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lgpt3tensel`] module"]
 #[doc(alias = "LGPT3TENSEL")]
 pub type Lgpt3tensel = crate::Reg<lgpt3tensel::Lgpt3tenselSpec>;
 #[doc = "Output Selection for LGPT3TEN"]
 pub mod lgpt3tensel;
-#[doc = "LRFDIN0SEL (r) register accessor: Output Selection for LRFDIN0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lrfdin0sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lrfdin0sel`]
-module"]
+#[doc = "LRFDIN0SEL (r) register accessor: Output Selection for LRFDIN0\n\nYou can [`read`](crate::Reg::read) this register and get [`lrfdin0sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lrfdin0sel`] module"]
 #[doc(alias = "LRFDIN0SEL")]
 pub type Lrfdin0sel = crate::Reg<lrfdin0sel::Lrfdin0selSpec>;
 #[doc = "Output Selection for LRFDIN0"]
 pub mod lrfdin0sel;
-#[doc = "LRFDIN1SEL (r) register accessor: Output Selection for LRFDIN1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lrfdin1sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lrfdin1sel`]
-module"]
+#[doc = "LRFDIN1SEL (r) register accessor: Output Selection for LRFDIN1\n\nYou can [`read`](crate::Reg::read) this register and get [`lrfdin1sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lrfdin1sel`] module"]
 #[doc(alias = "LRFDIN1SEL")]
 pub type Lrfdin1sel = crate::Reg<lrfdin1sel::Lrfdin1selSpec>;
 #[doc = "Output Selection for LRFDIN1"]
 pub mod lrfdin1sel;
-#[doc = "LRFDIN2SEL (r) register accessor: Output Selection for LRFDIN2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lrfdin2sel::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lrfdin2sel`]
-module"]
+#[doc = "LRFDIN2SEL (r) register accessor: Output Selection for LRFDIN2\n\nYou can [`read`](crate::Reg::read) this register and get [`lrfdin2sel::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lrfdin2sel`] module"]
 #[doc(alias = "LRFDIN2SEL")]
 pub type Lrfdin2sel = crate::Reg<lrfdin2sel::Lrfdin2selSpec>;
 #[doc = "Output Selection for LRFDIN2"]
 pub mod lrfdin2sel;
-#[doc = "I2SSTMPSEL (rw) register accessor: Output Selection for I2SSTMP\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`i2sstmpsel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`i2sstmpsel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@i2sstmpsel`]
-module"]
+#[doc = "I2SSTMPSEL (rw) register accessor: Output Selection for I2SSTMP\n\nYou can [`read`](crate::Reg::read) this register and get [`i2sstmpsel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`i2sstmpsel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@i2sstmpsel`] module"]
 #[doc(alias = "I2SSTMPSEL")]
 pub type I2sstmpsel = crate::Reg<i2sstmpsel::I2sstmpselSpec>;
 #[doc = "Output Selection for I2SSTMP"]
 pub mod i2sstmpsel;
-#[doc = "DMACH0SEL (rw) register accessor: Output Selection for DMA CH0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach0sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach0sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach0sel`]
-module"]
+#[doc = "DMACH0SEL (rw) register accessor: Output Selection for DMA CH0\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach0sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach0sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach0sel`] module"]
 #[doc(alias = "DMACH0SEL")]
 pub type Dmach0sel = crate::Reg<dmach0sel::Dmach0selSpec>;
 #[doc = "Output Selection for DMA CH0"]
 pub mod dmach0sel;
-#[doc = "DMACH1SEL (rw) register accessor: Output Selection for DMA CH1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach1sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach1sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach1sel`]
-module"]
+#[doc = "DMACH1SEL (rw) register accessor: Output Selection for DMA CH1\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach1sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach1sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach1sel`] module"]
 #[doc(alias = "DMACH1SEL")]
 pub type Dmach1sel = crate::Reg<dmach1sel::Dmach1selSpec>;
 #[doc = "Output Selection for DMA CH1"]
 pub mod dmach1sel;
-#[doc = "DMACH2SEL (rw) register accessor: Output Selection for DMA CH2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach2sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach2sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach2sel`]
-module"]
+#[doc = "DMACH2SEL (rw) register accessor: Output Selection for DMA CH2\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach2sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach2sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach2sel`] module"]
 #[doc(alias = "DMACH2SEL")]
 pub type Dmach2sel = crate::Reg<dmach2sel::Dmach2selSpec>;
 #[doc = "Output Selection for DMA CH2"]
 pub mod dmach2sel;
-#[doc = "DMACH3SEL (rw) register accessor: Output Selection for DMA CH3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach3sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach3sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach3sel`]
-module"]
+#[doc = "DMACH3SEL (rw) register accessor: Output Selection for DMA CH3\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach3sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach3sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach3sel`] module"]
 #[doc(alias = "DMACH3SEL")]
 pub type Dmach3sel = crate::Reg<dmach3sel::Dmach3selSpec>;
 #[doc = "Output Selection for DMA CH3"]
 pub mod dmach3sel;
-#[doc = "DMACH4SEL (rw) register accessor: Output Selection for DMA CH4\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach4sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach4sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach4sel`]
-module"]
+#[doc = "DMACH4SEL (rw) register accessor: Output Selection for DMA CH4\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach4sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach4sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach4sel`] module"]
 #[doc(alias = "DMACH4SEL")]
 pub type Dmach4sel = crate::Reg<dmach4sel::Dmach4selSpec>;
 #[doc = "Output Selection for DMA CH4"]
 pub mod dmach4sel;
-#[doc = "DMACH5SEL (rw) register accessor: Output Selection for DMA CH5\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach5sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach5sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach5sel`]
-module"]
+#[doc = "DMACH5SEL (rw) register accessor: Output Selection for DMA CH5\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach5sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach5sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach5sel`] module"]
 #[doc(alias = "DMACH5SEL")]
 pub type Dmach5sel = crate::Reg<dmach5sel::Dmach5selSpec>;
 #[doc = "Output Selection for DMA CH5"]
 pub mod dmach5sel;
-#[doc = "DMACH6SEL (rw) register accessor: Output Selection for DMA CH6\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach6sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach6sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach6sel`]
-module"]
+#[doc = "DMACH6SEL (rw) register accessor: Output Selection for DMA CH6\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach6sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach6sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach6sel`] module"]
 #[doc(alias = "DMACH6SEL")]
 pub type Dmach6sel = crate::Reg<dmach6sel::Dmach6selSpec>;
 #[doc = "Output Selection for DMA CH6"]
 pub mod dmach6sel;
-#[doc = "DMACH7SEL (rw) register accessor: Output Selection for DMA CH7\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach7sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach7sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach7sel`]
-module"]
+#[doc = "DMACH7SEL (rw) register accessor: Output Selection for DMA CH7\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach7sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach7sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach7sel`] module"]
 #[doc(alias = "DMACH7SEL")]
 pub type Dmach7sel = crate::Reg<dmach7sel::Dmach7selSpec>;
 #[doc = "Output Selection for DMA CH7"]
 pub mod dmach7sel;
-#[doc = "DMACH10SEL (rw) register accessor: Output Selection for DMA CH10\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach10sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach10sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach10sel`]
-module"]
+#[doc = "DMACH10SEL (rw) register accessor: Output Selection for DMA CH10\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach10sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach10sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach10sel`] module"]
 #[doc(alias = "DMACH10SEL")]
 pub type Dmach10sel = crate::Reg<dmach10sel::Dmach10selSpec>;
 #[doc = "Output Selection for DMA CH10"]
 pub mod dmach10sel;
-#[doc = "DMACH11SEL (rw) register accessor: Output Selection for DMA CH11\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach11sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach11sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach11sel`]
-module"]
+#[doc = "DMACH11SEL (rw) register accessor: Output Selection for DMA CH11\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach11sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach11sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach11sel`] module"]
 #[doc(alias = "DMACH11SEL")]
 pub type Dmach11sel = crate::Reg<dmach11sel::Dmach11selSpec>;
 #[doc = "Output Selection for DMA CH11"]
 pub mod dmach11sel;
-#[doc = "DMACH8SEL (rw) register accessor: Output Selection for DMA CH8\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach8sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach8sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach8sel`]
-module"]
+#[doc = "DMACH8SEL (rw) register accessor: Output Selection for DMA CH8\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach8sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach8sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach8sel`] module"]
 #[doc(alias = "DMACH8SEL")]
 pub type Dmach8sel = crate::Reg<dmach8sel::Dmach8selSpec>;
 #[doc = "Output Selection for DMA CH8"]
 pub mod dmach8sel;
-#[doc = "DMACH9SEL (rw) register accessor: Output Selection for DMA CH9\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach9sel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach9sel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach9sel`]
-module"]
+#[doc = "DMACH9SEL (rw) register accessor: Output Selection for DMA CH9\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach9sel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach9sel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmach9sel`] module"]
 #[doc(alias = "DMACH9SEL")]
 pub type Dmach9sel = crate::Reg<dmach9sel::Dmach9selSpec>;
 #[doc = "Output Selection for DMA CH9"]

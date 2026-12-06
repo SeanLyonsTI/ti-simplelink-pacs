@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bytes(&mut self) -> BytesW<RxfwbthrsSpec> {
+    pub fn bytes(&mut self) -> BytesW<'_, RxfwbthrsSpec> {
         BytesW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxfwbthrs::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rxfwbthrs::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxfwbthrs::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rxfwbthrs::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxfwbthrsSpec;
 impl crate::RegisterSpec for RxfwbthrsSpec {
     type Ux = u32;
@@ -87,10 +86,6 @@ impl crate::Readable for RxfwbthrsSpec {}
 #[doc = "`write(|w| ..)` method takes [`rxfwbthrs::W`](W) writer structure"]
 impl crate::Writable for RxfwbthrsSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RXFWBTHRS to value 0"]
-impl crate::Resettable for RxfwbthrsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxfwbthrsSpec {}

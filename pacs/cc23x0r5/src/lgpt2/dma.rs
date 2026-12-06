@@ -272,24 +272,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:3"]
     #[inline(always)]
-    #[must_use]
-    pub fn req(&mut self) -> ReqW<DmaSpec> {
+    pub fn req(&mut self) -> ReqW<'_, DmaSpec> {
         ReqW::new(self, 0)
     }
     #[doc = "Bits 8:14 - The base address which the DMA access when reading/writing DMARW. The base address is set by taking the 9 LSB of the physical address and divide by 4. For example, if you wanted the RWADDR to point to the PTGT register you should set RWADDR = 0x0FC/4."]
     #[inline(always)]
-    #[must_use]
-    pub fn rwaddr(&mut self) -> RwaddrW<DmaSpec> {
+    pub fn rwaddr(&mut self) -> RwaddrW<'_, DmaSpec> {
         RwaddrW::new(self, 8)
     }
     #[doc = "Bits 16:19 - The read/write counter. RWCNTR+1 is the number of times the DMA can access (read/write) the DMARW register. For each DMA access to DMARW an internal counter is incremented, writing to the next address field. RWADDR + 4*RWCNTR is the final register address which can be accessed by the DMA."]
     #[inline(always)]
-    #[must_use]
-    pub fn rwcntr(&mut self) -> RwcntrW<DmaSpec> {
+    pub fn rwcntr(&mut self) -> RwcntrW<'_, DmaSpec> {
         RwcntrW::new(self, 16)
     }
 }
-#[doc = "Direct Memory Accsess This register is used to enable DMA requests from the timer and set the register addresses which the DMA will access (read/write). Choose DMA request source by setting the REQ field. The setting of the corresponding interrupt in the RIS registers also sets the DMA request. Upon a DMA request defined by REQ an internal address pointer is set to RWADDR*4. Every access to DMARW will increment the internal pointer by 4 such that the next DMA access will be to the next register. The internal pointer will stop after RWCNTR increments. Further access will be ignored.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dma::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dma::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Direct Memory Accsess This register is used to enable DMA requests from the timer and set the register addresses which the DMA will access (read/write). Choose DMA request source by setting the REQ field. The setting of the corresponding interrupt in the RIS registers also sets the DMA request. Upon a DMA request defined by REQ an internal address pointer is set to RWADDR*4. Every access to DMARW will increment the internal pointer by 4 such that the next DMA access will be to the next register. The internal pointer will stop after RWCNTR increments. Further access will be ignored.\n\nYou can [`read`](crate::Reg::read) this register and get [`dma::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dma::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DmaSpec;
 impl crate::RegisterSpec for DmaSpec {
     type Ux = u32;
@@ -299,10 +296,6 @@ impl crate::Readable for DmaSpec {}
 #[doc = "`write(|w| ..)` method takes [`dma::W`](W) writer structure"]
 impl crate::Writable for DmaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DMA to value 0"]
-impl crate::Resettable for DmaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DmaSpec {}

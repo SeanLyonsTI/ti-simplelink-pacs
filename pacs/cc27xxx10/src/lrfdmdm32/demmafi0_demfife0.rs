@@ -739,66 +739,56 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iiren(&mut self) -> IirenW<Demmafi0Demfife0Spec> {
+    pub fn iiren(&mut self) -> IirenW<'_, Demmafi0Demfife0Spec> {
         IirenW::new(self, 0)
     }
     #[doc = "Bits 1:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iirgain(&mut self) -> IirgainW<Demmafi0Demfife0Spec> {
+    pub fn iirgain(&mut self) -> IirgainW<'_, Demmafi0Demfife0Spec> {
         IirgainW::new(self, 1)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iiruseinitial(&mut self) -> IiruseinitialW<Demmafi0Demfife0Spec> {
+    pub fn iiruseinitial(&mut self) -> IiruseinitialW<'_, Demmafi0Demfife0Spec> {
         IiruseinitialW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn accen(&mut self) -> AccenW<Demmafi0Demfife0Spec> {
+    pub fn accen(&mut self) -> AccenW<'_, Demmafi0Demfife0Spec> {
         AccenW::new(self, 5)
     }
     #[doc = "Bits 6:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn accperiod(&mut self) -> AccperiodW<Demmafi0Demfife0Spec> {
+    pub fn accperiod(&mut self) -> AccperiodW<'_, Demmafi0Demfife0Spec> {
         AccperiodW::new(self, 6)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn acccntmode(&mut self) -> AcccntmodeW<Demmafi0Demfife0Spec> {
+    pub fn acccntmode(&mut self) -> AcccntmodeW<'_, Demmafi0Demfife0Spec> {
         AcccntmodeW::new(self, 8)
     }
     #[doc = "Bits 9:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn focffsel(&mut self) -> FocffselW<Demmafi0Demfife0Spec> {
+    pub fn focffsel(&mut self) -> FocffselW<'_, Demmafi0Demfife0Spec> {
         FocffselW::new(self, 9)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn finefoesel(&mut self) -> FinefoeselW<Demmafi0Demfife0Spec> {
+    pub fn finefoesel(&mut self) -> FinefoeselW<'_, Demmafi0Demfife0Spec> {
         FinefoeselW::new(self, 11)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c0c8(&mut self) -> C0c8W<Demmafi0Demfife0Spec> {
+    pub fn c0c8(&mut self) -> C0c8W<'_, Demmafi0Demfife0Spec> {
         C0c8W::new(self, 16)
     }
     #[doc = "Bits 24:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1c7(&mut self) -> C1c7W<Demmafi0Demfife0Spec> {
+    pub fn c1c7(&mut self) -> C1c7W<'_, Demmafi0Demfife0Spec> {
         C1c7W::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmafi0_demfife0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmafi0_demfife0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmafi0_demfife0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmafi0_demfife0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demmafi0Demfife0Spec;
 impl crate::RegisterSpec for Demmafi0Demfife0Spec {
     type Ux = u32;
@@ -808,10 +798,6 @@ impl crate::Readable for Demmafi0Demfife0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demmafi0_demfife0::W`](W) writer structure"]
 impl crate::Writable for Demmafi0Demfife0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMMAFI0_DEMFIFE0 to value 0"]
-impl crate::Resettable for Demmafi0Demfife0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demmafi0Demfife0Spec {}

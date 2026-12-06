@@ -189,42 +189,36 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakd(&mut self) -> C1bepeakdW<Strb2Spec> {
+    pub fn c1bepeakd(&mut self) -> C1bepeakdW<'_, Strb2Spec> {
         C1bepeakdW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeake(&mut self) -> C1bepeakeW<Strb2Spec> {
+    pub fn c1bepeake(&mut self) -> C1bepeakeW<'_, Strb2Spec> {
         C1bepeakeW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakf(&mut self) -> C1bepeakfW<Strb2Spec> {
+    pub fn c1bepeakf(&mut self) -> C1bepeakfW<'_, Strb2Spec> {
         C1bepeakfW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakde(&mut self) -> C1bepeakdeW<Strb2Spec> {
+    pub fn c1bepeakde(&mut self) -> C1bepeakdeW<'_, Strb2Spec> {
         C1bepeakdeW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakg(&mut self) -> C1bepeakgW<Strb2Spec> {
+    pub fn c1bepeakg(&mut self) -> C1bepeakgW<'_, Strb2Spec> {
         C1bepeakgW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becopy2(&mut self) -> C1becopy2W<Strb2Spec> {
+    pub fn c1becopy2(&mut self) -> C1becopy2W<'_, Strb2Spec> {
         C1becopy2W::new(self, 5)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`strb2::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`strb2::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Strb2Spec;
 impl crate::RegisterSpec for Strb2Spec {
     type Ux = u32;
@@ -232,10 +226,6 @@ impl crate::RegisterSpec for Strb2Spec {
 #[doc = "`write(|w| ..)` method takes [`strb2::W`](W) writer structure"]
 impl crate::Writable for Strb2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets STRB2 to value 0"]
-impl crate::Resettable for Strb2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Strb2Spec {}

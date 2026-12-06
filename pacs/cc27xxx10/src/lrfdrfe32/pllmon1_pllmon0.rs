@@ -358,36 +358,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcthr(&mut self) -> FcthrW<Pllmon1Pllmon0Spec> {
+    pub fn fcthr(&mut self) -> FcthrW<'_, Pllmon1Pllmon0Spec> {
         FcthrW::new(self, 0)
     }
     #[doc = "Bits 8:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phelolthr(&mut self) -> PhelolthrW<Pllmon1Pllmon0Spec> {
+    pub fn phelolthr(&mut self) -> PhelolthrW<'_, Pllmon1Pllmon0Spec> {
         PhelolthrW::new(self, 8)
     }
     #[doc = "Bits 14:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phelolcnt(&mut self) -> PhelolcntW<Pllmon1Pllmon0Spec> {
+    pub fn phelolcnt(&mut self) -> PhelolcntW<'_, Pllmon1Pllmon0Spec> {
         PhelolcntW::new(self, 14)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phelockthr(&mut self) -> PhelockthrW<Pllmon1Pllmon0Spec> {
+    pub fn phelockthr(&mut self) -> PhelockthrW<'_, Pllmon1Pllmon0Spec> {
         PhelockthrW::new(self, 16)
     }
     #[doc = "Bits 24:28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phelockcnt(&mut self) -> PhelockcntW<Pllmon1Pllmon0Spec> {
+    pub fn phelockcnt(&mut self) -> PhelockcntW<'_, Pllmon1Pllmon0Spec> {
         PhelockcntW::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pllmon1_pllmon0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pllmon1_pllmon0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pllmon1_pllmon0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pllmon1_pllmon0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pllmon1Pllmon0Spec;
 impl crate::RegisterSpec for Pllmon1Pllmon0Spec {
     type Ux = u32;
@@ -397,10 +392,6 @@ impl crate::Readable for Pllmon1Pllmon0Spec {}
 #[doc = "`write(|w| ..)` method takes [`pllmon1_pllmon0::W`](W) writer structure"]
 impl crate::Writable for Pllmon1Pllmon0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PLLMON1_PLLMON0 to value 0"]
-impl crate::Resettable for Pllmon1Pllmon0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pllmon1Pllmon0Spec {}

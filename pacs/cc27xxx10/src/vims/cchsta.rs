@@ -84,7 +84,7 @@ impl R {
         BusyR::new(((self.bits >> 1) & 1) != 0)
     }
 }
-#[doc = "Cache Status. This register gives cache status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cchsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Cache Status. This register gives cache status\n\nYou can [`read`](crate::Reg::read) this register and get [`cchsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CchstaSpec;
 impl crate::RegisterSpec for CchstaSpec {
     type Ux = u32;

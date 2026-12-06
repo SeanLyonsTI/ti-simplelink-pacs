@@ -49,7 +49,7 @@ impl R {
         PulsecntR::new((self.bits & 0x0fff) as u16)
     }
 }
-#[doc = "Current Pulse Count Register: Read only register giving read access to the state machine current pulse count value for program/erase operations.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`statpcnt::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Current Pulse Count Register: Read only register giving read access to the state machine current pulse count value for program/erase operations.\n\nYou can [`read`](crate::Reg::read) this register and get [`statpcnt::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StatpcntSpec;
 impl crate::RegisterSpec for StatpcntSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for StatpcntSpec {
 #[doc = "`read()` method returns [`statpcnt::R`](R) reader structure"]
 impl crate::Readable for StatpcntSpec {}
 #[doc = "`reset()` method sets STATPCNT to value 0"]
-impl crate::Resettable for StatpcntSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StatpcntSpec {}

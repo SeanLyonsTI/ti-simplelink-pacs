@@ -96,7 +96,7 @@ impl R {
         McecmdoutValR::new(((self.bits >> 16) & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcecmdout_mcedatin0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcecmdout_mcedatin0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McecmdoutMcedatin0Spec;
 impl crate::RegisterSpec for McecmdoutMcedatin0Spec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for McecmdoutMcedatin0Spec {
 #[doc = "`read()` method returns [`mcecmdout_mcedatin0::R`](R) reader structure"]
 impl crate::Readable for McecmdoutMcedatin0Spec {}
 #[doc = "`reset()` method sets MCECMDOUT_MCEDATIN0 to value 0"]
-impl crate::Resettable for McecmdoutMcedatin0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McecmdoutMcedatin0Spec {}

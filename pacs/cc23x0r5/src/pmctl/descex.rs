@@ -210,7 +210,7 @@ impl R {
         FlashszR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-#[doc = "Extended Description Register. This register shows ULL IP availability and memory size configuration.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Extended Description Register. This register shows ULL IP availability and memory size configuration.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescexSpec;
 impl crate::RegisterSpec for DescexSpec {
     type Ux = u32;

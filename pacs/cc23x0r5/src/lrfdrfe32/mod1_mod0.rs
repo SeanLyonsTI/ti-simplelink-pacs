@@ -540,42 +540,36 @@ impl R {
 impl W {
     #[doc = "Bits 2:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn intpfact(&mut self) -> IntpfactW<Mod1Mod0Spec> {
+    pub fn intpfact(&mut self) -> IntpfactW<'_, Mod1Mod0Spec> {
         IntpfactW::new(self, 2)
     }
     #[doc = "Bits 4:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn shpgain(&mut self) -> ShpgainW<Mod1Mod0Spec> {
+    pub fn shpgain(&mut self) -> ShpgainW<'_, Mod1Mod0Spec> {
         ShpgainW::new(self, 4)
     }
     #[doc = "Bits 6:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn canpthgain(&mut self) -> CanpthgainW<Mod1Mod0Spec> {
+    pub fn canpthgain(&mut self) -> CanpthgainW<'_, Mod1Mod0Spec> {
         CanpthgainW::new(self, 6)
     }
     #[doc = "Bits 8:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn symshp(&mut self) -> SymshpW<Mod1Mod0Spec> {
+    pub fn symshp(&mut self) -> SymshpW<'_, Mod1Mod0Spec> {
         SymshpW::new(self, 8)
     }
     #[doc = "Bits 11:12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn scheme(&mut self) -> SchemeW<Mod1Mod0Spec> {
+    pub fn scheme(&mut self) -> SchemeW<'_, Mod1Mod0Spec> {
         SchemeW::new(self, 11)
     }
     #[doc = "Bits 16:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn foff(&mut self) -> FoffW<Mod1Mod0Spec> {
+    pub fn foff(&mut self) -> FoffW<'_, Mod1Mod0Spec> {
         FoffW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mod1_mod0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mod1_mod0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mod1_mod0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mod1_mod0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Mod1Mod0Spec;
 impl crate::RegisterSpec for Mod1Mod0Spec {
     type Ux = u32;
@@ -585,10 +579,6 @@ impl crate::Readable for Mod1Mod0Spec {}
 #[doc = "`write(|w| ..)` method takes [`mod1_mod0::W`](W) writer structure"]
 impl crate::Writable for Mod1Mod0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MOD1_MOD0 to value 0"]
-impl crate::Resettable for Mod1Mod0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Mod1Mod0Spec {}

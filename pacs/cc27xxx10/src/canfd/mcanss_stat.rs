@@ -16,7 +16,7 @@ impl R {
         EnableFdoeR::new(((self.bits >> 2) & 1) != 0)
     }
 }
-#[doc = "MCAN Subsystem Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_stat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Subsystem Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_stat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssStatSpec;
 impl crate::RegisterSpec for McanssStatSpec {
     type Ux = u32;
@@ -24,6 +24,4 @@ impl crate::RegisterSpec for McanssStatSpec {
 #[doc = "`read()` method returns [`mcanss_stat::R`](R) reader structure"]
 impl crate::Readable for McanssStatSpec {}
 #[doc = "`reset()` method sets MCANSS_STAT to value 0"]
-impl crate::Resettable for McanssStatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanssStatSpec {}

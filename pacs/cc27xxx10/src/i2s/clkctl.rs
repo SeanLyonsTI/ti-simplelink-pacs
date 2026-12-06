@@ -132,24 +132,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - This field configures WCLK/BCLK generation"]
     #[inline(always)]
-    #[must_use]
-    pub fn wben(&mut self) -> WbenW<ClkctlSpec> {
+    pub fn wben(&mut self) -> WbenW<'_, ClkctlSpec> {
         WbenW::new(self, 0)
     }
     #[doc = "Bits 1:2 - The field configures how the WCLK division ratio is calculated and used to generate different duty cycles (See WCLKDIV.WDIV)"]
     #[inline(always)]
-    #[must_use]
-    pub fn wclkphase(&mut self) -> WclkphaseW<ClkctlSpec> {
+    pub fn wclkphase(&mut self) -> WclkphaseW<'_, ClkctlSpec> {
         WclkphaseW::new(self, 1)
     }
     #[doc = "Bit 3 - This field configures the MCLK generation"]
     #[inline(always)]
-    #[must_use]
-    pub fn men(&mut self) -> MenW<ClkctlSpec> {
+    pub fn men(&mut self) -> MenW<'_, ClkctlSpec> {
         MenW::new(self, 3)
     }
 }
-#[doc = "This register controls internal audio clock\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`clkctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clkctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register controls internal audio clock\n\nYou can [`read`](crate::Reg::read) this register and get [`clkctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clkctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ClkctlSpec;
 impl crate::RegisterSpec for ClkctlSpec {
     type Ux = u32;
@@ -159,10 +156,6 @@ impl crate::Readable for ClkctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`clkctl::W`](W) writer structure"]
 impl crate::Writable for ClkctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CLKCTL to value 0"]
-impl crate::Resettable for ClkctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ClkctlSpec {}

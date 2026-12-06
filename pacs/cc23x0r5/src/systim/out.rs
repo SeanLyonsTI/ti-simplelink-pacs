@@ -207,7 +207,7 @@ impl R {
         Out4R::new(((self.bits >> 4) & 1) != 0)
     }
 }
-#[doc = "Systimer's channel Output Event Values\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`out::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Systimer's channel Output Event Values\n\nYou can [`read`](crate::Reg::read) this register and get [`out::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct OutSpec;
 impl crate::RegisterSpec for OutSpec {
     type Ux = u32;
@@ -215,6 +215,4 @@ impl crate::RegisterSpec for OutSpec {
 #[doc = "`read()` method returns [`out::R`](R) reader structure"]
 impl crate::Readable for OutSpec {}
 #[doc = "`reset()` method sets OUT to value 0"]
-impl crate::Resettable for OutSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for OutSpec {}

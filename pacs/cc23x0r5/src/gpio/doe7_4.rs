@@ -239,31 +239,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Data output enable for DIO4"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<Doe7_4Spec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, Doe7_4Spec> {
         Dio4W::new(self, 0)
     }
     #[doc = "Bit 8 - Data output enable for DIO5"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<Doe7_4Spec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, Doe7_4Spec> {
         Dio5W::new(self, 8)
     }
     #[doc = "Bit 16 - Data output enable for DIO6"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<Doe7_4Spec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, Doe7_4Spec> {
         Dio6W::new(self, 16)
     }
     #[doc = "Bit 24 - Data output enable for DIO7"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<Doe7_4Spec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, Doe7_4Spec> {
         Dio7W::new(self, 24)
     }
 }
-#[doc = "Alias register for byte access to DOUT31_0\\[7:4\\]
-bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`doe7_4::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`doe7_4::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias register for byte access to DOUT31_0\\[7:4\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe7_4::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe7_4::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Doe7_4Spec;
 impl crate::RegisterSpec for Doe7_4Spec {
     type Ux = u32;
@@ -273,10 +268,6 @@ impl crate::Readable for Doe7_4Spec {}
 #[doc = "`write(|w| ..)` method takes [`doe7_4::W`](W) writer structure"]
 impl crate::Writable for Doe7_4Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOE7_4 to value 0"]
-impl crate::Resettable for Doe7_4Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Doe7_4Spec {}

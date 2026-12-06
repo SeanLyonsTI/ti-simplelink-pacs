@@ -49,7 +49,7 @@ impl R {
         ValR::new(self.bits)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`product::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`product::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ProductSpec;
 impl crate::RegisterSpec for ProductSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for ProductSpec {
 #[doc = "`read()` method returns [`product::R`](R) reader structure"]
 impl crate::Readable for ProductSpec {}
 #[doc = "`reset()` method sets PRODUCT to value 0"]
-impl crate::Resettable for ProductSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ProductSpec {}

@@ -65,12 +65,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Command Execute value Initiates execution of the command specified in the CMDTYPE register."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<CmdexecSpec> {
+    pub fn val(&mut self) -> ValW<'_, CmdexecSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Command Execute Register: Initiates execution of the command specified in the CMDTYPE register. This register is blocked for writes after being written to 1 and prior to STATCMD.DONE being set by the flash wrapper hardware. flash wrapper hardware clears this register after the processing of the command has completed.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdexec::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cmdexec::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Execute Register: Initiates execution of the command specified in the CMDTYPE register. This register is blocked for writes after being written to 1 and prior to STATCMD.DONE being set by the flash wrapper hardware. flash wrapper hardware clears this register after the processing of the command has completed.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmdexec::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cmdexec::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CmdexecSpec;
 impl crate::RegisterSpec for CmdexecSpec {
     type Ux = u32;
@@ -80,10 +79,6 @@ impl crate::Readable for CmdexecSpec {}
 #[doc = "`write(|w| ..)` method takes [`cmdexec::W`](W) writer structure"]
 impl crate::Writable for CmdexecSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CMDEXEC to value 0"]
-impl crate::Resettable for CmdexecSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CmdexecSpec {}

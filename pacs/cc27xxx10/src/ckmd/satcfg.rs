@@ -2,9 +2,7 @@
 pub type R = crate::R<SatcfgSpec>;
 #[doc = "Register `SATCFG` writer"]
 pub type W = crate::W<SatcfgSpec>;
-#[doc = "Saturation limit. The flag \\[TDC.STAT.SAT\\]
-is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\]
-is given in edges (periods*2). Values not enumerated are not supported\n\nValue on reset: 0"]
+#[doc = "Saturation limit. The flag \\[TDC.STAT.SAT\\] is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\] is given in edges (periods*2). Values not enumerated are not supported\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Limit {
@@ -46,8 +44,7 @@ pub enum Limit {
     R13 = 4,
     #[doc = "3: TDC conversion saturates and stops after 2^12 periods."]
     R12 = 3,
-    #[doc = "0: No saturation. An additional timer should be used to know if \\[TDC.RESULT.VALUE\\]
-rolled over."]
+    #[doc = "0: No saturation. An additional timer should be used to know if \\[TDC.RESULT.VALUE\\] rolled over."]
     None = 0,
 }
 impl From<Limit> for u8 {
@@ -60,9 +57,7 @@ impl crate::FieldSpec for Limit {
     type Ux = u8;
 }
 impl crate::IsEnum for Limit {}
-#[doc = "Field `LIMIT` reader - Saturation limit. The flag \\[TDC.STAT.SAT\\]
-is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\]
-is given in edges (periods*2). Values not enumerated are not supported"]
+#[doc = "Field `LIMIT` reader - Saturation limit. The flag \\[TDC.STAT.SAT\\] is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\] is given in edges (periods*2). Values not enumerated are not supported"]
 pub type LimitR = crate::FieldReader<Limit>;
 impl LimitR {
     #[doc = "Get enumerated values variant"]
@@ -187,16 +182,13 @@ impl LimitR {
     pub fn is_r12(&self) -> bool {
         *self == Limit::R12
     }
-    #[doc = "No saturation. An additional timer should be used to know if \\[TDC.RESULT.VALUE\\]
-rolled over."]
+    #[doc = "No saturation. An additional timer should be used to know if \\[TDC.RESULT.VALUE\\] rolled over."]
     #[inline(always)]
     pub fn is_none(&self) -> bool {
         *self == Limit::None
     }
 }
-#[doc = "Field `LIMIT` writer - Saturation limit. The flag \\[TDC.STAT.SAT\\]
-is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\]
-is given in edges (periods*2). Values not enumerated are not supported"]
+#[doc = "Field `LIMIT` writer - Saturation limit. The flag \\[TDC.STAT.SAT\\] is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\] is given in edges (periods*2). Values not enumerated are not supported"]
 pub type LimitW<'a, REG> = crate::FieldWriter<'a, REG, 5, Limit>;
 impl<'a, REG> LimitW<'a, REG>
 where
@@ -298,33 +290,27 @@ where
     pub fn r12(self) -> &'a mut crate::W<REG> {
         self.variant(Limit::R12)
     }
-    #[doc = "No saturation. An additional timer should be used to know if \\[TDC.RESULT.VALUE\\]
-rolled over."]
+    #[doc = "No saturation. An additional timer should be used to know if \\[TDC.RESULT.VALUE\\] rolled over."]
     #[inline(always)]
     pub fn none(self) -> &'a mut crate::W<REG> {
         self.variant(Limit::None)
     }
 }
 impl R {
-    #[doc = "Bits 0:4 - Saturation limit. The flag \\[TDC.STAT.SAT\\]
-is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\]
-is given in edges (periods*2). Values not enumerated are not supported"]
+    #[doc = "Bits 0:4 - Saturation limit. The flag \\[TDC.STAT.SAT\\] is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\] is given in edges (periods*2). Values not enumerated are not supported"]
     #[inline(always)]
     pub fn limit(&self) -> LimitR {
         LimitR::new((self.bits & 0x1f) as u8)
     }
 }
 impl W {
-    #[doc = "Bits 0:4 - Saturation limit. The flag \\[TDC.STAT.SAT\\]
-is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\]
-is given in edges (periods*2). Values not enumerated are not supported"]
+    #[doc = "Bits 0:4 - Saturation limit. The flag \\[TDC.STAT.SAT\\] is set when the TDC counter saturates. Note that this value is given in periods, while \\[TDC.RESULT.VALUE\\] is given in edges (periods*2). Values not enumerated are not supported"]
     #[inline(always)]
-    #[must_use]
-    pub fn limit(&mut self) -> LimitW<SatcfgSpec> {
+    pub fn limit(&mut self) -> LimitW<'_, SatcfgSpec> {
         LimitW::new(self, 0)
     }
 }
-#[doc = "Saturation Configuration\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`satcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`satcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Saturation Configuration\n\nYou can [`read`](crate::Reg::read) this register and get [`satcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`satcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SatcfgSpec;
 impl crate::RegisterSpec for SatcfgSpec {
     type Ux = u32;
@@ -334,10 +320,6 @@ impl crate::Readable for SatcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`satcfg::W`](W) writer structure"]
 impl crate::Writable for SatcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SATCFG to value 0"]
-impl crate::Resettable for SatcfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SatcfgSpec {}

@@ -96,7 +96,7 @@ impl R {
         RfemaxrssiValR::new(((self.bits >> 16) & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfemaxrssi_rferssi::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfemaxrssi_rferssi::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RfemaxrssiRferssiSpec;
 impl crate::RegisterSpec for RfemaxrssiRferssiSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for RfemaxrssiRferssiSpec {
 #[doc = "`read()` method returns [`rfemaxrssi_rferssi::R`](R) reader structure"]
 impl crate::Readable for RfemaxrssiRferssiSpec {}
 #[doc = "`reset()` method sets RFEMAXRSSI_RFERSSI to value 0"]
-impl crate::Resettable for RfemaxrssiRferssiSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RfemaxrssiRferssiSpec {}

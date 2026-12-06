@@ -1288,120 +1288,101 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dlyadd(&mut self) -> DlyaddW<Misc1Misc0Spec> {
+    pub fn dlyadd(&mut self) -> DlyaddW<'_, Misc1Misc0Spec> {
         DlyaddW::new(self, 0)
     }
     #[doc = "Bits 2:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dlycanfine(&mut self) -> DlycanfineW<Misc1Misc0Spec> {
+    pub fn dlycanfine(&mut self) -> DlycanfineW<'_, Misc1Misc0Spec> {
         DlycanfineW::new(self, 2)
     }
     #[doc = "Bits 4:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dlycancrs(&mut self) -> DlycancrsW<Misc1Misc0Spec> {
+    pub fn dlycancrs(&mut self) -> DlycancrsW<'_, Misc1Misc0Spec> {
         DlycancrsW::new(self, 4)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dlyphvalid(&mut self) -> DlyphvalidW<Misc1Misc0Spec> {
+    pub fn dlyphvalid(&mut self) -> DlyphvalidW<'_, Misc1Misc0Spec> {
         DlyphvalidW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ckvdenfrc(&mut self) -> CkvdenfrcW<Misc1Misc0Spec> {
+    pub fn ckvdenfrc(&mut self) -> CkvdenfrcW<'_, Misc1Misc0Spec> {
         CkvdenfrcW::new(self, 7)
     }
     #[doc = "Bits 8:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dlysdm(&mut self) -> DlysdmW<Misc1Misc0Spec> {
+    pub fn dlysdm(&mut self) -> DlysdmW<'_, Misc1Misc0Spec> {
         DlysdmW::new(self, 8)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sdmdem(&mut self) -> SdmdemW<Misc1Misc0Spec> {
+    pub fn sdmdem(&mut self) -> SdmdemW<'_, Misc1Misc0Spec> {
         SdmdemW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcmsbcorr(&mut self) -> TdcmsbcorrW<Misc1Misc0Spec> {
+    pub fn tdcmsbcorr(&mut self) -> TdcmsbcorrW<'_, Misc1Misc0Spec> {
         TdcmsbcorrW::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdccalcorr(&mut self) -> TdccalcorrW<Misc1Misc0Spec> {
+    pub fn tdccalcorr(&mut self) -> TdccalcorrW<'_, Misc1Misc0Spec> {
         TdccalcorrW::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phcpt(&mut self) -> PhcptW<Misc1Misc0Spec> {
+    pub fn phcpt(&mut self) -> PhcptW<'_, Misc1Misc0Spec> {
         PhcptW::new(self, 13)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdccalenhcfg(&mut self) -> TdccalenhcfgW<Misc1Misc0Spec> {
+    pub fn tdccalenhcfg(&mut self) -> TdccalenhcfgW<'_, Misc1Misc0Spec> {
         TdccalenhcfgW::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdccalenhctl(&mut self) -> TdccalenhctlW<Misc1Misc0Spec> {
+    pub fn tdccalenhctl(&mut self) -> TdccalenhctlW<'_, Misc1Misc0Spec> {
         TdccalenhctlW::new(self, 15)
     }
     #[doc = "Bits 16:18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sdmoovr(&mut self) -> SdmoovrW<Misc1Misc0Spec> {
+    pub fn sdmoovr(&mut self) -> SdmoovrW<'_, Misc1Misc0Spec> {
         SdmoovrW::new(self, 16)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sdmoovrctl(&mut self) -> SdmoovrctlW<Misc1Misc0Spec> {
+    pub fn sdmoovrctl(&mut self) -> SdmoovrctlW<'_, Misc1Misc0Spec> {
         SdmoovrctlW::new(self, 19)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phinit(&mut self) -> PhinitW<Misc1Misc0Spec> {
+    pub fn phinit(&mut self) -> PhinitW<'_, Misc1Misc0Spec> {
         PhinitW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcinlctl(&mut self) -> TdcinlctlW<Misc1Misc0Spec> {
+    pub fn tdcinlctl(&mut self) -> TdcinlctlW<'_, Misc1Misc0Spec> {
         TdcinlctlW::new(self, 21)
     }
     #[doc = "Bits 22:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcinl(&mut self) -> TdcinlW<Misc1Misc0Spec> {
+    pub fn tdcinl(&mut self) -> TdcinlW<'_, Misc1Misc0Spec> {
         TdcinlW::new(self, 22)
     }
     #[doc = "Bits 28:29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcdemupd(&mut self) -> FcdemupdW<Misc1Misc0Spec> {
+    pub fn fcdemupd(&mut self) -> FcdemupdW<'_, Misc1Misc0Spec> {
         FcdemupdW::new(self, 28)
     }
     #[doc = "Bit 30 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcdemclk(&mut self) -> FcdemclkW<Misc1Misc0Spec> {
+    pub fn fcdemclk(&mut self) -> FcdemclkW<'_, Misc1Misc0Spec> {
         FcdemclkW::new(self, 30)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`misc1_misc0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`misc1_misc0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`misc1_misc0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`misc1_misc0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Misc1Misc0Spec;
 impl crate::RegisterSpec for Misc1Misc0Spec {
     type Ux = u32;
@@ -1411,10 +1392,6 @@ impl crate::Readable for Misc1Misc0Spec {}
 #[doc = "`write(|w| ..)` method takes [`misc1_misc0::W`](W) writer structure"]
 impl crate::Writable for Misc1Misc0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MISC1_MISC0 to value 0"]
-impl crate::Resettable for Misc1Misc0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Misc1Misc0Spec {}

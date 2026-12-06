@@ -878,12 +878,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:6 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
-    #[must_use]
-    pub fn pubid(&mut self) -> PubidW<Cpuirq3selSpec> {
+    pub fn pubid(&mut self) -> PubidW<'_, Cpuirq3selSpec> {
         PubidW::new(self, 0)
     }
 }
-#[doc = "Output Selection for CPU Interrupt CPUIRQ3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq3sel::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cpuirq3sel::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Output Selection for CPU Interrupt CPUIRQ3\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq3sel::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cpuirq3sel::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cpuirq3selSpec;
 impl crate::RegisterSpec for Cpuirq3selSpec {
     type Ux = u32;
@@ -893,10 +892,6 @@ impl crate::Readable for Cpuirq3selSpec {}
 #[doc = "`write(|w| ..)` method takes [`cpuirq3sel::W`](W) writer structure"]
 impl crate::Writable for Cpuirq3selSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CPUIRQ3SEL to value 0"]
-impl crate::Resettable for Cpuirq3selSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Cpuirq3selSpec {}

@@ -37,7 +37,7 @@ impl R {
         IdmaR::new(((self.bits >> 22) & 0x03ff) as u16)
     }
 }
-#[doc = "Extended Description This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Extended Description This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescexSpec;
 impl crate::RegisterSpec for DescexSpec {
     type Ux = u32;

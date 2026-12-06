@@ -9,7 +9,7 @@ impl R {
         DataR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Memory Result Register 0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`memres0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Memory Result Register 0\n\nYou can [`read`](crate::Reg::read) this register and get [`memres0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Memres0Spec;
 impl crate::RegisterSpec for Memres0Spec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for Memres0Spec {
 #[doc = "`read()` method returns [`memres0::R`](R) reader structure"]
 impl crate::Readable for Memres0Spec {}
 #[doc = "`reset()` method sets MEMRES0 to value 0"]
-impl crate::Resettable for Memres0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Memres0Spec {}

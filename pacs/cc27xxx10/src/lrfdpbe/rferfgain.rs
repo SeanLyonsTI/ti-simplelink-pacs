@@ -49,7 +49,7 @@ impl R {
         DbgainR::new((self.bits & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rferfgain::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rferfgain::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RferfgainSpec;
 impl crate::RegisterSpec for RferfgainSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RferfgainSpec {
 #[doc = "`read()` method returns [`rferfgain::R`](R) reader structure"]
 impl crate::Readable for RferfgainSpec {}
 #[doc = "`reset()` method sets RFERFGAIN to value 0"]
-impl crate::Resettable for RferfgainSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RferfgainSpec {}

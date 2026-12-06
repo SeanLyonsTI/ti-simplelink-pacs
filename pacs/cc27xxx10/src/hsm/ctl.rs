@@ -393,48 +393,41 @@ impl R {
 impl W {
     #[doc = "Bit 1 - PKA Abort. Writing 1 to this bit requests PKA Abort, writing 0 has no effect"]
     #[inline(always)]
-    #[must_use]
-    pub fn pkabort(&mut self) -> PkabortW<CtlSpec> {
+    pub fn pkabort(&mut self) -> PkabortW<'_, CtlSpec> {
         PkabortW::new(self, 1)
     }
     #[doc = "Bit 2 - OTP Event Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn otpevten(&mut self) -> OtpevtenW<CtlSpec> {
+    pub fn otpevten(&mut self) -> OtpevtenW<'_, CtlSpec> {
         OtpevtenW::new(self, 2)
     }
     #[doc = "Bit 3 - OTP Event Clear"]
     #[inline(always)]
-    #[must_use]
-    pub fn otpevtclr(&mut self) -> OtpevtclrW<CtlSpec> {
+    pub fn otpevtclr(&mut self) -> OtpevtclrW<'_, CtlSpec> {
         OtpevtclrW::new(self, 3)
     }
     #[doc = "Bit 6 - DMA Firewall Disable"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmafwdis(&mut self) -> DmafwdisW<CtlSpec> {
+    pub fn dmafwdis(&mut self) -> DmafwdisW<'_, CtlSpec> {
         DmafwdisW::new(self, 6)
     }
     #[doc = "Bit 7 - Refresher Marker. Trigger writting refresh marker. This bit is auto cleared when programming is done"]
     #[inline(always)]
-    #[must_use]
-    pub fn refmark(&mut self) -> RefmarkW<CtlSpec> {
+    pub fn refmark(&mut self) -> RefmarkW<'_, CtlSpec> {
         RefmarkW::new(self, 7)
     }
     #[doc = "Bit 30 - CPUID Select. Selects between ROMFW CPUID and Application CPUID"]
     #[inline(always)]
-    #[must_use]
-    pub fn cpuidsel(&mut self) -> CpuidselW<CtlSpec> {
+    pub fn cpuidsel(&mut self) -> CpuidselW<'_, CtlSpec> {
         CpuidselW::new(self, 30)
     }
     #[doc = "Bit 31 - CPUID Lock. Sets sticky '0' lock for CTL.CPUIDSEL"]
     #[inline(always)]
-    #[must_use]
-    pub fn cpuidunlk(&mut self) -> CpuidunlkW<CtlSpec> {
+    pub fn cpuidunlk(&mut self) -> CpuidunlkW<'_, CtlSpec> {
         CpuidunlkW::new(self, 31)
     }
 }
-#[doc = "Control Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control Register\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CtlSpec;
 impl crate::RegisterSpec for CtlSpec {
     type Ux = u32;
@@ -444,8 +437,6 @@ impl crate::Readable for CtlSpec {}
 #[doc = "`write(|w| ..)` method takes [`ctl::W`](W) writer structure"]
 impl crate::Writable for CtlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL to value 0x8000_0000"]
 impl crate::Resettable for CtlSpec {

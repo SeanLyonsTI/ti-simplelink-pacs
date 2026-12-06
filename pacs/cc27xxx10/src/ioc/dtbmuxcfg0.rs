@@ -631,54 +631,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Select bits for DTBL0 first mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl0sel0(&mut self) -> Dtbl0sel0W<Dtbmuxcfg0Spec> {
+    pub fn dtbl0sel0(&mut self) -> Dtbl0sel0W<'_, Dtbmuxcfg0Spec> {
         Dtbl0sel0W::new(self, 0)
     }
     #[doc = "Bits 4:5 - Select bits for DTBL0 second mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl0sel1(&mut self) -> Dtbl0sel1W<Dtbmuxcfg0Spec> {
+    pub fn dtbl0sel1(&mut self) -> Dtbl0sel1W<'_, Dtbmuxcfg0Spec> {
         Dtbl0sel1W::new(self, 4)
     }
     #[doc = "Bits 8:9 - Select bits for DTBL0 third mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl0sel2(&mut self) -> Dtbl0sel2W<Dtbmuxcfg0Spec> {
+    pub fn dtbl0sel2(&mut self) -> Dtbl0sel2W<'_, Dtbmuxcfg0Spec> {
         Dtbl0sel2W::new(self, 8)
     }
     #[doc = "Bits 12:13 - Select bits for DTBL0 fourth mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl0sel3(&mut self) -> Dtbl0sel3W<Dtbmuxcfg0Spec> {
+    pub fn dtbl0sel3(&mut self) -> Dtbl0sel3W<'_, Dtbmuxcfg0Spec> {
         Dtbl0sel3W::new(self, 12)
     }
     #[doc = "Bits 16:17 - Select bits for DTBL1 first mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl1sel0(&mut self) -> Dtbl1sel0W<Dtbmuxcfg0Spec> {
+    pub fn dtbl1sel0(&mut self) -> Dtbl1sel0W<'_, Dtbmuxcfg0Spec> {
         Dtbl1sel0W::new(self, 16)
     }
     #[doc = "Bits 20:21 - Select bits for DTBL1 second mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl1sel1(&mut self) -> Dtbl1sel1W<Dtbmuxcfg0Spec> {
+    pub fn dtbl1sel1(&mut self) -> Dtbl1sel1W<'_, Dtbmuxcfg0Spec> {
         Dtbl1sel1W::new(self, 20)
     }
     #[doc = "Bits 24:25 - Select bits for DTBL1 third mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl1sel2(&mut self) -> Dtbl1sel2W<Dtbmuxcfg0Spec> {
+    pub fn dtbl1sel2(&mut self) -> Dtbl1sel2W<'_, Dtbmuxcfg0Spec> {
         Dtbl1sel2W::new(self, 24)
     }
     #[doc = "Bits 28:29 - Select bits for DTBL1 fourth mux"]
     #[inline(always)]
-    #[must_use]
-    pub fn dtbl1sel3(&mut self) -> Dtbl1sel3W<Dtbmuxcfg0Spec> {
+    pub fn dtbl1sel3(&mut self) -> Dtbl1sel3W<'_, Dtbmuxcfg0Spec> {
         Dtbl1sel3W::new(self, 28)
     }
 }
-#[doc = "DTB mux configuration 0 register. This register is used to configure DTB level 0 and level 1 mux layers.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbmuxcfg0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtbmuxcfg0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DTB mux configuration 0 register. This register is used to configure DTB level 0 and level 1 mux layers.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbmuxcfg0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtbmuxcfg0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dtbmuxcfg0Spec;
 impl crate::RegisterSpec for Dtbmuxcfg0Spec {
     type Ux = u32;
@@ -688,8 +680,6 @@ impl crate::Readable for Dtbmuxcfg0Spec {}
 #[doc = "`write(|w| ..)` method takes [`dtbmuxcfg0::W`](W) writer structure"]
 impl crate::Writable for Dtbmuxcfg0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DTBMUXCFG0 to value 0x2222_2222"]
 impl crate::Resettable for Dtbmuxcfg0Spec {

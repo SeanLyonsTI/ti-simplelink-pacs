@@ -248,7 +248,7 @@ impl R {
         B1bsyR::new(((self.bits >> 5) & 1) != 0)
     }
 }
-#[doc = "Flash Status. This register is used to indicate status of flash.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`flbsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Flash Status. This register is used to indicate status of flash.\n\nYou can [`read`](crate::Reg::read) this register and get [`flbsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FlbstaSpec;
 impl crate::RegisterSpec for FlbstaSpec {
     type Ux = u32;
@@ -256,6 +256,4 @@ impl crate::RegisterSpec for FlbstaSpec {
 #[doc = "`read()` method returns [`flbsta::R`](R) reader structure"]
 impl crate::Readable for FlbstaSpec {}
 #[doc = "`reset()` method sets FLBSTA to value 0"]
-impl crate::Resettable for FlbstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FlbstaSpec {}

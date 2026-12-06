@@ -217,30 +217,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Used to enable and configure temperature sensor module. Setting the value to 0x3 will disable the temperature sensor."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel(&mut self) -> SelW<TsenscfgSpec> {
+    pub fn sel(&mut self) -> SelW<'_, TsenscfgSpec> {
         SelW::new(self, 0)
     }
     #[doc = "Bits 8:10 - Spare bits"]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<TsenscfgSpec> {
+    pub fn spare(&mut self) -> SpareW<'_, TsenscfgSpec> {
         SpareW::new(self, 8)
     }
     #[doc = "Bit 11 - This is the enable bit for the second temperature sensor in AUX."]
     #[inline(always)]
-    #[must_use]
-    pub fn tsens2en(&mut self) -> Tsens2enW<TsenscfgSpec> {
+    pub fn tsens2en(&mut self) -> Tsens2enW<'_, TsenscfgSpec> {
         Tsens2enW::new(self, 11)
     }
     #[doc = "Bits 26:31 - Spare bits"]
     #[inline(always)]
-    #[must_use]
-    pub fn spare1(&mut self) -> Spare1W<TsenscfgSpec> {
+    pub fn spare1(&mut self) -> Spare1W<'_, TsenscfgSpec> {
         Spare1W::new(self, 26)
     }
 }
-#[doc = "TSENSE Configuration This register is used to configure temperature sensor module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tsenscfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tsenscfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "TSENSE Configuration This register is used to configure temperature sensor module.\n\nYou can [`read`](crate::Reg::read) this register and get [`tsenscfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tsenscfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TsenscfgSpec;
 impl crate::RegisterSpec for TsenscfgSpec {
     type Ux = u32;
@@ -250,10 +246,6 @@ impl crate::Readable for TsenscfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`tsenscfg::W`](W) writer structure"]
 impl crate::Writable for TsenscfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TSENSCFG to value 0"]
-impl crate::Resettable for TsenscfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TsenscfgSpec {}

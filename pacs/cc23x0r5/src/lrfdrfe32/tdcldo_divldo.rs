@@ -1015,102 +1015,86 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_ctl(&mut self) -> DivldoCtlW<TdcldoDivldoSpec> {
+    pub fn divldo_ctl(&mut self) -> DivldoCtlW<'_, TdcldoDivldoSpec> {
         DivldoCtlW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_bypass(&mut self) -> DivldoBypassW<TdcldoDivldoSpec> {
+    pub fn divldo_bypass(&mut self) -> DivldoBypassW<'_, TdcldoDivldoSpec> {
         DivldoBypassW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_mode(&mut self) -> DivldoModeW<TdcldoDivldoSpec> {
+    pub fn divldo_mode(&mut self) -> DivldoModeW<'_, TdcldoDivldoSpec> {
         DivldoModeW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_spare3(&mut self) -> DivldoSpare3W<TdcldoDivldoSpec> {
+    pub fn divldo_spare3(&mut self) -> DivldoSpare3W<'_, TdcldoDivldoSpec> {
         DivldoSpare3W::new(self, 3)
     }
     #[doc = "Bits 4:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_tmux(&mut self) -> DivldoTmuxW<TdcldoDivldoSpec> {
+    pub fn divldo_tmux(&mut self) -> DivldoTmuxW<'_, TdcldoDivldoSpec> {
         DivldoTmuxW::new(self, 4)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_itst(&mut self) -> DivldoItstW<TdcldoDivldoSpec> {
+    pub fn divldo_itst(&mut self) -> DivldoItstW<'_, TdcldoDivldoSpec> {
         DivldoItstW::new(self, 7)
     }
     #[doc = "Bits 8:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_vouttrim(&mut self) -> DivldoVouttrimW<TdcldoDivldoSpec> {
+    pub fn divldo_vouttrim(&mut self) -> DivldoVouttrimW<'_, TdcldoDivldoSpec> {
         DivldoVouttrimW::new(self, 8)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divldo_spare15(&mut self) -> DivldoSpare15W<TdcldoDivldoSpec> {
+    pub fn divldo_spare15(&mut self) -> DivldoSpare15W<'_, TdcldoDivldoSpec> {
         DivldoSpare15W::new(self, 15)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_ctl(&mut self) -> TdcldoCtlW<TdcldoDivldoSpec> {
+    pub fn tdcldo_ctl(&mut self) -> TdcldoCtlW<'_, TdcldoDivldoSpec> {
         TdcldoCtlW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_bypass(&mut self) -> TdcldoBypassW<TdcldoDivldoSpec> {
+    pub fn tdcldo_bypass(&mut self) -> TdcldoBypassW<'_, TdcldoDivldoSpec> {
         TdcldoBypassW::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_mode(&mut self) -> TdcldoModeW<TdcldoDivldoSpec> {
+    pub fn tdcldo_mode(&mut self) -> TdcldoModeW<'_, TdcldoDivldoSpec> {
         TdcldoModeW::new(self, 18)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_pdsel(&mut self) -> TdcldoPdselW<TdcldoDivldoSpec> {
+    pub fn tdcldo_pdsel(&mut self) -> TdcldoPdselW<'_, TdcldoDivldoSpec> {
         TdcldoPdselW::new(self, 19)
     }
     #[doc = "Bits 20:22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_tmux(&mut self) -> TdcldoTmuxW<TdcldoDivldoSpec> {
+    pub fn tdcldo_tmux(&mut self) -> TdcldoTmuxW<'_, TdcldoDivldoSpec> {
         TdcldoTmuxW::new(self, 20)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_itestbufctl(&mut self) -> TdcldoItestbufctlW<TdcldoDivldoSpec> {
+    pub fn tdcldo_itestbufctl(&mut self) -> TdcldoItestbufctlW<'_, TdcldoDivldoSpec> {
         TdcldoItestbufctlW::new(self, 23)
     }
     #[doc = "Bits 24:30 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_vouttrim(&mut self) -> TdcldoVouttrimW<TdcldoDivldoSpec> {
+    pub fn tdcldo_vouttrim(&mut self) -> TdcldoVouttrimW<'_, TdcldoDivldoSpec> {
         TdcldoVouttrimW::new(self, 24)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcldo_itestctl(&mut self) -> TdcldoItestctlW<TdcldoDivldoSpec> {
+    pub fn tdcldo_itestctl(&mut self) -> TdcldoItestctlW<'_, TdcldoDivldoSpec> {
         TdcldoItestctlW::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcldo_divldo::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tdcldo_divldo::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tdcldo_divldo::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tdcldo_divldo::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TdcldoDivldoSpec;
 impl crate::RegisterSpec for TdcldoDivldoSpec {
     type Ux = u32;
@@ -1120,10 +1104,6 @@ impl crate::Readable for TdcldoDivldoSpec {}
 #[doc = "`write(|w| ..)` method takes [`tdcldo_divldo::W`](W) writer structure"]
 impl crate::Writable for TdcldoDivldoSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TDCLDO_DIVLDO to value 0"]
-impl crate::Resettable for TdcldoDivldoSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TdcldoDivldoSpec {}

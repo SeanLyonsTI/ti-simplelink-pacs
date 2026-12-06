@@ -65,12 +65,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bank(&mut self) -> BankW<FwsrcSpec> {
+    pub fn bank(&mut self) -> BankW<'_, FwsrcSpec> {
         BankW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fwsrc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fwsrc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fwsrc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fwsrc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FwsrcSpec;
 impl crate::RegisterSpec for FwsrcSpec {
     type Ux = u32;
@@ -80,10 +79,6 @@ impl crate::Readable for FwsrcSpec {}
 #[doc = "`write(|w| ..)` method takes [`fwsrc::W`](W) writer structure"]
 impl crate::Writable for FwsrcSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FWSRC to value 0"]
-impl crate::Resettable for FwsrcSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FwsrcSpec {}

@@ -251,54 +251,46 @@ where
 impl W {
     #[doc = "Bit 0 - Sets MCAN Interrupt Line 0 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn intl0(&mut self) -> Intl0W<Iset1Spec> {
+    pub fn intl0(&mut self) -> Intl0W<'_, Iset1Spec> {
         Intl0W::new(self, 0)
     }
     #[doc = "Bit 1 - Sets MCAN Interrupt Line 1 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn intl1(&mut self) -> Intl1W<Iset1Spec> {
+    pub fn intl1(&mut self) -> Intl1W<'_, Iset1Spec> {
         Intl1W::new(self, 1)
     }
     #[doc = "Bit 2 - Sets Message RAM SEC interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn sec(&mut self) -> SecW<Iset1Spec> {
+    pub fn sec(&mut self) -> SecW<'_, Iset1Spec> {
         SecW::new(self, 2)
     }
     #[doc = "Bit 3 - Sets Message RAM DED interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn ded(&mut self) -> DedW<Iset1Spec> {
+    pub fn ded(&mut self) -> DedW<'_, Iset1Spec> {
         DedW::new(self, 3)
     }
     #[doc = "Bit 4 - Sets External Time stamp counter Overflow interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn ext_ts_or_wake(&mut self) -> ExtTsOrWakeW<Iset1Spec> {
+    pub fn ext_ts_or_wake(&mut self) -> ExtTsOrWakeW<'_, Iset1Spec> {
         ExtTsOrWakeW::new(self, 4)
     }
     #[doc = "Bit 5 - Sets Filter event 2 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn fe2(&mut self) -> Fe2W<Iset1Spec> {
+    pub fn fe2(&mut self) -> Fe2W<'_, Iset1Spec> {
         Fe2W::new(self, 5)
     }
     #[doc = "Bit 6 - Sets DMA DONE for DMA channel 0 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_done0(&mut self) -> DmaDone0W<Iset1Spec> {
+    pub fn dma_done0(&mut self) -> DmaDone0W<'_, Iset1Spec> {
         DmaDone0W::new(self, 6)
     }
     #[doc = "Bit 7 - Sets DMA DONE for DMA channel 1 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_done1(&mut self) -> DmaDone1W<Iset1Spec> {
+    pub fn dma_done1(&mut self) -> DmaDone1W<'_, Iset1Spec> {
         DmaDone1W::new(self, 7)
     }
 }
-#[doc = "Interrupt set. Allows interrupts to be set by software (useful in diagnostics and safety checks). Writing a 1 to a bit in ISET0 will set the event and therefore the related RIS bit also gets set. If the interrupt is enabled through the mask, then the corresponding MIS bit is also set.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt set. Allows interrupts to be set by software (useful in diagnostics and safety checks). Writing a 1 to a bit in ISET0 will set the event and therefore the related RIS bit also gets set. If the interrupt is enabled through the mask, then the corresponding MIS bit is also set.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Iset1Spec;
 impl crate::RegisterSpec for Iset1Spec {
     type Ux = u32;
@@ -306,10 +298,6 @@ impl crate::RegisterSpec for Iset1Spec {
 #[doc = "`write(|w| ..)` method takes [`iset1::W`](W) writer structure"]
 impl crate::Writable for Iset1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET1 to value 0"]
-impl crate::Resettable for Iset1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Iset1Spec {}

@@ -140,9 +140,7 @@ where
         self.variant(Mode::Dis)
     }
 }
-#[doc = "Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
-channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
-is configured to a compare action.\n\nValue on reset: 0"]
+#[doc = "Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\] channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\] is configured to a compare action.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Cmpdir {
@@ -163,9 +161,7 @@ impl crate::FieldSpec for Cmpdir {
     type Ux = u8;
 }
 impl crate::IsEnum for Cmpdir {}
-#[doc = "Field `CMPDIR` reader - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
-channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
-is configured to a compare action."]
+#[doc = "Field `CMPDIR` reader - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\] channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\] is configured to a compare action."]
 pub type CmpdirR = crate::FieldReader<Cmpdir>;
 impl CmpdirR {
     #[doc = "Get enumerated values variant"]
@@ -194,9 +190,7 @@ impl CmpdirR {
         *self == Cmpdir::Both
     }
 }
-#[doc = "Field `CMPDIR` writer - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
-channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
-is configured to a compare action."]
+#[doc = "Field `CMPDIR` writer - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\] channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\] is configured to a compare action."]
 pub type CmpdirW<'a, REG> = crate::FieldWriter<'a, REG, 2, Cmpdir>;
 impl<'a, REG> CmpdirW<'a, REG>
 where
@@ -371,9 +365,7 @@ impl R {
     pub fn mode(&self) -> ModeR {
         ModeR::new((self.bits & 7) as u8)
     }
-    #[doc = "Bits 3:4 - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
-channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
-is configured to a compare action."]
+    #[doc = "Bits 3:4 - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\] channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\] is configured to a compare action."]
     #[inline(always)]
     pub fn cmpdir(&self) -> CmpdirR {
         CmpdirR::new(((self.bits >> 3) & 3) as u8)
@@ -387,44 +379,36 @@ is configured to a compare action."]
 impl W {
     #[doc = "Bits 0:2 - Timer mode control The CNTR restarts from 0 when MODE is written to UP_ONCE, UP_PER, UPDWN_PER, QDEC, SYNC_UP_ONCE, SYNC_UP_PER or SYNC_UPDWN_PER. When writing MODE all internally queued updates to the channels and TGT is cleared. When configuring the timer, MODE should be the last thing to configure. If changing timer configuration after MODE has been set is necessary, instructions, if any, given in the configuration registers should be followed. See for example C0CFG."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode(&mut self) -> ModeW<CtlSpec> {
+    pub fn mode(&mut self) -> ModeW<'_, CtlSpec> {
         ModeW::new(self, 0)
     }
-    #[doc = "Bits 3:4 - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\]
-channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\]
-is configured to a compare action."]
+    #[doc = "Bits 3:4 - Compare direction. This bit field controls the direction the counter must have in order to set the \\[RIS.CnCC\\] channel interrupts. This bitfield is only relevant if \\[CnCFG.CCACT\\] is configured to a compare action."]
     #[inline(always)]
-    #[must_use]
-    pub fn cmpdir(&mut self) -> CmpdirW<CtlSpec> {
+    pub fn cmpdir(&mut self) -> CmpdirW<'_, CtlSpec> {
         CmpdirW::new(self, 3)
     }
     #[doc = "Bit 5 - Interrupt Phase. This bit field controls when the RIS.TGT and RIS.ZERO interrupts are set."]
     #[inline(always)]
-    #[must_use]
-    pub fn intp(&mut self) -> IntpW<CtlSpec> {
+    pub fn intp(&mut self) -> IntpW<'_, CtlSpec> {
         IntpW::new(self, 5)
     }
     #[doc = "Bit 8 - Channel 0 reset."]
     #[inline(always)]
-    #[must_use]
-    pub fn c0rst(&mut self) -> C0rstW<CtlSpec> {
+    pub fn c0rst(&mut self) -> C0rstW<'_, CtlSpec> {
         C0rstW::new(self, 8)
     }
     #[doc = "Bit 9 - Channel 1 reset."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1rst(&mut self) -> C1rstW<CtlSpec> {
+    pub fn c1rst(&mut self) -> C1rstW<'_, CtlSpec> {
         C1rstW::new(self, 9)
     }
     #[doc = "Bit 10 - Channel 2 reset."]
     #[inline(always)]
-    #[must_use]
-    pub fn c2rst(&mut self) -> C2rstW<CtlSpec> {
+    pub fn c2rst(&mut self) -> C2rstW<'_, CtlSpec> {
         C2rstW::new(self, 10)
     }
 }
-#[doc = "Timer Control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Timer Control\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CtlSpec;
 impl crate::RegisterSpec for CtlSpec {
     type Ux = u32;
@@ -434,10 +418,6 @@ impl crate::Readable for CtlSpec {}
 #[doc = "`write(|w| ..)` method takes [`ctl::W`](W) writer structure"]
 impl crate::Writable for CtlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL to value 0"]
-impl crate::Resettable for CtlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CtlSpec {}

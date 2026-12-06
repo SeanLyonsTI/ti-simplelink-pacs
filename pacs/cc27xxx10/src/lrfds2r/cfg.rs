@@ -292,30 +292,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<CfgSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, CfgSpec> {
         CtlW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel(&mut self) -> SelW<CfgSpec> {
+    pub fn sel(&mut self) -> SelW<'_, CfgSpec> {
         SelW::new(self, 1)
     }
     #[doc = "Bits 3:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trigmode(&mut self) -> TrigmodeW<CfgSpec> {
+    pub fn trigmode(&mut self) -> TrigmodeW<'_, CfgSpec> {
         TrigmodeW::new(self, 3)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn last0(&mut self) -> Last0W<CfgSpec> {
+    pub fn last0(&mut self) -> Last0W<'_, CfgSpec> {
         Last0W::new(self, 5)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`cfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CfgSpec;
 impl crate::RegisterSpec for CfgSpec {
     type Ux = u32;
@@ -325,10 +321,6 @@ impl crate::Readable for CfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`cfg::W`](W) writer structure"]
 impl crate::Writable for CfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CFG to value 0"]
-impl crate::Resettable for CfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CfgSpec {}

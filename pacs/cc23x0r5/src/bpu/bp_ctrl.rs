@@ -74,18 +74,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Breakpoint unit enable bit. DBGRESETn clears the ENABLE bit."]
     #[inline(always)]
-    #[must_use]
-    pub fn enable(&mut self) -> EnableW<BpCtrlSpec> {
+    pub fn enable(&mut self) -> EnableW<'_, BpCtrlSpec> {
         EnableW::new(self, 0)
     }
     #[doc = "Bit 1 - Key field. To write to the Breakpoint Control Register, you must write a 1 to this write-only bit. This bit reads as zero."]
     #[inline(always)]
-    #[must_use]
-    pub fn key(&mut self) -> KeyW<BpCtrlSpec> {
+    pub fn key(&mut self) -> KeyW<'_, BpCtrlSpec> {
         KeyW::new(self, 1)
     }
 }
-#[doc = "Breakpoint Control Register Use the Breakpoint Control Register to enable the Breakpoint block\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bp_ctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bp_ctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Breakpoint Control Register Use the Breakpoint Control Register to enable the Breakpoint block\n\nYou can [`read`](crate::Reg::read) this register and get [`bp_ctrl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`bp_ctrl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BpCtrlSpec;
 impl crate::RegisterSpec for BpCtrlSpec {
     type Ux = u32;
@@ -95,8 +93,6 @@ impl crate::Readable for BpCtrlSpec {}
 #[doc = "`write(|w| ..)` method takes [`bp_ctrl::W`](W) writer structure"]
 impl crate::Writable for BpCtrlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets BP_CTRL to value 0x40"]
 impl crate::Resettable for BpCtrlSpec {

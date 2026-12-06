@@ -297,36 +297,31 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Mailbox 1 Free Interrupt Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1free(&mut self) -> Mb1freeW<AicenSpec> {
+    pub fn mb1free(&mut self) -> Mb1freeW<'_, AicenSpec> {
         Mb1freeW::new(self, 0)
     }
     #[doc = "Bit 1 - Mailbox 1 Token done Interrupt Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1done(&mut self) -> Mb1doneW<AicenSpec> {
+    pub fn mb1done(&mut self) -> Mb1doneW<'_, AicenSpec> {
         Mb1doneW::new(self, 1)
     }
     #[doc = "Bit 2 - Mailbox 2 Free Interrupt Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2free(&mut self) -> Mb2freeW<AicenSpec> {
+    pub fn mb2free(&mut self) -> Mb2freeW<'_, AicenSpec> {
         Mb2freeW::new(self, 2)
     }
     #[doc = "Bit 3 - Mailbox 2 Token Done Interrupt Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2done(&mut self) -> Mb2doneW<AicenSpec> {
+    pub fn mb2done(&mut self) -> Mb2doneW<'_, AicenSpec> {
         Mb2doneW::new(self, 3)
     }
     #[doc = "Bit 4 - Mailbox Linkable Interrupt Enable. Indicates one or more mailbox can be linked"]
     #[inline(always)]
-    #[must_use]
-    pub fn mblnkabl(&mut self) -> MblnkablW<AicenSpec> {
+    pub fn mblnkabl(&mut self) -> MblnkablW<'_, AicenSpec> {
         MblnkablW::new(self, 4)
     }
 }
-#[doc = "AIC Enable Control Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aicen::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`aicen::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AIC Enable Control Register\n\nYou can [`read`](crate::Reg::read) this register and get [`aicen::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`aicen::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AicenSpec;
 impl crate::RegisterSpec for AicenSpec {
     type Ux = u32;
@@ -336,10 +331,6 @@ impl crate::Readable for AicenSpec {}
 #[doc = "`write(|w| ..)` method takes [`aicen::W`](W) writer structure"]
 impl crate::Writable for AicenSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AICEN to value 0"]
-impl crate::Resettable for AicenSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AicenSpec {}

@@ -49,7 +49,7 @@ impl R {
         ValmsbR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`quotienth::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`quotienth::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct QuotienthSpec;
 impl crate::RegisterSpec for QuotienthSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for QuotienthSpec {
 #[doc = "`read()` method returns [`quotienth::R`](R) reader structure"]
 impl crate::Readable for QuotienthSpec {}
 #[doc = "`reset()` method sets QUOTIENTH to value 0"]
-impl crate::Resettable for QuotienthSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for QuotienthSpec {}

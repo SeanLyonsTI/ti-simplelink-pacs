@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdccal::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tdccal::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TdccalSpec;
 impl crate::RegisterSpec for TdccalSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for TdccalSpec {
 #[doc = "`read()` method returns [`tdccal::R`](R) reader structure"]
 impl crate::Readable for TdccalSpec {}
 #[doc = "`reset()` method sets TDCCAL to value 0"]
-impl crate::Resettable for TdccalSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TdccalSpec {}

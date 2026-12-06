@@ -372,7 +372,7 @@ impl R {
         SddetR::new(((self.bits >> 17) & 1) != 0)
     }
 }
-#[doc = "Reset Status. This register contains the reset source and SHUTDOWN wakeup source for the system. Check WUSTA.SRC first to ensure that wakeup from STANDBY is not set. The capture feature is not rearmed until all of the possible reset sources have been released and the result has been copied to this register. During the copy and rearm process it is one 24MHz period in which an eventual new system reset will be reported as Power on reset regardless of the root cause.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rststa::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Reset Status. This register contains the reset source and SHUTDOWN wakeup source for the system. Check WUSTA.SRC first to ensure that wakeup from STANDBY is not set. The capture feature is not rearmed until all of the possible reset sources have been released and the result has been copied to this register. During the copy and rearm process it is one 24MHz period in which an eventual new system reset will be reported as Power on reset regardless of the root cause.\n\nYou can [`read`](crate::Reg::read) this register and get [`rststa::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RststaSpec;
 impl crate::RegisterSpec for RststaSpec {
     type Ux = u32;
@@ -380,6 +380,4 @@ impl crate::RegisterSpec for RststaSpec {
 #[doc = "`read()` method returns [`rststa::R`](R) reader structure"]
 impl crate::Readable for RststaSpec {}
 #[doc = "`reset()` method sets RSTSTA to value 0"]
-impl crate::Resettable for RststaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RststaSpec {}

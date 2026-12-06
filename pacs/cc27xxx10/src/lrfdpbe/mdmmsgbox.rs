@@ -49,7 +49,7 @@ impl R {
         ValueR::new((self.bits & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mdmmsgbox::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mdmmsgbox::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MdmmsgboxSpec;
 impl crate::RegisterSpec for MdmmsgboxSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for MdmmsgboxSpec {
 #[doc = "`read()` method returns [`mdmmsgbox::R`](R) reader structure"]
 impl crate::Readable for MdmmsgboxSpec {}
 #[doc = "`reset()` method sets MDMMSGBOX to value 0"]
-impl crate::Resettable for MdmmsgboxSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MdmmsgboxSpec {}

@@ -9,7 +9,7 @@ impl R {
         GskcntR::new((self.bits & 0x01ff) as u16)
     }
 }
-#[doc = "This register identifies the peripheral and its exact version. This register is strictly read-only. Any write to this register will trigger chip reset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register identifies the peripheral and its exact version. This register is strictly read-only. Any write to this register will trigger chip reset.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescexSpec;
 impl crate::RegisterSpec for DescexSpec {
     type Ux = u32;

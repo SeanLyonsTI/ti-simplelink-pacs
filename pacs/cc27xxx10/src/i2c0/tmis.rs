@@ -125,7 +125,7 @@ impl R {
         StopmisR::new(((self.bits >> 2) & 1) != 0)
     }
 }
-#[doc = "Target Masked Interrupt Status This register shows which interrupt is active (based on result from TRIS and TIMR registers).\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmis::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Target Masked Interrupt Status This register shows which interrupt is active (based on result from TRIS and TIMR registers).\n\nYou can [`read`](crate::Reg::read) this register and get [`tmis::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TmisSpec;
 impl crate::RegisterSpec for TmisSpec {
     type Ux = u32;
@@ -133,6 +133,4 @@ impl crate::RegisterSpec for TmisSpec {
 #[doc = "`read()` method returns [`tmis::R`](R) reader structure"]
 impl crate::Readable for TmisSpec {}
 #[doc = "`reset()` method sets TMIS to value 0"]
-impl crate::Resettable for TmisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TmisSpec {}

@@ -159,7 +159,7 @@ impl R {
         BankidR::new(((self.bits >> 21) & 0x1f) as u8)
     }
 }
-#[doc = "Current Address Counter Value Read only register giving read access to the state machine current address. A bank id, region id and address are stored in this register and are incremented as necessary during execution of a command.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stataddr::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Current Address Counter Value Read only register giving read access to the state machine current address. A bank id, region id and address are stored in this register and are incremented as necessary during execution of a command.\n\nYou can [`read`](crate::Reg::read) this register and get [`stataddr::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StataddrSpec;
 impl crate::RegisterSpec for StataddrSpec {
     type Ux = u32;

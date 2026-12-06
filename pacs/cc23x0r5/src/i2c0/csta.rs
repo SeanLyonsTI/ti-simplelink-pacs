@@ -289,7 +289,7 @@ impl R {
         BusbsyR::new(((self.bits >> 6) & 1) != 0)
     }
 }
-#[doc = "Controller status This register functions as a controller status register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`csta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Controller status This register functions as a controller status register\n\nYou can [`read`](crate::Reg::read) this register and get [`csta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CstaSpec;
 impl crate::RegisterSpec for CstaSpec {
     type Ux = u32;

@@ -355,42 +355,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Systimer channel 0 event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev0(&mut self) -> Ev0W<ImaskSpec> {
+    pub fn ev0(&mut self) -> Ev0W<'_, ImaskSpec> {
         Ev0W::new(self, 0)
     }
     #[doc = "Bit 1 - Systimer channel 1 event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev1(&mut self) -> Ev1W<ImaskSpec> {
+    pub fn ev1(&mut self) -> Ev1W<'_, ImaskSpec> {
         Ev1W::new(self, 1)
     }
     #[doc = "Bit 2 - Systimer channel 2 event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev2(&mut self) -> Ev2W<ImaskSpec> {
+    pub fn ev2(&mut self) -> Ev2W<'_, ImaskSpec> {
         Ev2W::new(self, 2)
     }
     #[doc = "Bit 3 - Systimer channel 3 event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev3(&mut self) -> Ev3W<ImaskSpec> {
+    pub fn ev3(&mut self) -> Ev3W<'_, ImaskSpec> {
         Ev3W::new(self, 3)
     }
     #[doc = "Bit 4 - Systimer channel 4 event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev4(&mut self) -> Ev4W<ImaskSpec> {
+    pub fn ev4(&mut self) -> Ev4W<'_, ImaskSpec> {
         Ev4W::new(self, 4)
     }
     #[doc = "Bit 5 - Systimer counter overflow event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ovfl(&mut self) -> OvflW<ImaskSpec> {
+    pub fn ovfl(&mut self) -> OvflW<'_, ImaskSpec> {
         OvflW::new(self, 5)
     }
 }
-#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`imask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImaskSpec;
 impl crate::RegisterSpec for ImaskSpec {
     type Ux = u32;
@@ -400,10 +394,6 @@ impl crate::Readable for ImaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`imask::W`](W) writer structure"]
 impl crate::Writable for ImaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK to value 0"]
-impl crate::Resettable for ImaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImaskSpec {}

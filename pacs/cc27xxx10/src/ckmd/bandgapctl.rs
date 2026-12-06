@@ -52,36 +52,31 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn refen(&mut self) -> RefenW<BandgapctlSpec> {
+    pub fn refen(&mut self) -> RefenW<'_, BandgapctlSpec> {
         RefenW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vddrrefen(&mut self) -> VddrrefenW<BandgapctlSpec> {
+    pub fn vddrrefen(&mut self) -> VddrrefenW<'_, BandgapctlSpec> {
         VddrrefenW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vbgaprefen(&mut self) -> VbgaprefenW<BandgapctlSpec> {
+    pub fn vbgaprefen(&mut self) -> VbgaprefenW<'_, BandgapctlSpec> {
         VbgaprefenW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vbgapbyp(&mut self) -> VbgapbypW<BandgapctlSpec> {
+    pub fn vbgapbyp(&mut self) -> VbgapbypW<'_, BandgapctlSpec> {
         VbgapbypW::new(self, 3)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bgovr(&mut self) -> BgovrW<BandgapctlSpec> {
+    pub fn bgovr(&mut self) -> BgovrW<'_, BandgapctlSpec> {
         BgovrW::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bandgapctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bandgapctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`bandgapctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`bandgapctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BandgapctlSpec;
 impl crate::RegisterSpec for BandgapctlSpec {
     type Ux = u32;
@@ -91,10 +86,6 @@ impl crate::Readable for BandgapctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`bandgapctl::W`](W) writer structure"]
 impl crate::Writable for BandgapctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets BANDGAPCTL to value 0"]
-impl crate::Resettable for BandgapctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for BandgapctlSpec {}

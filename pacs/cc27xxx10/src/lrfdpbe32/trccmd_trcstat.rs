@@ -137,7 +137,7 @@ impl R {
         ParcntR::new(((self.bits >> 24) & 3) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trccmd_trcstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`trccmd_trcstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TrccmdTrcstatSpec;
 impl crate::RegisterSpec for TrccmdTrcstatSpec {
     type Ux = u32;
@@ -145,6 +145,4 @@ impl crate::RegisterSpec for TrccmdTrcstatSpec {
 #[doc = "`read()` method returns [`trccmd_trcstat::R`](R) reader structure"]
 impl crate::Readable for TrccmdTrcstatSpec {}
 #[doc = "`reset()` method sets TRCCMD_TRCSTAT to value 0"]
-impl crate::Resettable for TrccmdTrcstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TrccmdTrcstatSpec {}

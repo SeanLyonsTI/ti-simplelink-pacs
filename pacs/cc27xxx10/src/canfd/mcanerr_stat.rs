@@ -9,7 +9,7 @@ impl R {
         NumRamsR::new((self.bits & 0x07ff) as u16)
     }
 }
-#[doc = "MCAN Error Misc Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanerr_stat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Error Misc Status\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanerr_stat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanerrStatSpec;
 impl crate::RegisterSpec for McanerrStatSpec {
     type Ux = u32;

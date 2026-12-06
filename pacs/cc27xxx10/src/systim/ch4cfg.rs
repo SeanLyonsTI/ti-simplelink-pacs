@@ -201,24 +201,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Decides the channel mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode(&mut self) -> ModeW<Ch4cfgSpec> {
+    pub fn mode(&mut self) -> ModeW<'_, Ch4cfgSpec> {
         ModeW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function"]
     #[inline(always)]
-    #[must_use]
-    pub fn inp(&mut self) -> InpW<Ch4cfgSpec> {
+    pub fn inp(&mut self) -> InpW<'_, Ch4cfgSpec> {
         InpW::new(self, 1)
     }
     #[doc = "Bit 3 - When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in one shot capture mode. Rearm is only valid for capture mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn rearm(&mut self) -> RearmW<Ch4cfgSpec> {
+    pub fn rearm(&mut self) -> RearmW<'_, Ch4cfgSpec> {
         RearmW::new(self, 3)
     }
 }
-#[doc = "Systimer channel 4 configuration. This channel works in 250ns based capture and compare operations.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ch4cfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ch4cfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Systimer channel 4 configuration. This channel works in 250ns based capture and compare operations.\n\nYou can [`read`](crate::Reg::read) this register and get [`ch4cfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ch4cfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ch4cfgSpec;
 impl crate::RegisterSpec for Ch4cfgSpec {
     type Ux = u32;
@@ -228,10 +225,6 @@ impl crate::Readable for Ch4cfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`ch4cfg::W`](W) writer structure"]
 impl crate::Writable for Ch4cfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CH4CFG to value 0"]
-impl crate::Resettable for Ch4cfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ch4cfgSpec {}

@@ -506,36 +506,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Input channel select."]
     #[inline(always)]
-    #[must_use]
-    pub fn chansel(&mut self) -> ChanselW<Memctl0Spec> {
+    pub fn chansel(&mut self) -> ChanselW<'_, Memctl0Spec> {
         ChanselW::new(self, 0)
     }
     #[doc = "Bits 8:9 - Voltage reference selection. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
     #[inline(always)]
-    #[must_use]
-    pub fn vrsel(&mut self) -> VrselW<Memctl0Spec> {
+    pub fn vrsel(&mut self) -> VrselW<'_, Memctl0Spec> {
         VrselW::new(self, 8)
     }
     #[doc = "Bit 12 - Selects the source of sample timer period between SCOMP0 and SCOMP1."]
     #[inline(always)]
-    #[must_use]
-    pub fn stime(&mut self) -> StimeW<Memctl0Spec> {
+    pub fn stime(&mut self) -> StimeW<'_, Memctl0Spec> {
         StimeW::new(self, 12)
     }
     #[doc = "Bit 24 - Trigger policy. Indicates if a trigger will be needed to step to the next MEMCTL in the sequence or to perform next conversion in the case of repeat single channel conversions."]
     #[inline(always)]
-    #[must_use]
-    pub fn trg(&mut self) -> TrgW<Memctl0Spec> {
+    pub fn trg(&mut self) -> TrgW<'_, Memctl0Spec> {
         TrgW::new(self, 24)
     }
     #[doc = "Bit 28 - Enable window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn wincomp(&mut self) -> WincompW<Memctl0Spec> {
+    pub fn wincomp(&mut self) -> WincompW<'_, Memctl0Spec> {
         WincompW::new(self, 28)
     }
 }
-#[doc = "Conversion Memory Control Register 0. CTL0.ENC must be set to 0 to write to this register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`memctl0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`memctl0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Conversion Memory Control Register 0. CTL0.ENC must be set to 0 to write to this register.\n\nYou can [`read`](crate::Reg::read) this register and get [`memctl0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`memctl0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Memctl0Spec;
 impl crate::RegisterSpec for Memctl0Spec {
     type Ux = u32;
@@ -545,10 +540,6 @@ impl crate::Readable for Memctl0Spec {}
 #[doc = "`write(|w| ..)` method takes [`memctl0::W`](W) writer structure"]
 impl crate::Writable for Memctl0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MEMCTL0 to value 0"]
-impl crate::Resettable for Memctl0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Memctl0Spec {}

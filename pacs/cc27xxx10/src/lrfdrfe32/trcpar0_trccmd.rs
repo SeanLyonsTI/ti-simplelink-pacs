@@ -202,24 +202,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pkthdr(&mut self) -> PkthdrW<Trcpar0TrccmdSpec> {
+    pub fn pkthdr(&mut self) -> PkthdrW<'_, Trcpar0TrccmdSpec> {
         PkthdrW::new(self, 0)
     }
     #[doc = "Bits 8:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn parcnt(&mut self) -> ParcntW<Trcpar0TrccmdSpec> {
+    pub fn parcnt(&mut self) -> ParcntW<'_, Trcpar0TrccmdSpec> {
         ParcntW::new(self, 8)
     }
     #[doc = "Bits 16:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Trcpar0TrccmdSpec> {
+    pub fn val(&mut self) -> ValW<'_, Trcpar0TrccmdSpec> {
         ValW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trcpar0_trccmd::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trcpar0_trccmd::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`trcpar0_trccmd::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`trcpar0_trccmd::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Trcpar0TrccmdSpec;
 impl crate::RegisterSpec for Trcpar0TrccmdSpec {
     type Ux = u32;
@@ -229,10 +226,6 @@ impl crate::Readable for Trcpar0TrccmdSpec {}
 #[doc = "`write(|w| ..)` method takes [`trcpar0_trccmd::W`](W) writer structure"]
 impl crate::Writable for Trcpar0TrccmdSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TRCPAR0_TRCCMD to value 0"]
-impl crate::Resettable for Trcpar0TrccmdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Trcpar0TrccmdSpec {}

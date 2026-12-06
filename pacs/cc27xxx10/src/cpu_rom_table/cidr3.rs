@@ -2,14 +2,12 @@
 pub type R = crate::R<Cidr3Spec>;
 #[doc = "Register `CIDR3` writer"]
 pub type W = crate::W<Cidr3Spec>;
-#[doc = "Field `PRMBL_3` reader - Preamble\\[3\\]. Contains bits\\[31:24\\]
-of the component identification code."]
+#[doc = "Field `PRMBL_3` reader - Preamble\\[3\\]. Contains bits\\[31:24\\] of the component identification code."]
 pub type Prmbl3R = crate::FieldReader;
 #[doc = "Field `RES0` reader - Reserved, RES0"]
 pub type Res0R = crate::FieldReader<u32>;
 impl R {
-    #[doc = "Bits 0:7 - Preamble\\[3\\]. Contains bits\\[31:24\\]
-of the component identification code."]
+    #[doc = "Bits 0:7 - Preamble\\[3\\]. Contains bits\\[31:24\\] of the component identification code."]
     #[inline(always)]
     pub fn prmbl_3(&self) -> Prmbl3R {
         Prmbl3R::new((self.bits & 0xff) as u8)
@@ -21,7 +19,7 @@ of the component identification code."]
     }
 }
 impl W {}
-#[doc = "CoreSight Component ID3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cidr3::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cidr3::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "CoreSight Component ID3\n\nYou can [`read`](crate::Reg::read) this register and get [`cidr3::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cidr3::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cidr3Spec;
 impl crate::RegisterSpec for Cidr3Spec {
     type Ux = u32;
@@ -31,8 +29,6 @@ impl crate::Readable for Cidr3Spec {}
 #[doc = "`write(|w| ..)` method takes [`cidr3::W`](W) writer structure"]
 impl crate::Writable for Cidr3Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CIDR3 to value 0xb1"]
 impl crate::Resettable for Cidr3Spec {

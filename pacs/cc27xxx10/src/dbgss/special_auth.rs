@@ -207,7 +207,7 @@ impl R {
         DbgdisR::new(((self.bits >> 6) & 1) != 0)
     }
 }
-#[doc = "This register indicates the status of different AP firewalls.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`special_auth::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register indicates the status of different AP firewalls.\n\nYou can [`read`](crate::Reg::read) this register and get [`special_auth::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SpecialAuthSpec;
 impl crate::RegisterSpec for SpecialAuthSpec {
     type Ux = u32;

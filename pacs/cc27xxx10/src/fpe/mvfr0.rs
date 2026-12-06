@@ -61,7 +61,7 @@ impl R {
     }
 }
 impl W {}
-#[doc = "Describes the features provided by the Floating-point Extension\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mvfr0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mvfr0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Describes the features provided by the Floating-point Extension\n\nYou can [`read`](crate::Reg::read) this register and get [`mvfr0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mvfr0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Mvfr0Spec;
 impl crate::RegisterSpec for Mvfr0Spec {
     type Ux = u32;
@@ -71,8 +71,6 @@ impl crate::Readable for Mvfr0Spec {}
 #[doc = "`write(|w| ..)` method takes [`mvfr0::W`](W) writer structure"]
 impl crate::Writable for Mvfr0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MVFR0 to value 0x1011_0021"]
 impl crate::Resettable for Mvfr0Spec {

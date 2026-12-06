@@ -735,54 +735,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn b1srcsela(&mut self) -> B1srcselaW<Xbar2Spec> {
+    pub fn b1srcsela(&mut self) -> B1srcselaW<'_, Xbar2Spec> {
         B1srcselaW::new(self, 0)
     }
     #[doc = "Bits 2:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn b1srcselb(&mut self) -> B1srcselbW<Xbar2Spec> {
+    pub fn b1srcselb(&mut self) -> B1srcselbW<'_, Xbar2Spec> {
         B1srcselbW::new(self, 2)
     }
     #[doc = "Bits 4:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn b2srcsela(&mut self) -> B2srcselaW<Xbar2Spec> {
+    pub fn b2srcsela(&mut self) -> B2srcselaW<'_, Xbar2Spec> {
         B2srcselaW::new(self, 4)
     }
     #[doc = "Bits 6:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn b2srcselb(&mut self) -> B2srcselbW<Xbar2Spec> {
+    pub fn b2srcselb(&mut self) -> B2srcselbW<'_, Xbar2Spec> {
         B2srcselbW::new(self, 6)
     }
     #[doc = "Bits 8:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn b3srcsela(&mut self) -> B3srcselaW<Xbar2Spec> {
+    pub fn b3srcsela(&mut self) -> B3srcselaW<'_, Xbar2Spec> {
         B3srcselaW::new(self, 8)
     }
     #[doc = "Bits 10:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn b3srcselb(&mut self) -> B3srcselbW<Xbar2Spec> {
+    pub fn b3srcselb(&mut self) -> B3srcselbW<'_, Xbar2Spec> {
         B3srcselbW::new(self, 10)
     }
     #[doc = "Bits 12:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn outsrcsela(&mut self) -> OutsrcselaW<Xbar2Spec> {
+    pub fn outsrcsela(&mut self) -> OutsrcselaW<'_, Xbar2Spec> {
         OutsrcselaW::new(self, 12)
     }
     #[doc = "Bits 14:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn outsrcselb(&mut self) -> OutsrcselbW<Xbar2Spec> {
+    pub fn outsrcselb(&mut self) -> OutsrcselbW<'_, Xbar2Spec> {
         OutsrcselbW::new(self, 14)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`xbar2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`xbar2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`xbar2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`xbar2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Xbar2Spec;
 impl crate::RegisterSpec for Xbar2Spec {
     type Ux = u32;
@@ -792,10 +784,6 @@ impl crate::Readable for Xbar2Spec {}
 #[doc = "`write(|w| ..)` method takes [`xbar2::W`](W) writer structure"]
 impl crate::Writable for Xbar2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets XBAR2 to value 0"]
-impl crate::Resettable for Xbar2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Xbar2Spec {}

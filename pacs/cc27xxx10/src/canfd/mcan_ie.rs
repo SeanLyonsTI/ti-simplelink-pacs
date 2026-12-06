@@ -268,180 +268,151 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Rx FIFO 0 New Message Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0ne(&mut self) -> Rf0neW<McanIeSpec> {
+    pub fn rf0ne(&mut self) -> Rf0neW<'_, McanIeSpec> {
         Rf0neW::new(self, 0)
     }
     #[doc = "Bit 1 - Rx FIFO 0 Watermark Reached Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0we(&mut self) -> Rf0weW<McanIeSpec> {
+    pub fn rf0we(&mut self) -> Rf0weW<'_, McanIeSpec> {
         Rf0weW::new(self, 1)
     }
     #[doc = "Bit 2 - Rx FIFO 0 Full Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0fe(&mut self) -> Rf0feW<McanIeSpec> {
+    pub fn rf0fe(&mut self) -> Rf0feW<'_, McanIeSpec> {
         Rf0feW::new(self, 2)
     }
     #[doc = "Bit 3 - Rx FIFO 0 Message Lost Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0le(&mut self) -> Rf0leW<McanIeSpec> {
+    pub fn rf0le(&mut self) -> Rf0leW<'_, McanIeSpec> {
         Rf0leW::new(self, 3)
     }
     #[doc = "Bit 4 - Rx FIFO 1 New Message Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1ne(&mut self) -> Rf1neW<McanIeSpec> {
+    pub fn rf1ne(&mut self) -> Rf1neW<'_, McanIeSpec> {
         Rf1neW::new(self, 4)
     }
     #[doc = "Bit 5 - Rx FIFO 1 Watermark Reached Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1we(&mut self) -> Rf1weW<McanIeSpec> {
+    pub fn rf1we(&mut self) -> Rf1weW<'_, McanIeSpec> {
         Rf1weW::new(self, 5)
     }
     #[doc = "Bit 6 - Rx FIFO 1 Full Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1fe(&mut self) -> Rf1feW<McanIeSpec> {
+    pub fn rf1fe(&mut self) -> Rf1feW<'_, McanIeSpec> {
         Rf1feW::new(self, 6)
     }
     #[doc = "Bit 7 - Rx FIFO 1 Message Lost Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1le(&mut self) -> Rf1leW<McanIeSpec> {
+    pub fn rf1le(&mut self) -> Rf1leW<'_, McanIeSpec> {
         Rf1leW::new(self, 7)
     }
     #[doc = "Bit 8 - High Priority Message Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn hpme(&mut self) -> HpmeW<McanIeSpec> {
+    pub fn hpme(&mut self) -> HpmeW<'_, McanIeSpec> {
         HpmeW::new(self, 8)
     }
     #[doc = "Bit 9 - Transmission Completed Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tce(&mut self) -> TceW<McanIeSpec> {
+    pub fn tce(&mut self) -> TceW<'_, McanIeSpec> {
         TceW::new(self, 9)
     }
     #[doc = "Bit 10 - Transmission Cancellation Finished Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tcfe(&mut self) -> TcfeW<McanIeSpec> {
+    pub fn tcfe(&mut self) -> TcfeW<'_, McanIeSpec> {
         TcfeW::new(self, 10)
     }
     #[doc = "Bit 11 - Tx FIFO Empty Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tfee(&mut self) -> TfeeW<McanIeSpec> {
+    pub fn tfee(&mut self) -> TfeeW<'_, McanIeSpec> {
         TfeeW::new(self, 11)
     }
     #[doc = "Bit 12 - Tx Event FIFO New Entry Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefne(&mut self) -> TefneW<McanIeSpec> {
+    pub fn tefne(&mut self) -> TefneW<'_, McanIeSpec> {
         TefneW::new(self, 12)
     }
     #[doc = "Bit 13 - Tx Event FIFO Watermark Reached Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefwe(&mut self) -> TefweW<McanIeSpec> {
+    pub fn tefwe(&mut self) -> TefweW<'_, McanIeSpec> {
         TefweW::new(self, 13)
     }
     #[doc = "Bit 14 - Tx Event FIFO Full Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn teffe(&mut self) -> TeffeW<McanIeSpec> {
+    pub fn teffe(&mut self) -> TeffeW<'_, McanIeSpec> {
         TeffeW::new(self, 14)
     }
     #[doc = "Bit 15 - Tx Event FIFO Element Lost Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefle(&mut self) -> TefleW<McanIeSpec> {
+    pub fn tefle(&mut self) -> TefleW<'_, McanIeSpec> {
         TefleW::new(self, 15)
     }
     #[doc = "Bit 16 - Timestamp Wraparound Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tswe(&mut self) -> TsweW<McanIeSpec> {
+    pub fn tswe(&mut self) -> TsweW<'_, McanIeSpec> {
         TsweW::new(self, 16)
     }
     #[doc = "Bit 17 - Message RAM Access Failure Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn mrafe(&mut self) -> MrafeW<McanIeSpec> {
+    pub fn mrafe(&mut self) -> MrafeW<'_, McanIeSpec> {
         MrafeW::new(self, 17)
     }
     #[doc = "Bit 18 - Timeout Occurred Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tooe(&mut self) -> TooeW<McanIeSpec> {
+    pub fn tooe(&mut self) -> TooeW<'_, McanIeSpec> {
         TooeW::new(self, 18)
     }
     #[doc = "Bit 19 - Message Stored to Dedicated Rx Buffer Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn drxe(&mut self) -> DrxeW<McanIeSpec> {
+    pub fn drxe(&mut self) -> DrxeW<'_, McanIeSpec> {
         DrxeW::new(self, 19)
     }
     #[doc = "Bit 21 - Bit Error Uncorrected Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn beue(&mut self) -> BeueW<McanIeSpec> {
+    pub fn beue(&mut self) -> BeueW<'_, McanIeSpec> {
         BeueW::new(self, 21)
     }
     #[doc = "Bit 22 - Error Logging Overflow Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn eloe(&mut self) -> EloeW<McanIeSpec> {
+    pub fn eloe(&mut self) -> EloeW<'_, McanIeSpec> {
         EloeW::new(self, 22)
     }
     #[doc = "Bit 23 - Error Passive Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn epe(&mut self) -> EpeW<McanIeSpec> {
+    pub fn epe(&mut self) -> EpeW<'_, McanIeSpec> {
         EpeW::new(self, 23)
     }
     #[doc = "Bit 24 - Warning Status Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn ewe(&mut self) -> EweW<McanIeSpec> {
+    pub fn ewe(&mut self) -> EweW<'_, McanIeSpec> {
         EweW::new(self, 24)
     }
     #[doc = "Bit 25 - Bus_Off Status Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn boe(&mut self) -> BoeW<McanIeSpec> {
+    pub fn boe(&mut self) -> BoeW<'_, McanIeSpec> {
         BoeW::new(self, 25)
     }
     #[doc = "Bit 26 - Watchdog Interrupt Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn wdie(&mut self) -> WdieW<McanIeSpec> {
+    pub fn wdie(&mut self) -> WdieW<'_, McanIeSpec> {
         WdieW::new(self, 26)
     }
     #[doc = "Bit 27 - Protocol Error in Arbitration Phase Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn peae(&mut self) -> PeaeW<McanIeSpec> {
+    pub fn peae(&mut self) -> PeaeW<'_, McanIeSpec> {
         PeaeW::new(self, 27)
     }
     #[doc = "Bit 28 - Protocol Error in Data Phase Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn pede(&mut self) -> PedeW<McanIeSpec> {
+    pub fn pede(&mut self) -> PedeW<'_, McanIeSpec> {
         PedeW::new(self, 28)
     }
     #[doc = "Bit 29 - Access to Reserved Address Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn arae(&mut self) -> AraeW<McanIeSpec> {
+    pub fn arae(&mut self) -> AraeW<'_, McanIeSpec> {
         AraeW::new(self, 29)
     }
 }
-#[doc = "MCAN Interrupt Enable\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_ie::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_ie::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Interrupt Enable\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_ie::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_ie::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanIeSpec;
 impl crate::RegisterSpec for McanIeSpec {
     type Ux = u32;
@@ -451,10 +422,6 @@ impl crate::Readable for McanIeSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_ie::W`](W) writer structure"]
 impl crate::Writable for McanIeSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_IE to value 0"]
-impl crate::Resettable for McanIeSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanIeSpec {}

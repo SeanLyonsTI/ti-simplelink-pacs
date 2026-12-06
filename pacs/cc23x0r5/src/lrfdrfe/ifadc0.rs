@@ -493,48 +493,41 @@ impl R {
 impl W {
     #[doc = "Bits 2:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn aafcap(&mut self) -> AafcapW<Ifadc0Spec> {
+    pub fn aafcap(&mut self) -> AafcapW<'_, Ifadc0Spec> {
         AafcapW::new(self, 2)
     }
     #[doc = "Bits 4:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn int2adj(&mut self) -> Int2adjW<Ifadc0Spec> {
+    pub fn int2adj(&mut self) -> Int2adjW<'_, Ifadc0Spec> {
         Int2adjW::new(self, 4)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcqen(&mut self) -> AdcqenW<Ifadc0Spec> {
+    pub fn adcqen(&mut self) -> AdcqenW<'_, Ifadc0Spec> {
         AdcqenW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcien(&mut self) -> AdcienW<Ifadc0Spec> {
+    pub fn adcien(&mut self) -> AdcienW<'_, Ifadc0Spec> {
         AdcienW::new(self, 9)
     }
     #[doc = "Bits 10:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ditheren(&mut self) -> DitherenW<Ifadc0Spec> {
+    pub fn ditheren(&mut self) -> DitherenW<'_, Ifadc0Spec> {
         DitherenW::new(self, 10)
     }
     #[doc = "Bits 12:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dithertrim(&mut self) -> DithertrimW<Ifadc0Spec> {
+    pub fn dithertrim(&mut self) -> DithertrimW<'_, Ifadc0Spec> {
         DithertrimW::new(self, 12)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn extclk(&mut self) -> ExtclkW<Ifadc0Spec> {
+    pub fn extclk(&mut self) -> ExtclkW<'_, Ifadc0Spec> {
         ExtclkW::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadc0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadc0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadc0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadc0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ifadc0Spec;
 impl crate::RegisterSpec for Ifadc0Spec {
     type Ux = u32;
@@ -544,10 +537,6 @@ impl crate::Readable for Ifadc0Spec {}
 #[doc = "`write(|w| ..)` method takes [`ifadc0::W`](W) writer structure"]
 impl crate::Writable for Ifadc0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADC0 to value 0"]
-impl crate::Resettable for Ifadc0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ifadc0Spec {}

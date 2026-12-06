@@ -1515,162 +1515,136 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Data output enable for DIO0"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<Doe31_0Spec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, Doe31_0Spec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 1 - Data output enable for DIO1"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<Doe31_0Spec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, Doe31_0Spec> {
         Dio1W::new(self, 1)
     }
     #[doc = "Bit 2 - Data output enable for DIO2"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<Doe31_0Spec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, Doe31_0Spec> {
         Dio2W::new(self, 2)
     }
     #[doc = "Bit 3 - Data output enable for DIO3"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<Doe31_0Spec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, Doe31_0Spec> {
         Dio3W::new(self, 3)
     }
     #[doc = "Bit 4 - Data output enable for DIO4"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<Doe31_0Spec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, Doe31_0Spec> {
         Dio4W::new(self, 4)
     }
     #[doc = "Bit 5 - Data output enable for DIO5"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<Doe31_0Spec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, Doe31_0Spec> {
         Dio5W::new(self, 5)
     }
     #[doc = "Bit 6 - Data output enable for DIO6"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<Doe31_0Spec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, Doe31_0Spec> {
         Dio6W::new(self, 6)
     }
     #[doc = "Bit 7 - Data output enable for DIO7"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<Doe31_0Spec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, Doe31_0Spec> {
         Dio7W::new(self, 7)
     }
     #[doc = "Bit 8 - Data output enable for DIO8"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio8(&mut self) -> Dio8W<Doe31_0Spec> {
+    pub fn dio8(&mut self) -> Dio8W<'_, Doe31_0Spec> {
         Dio8W::new(self, 8)
     }
     #[doc = "Bit 9 - Data output enable for DIO9"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio9(&mut self) -> Dio9W<Doe31_0Spec> {
+    pub fn dio9(&mut self) -> Dio9W<'_, Doe31_0Spec> {
         Dio9W::new(self, 9)
     }
     #[doc = "Bit 10 - Data output enable for DIO10"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio10(&mut self) -> Dio10W<Doe31_0Spec> {
+    pub fn dio10(&mut self) -> Dio10W<'_, Doe31_0Spec> {
         Dio10W::new(self, 10)
     }
     #[doc = "Bit 11 - Data output enable for DIO11"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio11(&mut self) -> Dio11W<Doe31_0Spec> {
+    pub fn dio11(&mut self) -> Dio11W<'_, Doe31_0Spec> {
         Dio11W::new(self, 11)
     }
     #[doc = "Bit 12 - Data output enable for DIO12"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<Doe31_0Spec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, Doe31_0Spec> {
         Dio12W::new(self, 12)
     }
     #[doc = "Bit 13 - Data output enable for DIO13"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<Doe31_0Spec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, Doe31_0Spec> {
         Dio13W::new(self, 13)
     }
     #[doc = "Bit 14 - Data output enable for DIO14"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<Doe31_0Spec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, Doe31_0Spec> {
         Dio14W::new(self, 14)
     }
     #[doc = "Bit 15 - Data output enable for DIO15"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<Doe31_0Spec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, Doe31_0Spec> {
         Dio15W::new(self, 15)
     }
     #[doc = "Bit 16 - Data output enable for DIO16"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<Doe31_0Spec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, Doe31_0Spec> {
         Dio16W::new(self, 16)
     }
     #[doc = "Bit 17 - Data output enable for DIO17"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<Doe31_0Spec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, Doe31_0Spec> {
         Dio17W::new(self, 17)
     }
     #[doc = "Bit 18 - Data output enable for DIO18"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<Doe31_0Spec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, Doe31_0Spec> {
         Dio18W::new(self, 18)
     }
     #[doc = "Bit 19 - Data output enable for DIO19"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<Doe31_0Spec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, Doe31_0Spec> {
         Dio19W::new(self, 19)
     }
     #[doc = "Bit 20 - Data output enable for DIO20"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio20(&mut self) -> Dio20W<Doe31_0Spec> {
+    pub fn dio20(&mut self) -> Dio20W<'_, Doe31_0Spec> {
         Dio20W::new(self, 20)
     }
     #[doc = "Bit 21 - Data output enable for DIO21"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio21(&mut self) -> Dio21W<Doe31_0Spec> {
+    pub fn dio21(&mut self) -> Dio21W<'_, Doe31_0Spec> {
         Dio21W::new(self, 21)
     }
     #[doc = "Bit 22 - Data output enable for DIO22"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio22(&mut self) -> Dio22W<Doe31_0Spec> {
+    pub fn dio22(&mut self) -> Dio22W<'_, Doe31_0Spec> {
         Dio22W::new(self, 22)
     }
     #[doc = "Bit 23 - Data output enable for DIO23"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio23(&mut self) -> Dio23W<Doe31_0Spec> {
+    pub fn dio23(&mut self) -> Dio23W<'_, Doe31_0Spec> {
         Dio23W::new(self, 23)
     }
     #[doc = "Bit 24 - Data output enable for DIO24"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<Doe31_0Spec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, Doe31_0Spec> {
         Dio24W::new(self, 24)
     }
     #[doc = "Bit 25 - Data output enable for DIO25"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<Doe31_0Spec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, Doe31_0Spec> {
         Dio25W::new(self, 25)
     }
 }
-#[doc = "Data output control for DIO 31 to 0 pins.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`doe31_0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`doe31_0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Data output control for DIO 31 to 0 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe31_0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe31_0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Doe31_0Spec;
 impl crate::RegisterSpec for Doe31_0Spec {
     type Ux = u32;
@@ -1680,10 +1654,6 @@ impl crate::Readable for Doe31_0Spec {}
 #[doc = "`write(|w| ..)` method takes [`doe31_0::W`](W) writer structure"]
 impl crate::Writable for Doe31_0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOE31_0 to value 0"]
-impl crate::Resettable for Doe31_0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Doe31_0Spec {}

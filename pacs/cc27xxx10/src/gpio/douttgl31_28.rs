@@ -96,25 +96,21 @@ where
 impl W {
     #[doc = "Bit 0 - Toggles bit DOUT31_0.DIO28"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio28(&mut self) -> Dio28W<Douttgl31_28Spec> {
+    pub fn dio28(&mut self) -> Dio28W<'_, Douttgl31_28Spec> {
         Dio28W::new(self, 0)
     }
     #[doc = "Bit 8 - Toggles bit DOUT31_0.DIO29"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio29(&mut self) -> Dio29W<Douttgl31_28Spec> {
+    pub fn dio29(&mut self) -> Dio29W<'_, Douttgl31_28Spec> {
         Dio29W::new(self, 8)
     }
     #[doc = "Bit 16 - Toggles bit DOUT31_0.DIO30"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio30(&mut self) -> Dio30W<Douttgl31_28Spec> {
+    pub fn dio30(&mut self) -> Dio30W<'_, Douttgl31_28Spec> {
         Dio30W::new(self, 16)
     }
 }
-#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[31:28\\]
-register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`douttgl31_28::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[31:28\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl31_28::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Douttgl31_28Spec;
 impl crate::RegisterSpec for Douttgl31_28Spec {
     type Ux = u32;
@@ -122,10 +118,6 @@ impl crate::RegisterSpec for Douttgl31_28Spec {
 #[doc = "`write(|w| ..)` method takes [`douttgl31_28::W`](W) writer structure"]
 impl crate::Writable for Douttgl31_28Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOUTTGL31_28 to value 0"]
-impl crate::Resettable for Douttgl31_28Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Douttgl31_28Spec {}

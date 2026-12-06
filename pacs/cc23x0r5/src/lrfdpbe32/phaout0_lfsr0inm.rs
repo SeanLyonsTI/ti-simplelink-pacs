@@ -77,18 +77,16 @@ where
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfsr0inm_val(&mut self) -> Lfsr0inmValW<Phaout0Lfsr0inmSpec> {
+    pub fn lfsr0inm_val(&mut self) -> Lfsr0inmValW<'_, Phaout0Lfsr0inmSpec> {
         Lfsr0inmValW::new(self, 0)
     }
     #[doc = "Bits 16:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phaout0_val(&mut self) -> Phaout0ValW<Phaout0Lfsr0inmSpec> {
+    pub fn phaout0_val(&mut self) -> Phaout0ValW<'_, Phaout0Lfsr0inmSpec> {
         Phaout0ValW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`phaout0_lfsr0inm::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`phaout0_lfsr0inm::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Phaout0Lfsr0inmSpec;
 impl crate::RegisterSpec for Phaout0Lfsr0inmSpec {
     type Ux = u32;
@@ -96,10 +94,6 @@ impl crate::RegisterSpec for Phaout0Lfsr0inmSpec {
 #[doc = "`write(|w| ..)` method takes [`phaout0_lfsr0inm::W`](W) writer structure"]
 impl crate::Writable for Phaout0Lfsr0inmSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PHAOUT0_LFSR0INM to value 0"]
-impl crate::Resettable for Phaout0Lfsr0inmSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Phaout0Lfsr0inmSpec {}

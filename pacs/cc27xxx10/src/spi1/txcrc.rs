@@ -57,13 +57,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - CRC value"]
     #[inline(always)]
-    #[must_use]
-    pub fn data(&mut self) -> DataW<TxcrcSpec> {
+    pub fn data(&mut self) -> DataW<'_, TxcrcSpec> {
         DataW::new(self, 0)
     }
 }
-#[doc = "Transmit CRC register. Reading this register provides the computed CRC value from the transmit side CRC unit. Reading this register or writing to this register with any value auto initializes the seed. The seed value is 0xFF when CTL0.CRCPOLY = 0 and 0xFFFF when CTL0.CRCPOLY = 1 for CCITT CRC polynomials. Bits\\[15:8\\]
-are don't care when CTL0.CRCPOLY = 0.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txcrc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txcrc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Transmit CRC register. Reading this register provides the computed CRC value from the transmit side CRC unit. Reading this register or writing to this register with any value auto initializes the seed. The seed value is 0xFF when CTL0.CRCPOLY = 0 and 0xFFFF when CTL0.CRCPOLY = 1 for CCITT CRC polynomials. Bits\\[15:8\\] are don't care when CTL0.CRCPOLY = 0.\n\nYou can [`read`](crate::Reg::read) this register and get [`txcrc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txcrc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TxcrcSpec;
 impl crate::RegisterSpec for TxcrcSpec {
     type Ux = u32;
@@ -73,10 +71,6 @@ impl crate::Readable for TxcrcSpec {}
 #[doc = "`write(|w| ..)` method takes [`txcrc::W`](W) writer structure"]
 impl crate::Writable for TxcrcSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TXCRC to value 0"]
-impl crate::Resettable for TxcrcSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TxcrcSpec {}

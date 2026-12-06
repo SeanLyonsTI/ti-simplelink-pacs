@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:23 - User defined counter target value."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<TgtSpec> {
+    pub fn val(&mut self) -> ValW<'_, TgtSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Target User defined counter target. A read or write to this register will clear the RIS.ZERO and RIS.TGT interrupt.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tgt::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tgt::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Target User defined counter target. A read or write to this register will clear the RIS.ZERO and RIS.TGT interrupt.\n\nYou can [`read`](crate::Reg::read) this register and get [`tgt::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tgt::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TgtSpec;
 impl crate::RegisterSpec for TgtSpec {
     type Ux = u32;
@@ -31,8 +30,6 @@ impl crate::Readable for TgtSpec {}
 #[doc = "`write(|w| ..)` method takes [`tgt::W`](W) writer structure"]
 impl crate::Writable for TgtSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TGT to value 0x00ff_ffff"]
 impl crate::Resettable for TgtSpec {

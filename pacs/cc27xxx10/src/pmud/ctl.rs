@@ -181,24 +181,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Configuration of the measurement block that interfaces with the analog domain."]
     #[inline(always)]
-    #[must_use]
-    pub fn meas_en(&mut self) -> MeasEnW<CtlSpec> {
+    pub fn meas_en(&mut self) -> MeasEnW<'_, CtlSpec> {
         MeasEnW::new(self, 0)
     }
     #[doc = "Bit 1 - Configuration of the calculation block that converts the digital battery/temperature level to a Volt/Celsius value."]
     #[inline(always)]
-    #[must_use]
-    pub fn calc_en(&mut self) -> CalcEnW<CtlSpec> {
+    pub fn calc_en(&mut self) -> CalcEnW<'_, CtlSpec> {
         CalcEnW::new(self, 1)
     }
     #[doc = "Bit 2 - Enables hysteresis on both battery and temperature measurements."]
     #[inline(always)]
-    #[must_use]
-    pub fn hyst_en(&mut self) -> HystEnW<CtlSpec> {
+    pub fn hyst_en(&mut self) -> HystEnW<'_, CtlSpec> {
         HystEnW::new(self, 2)
     }
 }
-#[doc = "Control General Configuration of BATMON\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control General Configuration of BATMON\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CtlSpec;
 impl crate::RegisterSpec for CtlSpec {
     type Ux = u32;
@@ -208,8 +205,6 @@ impl crate::Readable for CtlSpec {}
 #[doc = "`write(|w| ..)` method takes [`ctl::W`](W) writer structure"]
 impl crate::Writable for CtlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL to value 0x04"]
 impl crate::Resettable for CtlSpec {

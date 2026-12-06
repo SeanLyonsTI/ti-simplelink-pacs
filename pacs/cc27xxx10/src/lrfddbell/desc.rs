@@ -77,7 +77,7 @@ impl R {
         ModuleidR::new(((self.bits >> 16) & 0xffff) as u16)
     }
 }
-#[doc = "Description. This register identifies the peripheral and its exact version.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Description. This register identifies the peripheral and its exact version.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescSpec;
 impl crate::RegisterSpec for DescSpec {
     type Ux = u32;

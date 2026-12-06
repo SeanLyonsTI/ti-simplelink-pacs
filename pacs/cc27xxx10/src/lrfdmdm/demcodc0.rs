@@ -609,54 +609,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn accen(&mut self) -> AccenW<Demcodc0Spec> {
+    pub fn accen(&mut self) -> AccenW<'_, Demcodc0Spec> {
         AccenW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn accperiod(&mut self) -> AccperiodW<Demcodc0Spec> {
+    pub fn accperiod(&mut self) -> AccperiodW<'_, Demcodc0Spec> {
         AccperiodW::new(self, 1)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn accmode(&mut self) -> AccmodeW<Demcodc0Spec> {
+    pub fn accmode(&mut self) -> AccmodeW<'_, Demcodc0Spec> {
         AccmodeW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iiren(&mut self) -> IirenW<Demcodc0Spec> {
+    pub fn iiren(&mut self) -> IirenW<'_, Demcodc0Spec> {
         IirenW::new(self, 4)
     }
     #[doc = "Bits 5:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iirgain(&mut self) -> IirgainW<Demcodc0Spec> {
+    pub fn iirgain(&mut self) -> IirgainW<'_, Demcodc0Spec> {
         IirgainW::new(self, 5)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iiruseinitial(&mut self) -> IiruseinitialW<Demcodc0Spec> {
+    pub fn iiruseinitial(&mut self) -> IiruseinitialW<'_, Demcodc0Spec> {
         IiruseinitialW::new(self, 8)
     }
     #[doc = "Bits 9:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn compsel(&mut self) -> CompselW<Demcodc0Spec> {
+    pub fn compsel(&mut self) -> CompselW<'_, Demcodc0Spec> {
         CompselW::new(self, 9)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn estsel(&mut self) -> EstselW<Demcodc0Spec> {
+    pub fn estsel(&mut self) -> EstselW<'_, Demcodc0Spec> {
         EstselW::new(self, 11)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcodc0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcodc0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcodc0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcodc0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demcodc0Spec;
 impl crate::RegisterSpec for Demcodc0Spec {
     type Ux = u32;
@@ -666,10 +658,6 @@ impl crate::Readable for Demcodc0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demcodc0::W`](W) writer structure"]
 impl crate::Writable for Demcodc0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMCODC0 to value 0"]
-impl crate::Resettable for Demcodc0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demcodc0Spec {}

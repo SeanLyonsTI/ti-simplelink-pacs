@@ -108,13 +108,9 @@ where
         self.variant(Sync::Set)
     }
 }
-#[doc = "Field `PAR` reader - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\]
-= ~WEN PAR\\[30\\]
-= ~SYNC"]
+#[doc = "Field `PAR` reader - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\] = ~WEN PAR\\[30\\] = ~SYNC"]
 pub type ParR = crate::FieldReader;
-#[doc = "Field `PAR` writer - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\]
-= ~WEN PAR\\[30\\]
-= ~SYNC"]
+#[doc = "Field `PAR` writer - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\] = ~WEN PAR\\[30\\] = ~SYNC"]
 pub type ParW<'a, REG> = crate::FieldWriter<'a, REG, 2>;
 impl R {
     #[doc = "Bit 0 - Write enable"]
@@ -127,9 +123,7 @@ impl R {
     pub fn sync(&self) -> SyncR {
         SyncR::new(((self.bits >> 8) & 1) != 0)
     }
-    #[doc = "Bits 29:30 - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\]
-= ~WEN PAR\\[30\\]
-= ~SYNC"]
+    #[doc = "Bits 29:30 - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\] = ~WEN PAR\\[30\\] = ~SYNC"]
     #[inline(always)]
     pub fn par(&self) -> ParR {
         ParR::new(((self.bits >> 29) & 3) as u8)
@@ -138,26 +132,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Write enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn wen(&mut self) -> WenW<RegwenSpec> {
+    pub fn wen(&mut self) -> WenW<'_, RegwenSpec> {
         WenW::new(self, 0)
     }
     #[doc = "Bit 8 - Program this bit to 0 before writing to WMCFG or any of the gasket enable MMR i.e. GSKEN0, GSKEN1 etc. Once the MMR writes are done, program this bit to 1 again. Then WEN can be programmed 1 to lock the configuration. Note: Do not toggle SYNC and WEN in the same cycle"]
     #[inline(always)]
-    #[must_use]
-    pub fn sync(&mut self) -> SyncW<RegwenSpec> {
+    pub fn sync(&mut self) -> SyncW<'_, RegwenSpec> {
         SyncW::new(self, 8)
     }
-    #[doc = "Bits 29:30 - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\]
-= ~WEN PAR\\[30\\]
-= ~SYNC"]
+    #[doc = "Bits 29:30 - Parity bit. Bit 29 stores the odd parity for bits 0 to 7. Bit 30 stores the odd parity of bits 8 to 15. PAR\\[29\\] = ~WEN PAR\\[30\\] = ~SYNC"]
     #[inline(always)]
-    #[must_use]
-    pub fn par(&mut self) -> ParW<RegwenSpec> {
+    pub fn par(&mut self) -> ParW<'_, RegwenSpec> {
         ParW::new(self, 29)
     }
 }
-#[doc = "This register blocks writes to all the MMR of TCM once set. This register is protected by odd parity bit. It is sticky 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`regwen::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`regwen::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register blocks writes to all the MMR of TCM once set. This register is protected by odd parity bit. It is sticky 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`regwen::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`regwen::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RegwenSpec;
 impl crate::RegisterSpec for RegwenSpec {
     type Ux = u32;
@@ -167,8 +156,6 @@ impl crate::Readable for RegwenSpec {}
 #[doc = "`write(|w| ..)` method takes [`regwen::W`](W) writer structure"]
 impl crate::Writable for RegwenSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets REGWEN to value 0x2000_0100"]
 impl crate::Resettable for RegwenSpec {

@@ -44,7 +44,7 @@ impl R {
         TxfeR::new(((self.bits >> 7) & 1) != 0)
     }
 }
-#[doc = "Flag Reads from this register return the UART flags.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fr::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Flag Reads from this register return the UART flags.\n\nYou can [`read`](crate::Reg::read) this register and get [`fr::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FrSpec;
 impl crate::RegisterSpec for FrSpec {
     type Ux = u32;

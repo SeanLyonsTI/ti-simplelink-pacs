@@ -468,96 +468,81 @@ where
 impl W {
     #[doc = "Bit 0 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn gpio(&mut self) -> GpioW<Clkenclr0Spec> {
+    pub fn gpio(&mut self) -> GpioW<'_, Clkenclr0Spec> {
         GpioW::new(self, 0)
     }
     #[doc = "Bit 1 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lrfd(&mut self) -> LrfdW<Clkenclr0Spec> {
+    pub fn lrfd(&mut self) -> LrfdW<'_, Clkenclr0Spec> {
         LrfdW::new(self, 1)
     }
     #[doc = "Bit 2 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn uart0(&mut self) -> Uart0W<Clkenclr0Spec> {
+    pub fn uart0(&mut self) -> Uart0W<'_, Clkenclr0Spec> {
         Uart0W::new(self, 2)
     }
     #[doc = "Bit 3 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn uart1(&mut self) -> Uart1W<Clkenclr0Spec> {
+    pub fn uart1(&mut self) -> Uart1W<'_, Clkenclr0Spec> {
         Uart1W::new(self, 3)
     }
     #[doc = "Bit 6 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn i2c0(&mut self) -> I2c0W<Clkenclr0Spec> {
+    pub fn i2c0(&mut self) -> I2c0W<'_, Clkenclr0Spec> {
         I2c0W::new(self, 6)
     }
     #[doc = "Bit 10 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn spi0(&mut self) -> Spi0W<Clkenclr0Spec> {
+    pub fn spi0(&mut self) -> Spi0W<'_, Clkenclr0Spec> {
         Spi0W::new(self, 10)
     }
     #[doc = "Bit 11 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn spi1(&mut self) -> Spi1W<Clkenclr0Spec> {
+    pub fn spi1(&mut self) -> Spi1W<'_, Clkenclr0Spec> {
         Spi1W::new(self, 11)
     }
     #[doc = "Bit 14 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn adc0(&mut self) -> Adc0W<Clkenclr0Spec> {
+    pub fn adc0(&mut self) -> Adc0W<'_, Clkenclr0Spec> {
         Adc0W::new(self, 14)
     }
     #[doc = "Bit 16 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn laes(&mut self) -> LaesW<Clkenclr0Spec> {
+    pub fn laes(&mut self) -> LaesW<'_, Clkenclr0Spec> {
         LaesW::new(self, 16)
     }
     #[doc = "Bit 17 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn dma(&mut self) -> DmaW<Clkenclr0Spec> {
+    pub fn dma(&mut self) -> DmaW<'_, Clkenclr0Spec> {
         DmaW::new(self, 17)
     }
     #[doc = "Bit 20 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn i2s(&mut self) -> I2sW<Clkenclr0Spec> {
+    pub fn i2s(&mut self) -> I2sW<'_, Clkenclr0Spec> {
         I2sW::new(self, 20)
     }
     #[doc = "Bit 27 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt0(&mut self) -> Lgpt0W<Clkenclr0Spec> {
+    pub fn lgpt0(&mut self) -> Lgpt0W<'_, Clkenclr0Spec> {
         Lgpt0W::new(self, 27)
     }
     #[doc = "Bit 28 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt1(&mut self) -> Lgpt1W<Clkenclr0Spec> {
+    pub fn lgpt1(&mut self) -> Lgpt1W<'_, Clkenclr0Spec> {
         Lgpt1W::new(self, 28)
     }
     #[doc = "Bit 29 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt2(&mut self) -> Lgpt2W<Clkenclr0Spec> {
+    pub fn lgpt2(&mut self) -> Lgpt2W<'_, Clkenclr0Spec> {
         Lgpt2W::new(self, 29)
     }
     #[doc = "Bit 30 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt3(&mut self) -> Lgpt3W<Clkenclr0Spec> {
+    pub fn lgpt3(&mut self) -> Lgpt3W<'_, Clkenclr0Spec> {
         Lgpt3W::new(self, 30)
     }
 }
-#[doc = "Clock Enable Clear Register 0. This register disables IP clocks in the system. Used to clear the corresponding fields in CLKCFG0 to 0.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clkenclr0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clock Enable Clear Register 0. This register disables IP clocks in the system. Used to clear the corresponding fields in CLKCFG0 to 0.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clkenclr0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Clkenclr0Spec;
 impl crate::RegisterSpec for Clkenclr0Spec {
     type Ux = u32;
@@ -565,10 +550,6 @@ impl crate::RegisterSpec for Clkenclr0Spec {
 #[doc = "`write(|w| ..)` method takes [`clkenclr0::W`](W) writer structure"]
 impl crate::Writable for Clkenclr0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CLKENCLR0 to value 0"]
-impl crate::Resettable for Clkenclr0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Clkenclr0Spec {}

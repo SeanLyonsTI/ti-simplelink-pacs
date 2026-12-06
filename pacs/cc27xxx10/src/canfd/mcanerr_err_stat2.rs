@@ -9,7 +9,7 @@ impl R {
         EccRowR::new(self.bits)
     }
 }
-#[doc = "This register is accessed through the ECC aggregator via an internal serial bus. To access, the appropriate procedure must be first followed in the MCAN ECC Vector Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanerr_err_stat2::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is accessed through the ECC aggregator via an internal serial bus. To access, the appropriate procedure must be first followed in the MCAN ECC Vector Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanerr_err_stat2::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanerrErrStat2Spec;
 impl crate::RegisterSpec for McanerrErrStat2Spec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for McanerrErrStat2Spec {
 #[doc = "`read()` method returns [`mcanerr_err_stat2::R`](R) reader structure"]
 impl crate::Readable for McanerrErrStat2Spec {}
 #[doc = "`reset()` method sets MCANERR_ERR_STAT2 to value 0"]
-impl crate::Resettable for McanerrErrStat2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanerrErrStat2Spec {}

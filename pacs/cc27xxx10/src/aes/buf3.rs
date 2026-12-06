@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - Value of BUF\\[127:96\\]"]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Buf3Spec> {
+    pub fn val(&mut self) -> ValW<'_, Buf3Spec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Buffer Word 3 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes. AUTOCFG.TRGAES decides if a write to this field triggers an AES operation.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`buf3::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`buf3::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Buffer Word 3 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes. AUTOCFG.TRGAES decides if a write to this field triggers an AES operation.\n\nYou can [`read`](crate::Reg::read) this register and get [`buf3::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`buf3::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Buf3Spec;
 impl crate::RegisterSpec for Buf3Spec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for Buf3Spec {}
 #[doc = "`write(|w| ..)` method takes [`buf3::W`](W) writer structure"]
 impl crate::Writable for Buf3Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets BUF3 to value 0"]
-impl crate::Resettable for Buf3Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Buf3Spec {}

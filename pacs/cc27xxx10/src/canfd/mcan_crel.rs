@@ -44,7 +44,7 @@ impl R {
         RelR::new(((self.bits >> 28) & 0x0f) as u8)
     }
 }
-#[doc = "MCAN Core Release Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_crel::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Core Release Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_crel::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanCrelSpec;
 impl crate::RegisterSpec for McanCrelSpec {
     type Ux = u32;

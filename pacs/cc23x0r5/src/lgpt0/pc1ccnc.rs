@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Pipeline Capture Compare value. User defined pipeline compare value or channel-updated capture value. A read or write to this register will not clear the RIS.C1CC interrupt. Compare mode: An update of VAL will be transferred to C1CC.VAL when the next CNTR.VAL is zero and CTL.MODE is different from DIS. This is useful for PWM generation and prevents jitter on the edges of the generated signal. Capture mode: When C1CFG.CCACT equals PER_PULSE_WIDTH_MEAS then VAL contains the width of the low or high phase of the selected signal. This is specified by C1CFG.EDGE."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Pc1ccncSpec> {
+    pub fn val(&mut self) -> ValW<'_, Pc1ccncSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Pipeline Channel 1 Capture Compare No Clear\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pc1ccnc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pc1ccnc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Pipeline Channel 1 Capture Compare No Clear\n\nYou can [`read`](crate::Reg::read) this register and get [`pc1ccnc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pc1ccnc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pc1ccncSpec;
 impl crate::RegisterSpec for Pc1ccncSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for Pc1ccncSpec {}
 #[doc = "`write(|w| ..)` method takes [`pc1ccnc::W`](W) writer structure"]
 impl crate::Writable for Pc1ccncSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PC1CCNC to value 0"]
-impl crate::Resettable for Pc1ccncSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pc1ccncSpec {}

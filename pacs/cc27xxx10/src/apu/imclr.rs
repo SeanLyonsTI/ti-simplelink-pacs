@@ -127,30 +127,26 @@ where
 impl W {
     #[doc = "Bit 0 - Clear the APU API finish mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn api(&mut self) -> ApiW<ImclrSpec> {
+    pub fn api(&mut self) -> ApiW<'_, ImclrSpec> {
         ApiW::new(self, 0)
     }
     #[doc = "Bit 1 - Software defined interrupt. Not in use."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft1(&mut self) -> Soft1W<ImclrSpec> {
+    pub fn soft1(&mut self) -> Soft1W<'_, ImclrSpec> {
         Soft1W::new(self, 1)
     }
     #[doc = "Bit 2 - Software defined interrupt. Not in use."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft2(&mut self) -> Soft2W<ImclrSpec> {
+    pub fn soft2(&mut self) -> Soft2W<'_, ImclrSpec> {
         Soft2W::new(self, 2)
     }
     #[doc = "Bit 3 - Hardware defined interrupt triggered on msgbox write."]
     #[inline(always)]
-    #[must_use]
-    pub fn msgbox(&mut self) -> MsgboxW<ImclrSpec> {
+    pub fn msgbox(&mut self) -> MsgboxW<'_, ImclrSpec> {
         MsgboxW::new(self, 3)
     }
 }
-#[doc = "Interrupt mask clear register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask clear register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImclrSpec;
 impl crate::RegisterSpec for ImclrSpec {
     type Ux = u32;
@@ -158,10 +154,6 @@ impl crate::RegisterSpec for ImclrSpec {
 #[doc = "`write(|w| ..)` method takes [`imclr::W`](W) writer structure"]
 impl crate::Writable for ImclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMCLR to value 0"]
-impl crate::Resettable for ImclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImclrSpec {}

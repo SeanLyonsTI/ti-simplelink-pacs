@@ -809,162 +809,136 @@ where
 impl W {
     #[doc = "Bit 0 - Sets bit DOE31_0.DIO0"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<Doeset31_0Spec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, Doeset31_0Spec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 1 - Sets bit DOE31_0.DIO1"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<Doeset31_0Spec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, Doeset31_0Spec> {
         Dio1W::new(self, 1)
     }
     #[doc = "Bit 2 - Sets bit DOE31_0.DIO2"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<Doeset31_0Spec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, Doeset31_0Spec> {
         Dio2W::new(self, 2)
     }
     #[doc = "Bit 3 - Sets bit DOE31_0.DIO3"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<Doeset31_0Spec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, Doeset31_0Spec> {
         Dio3W::new(self, 3)
     }
     #[doc = "Bit 4 - Sets bit DOE31_0.DIO4"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<Doeset31_0Spec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, Doeset31_0Spec> {
         Dio4W::new(self, 4)
     }
     #[doc = "Bit 5 - Sets bit DOE31_0.DIO5"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<Doeset31_0Spec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, Doeset31_0Spec> {
         Dio5W::new(self, 5)
     }
     #[doc = "Bit 6 - Sets bit DOE31_0.DIO6"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<Doeset31_0Spec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, Doeset31_0Spec> {
         Dio6W::new(self, 6)
     }
     #[doc = "Bit 7 - Sets bit DOE31_0.DIO7"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<Doeset31_0Spec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, Doeset31_0Spec> {
         Dio7W::new(self, 7)
     }
     #[doc = "Bit 8 - Sets bit DOE31_0.DIO8"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio8(&mut self) -> Dio8W<Doeset31_0Spec> {
+    pub fn dio8(&mut self) -> Dio8W<'_, Doeset31_0Spec> {
         Dio8W::new(self, 8)
     }
     #[doc = "Bit 9 - Sets bit DOE31_0.DIO9"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio9(&mut self) -> Dio9W<Doeset31_0Spec> {
+    pub fn dio9(&mut self) -> Dio9W<'_, Doeset31_0Spec> {
         Dio9W::new(self, 9)
     }
     #[doc = "Bit 10 - Sets bit DOE31_0.DIO10"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio10(&mut self) -> Dio10W<Doeset31_0Spec> {
+    pub fn dio10(&mut self) -> Dio10W<'_, Doeset31_0Spec> {
         Dio10W::new(self, 10)
     }
     #[doc = "Bit 11 - Sets bit DOE31_0.DIO11"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio11(&mut self) -> Dio11W<Doeset31_0Spec> {
+    pub fn dio11(&mut self) -> Dio11W<'_, Doeset31_0Spec> {
         Dio11W::new(self, 11)
     }
     #[doc = "Bit 12 - Sets bit DOE31_0.DIO12"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<Doeset31_0Spec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, Doeset31_0Spec> {
         Dio12W::new(self, 12)
     }
     #[doc = "Bit 13 - Sets bit DOE31_0.DIO13"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<Doeset31_0Spec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, Doeset31_0Spec> {
         Dio13W::new(self, 13)
     }
     #[doc = "Bit 14 - Sets bit DOE31_0.DIO14"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<Doeset31_0Spec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, Doeset31_0Spec> {
         Dio14W::new(self, 14)
     }
     #[doc = "Bit 15 - Sets bit DOE31_0.DIO15"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<Doeset31_0Spec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, Doeset31_0Spec> {
         Dio15W::new(self, 15)
     }
     #[doc = "Bit 16 - Sets bit DOE31_0.DIO16"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<Doeset31_0Spec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, Doeset31_0Spec> {
         Dio16W::new(self, 16)
     }
     #[doc = "Bit 17 - Sets bit DOE31_0.DIO17"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<Doeset31_0Spec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, Doeset31_0Spec> {
         Dio17W::new(self, 17)
     }
     #[doc = "Bit 18 - Sets bit DOE31_0.DIO18"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<Doeset31_0Spec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, Doeset31_0Spec> {
         Dio18W::new(self, 18)
     }
     #[doc = "Bit 19 - Sets bit DOE31_0.DIO19"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<Doeset31_0Spec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, Doeset31_0Spec> {
         Dio19W::new(self, 19)
     }
     #[doc = "Bit 20 - Sets bit DOE31_0.DIO20"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio20(&mut self) -> Dio20W<Doeset31_0Spec> {
+    pub fn dio20(&mut self) -> Dio20W<'_, Doeset31_0Spec> {
         Dio20W::new(self, 20)
     }
     #[doc = "Bit 21 - Sets bit DOE31_0.DIO21"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio21(&mut self) -> Dio21W<Doeset31_0Spec> {
+    pub fn dio21(&mut self) -> Dio21W<'_, Doeset31_0Spec> {
         Dio21W::new(self, 21)
     }
     #[doc = "Bit 22 - Sets bit DOE31_0.DIO22"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio22(&mut self) -> Dio22W<Doeset31_0Spec> {
+    pub fn dio22(&mut self) -> Dio22W<'_, Doeset31_0Spec> {
         Dio22W::new(self, 22)
     }
     #[doc = "Bit 23 - Sets bit DOE31_0.DIO23"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio23(&mut self) -> Dio23W<Doeset31_0Spec> {
+    pub fn dio23(&mut self) -> Dio23W<'_, Doeset31_0Spec> {
         Dio23W::new(self, 23)
     }
     #[doc = "Bit 24 - Sets bit DOE31_0.DIO24"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<Doeset31_0Spec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, Doeset31_0Spec> {
         Dio24W::new(self, 24)
     }
     #[doc = "Bit 25 - Sets bit DOE31_0.DIO25"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<Doeset31_0Spec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, Doeset31_0Spec> {
         Dio25W::new(self, 25)
     }
 }
-#[doc = "Alias regiser to set the corresponding bits of DOE31_0 register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`doeset31_0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias regiser to set the corresponding bits of DOE31_0 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doeset31_0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Doeset31_0Spec;
 impl crate::RegisterSpec for Doeset31_0Spec {
     type Ux = u32;
@@ -972,10 +946,6 @@ impl crate::RegisterSpec for Doeset31_0Spec {
 #[doc = "`write(|w| ..)` method takes [`doeset31_0::W`](W) writer structure"]
 impl crate::Writable for Doeset31_0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOESET31_0 to value 0"]
-impl crate::Resettable for Doeset31_0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Doeset31_0Spec {}

@@ -406,78 +406,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn gpio(&mut self) -> GpioW<Clkenset0Spec> {
+    pub fn gpio(&mut self) -> GpioW<'_, Clkenset0Spec> {
         GpioW::new(self, 0)
     }
     #[doc = "Bit 1 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lrfd(&mut self) -> LrfdW<Clkenset0Spec> {
+    pub fn lrfd(&mut self) -> LrfdW<'_, Clkenset0Spec> {
         LrfdW::new(self, 1)
     }
     #[doc = "Bit 2 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn uart0(&mut self) -> Uart0W<Clkenset0Spec> {
+    pub fn uart0(&mut self) -> Uart0W<'_, Clkenset0Spec> {
         Uart0W::new(self, 2)
     }
     #[doc = "Bit 6 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn i2c0(&mut self) -> I2c0W<Clkenset0Spec> {
+    pub fn i2c0(&mut self) -> I2c0W<'_, Clkenset0Spec> {
         I2c0W::new(self, 6)
     }
     #[doc = "Bit 10 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn spi0(&mut self) -> Spi0W<Clkenset0Spec> {
+    pub fn spi0(&mut self) -> Spi0W<'_, Clkenset0Spec> {
         Spi0W::new(self, 10)
     }
     #[doc = "Bit 14 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn adc0(&mut self) -> Adc0W<Clkenset0Spec> {
+    pub fn adc0(&mut self) -> Adc0W<'_, Clkenset0Spec> {
         Adc0W::new(self, 14)
     }
     #[doc = "Bit 16 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn laes(&mut self) -> LaesW<Clkenset0Spec> {
+    pub fn laes(&mut self) -> LaesW<'_, Clkenset0Spec> {
         LaesW::new(self, 16)
     }
     #[doc = "Bit 17 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn dma(&mut self) -> DmaW<Clkenset0Spec> {
+    pub fn dma(&mut self) -> DmaW<'_, Clkenset0Spec> {
         DmaW::new(self, 17)
     }
     #[doc = "Bit 27 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt0(&mut self) -> Lgpt0W<Clkenset0Spec> {
+    pub fn lgpt0(&mut self) -> Lgpt0W<'_, Clkenset0Spec> {
         Lgpt0W::new(self, 27)
     }
     #[doc = "Bit 28 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt1(&mut self) -> Lgpt1W<Clkenset0Spec> {
+    pub fn lgpt1(&mut self) -> Lgpt1W<'_, Clkenset0Spec> {
         Lgpt1W::new(self, 28)
     }
     #[doc = "Bit 29 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt2(&mut self) -> Lgpt2W<Clkenset0Spec> {
+    pub fn lgpt2(&mut self) -> Lgpt2W<'_, Clkenset0Spec> {
         Lgpt2W::new(self, 29)
     }
     #[doc = "Bit 30 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt3(&mut self) -> Lgpt3W<Clkenset0Spec> {
+    pub fn lgpt3(&mut self) -> Lgpt3W<'_, Clkenset0Spec> {
         Lgpt3W::new(self, 30)
     }
 }
-#[doc = "Clock Enable Set Register 0. This register enables IP clocks in the system. Used to set the corresponding fields in CLKCFG0 to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`clkenset0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clkenset0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clock Enable Set Register 0. This register enables IP clocks in the system. Used to set the corresponding fields in CLKCFG0 to 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`clkenset0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clkenset0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Clkenset0Spec;
 impl crate::RegisterSpec for Clkenset0Spec {
     type Ux = u32;
@@ -487,10 +475,6 @@ impl crate::Readable for Clkenset0Spec {}
 #[doc = "`write(|w| ..)` method takes [`clkenset0::W`](W) writer structure"]
 impl crate::Writable for Clkenset0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CLKENSET0 to value 0"]
-impl crate::Resettable for Clkenset0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Clkenset0Spec {}

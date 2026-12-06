@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - 8 bit low-power divisor value. In low-power IrDA mode the UART rejects random noise on the received serial data input by ignoring SIRIN pulses that are less than 3 periods of IrLPBaud16."]
     #[inline(always)]
-    #[must_use]
-    pub fn ilpdvsr(&mut self) -> IlpdvsrW<UartilprSpec> {
+    pub fn ilpdvsr(&mut self) -> IlpdvsrW<'_, UartilprSpec> {
         IlpdvsrW::new(self, 0)
     }
 }
-#[doc = "IrDA Low-Power Counter Register. This is an 8-bit register that stores the low-power counter divisor value used to generate the IrLPBaud16 signal by dividing down of UARTCLK.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`uartilpr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`uartilpr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "IrDA Low-Power Counter Register. This is an 8-bit register that stores the low-power counter divisor value used to generate the IrLPBaud16 signal by dividing down of UARTCLK.\n\nYou can [`read`](crate::Reg::read) this register and get [`uartilpr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`uartilpr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct UartilprSpec;
 impl crate::RegisterSpec for UartilprSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for UartilprSpec {}
 #[doc = "`write(|w| ..)` method takes [`uartilpr::W`](W) writer structure"]
 impl crate::Writable for UartilprSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets UARTILPR to value 0"]
-impl crate::Resettable for UartilprSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for UartilprSpec {}

@@ -158,36 +158,31 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn api(&mut self) -> ApiW<EvtclrSpec> {
+    pub fn api(&mut self) -> ApiW<'_, EvtclrSpec> {
         ApiW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timer(&mut self) -> TimerW<EvtclrSpec> {
+    pub fn timer(&mut self) -> TimerW<'_, EvtclrSpec> {
         TimerW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn counter(&mut self) -> CounterW<EvtclrSpec> {
+    pub fn counter(&mut self) -> CounterW<'_, EvtclrSpec> {
         CounterW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lsepullfinish(&mut self) -> LsepullfinishW<EvtclrSpec> {
+    pub fn lsepullfinish(&mut self) -> LsepullfinishW<'_, EvtclrSpec> {
         LsepullfinishW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lsepushfinish(&mut self) -> LsepushfinishW<EvtclrSpec> {
+    pub fn lsepushfinish(&mut self) -> LsepushfinishW<'_, EvtclrSpec> {
         LsepushfinishW::new(self, 4)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EvtclrSpec;
 impl crate::RegisterSpec for EvtclrSpec {
     type Ux = u32;
@@ -195,10 +190,6 @@ impl crate::RegisterSpec for EvtclrSpec {
 #[doc = "`write(|w| ..)` method takes [`evtclr::W`](W) writer structure"]
 impl crate::Writable for EvtclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTCLR to value 0"]
-impl crate::Resettable for EvtclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EvtclrSpec {}

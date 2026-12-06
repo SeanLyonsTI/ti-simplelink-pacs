@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:27 - Flash write/erase protection configuration value."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<WeprbSpec> {
+    pub fn val(&mut self) -> ValW<'_, WeprbSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Flash main region write/erase protection for remaining sectors. Each bit corresponds to 8 sectors. Bit 0 corresponds to sector 32-39, bit 1 corresponds to sector 40-47 and so on. This register is sticky when written with value 0.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`weprb::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`weprb::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Flash main region write/erase protection for remaining sectors. Each bit corresponds to 8 sectors. Bit 0 corresponds to sector 32-39, bit 1 corresponds to sector 40-47 and so on. This register is sticky when written with value 0.\n\nYou can [`read`](crate::Reg::read) this register and get [`weprb::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`weprb::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct WeprbSpec;
 impl crate::RegisterSpec for WeprbSpec {
     type Ux = u32;
@@ -31,8 +30,6 @@ impl crate::Readable for WeprbSpec {}
 #[doc = "`write(|w| ..)` method takes [`weprb::W`](W) writer structure"]
 impl crate::Writable for WeprbSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets WEPRB to value 0x0fff_ffff"]
 impl crate::Resettable for WeprbSpec {

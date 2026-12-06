@@ -190,30 +190,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enables` characterization"]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<CharctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, CharctlSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bit 1 - Enables selected FRO"]
     #[inline(always)]
-    #[must_use]
-    pub fn froen(&mut self) -> FroenW<CharctlSpec> {
+    pub fn froen(&mut self) -> FroenW<'_, CharctlSpec> {
         FroenW::new(self, 1)
     }
     #[doc = "Bit 2 - Selects delay in target FRO.This input must only be changed when CHARCTL.FROEN = 0"]
     #[inline(always)]
-    #[must_use]
-    pub fn dlysel(&mut self) -> DlyselW<CharctlSpec> {
+    pub fn dlysel(&mut self) -> DlyselW<'_, CharctlSpec> {
         DlyselW::new(self, 2)
     }
     #[doc = "Bits 8:12 - Selects FRO to characterize"]
     #[inline(always)]
-    #[must_use]
-    pub fn frosel(&mut self) -> FroselW<CharctlSpec> {
+    pub fn frosel(&mut self) -> FroselW<'_, CharctlSpec> {
         FroselW::new(self, 8)
     }
 }
-#[doc = "Characterization Controls for FRO\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`charctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`charctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Characterization Controls for FRO\n\nYou can [`read`](crate::Reg::read) this register and get [`charctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`charctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CharctlSpec;
 impl crate::RegisterSpec for CharctlSpec {
     type Ux = u32;
@@ -223,10 +219,6 @@ impl crate::Readable for CharctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`charctl::W`](W) writer structure"]
 impl crate::Writable for CharctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CHARCTL to value 0"]
-impl crate::Resettable for CharctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CharctlSpec {}

@@ -37,32 +37,27 @@ impl RegisterBlock {
         &self.wkupmask
     }
 }
-#[doc = "DESC (r) register accessor: This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
-module"]
+#[doc = "DESC (r) register accessor: This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`] module"]
 #[doc(alias = "DESC")]
 pub type Desc = crate::Reg<desc::DescSpec>;
 #[doc = "This register provides IP module ID, revision information, instance index and standard MMR registers offset."]
 pub mod desc;
-#[doc = "DESCEX (r) register accessor: Extended Description This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`]
-module"]
+#[doc = "DESCEX (r) register accessor: Extended Description This register provides configuration details of the IP to software drivers and end users.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`] module"]
 #[doc(alias = "DESCEX")]
 pub type Descex = crate::Reg<descex::DescexSpec>;
 #[doc = "Extended Description This register provides configuration details of the IP to software drivers and end users."]
 pub mod descex;
-#[doc = "DTB (rw) register accessor: Digital test bus control register This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtb::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtb::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtb`]
-module"]
+#[doc = "DTB (rw) register accessor: Digital test bus control register This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtb::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtb::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtb`] module"]
 #[doc(alias = "DTB")]
 pub type Dtb = crate::Reg<dtb::DtbSpec>;
 #[doc = "Digital test bus control register This register can be used to bring out IP internal signals to the pads for observation. 16 signals can be observed per select value."]
 pub mod dtb;
-#[doc = "RTCCPTSEL (rw) register accessor: Output Selection for RTCCPT\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rtccptsel::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rtccptsel::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rtccptsel`]
-module"]
+#[doc = "RTCCPTSEL (rw) register accessor: Output Selection for RTCCPT\n\nYou can [`read`](crate::Reg::read) this register and get [`rtccptsel::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rtccptsel::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rtccptsel`] module"]
 #[doc(alias = "RTCCPTSEL")]
 pub type Rtccptsel = crate::Reg<rtccptsel::RtccptselSpec>;
 #[doc = "Output Selection for RTCCPT"]
 pub mod rtccptsel;
-#[doc = "WKUPMASK (rw) register accessor: WAKEUP Mask\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wkupmask::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`wkupmask::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@wkupmask`]
-module"]
+#[doc = "WKUPMASK (rw) register accessor: WAKEUP Mask\n\nYou can [`read`](crate::Reg::read) this register and get [`wkupmask::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`wkupmask::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@wkupmask`] module"]
 #[doc(alias = "WKUPMASK")]
 pub type Wkupmask = crate::Reg<wkupmask::WkupmaskSpec>;
 #[doc = "WAKEUP Mask"]

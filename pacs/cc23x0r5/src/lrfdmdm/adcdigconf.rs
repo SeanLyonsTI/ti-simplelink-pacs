@@ -123,18 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ibranchen(&mut self) -> IbranchenW<AdcdigconfSpec> {
+    pub fn ibranchen(&mut self) -> IbranchenW<'_, AdcdigconfSpec> {
         IbranchenW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn qbranchen(&mut self) -> QbranchenW<AdcdigconfSpec> {
+    pub fn qbranchen(&mut self) -> QbranchenW<'_, AdcdigconfSpec> {
         QbranchenW::new(self, 1)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`adcdigconf::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`adcdigconf::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`adcdigconf::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`adcdigconf::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AdcdigconfSpec;
 impl crate::RegisterSpec for AdcdigconfSpec {
     type Ux = u32;
@@ -144,10 +142,6 @@ impl crate::Readable for AdcdigconfSpec {}
 #[doc = "`write(|w| ..)` method takes [`adcdigconf::W`](W) writer structure"]
 impl crate::Writable for AdcdigconfSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ADCDIGCONF to value 0"]
-impl crate::Resettable for AdcdigconfSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AdcdigconfSpec {}

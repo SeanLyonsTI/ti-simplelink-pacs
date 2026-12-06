@@ -34,12 +34,11 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trig(&mut self) -> TrigW<TrigSpec> {
+    pub fn trig(&mut self) -> TrigW<'_, TrigSpec> {
         TrigW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trig::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`trig::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TrigSpec;
 impl crate::RegisterSpec for TrigSpec {
     type Ux = u32;
@@ -47,10 +46,6 @@ impl crate::RegisterSpec for TrigSpec {
 #[doc = "`write(|w| ..)` method takes [`trig::W`](W) writer structure"]
 impl crate::Writable for TrigSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TRIG to value 0"]
-impl crate::Resettable for TrigSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TrigSpec {}

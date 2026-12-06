@@ -399,60 +399,51 @@ impl R {
 impl W {
     #[doc = "Bit 0 - UART Send Break If this bit is set to 1, a low-level is continually output on the UARTTXD output pin, after completing transmission of the current character. For the proper execution of the break command, the software must set this bit for at least two complete frames. For normal use, this bit must be cleared to 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn brk(&mut self) -> BrkW<LcrhSpec> {
+    pub fn brk(&mut self) -> BrkW<'_, LcrhSpec> {
         BrkW::new(self, 0)
     }
     #[doc = "Bit 1 - UART Parity Enable This bit controls generation and checking of parity bit."]
     #[inline(always)]
-    #[must_use]
-    pub fn pen(&mut self) -> PenW<LcrhSpec> {
+    pub fn pen(&mut self) -> PenW<'_, LcrhSpec> {
         PenW::new(self, 1)
     }
     #[doc = "Bit 2 - UART Even Parity Select"]
     #[inline(always)]
-    #[must_use]
-    pub fn eps(&mut self) -> EpsW<LcrhSpec> {
+    pub fn eps(&mut self) -> EpsW<'_, LcrhSpec> {
         EpsW::new(self, 2)
     }
     #[doc = "Bit 3 - UART Two Stop Bits Select: If this bit is set to 1, two stop bits are transmitted at the end of the frame. The receive logic does not check for two stop bits being received."]
     #[inline(always)]
-    #[must_use]
-    pub fn stp2(&mut self) -> Stp2W<LcrhSpec> {
+    pub fn stp2(&mut self) -> Stp2W<'_, LcrhSpec> {
         Stp2W::new(self, 3)
     }
     #[doc = "Bit 4 - UART Enable FIFOs"]
     #[inline(always)]
-    #[must_use]
-    pub fn fen(&mut self) -> FenW<LcrhSpec> {
+    pub fn fen(&mut self) -> FenW<'_, LcrhSpec> {
         FenW::new(self, 4)
     }
     #[doc = "Bits 5:6 - UART Word Length: These bits indicate the number of data bits transmitted or received in a frame."]
     #[inline(always)]
-    #[must_use]
-    pub fn wlen(&mut self) -> WlenW<LcrhSpec> {
+    pub fn wlen(&mut self) -> WlenW<'_, LcrhSpec> {
         WlenW::new(self, 5)
     }
     #[doc = "Bit 7 - UART Stick Parity Select: 0: Stick parity is disabled 1: The parity bit is transmitted and checked as invert of EPS field (i.e. the parity bit is transmitted and checked as 1 when EPS = 0). This bit has no effect when PEN disables parity checking and generation."]
     #[inline(always)]
-    #[must_use]
-    pub fn sps(&mut self) -> SpsW<LcrhSpec> {
+    pub fn sps(&mut self) -> SpsW<'_, LcrhSpec> {
         SpsW::new(self, 7)
     }
     #[doc = "Bit 8 - UART LIN mode TXBRKSYNC: 0: In LIN mode TXBRKSYNC will not be sent. 1: In LIN mode send TXBRKSYNC field and reset the LCRH.TXBRKSYNC bit. This bit has no effect when PEN disables parity checking and generation."]
     #[inline(always)]
-    #[must_use]
-    pub fn txbrksync(&mut self) -> TxbrksyncW<LcrhSpec> {
+    pub fn txbrksync(&mut self) -> TxbrksyncW<'_, LcrhSpec> {
         TxbrksyncW::new(self, 8)
     }
     #[doc = "Bits 9:10 - In UART LIN defines the length of DELIM field that has to be sent"]
     #[inline(always)]
-    #[must_use]
-    pub fn delim(&mut self) -> DelimW<LcrhSpec> {
+    pub fn delim(&mut self) -> DelimW<'_, LcrhSpec> {
         DelimW::new(self, 9)
     }
 }
-#[doc = "Line Control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lcrh::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lcrh::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Line Control\n\nYou can [`read`](crate::Reg::read) this register and get [`lcrh::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lcrh::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LcrhSpec;
 impl crate::RegisterSpec for LcrhSpec {
     type Ux = u32;
@@ -462,10 +453,6 @@ impl crate::Readable for LcrhSpec {}
 #[doc = "`write(|w| ..)` method takes [`lcrh::W`](W) writer structure"]
 impl crate::Writable for LcrhSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LCRH to value 0"]
-impl crate::Resettable for LcrhSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LcrhSpec {}

@@ -49,7 +49,7 @@ impl R {
         OffsetR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`freq::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`freq::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FreqSpec;
 impl crate::RegisterSpec for FreqSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for FreqSpec {
 #[doc = "`read()` method returns [`freq::R`](R) reader structure"]
 impl crate::Readable for FreqSpec {}
 #[doc = "`reset()` method sets FREQ to value 0"]
-impl crate::Resettable for FreqSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FreqSpec {}

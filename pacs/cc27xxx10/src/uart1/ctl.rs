@@ -712,84 +712,71 @@ impl R {
 impl W {
     #[doc = "Bit 0 - UART Enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn uarten(&mut self) -> UartenW<CtlSpec> {
+    pub fn uarten(&mut self) -> UartenW<'_, CtlSpec> {
         UartenW::new(self, 0)
     }
     #[doc = "Bit 1 - SIR Enable This bit has no effect if UARTEN bit disables the UART."]
     #[inline(always)]
-    #[must_use]
-    pub fn siren(&mut self) -> SirenW<CtlSpec> {
+    pub fn siren(&mut self) -> SirenW<'_, CtlSpec> {
         SirenW::new(self, 1)
     }
     #[doc = "Bit 2 - SIR low power IrDA mode This bit selects the IrDA encoding mode"]
     #[inline(always)]
-    #[must_use]
-    pub fn sirlp(&mut self) -> SirlpW<CtlSpec> {
+    pub fn sirlp(&mut self) -> SirlpW<'_, CtlSpec> {
         SirlpW::new(self, 2)
     }
     #[doc = "Bit 3 - This is the LIN Mode of operation configuration bit."]
     #[inline(always)]
-    #[must_use]
-    pub fn linen(&mut self) -> LinenW<CtlSpec> {
+    pub fn linen(&mut self) -> LinenW<'_, CtlSpec> {
         LinenW::new(self, 3)
     }
     #[doc = "Bit 4 - This configuration bit defines whether we want automatic baud rate detection enabled or not in the LIN mode of operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn abden(&mut self) -> AbdenW<CtlSpec> {
+    pub fn abden(&mut self) -> AbdenW<'_, CtlSpec> {
         AbdenW::new(self, 4)
     }
     #[doc = "Bit 5 - DORMEN bit is only functionally makes sense for LIN mode of operation. When dormant mode is disabled, break and synch data shall be loaded to RX FIFO and associated interrupt flags shall be set as in normal UART operation. When dormant mode is enabled, break and synch data shall not be loaded to RX FIFO and RX FIFO shall be updated with actual data (PID) only after successful reception of break/synch fields."]
     #[inline(always)]
-    #[must_use]
-    pub fn dormen(&mut self) -> DormenW<CtlSpec> {
+    pub fn dormen(&mut self) -> DormenW<'_, CtlSpec> {
         DormenW::new(self, 5)
     }
     #[doc = "Bit 6 - UART FIFO Concatenation Enable Enabling the FIFO concatenation in TX mode resulting in 16 TX buffers."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcen(&mut self) -> FcenW<CtlSpec> {
+    pub fn fcen(&mut self) -> FcenW<'_, CtlSpec> {
         FcenW::new(self, 6)
     }
     #[doc = "Bit 7 - UART Loop Back Enable Enabling the loop-back mode connects the UARTTXD output from the UART to UARTRXD input of the UART."]
     #[inline(always)]
-    #[must_use]
-    pub fn lbe(&mut self) -> LbeW<CtlSpec> {
+    pub fn lbe(&mut self) -> LbeW<'_, CtlSpec> {
         LbeW::new(self, 7)
     }
     #[doc = "Bit 8 - UART Transmit Enable If the UART is disabled in the middle of transmission, it completes the current character before stopping."]
     #[inline(always)]
-    #[must_use]
-    pub fn txe(&mut self) -> TxeW<CtlSpec> {
+    pub fn txe(&mut self) -> TxeW<'_, CtlSpec> {
         TxeW::new(self, 8)
     }
     #[doc = "Bit 9 - UART Receive Enable If the UART is disabled in the middle of reception, it completes the current character before stopping."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxe(&mut self) -> RxeW<CtlSpec> {
+    pub fn rxe(&mut self) -> RxeW<'_, CtlSpec> {
         RxeW::new(self, 9)
     }
     #[doc = "Bit 11 - Request to Send This bit is the complement of the active-low UART RTS output. That is, when the bit is programmed to a 1 then RTS output on the pins is LOW."]
     #[inline(always)]
-    #[must_use]
-    pub fn rts(&mut self) -> RtsW<CtlSpec> {
+    pub fn rts(&mut self) -> RtsW<'_, CtlSpec> {
         RtsW::new(self, 11)
     }
     #[doc = "Bit 14 - RTS hardware flow control enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rtsen(&mut self) -> RtsenW<CtlSpec> {
+    pub fn rtsen(&mut self) -> RtsenW<'_, CtlSpec> {
         RtsenW::new(self, 14)
     }
     #[doc = "Bit 15 - CTS hardware flow control enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn ctsen(&mut self) -> CtsenW<CtlSpec> {
+    pub fn ctsen(&mut self) -> CtsenW<'_, CtlSpec> {
         CtsenW::new(self, 15)
     }
 }
-#[doc = "Control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CtlSpec;
 impl crate::RegisterSpec for CtlSpec {
     type Ux = u32;
@@ -799,8 +786,6 @@ impl crate::Readable for CtlSpec {}
 #[doc = "`write(|w| ..)` method takes [`ctl::W`](W) writer structure"]
 impl crate::Writable for CtlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL to value 0x0300"]
 impl crate::Resettable for CtlSpec {

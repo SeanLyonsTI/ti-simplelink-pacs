@@ -527,54 +527,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym0(&mut self) -> Sym0W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym0(&mut self) -> Sym0W<'_, Modsymmap1Modsymmap0Spec> {
         Sym0W::new(self, 0)
     }
     #[doc = "Bits 4:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym1(&mut self) -> Sym1W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym1(&mut self) -> Sym1W<'_, Modsymmap1Modsymmap0Spec> {
         Sym1W::new(self, 4)
     }
     #[doc = "Bits 8:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym2(&mut self) -> Sym2W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym2(&mut self) -> Sym2W<'_, Modsymmap1Modsymmap0Spec> {
         Sym2W::new(self, 8)
     }
     #[doc = "Bits 12:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym3(&mut self) -> Sym3W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym3(&mut self) -> Sym3W<'_, Modsymmap1Modsymmap0Spec> {
         Sym3W::new(self, 12)
     }
     #[doc = "Bits 16:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym4(&mut self) -> Sym4W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym4(&mut self) -> Sym4W<'_, Modsymmap1Modsymmap0Spec> {
         Sym4W::new(self, 16)
     }
     #[doc = "Bits 20:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym5(&mut self) -> Sym5W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym5(&mut self) -> Sym5W<'_, Modsymmap1Modsymmap0Spec> {
         Sym5W::new(self, 20)
     }
     #[doc = "Bits 24:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym6(&mut self) -> Sym6W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym6(&mut self) -> Sym6W<'_, Modsymmap1Modsymmap0Spec> {
         Sym6W::new(self, 24)
     }
     #[doc = "Bits 28:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sym7(&mut self) -> Sym7W<Modsymmap1Modsymmap0Spec> {
+    pub fn sym7(&mut self) -> Sym7W<'_, Modsymmap1Modsymmap0Spec> {
         Sym7W::new(self, 28)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modsymmap1_modsymmap0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modsymmap1_modsymmap0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modsymmap1_modsymmap0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modsymmap1_modsymmap0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Modsymmap1Modsymmap0Spec;
 impl crate::RegisterSpec for Modsymmap1Modsymmap0Spec {
     type Ux = u32;
@@ -584,10 +576,6 @@ impl crate::Readable for Modsymmap1Modsymmap0Spec {}
 #[doc = "`write(|w| ..)` method takes [`modsymmap1_modsymmap0::W`](W) writer structure"]
 impl crate::Writable for Modsymmap1Modsymmap0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MODSYMMAP1_MODSYMMAP0 to value 0"]
-impl crate::Resettable for Modsymmap1Modsymmap0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Modsymmap1Modsymmap0Spec {}

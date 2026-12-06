@@ -96,7 +96,7 @@ impl R {
         DbgainR::new(((self.bits >> 16) & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rferfgain_rferssimax::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rferfgain_rferssimax::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RferfgainRferssimaxSpec;
 impl crate::RegisterSpec for RferfgainRferssimaxSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for RferfgainRferssimaxSpec {
 #[doc = "`read()` method returns [`rferfgain_rferssimax::R`](R) reader structure"]
 impl crate::Readable for RferfgainRferssimaxSpec {}
 #[doc = "`reset()` method sets RFERFGAIN_RFERSSIMAX to value 0"]
-impl crate::Resettable for RferfgainRferssimaxSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RferfgainRferssimaxSpec {}

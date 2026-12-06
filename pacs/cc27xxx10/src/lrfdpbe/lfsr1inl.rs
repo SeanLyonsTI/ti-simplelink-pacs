@@ -40,12 +40,11 @@ where
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Lfsr1inlSpec> {
+    pub fn val(&mut self) -> ValW<'_, Lfsr1inlSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfsr1inl::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lfsr1inl::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lfsr1inlSpec;
 impl crate::RegisterSpec for Lfsr1inlSpec {
     type Ux = u32;
@@ -53,10 +52,6 @@ impl crate::RegisterSpec for Lfsr1inlSpec {
 #[doc = "`write(|w| ..)` method takes [`lfsr1inl::W`](W) writer structure"]
 impl crate::Writable for Lfsr1inlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LFSR1INL to value 0"]
-impl crate::Resettable for Lfsr1inlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Lfsr1inlSpec {}

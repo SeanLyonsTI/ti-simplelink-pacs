@@ -701,54 +701,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Selects usage of DIO21"]
     #[inline(always)]
-    #[must_use]
-    pub fn portcfg(&mut self) -> PortcfgW<Ioc21Spec> {
+    pub fn portcfg(&mut self) -> PortcfgW<'_, Ioc21Spec> {
         PortcfgW::new(self, 0)
     }
     #[doc = "Bits 13:14 - Pull control. Setting this to value 0x3 disables pull."]
     #[inline(always)]
-    #[must_use]
-    pub fn pullctl(&mut self) -> PullctlW<Ioc21Spec> {
+    pub fn pullctl(&mut self) -> PullctlW<'_, Ioc21Spec> {
         PullctlW::new(self, 13)
     }
     #[doc = "Bits 16:17 - Edge detect configuration"]
     #[inline(always)]
-    #[must_use]
-    pub fn edgedet(&mut self) -> EdgedetW<Ioc21Spec> {
+    pub fn edgedet(&mut self) -> EdgedetW<'_, Ioc21Spec> {
         EdgedetW::new(self, 16)
     }
     #[doc = "Bit 18 - Wakeup enable from standby"]
     #[inline(always)]
-    #[must_use]
-    pub fn wuensb(&mut self) -> WuensbW<Ioc21Spec> {
+    pub fn wuensb(&mut self) -> WuensbW<'_, Ioc21Spec> {
         WuensbW::new(self, 18)
     }
     #[doc = "Bits 20:21 - Wakeup configuration from shutdown"]
     #[inline(always)]
-    #[must_use]
-    pub fn wucfgsd(&mut self) -> WucfgsdW<Ioc21Spec> {
+    pub fn wucfgsd(&mut self) -> WucfgsdW<'_, Ioc21Spec> {
         WucfgsdW::new(self, 20)
     }
     #[doc = "Bits 24:26 - IO Mode. Setting this to value 0x6 or 0x7 will default to normal IO behavior."]
     #[inline(always)]
-    #[must_use]
-    pub fn iomode(&mut self) -> IomodeW<Ioc21Spec> {
+    pub fn iomode(&mut self) -> IomodeW<'_, Ioc21Spec> {
         IomodeW::new(self, 24)
     }
     #[doc = "Bit 29 - This field controls the input capability of DIO"]
     #[inline(always)]
-    #[must_use]
-    pub fn inpen(&mut self) -> InpenW<Ioc21Spec> {
+    pub fn inpen(&mut self) -> InpenW<'_, Ioc21Spec> {
         InpenW::new(self, 29)
     }
     #[doc = "Bit 30 - This field controls input hysteresis"]
     #[inline(always)]
-    #[must_use]
-    pub fn hysten(&mut self) -> HystenW<Ioc21Spec> {
+    pub fn hysten(&mut self) -> HystenW<'_, Ioc21Spec> {
         HystenW::new(self, 30)
     }
 }
-#[doc = "Configuration of DIO21\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc21::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc21::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration of DIO21\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc21::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc21::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ioc21Spec;
 impl crate::RegisterSpec for Ioc21Spec {
     type Ux = u32;
@@ -758,10 +750,6 @@ impl crate::Readable for Ioc21Spec {}
 #[doc = "`write(|w| ..)` method takes [`ioc21::W`](W) writer structure"]
 impl crate::Writable for Ioc21Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IOC21 to value 0"]
-impl crate::Resettable for Ioc21Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ioc21Spec {}

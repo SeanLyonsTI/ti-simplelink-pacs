@@ -429,30 +429,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lnagain(&mut self) -> LnagainW<RxctrlSpec> {
+    pub fn lnagain(&mut self) -> LnagainW<'_, RxctrlSpec> {
         LnagainW::new(self, 0)
     }
     #[doc = "Bits 4:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifampgc(&mut self) -> IfampgcW<RxctrlSpec> {
+    pub fn ifampgc(&mut self) -> IfampgcW<'_, RxctrlSpec> {
         IfampgcW::new(self, 4)
     }
     #[doc = "Bits 9:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn attn(&mut self) -> AttnW<RxctrlSpec> {
+    pub fn attn(&mut self) -> AttnW<'_, RxctrlSpec> {
         AttnW::new(self, 9)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<RxctrlSpec> {
+    pub fn spare(&mut self) -> SpareW<'_, RxctrlSpec> {
         SpareW::new(self, 12)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rxctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxctrl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rxctrl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxctrlSpec;
 impl crate::RegisterSpec for RxctrlSpec {
     type Ux = u32;
@@ -462,10 +458,6 @@ impl crate::Readable for RxctrlSpec {}
 #[doc = "`write(|w| ..)` method takes [`rxctrl::W`](W) writer structure"]
 impl crate::Writable for RxctrlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RXCTRL to value 0"]
-impl crate::Resettable for RxctrlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxctrlSpec {}

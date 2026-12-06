@@ -37,7 +37,7 @@ impl R {
         TeflR::new(((self.bits >> 25) & 1) != 0)
     }
 }
-#[doc = "MCAN Tx Event FIFO Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txefs::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Tx Event FIFO Status\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txefs::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxefsSpec;
 impl crate::RegisterSpec for McanTxefsSpec {
     type Ux = u32;
@@ -45,6 +45,4 @@ impl crate::RegisterSpec for McanTxefsSpec {
 #[doc = "`read()` method returns [`mcan_txefs::R`](R) reader structure"]
 impl crate::Readable for McanTxefsSpec {}
 #[doc = "`reset()` method sets MCAN_TXEFS to value 0"]
-impl crate::Resettable for McanTxefsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxefsSpec {}

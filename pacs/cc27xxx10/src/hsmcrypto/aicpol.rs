@@ -297,36 +297,31 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Mailbox 1 Free Interrupt Polarity"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1free(&mut self) -> Mb1freeW<AicpolSpec> {
+    pub fn mb1free(&mut self) -> Mb1freeW<'_, AicpolSpec> {
         Mb1freeW::new(self, 0)
     }
     #[doc = "Bit 1 - Mailbox 1 Token done Interrupt Polarity"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1done(&mut self) -> Mb1doneW<AicpolSpec> {
+    pub fn mb1done(&mut self) -> Mb1doneW<'_, AicpolSpec> {
         Mb1doneW::new(self, 1)
     }
     #[doc = "Bit 2 - Mailbox 2 Free Interrupt Polarity"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2free(&mut self) -> Mb2freeW<AicpolSpec> {
+    pub fn mb2free(&mut self) -> Mb2freeW<'_, AicpolSpec> {
         Mb2freeW::new(self, 2)
     }
     #[doc = "Bit 3 - Mailbox 2 Token Done Interrupt Polarity"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2done(&mut self) -> Mb2doneW<AicpolSpec> {
+    pub fn mb2done(&mut self) -> Mb2doneW<'_, AicpolSpec> {
         Mb2doneW::new(self, 3)
     }
     #[doc = "Bit 4 - Mailbox Linkable Interrupt Polarity"]
     #[inline(always)]
-    #[must_use]
-    pub fn mblnkabl(&mut self) -> MblnkablW<AicpolSpec> {
+    pub fn mblnkabl(&mut self) -> MblnkablW<'_, AicpolSpec> {
         MblnkablW::new(self, 4)
     }
 }
-#[doc = "AIC Polarity Control Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aicpol::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`aicpol::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AIC Polarity Control Register\n\nYou can [`read`](crate::Reg::read) this register and get [`aicpol::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`aicpol::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AicpolSpec;
 impl crate::RegisterSpec for AicpolSpec {
     type Ux = u32;
@@ -336,10 +331,6 @@ impl crate::Readable for AicpolSpec {}
 #[doc = "`write(|w| ..)` method takes [`aicpol::W`](W) writer structure"]
 impl crate::Writable for AicpolSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AICPOL to value 0"]
-impl crate::Resettable for AicpolSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AicpolSpec {}

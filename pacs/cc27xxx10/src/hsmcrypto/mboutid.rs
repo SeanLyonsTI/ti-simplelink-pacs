@@ -30,7 +30,7 @@ impl R {
         Mb2paccR::new(((self.bits >> 7) & 1) != 0)
     }
 }
-#[doc = "Mailbox Status - output Host IDs Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mboutid::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Mailbox Status - output Host IDs Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mboutid::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MboutidSpec;
 impl crate::RegisterSpec for MboutidSpec {
     type Ux = u32;
@@ -38,6 +38,4 @@ impl crate::RegisterSpec for MboutidSpec {
 #[doc = "`read()` method returns [`mboutid::R`](R) reader structure"]
 impl crate::Readable for MboutidSpec {}
 #[doc = "`reset()` method sets MBOUTID to value 0"]
-impl crate::Resettable for MboutidSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MboutidSpec {}

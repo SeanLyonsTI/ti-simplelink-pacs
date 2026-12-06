@@ -125,7 +125,7 @@ impl R {
         StoprisR::new(((self.bits >> 2) & 1) != 0)
     }
 }
-#[doc = "Target raw interrupt status This register shows the unmasked interrupt status.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tris::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Target raw interrupt status This register shows the unmasked interrupt status.\n\nYou can [`read`](crate::Reg::read) this register and get [`tris::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TrisSpec;
 impl crate::RegisterSpec for TrisSpec {
     type Ux = u32;
@@ -133,6 +133,4 @@ impl crate::RegisterSpec for TrisSpec {
 #[doc = "`read()` method returns [`tris::R`](R) reader structure"]
 impl crate::Readable for TrisSpec {}
 #[doc = "`reset()` method sets TRIS to value 0"]
-impl crate::Resettable for TrisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TrisSpec {}

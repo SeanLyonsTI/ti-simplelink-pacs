@@ -440,42 +440,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Lock. Lock VIMS configuration. This bit is sticky '0' and when 0 write protects following registers FLWS1T FLWS2T PTRMC0 B0TRMC1 B0TRMC0 B1TRMC1 B1TRMC0 FLBLCK CFG"]
     #[inline(always)]
-    #[must_use]
-    pub fn lock(&mut self) -> LockW<CfgSpec> {
+    pub fn lock(&mut self) -> LockW<'_, CfgSpec> {
         LockW::new(self, 0)
     }
     #[doc = "Bit 1 - TRIM Valid. This bit indicates if flash charge pump and bank trim values are as applicable."]
     #[inline(always)]
-    #[must_use]
-    pub fn trmvlid(&mut self) -> TrmvlidW<CfgSpec> {
+    pub fn trmvlid(&mut self) -> TrmvlidW<'_, CfgSpec> {
         TrmvlidW::new(self, 1)
     }
     #[doc = "Bit 2 - This bit is used to enable flash test mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn attest(&mut self) -> AttestW<CfgSpec> {
+    pub fn attest(&mut self) -> AttestW<'_, CfgSpec> {
         AttestW::new(self, 2)
     }
     #[doc = "Bit 3 - ROM Read Protection Disable"]
     #[inline(always)]
-    #[must_use]
-    pub fn rdprrom(&mut self) -> RdprromW<CfgSpec> {
+    pub fn rdprrom(&mut self) -> RdprromW<'_, CfgSpec> {
         RdprromW::new(self, 3)
     }
     #[doc = "Bit 4 - Split Mode. The logical address space is split into two equal regions"]
     #[inline(always)]
-    #[must_use]
-    pub fn splmode(&mut self) -> SplmodeW<CfgSpec> {
+    pub fn splmode(&mut self) -> SplmodeW<'_, CfgSpec> {
         SplmodeW::new(self, 4)
     }
     #[doc = "Bits 8:10 - HSM Size. Number of 32KB blocks allocated to HSM"]
     #[inline(always)]
-    #[must_use]
-    pub fn hsmsz(&mut self) -> HsmszW<CfgSpec> {
+    pub fn hsmsz(&mut self) -> HsmszW<'_, CfgSpec> {
         HsmszW::new(self, 8)
     }
 }
-#[doc = "Configuration Register. This register is used for VIMS configuration. This register is writable only when CFG.LOCK is 1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration Register. This register is used for VIMS configuration. This register is writable only when CFG.LOCK is 1\n\nYou can [`read`](crate::Reg::read) this register and get [`cfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CfgSpec;
 impl crate::RegisterSpec for CfgSpec {
     type Ux = u32;
@@ -485,8 +479,6 @@ impl crate::Readable for CfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`cfg::W`](W) writer structure"]
 impl crate::Writable for CfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CFG to value 0x0309"]
 impl crate::Resettable for CfgSpec {

@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enable nanoamp-bias"]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<NabiasctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, NabiasctlSpec> {
         EnW::new(self, 0)
     }
 }
-#[doc = "Nanoamp-bias control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`nabiasctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`nabiasctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Nanoamp-bias control\n\nYou can [`read`](crate::Reg::read) this register and get [`nabiasctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`nabiasctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct NabiasctlSpec;
 impl crate::RegisterSpec for NabiasctlSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for NabiasctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`nabiasctl::W`](W) writer structure"]
 impl crate::Writable for NabiasctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets NABIASCTL to value 0"]
-impl crate::Resettable for NabiasctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for NabiasctlSpec {}

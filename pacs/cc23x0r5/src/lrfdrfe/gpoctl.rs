@@ -935,102 +935,86 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo0(&mut self) -> Gpo0W<GpoctlSpec> {
+    pub fn gpo0(&mut self) -> Gpo0W<'_, GpoctlSpec> {
         Gpo0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo1(&mut self) -> Gpo1W<GpoctlSpec> {
+    pub fn gpo1(&mut self) -> Gpo1W<'_, GpoctlSpec> {
         Gpo1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo2(&mut self) -> Gpo2W<GpoctlSpec> {
+    pub fn gpo2(&mut self) -> Gpo2W<'_, GpoctlSpec> {
         Gpo2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo3(&mut self) -> Gpo3W<GpoctlSpec> {
+    pub fn gpo3(&mut self) -> Gpo3W<'_, GpoctlSpec> {
         Gpo3W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo4(&mut self) -> Gpo4W<GpoctlSpec> {
+    pub fn gpo4(&mut self) -> Gpo4W<'_, GpoctlSpec> {
         Gpo4W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo5(&mut self) -> Gpo5W<GpoctlSpec> {
+    pub fn gpo5(&mut self) -> Gpo5W<'_, GpoctlSpec> {
         Gpo5W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo6(&mut self) -> Gpo6W<GpoctlSpec> {
+    pub fn gpo6(&mut self) -> Gpo6W<'_, GpoctlSpec> {
         Gpo6W::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpo7(&mut self) -> Gpo7W<GpoctlSpec> {
+    pub fn gpo7(&mut self) -> Gpo7W<'_, GpoctlSpec> {
         Gpo7W::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel0(&mut self) -> Sel0W<GpoctlSpec> {
+    pub fn sel0(&mut self) -> Sel0W<'_, GpoctlSpec> {
         Sel0W::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel1(&mut self) -> Sel1W<GpoctlSpec> {
+    pub fn sel1(&mut self) -> Sel1W<'_, GpoctlSpec> {
         Sel1W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel2(&mut self) -> Sel2W<GpoctlSpec> {
+    pub fn sel2(&mut self) -> Sel2W<'_, GpoctlSpec> {
         Sel2W::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel3(&mut self) -> Sel3W<GpoctlSpec> {
+    pub fn sel3(&mut self) -> Sel3W<'_, GpoctlSpec> {
         Sel3W::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel4(&mut self) -> Sel4W<GpoctlSpec> {
+    pub fn sel4(&mut self) -> Sel4W<'_, GpoctlSpec> {
         Sel4W::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel5(&mut self) -> Sel5W<GpoctlSpec> {
+    pub fn sel5(&mut self) -> Sel5W<'_, GpoctlSpec> {
         Sel5W::new(self, 13)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel6(&mut self) -> Sel6W<GpoctlSpec> {
+    pub fn sel6(&mut self) -> Sel6W<'_, GpoctlSpec> {
         Sel6W::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel7(&mut self) -> Sel7W<GpoctlSpec> {
+    pub fn sel7(&mut self) -> Sel7W<'_, GpoctlSpec> {
         Sel7W::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gpoctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gpoctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`gpoctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`gpoctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct GpoctlSpec;
 impl crate::RegisterSpec for GpoctlSpec {
     type Ux = u32;
@@ -1040,10 +1024,6 @@ impl crate::Readable for GpoctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`gpoctl::W`](W) writer structure"]
 impl crate::Writable for GpoctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets GPOCTL to value 0"]
-impl crate::Resettable for GpoctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for GpoctlSpec {}

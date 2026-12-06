@@ -100,7 +100,7 @@ impl R {
         LinsynctoeR::new(((self.bits >> 16) & 1) != 0)
     }
 }
-#[doc = "Masked Interrupt Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mis::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Masked Interrupt Status\n\nYou can [`read`](crate::Reg::read) this register and get [`mis::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MisSpec;
 impl crate::RegisterSpec for MisSpec {
     type Ux = u32;
@@ -108,6 +108,4 @@ impl crate::RegisterSpec for MisSpec {
 #[doc = "`read()` method returns [`mis::R`](R) reader structure"]
 impl crate::Readable for MisSpec {}
 #[doc = "`reset()` method sets MIS to value 0"]
-impl crate::Resettable for MisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MisSpec {}

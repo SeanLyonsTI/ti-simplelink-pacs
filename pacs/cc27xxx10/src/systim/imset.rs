@@ -220,48 +220,41 @@ where
 impl W {
     #[doc = "Bit 0 - Sets channel0 Event Interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn ev0(&mut self) -> Ev0W<ImsetSpec> {
+    pub fn ev0(&mut self) -> Ev0W<'_, ImsetSpec> {
         Ev0W::new(self, 0)
     }
     #[doc = "Bit 1 - Sets channel1 Event Interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn ev1(&mut self) -> Ev1W<ImsetSpec> {
+    pub fn ev1(&mut self) -> Ev1W<'_, ImsetSpec> {
         Ev1W::new(self, 1)
     }
     #[doc = "Bit 2 - Sets channel2 Event Interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn ev2(&mut self) -> Ev2W<ImsetSpec> {
+    pub fn ev2(&mut self) -> Ev2W<'_, ImsetSpec> {
         Ev2W::new(self, 2)
     }
     #[doc = "Bit 3 - Sets channel3 Event Interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn ev3(&mut self) -> Ev3W<ImsetSpec> {
+    pub fn ev3(&mut self) -> Ev3W<'_, ImsetSpec> {
         Ev3W::new(self, 3)
     }
     #[doc = "Bit 4 - Sets channel4 Event Interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn ev4(&mut self) -> Ev4W<ImsetSpec> {
+    pub fn ev4(&mut self) -> Ev4W<'_, ImsetSpec> {
         Ev4W::new(self, 4)
     }
     #[doc = "Bit 5 - Sets Systimer channel 5 event Interrupt Mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev5(&mut self) -> Ev5W<ImsetSpec> {
+    pub fn ev5(&mut self) -> Ev5W<'_, ImsetSpec> {
         Ev5W::new(self, 5)
     }
     #[doc = "Bit 6 - Sets Timer Overflow Event Interrupt Mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ovfl(&mut self) -> OvflW<ImsetSpec> {
+    pub fn ovfl(&mut self) -> OvflW<'_, ImsetSpec> {
         OvflW::new(self, 6)
     }
 }
-#[doc = "Interrupt mask set. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask set. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImsetSpec;
 impl crate::RegisterSpec for ImsetSpec {
     type Ux = u32;
@@ -269,10 +262,6 @@ impl crate::RegisterSpec for ImsetSpec {
 #[doc = "`write(|w| ..)` method takes [`imset::W`](W) writer structure"]
 impl crate::Writable for ImsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMSET to value 0"]
-impl crate::Resettable for ImsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImsetSpec {}

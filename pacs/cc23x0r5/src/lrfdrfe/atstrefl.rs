@@ -254,12 +254,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn muxlsb(&mut self) -> MuxlsbW<AtstreflSpec> {
+    pub fn muxlsb(&mut self) -> MuxlsbW<'_, AtstreflSpec> {
         MuxlsbW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`atstrefl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`atstrefl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`atstrefl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`atstrefl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AtstreflSpec;
 impl crate::RegisterSpec for AtstreflSpec {
     type Ux = u32;
@@ -269,10 +268,6 @@ impl crate::Readable for AtstreflSpec {}
 #[doc = "`write(|w| ..)` method takes [`atstrefl::W`](W) writer structure"]
 impl crate::Writable for AtstreflSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ATSTREFL to value 0"]
-impl crate::Resettable for AtstreflSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AtstreflSpec {}

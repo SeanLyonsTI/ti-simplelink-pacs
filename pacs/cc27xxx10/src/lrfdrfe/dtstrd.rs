@@ -49,7 +49,7 @@ impl R {
         DataR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtstrd::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtstrd::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DtstrdSpec;
 impl crate::RegisterSpec for DtstrdSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for DtstrdSpec {
 #[doc = "`read()` method returns [`dtstrd::R`](R) reader structure"]
 impl crate::Readable for DtstrdSpec {}
 #[doc = "`reset()` method sets DTSTRD to value 0"]
-impl crate::Resettable for DtstrdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DtstrdSpec {}

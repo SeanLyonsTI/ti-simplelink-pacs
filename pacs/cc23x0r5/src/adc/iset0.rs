@@ -703,78 +703,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Set Interrupt for MEMRESx overflow."]
     #[inline(always)]
-    #[must_use]
-    pub fn ovifg(&mut self) -> OvifgW<Iset0Spec> {
+    pub fn ovifg(&mut self) -> OvifgW<'_, Iset0Spec> {
         OvifgW::new(self, 0)
     }
     #[doc = "Bit 1 - Set interrupt for sequence conversion timeout overflow."]
     #[inline(always)]
-    #[must_use]
-    pub fn tovifg(&mut self) -> TovifgW<Iset0Spec> {
+    pub fn tovifg(&mut self) -> TovifgW<'_, Iset0Spec> {
         TovifgW::new(self, 1)
     }
     #[doc = "Bit 2 - Set Interrupt for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn highifg(&mut self) -> HighifgW<Iset0Spec> {
+    pub fn highifg(&mut self) -> HighifgW<'_, Iset0Spec> {
         HighifgW::new(self, 2)
     }
     #[doc = "Bit 3 - Set interrupt for MEMRESx result register being below than the WCLOWx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn lowifg(&mut self) -> LowifgW<Iset0Spec> {
+    pub fn lowifg(&mut self) -> LowifgW<'_, Iset0Spec> {
         LowifgW::new(self, 3)
     }
     #[doc = "Bit 4 - Set INIFG interrupt register."]
     #[inline(always)]
-    #[must_use]
-    pub fn inifg(&mut self) -> InifgW<Iset0Spec> {
+    pub fn inifg(&mut self) -> InifgW<'_, Iset0Spec> {
         InifgW::new(self, 4)
     }
     #[doc = "Bit 5 - Set interrupt for DMADONE."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmadone(&mut self) -> DmadoneW<Iset0Spec> {
+    pub fn dmadone(&mut self) -> DmadoneW<'_, Iset0Spec> {
         DmadoneW::new(self, 5)
     }
     #[doc = "Bit 6 - Set interrupt for MEMRESx underflow."]
     #[inline(always)]
-    #[must_use]
-    pub fn uvifg(&mut self) -> UvifgW<Iset0Spec> {
+    pub fn uvifg(&mut self) -> UvifgW<'_, Iset0Spec> {
         UvifgW::new(self, 6)
     }
     #[doc = "Bit 7 - Set interrupt for ASC done."]
     #[inline(always)]
-    #[must_use]
-    pub fn ascdone(&mut self) -> AscdoneW<Iset0Spec> {
+    pub fn ascdone(&mut self) -> AscdoneW<'_, Iset0Spec> {
         AscdoneW::new(self, 7)
     }
     #[doc = "Bit 8 - Set Interrupt status for MEMRES0."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg0(&mut self) -> Memresifg0W<Iset0Spec> {
+    pub fn memresifg0(&mut self) -> Memresifg0W<'_, Iset0Spec> {
         Memresifg0W::new(self, 8)
     }
     #[doc = "Bit 9 - Set interrupt status for MEMRES1."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg1(&mut self) -> Memresifg1W<Iset0Spec> {
+    pub fn memresifg1(&mut self) -> Memresifg1W<'_, Iset0Spec> {
         Memresifg1W::new(self, 9)
     }
     #[doc = "Bit 10 - Set interrupt status for MEMRES2."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg2(&mut self) -> Memresifg2W<Iset0Spec> {
+    pub fn memresifg2(&mut self) -> Memresifg2W<'_, Iset0Spec> {
         Memresifg2W::new(self, 10)
     }
     #[doc = "Bit 11 - Set interrupt status for MEMRES3."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg3(&mut self) -> Memresifg3W<Iset0Spec> {
+    pub fn memresifg3(&mut self) -> Memresifg3W<'_, Iset0Spec> {
         Memresifg3W::new(self, 11)
     }
 }
-#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iset0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`read`](crate::Reg::read) this register and get [`iset0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Iset0Spec;
 impl crate::RegisterSpec for Iset0Spec {
     type Ux = u32;
@@ -784,10 +772,6 @@ impl crate::Readable for Iset0Spec {}
 #[doc = "`write(|w| ..)` method takes [`iset0::W`](W) writer structure"]
 impl crate::Writable for Iset0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET0 to value 0"]
-impl crate::Resettable for Iset0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Iset0Spec {}

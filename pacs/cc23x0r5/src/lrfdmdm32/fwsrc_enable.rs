@@ -529,60 +529,51 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn topsm(&mut self) -> TopsmW<FwsrcEnableSpec> {
+    pub fn topsm(&mut self) -> TopsmW<'_, FwsrcEnableSpec> {
         TopsmW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txrxfifo(&mut self) -> TxrxfifoW<FwsrcEnableSpec> {
+    pub fn txrxfifo(&mut self) -> TxrxfifoW<'_, FwsrcEnableSpec> {
         TxrxfifoW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timebase(&mut self) -> TimebaseW<FwsrcEnableSpec> {
+    pub fn timebase(&mut self) -> TimebaseW<'_, FwsrcEnableSpec> {
         TimebaseW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn modulator(&mut self) -> ModulatorW<FwsrcEnableSpec> {
+    pub fn modulator(&mut self) -> ModulatorW<'_, FwsrcEnableSpec> {
         ModulatorW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demodulator(&mut self) -> DemodulatorW<FwsrcEnableSpec> {
+    pub fn demodulator(&mut self) -> DemodulatorW<'_, FwsrcEnableSpec> {
         DemodulatorW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcdig(&mut self) -> AdcdigW<FwsrcEnableSpec> {
+    pub fn adcdig(&mut self) -> AdcdigW<'_, FwsrcEnableSpec> {
         AdcdigW::new(self, 5)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bank(&mut self) -> BankW<FwsrcEnableSpec> {
+    pub fn bank(&mut self) -> BankW<'_, FwsrcEnableSpec> {
         BankW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fwram(&mut self) -> FwramW<FwsrcEnableSpec> {
+    pub fn fwram(&mut self) -> FwramW<'_, FwsrcEnableSpec> {
         FwramW::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dataram(&mut self) -> DataramW<FwsrcEnableSpec> {
+    pub fn dataram(&mut self) -> DataramW<'_, FwsrcEnableSpec> {
         DataramW::new(self, 18)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fwsrc_enable::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fwsrc_enable::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fwsrc_enable::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fwsrc_enable::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FwsrcEnableSpec;
 impl crate::RegisterSpec for FwsrcEnableSpec {
     type Ux = u32;
@@ -592,10 +583,6 @@ impl crate::Readable for FwsrcEnableSpec {}
 #[doc = "`write(|w| ..)` method takes [`fwsrc_enable::W`](W) writer structure"]
 impl crate::Writable for FwsrcEnableSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FWSRC_ENABLE to value 0"]
-impl crate::Resettable for FwsrcEnableSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FwsrcEnableSpec {}

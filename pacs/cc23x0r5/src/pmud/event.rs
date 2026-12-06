@@ -61,42 +61,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Read: 1: Battery level is above the upper limit set by BATTUL. 0: Battery level is not above the upper limit set by BATTUL. Write: 1: Clears the flag 0: No change in the flag"]
     #[inline(always)]
-    #[must_use]
-    pub fn batt_over_ul(&mut self) -> BattOverUlW<EventSpec> {
+    pub fn batt_over_ul(&mut self) -> BattOverUlW<'_, EventSpec> {
         BattOverUlW::new(self, 0)
     }
     #[doc = "Bit 1 - Read: 1: Battery level is below the lower limit set by BATTLL. 0: Battery level is not below the lower limit set by BATTLL. Write: 1: Clears the flag 0: No change in the flag"]
     #[inline(always)]
-    #[must_use]
-    pub fn batt_below_ll(&mut self) -> BattBelowLlW<EventSpec> {
+    pub fn batt_below_ll(&mut self) -> BattBelowLlW<'_, EventSpec> {
         BattBelowLlW::new(self, 1)
     }
     #[doc = "Bit 2 - Read: 1: Temperature level is above the upper limit set by TEMPUL. 0: Temperature level is not above the upper limit set by TEMPUL. Write: 1: Clears the flag 0: No change in the flag"]
     #[inline(always)]
-    #[must_use]
-    pub fn temp_over_ul(&mut self) -> TempOverUlW<EventSpec> {
+    pub fn temp_over_ul(&mut self) -> TempOverUlW<'_, EventSpec> {
         TempOverUlW::new(self, 2)
     }
     #[doc = "Bit 3 - Read: 1: Temperature level is below the lower limit set by TEMPLL. 0: Temperature level is not below the lower limit set by TEMPLL. Write: 1: Clears the flag 0: No change in the flag"]
     #[inline(always)]
-    #[must_use]
-    pub fn temp_below_ll(&mut self) -> TempBelowLlW<EventSpec> {
+    pub fn temp_below_ll(&mut self) -> TempBelowLlW<'_, EventSpec> {
         TempBelowLlW::new(self, 3)
     }
     #[doc = "Bit 4 - Alias to BATUPD.STA"]
     #[inline(always)]
-    #[must_use]
-    pub fn batt_update(&mut self) -> BattUpdateW<EventSpec> {
+    pub fn batt_update(&mut self) -> BattUpdateW<'_, EventSpec> {
         BattUpdateW::new(self, 4)
     }
     #[doc = "Bit 5 - Alias to TEMPUPD.STA"]
     #[inline(always)]
-    #[must_use]
-    pub fn temp_update(&mut self) -> TempUpdateW<EventSpec> {
+    pub fn temp_update(&mut self) -> TempUpdateW<'_, EventSpec> {
         TempUpdateW::new(self, 5)
     }
 }
-#[doc = "Event\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`event::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`event::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Event\n\nYou can [`read`](crate::Reg::read) this register and get [`event::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`event::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EventSpec;
 impl crate::RegisterSpec for EventSpec {
     type Ux = u32;
@@ -106,10 +100,6 @@ impl crate::Readable for EventSpec {}
 #[doc = "`write(|w| ..)` method takes [`event::W`](W) writer structure"]
 impl crate::Writable for EventSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVENT to value 0"]
-impl crate::Resettable for EventSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EventSpec {}

@@ -738,66 +738,56 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdiflimitrange(&mut self) -> PdiflimitrangeW<Demmisc2Spec> {
+    pub fn pdiflimitrange(&mut self) -> PdiflimitrangeW<'_, Demmisc2Spec> {
         PdiflimitrangeW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdifiqconjen(&mut self) -> PdifiqconjenW<Demmisc2Spec> {
+    pub fn pdifiqconjen(&mut self) -> PdifiqconjenW<'_, Demmisc2Spec> {
         PdifiqconjenW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdifdespeck(&mut self) -> PdifdespeckW<Demmisc2Spec> {
+    pub fn pdifdespeck(&mut self) -> PdifdespeckW<'_, Demmisc2Spec> {
         PdifdespeckW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdiflinpreden(&mut self) -> PdiflinpredenW<Demmisc2Spec> {
+    pub fn pdiflinpreden(&mut self) -> PdiflinpredenW<'_, Demmisc2Spec> {
         PdiflinpredenW::new(self, 3)
     }
     #[doc = "Bits 4:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stimteagain(&mut self) -> StimteagainW<Demmisc2Spec> {
+    pub fn stimteagain(&mut self) -> StimteagainW<'_, Demmisc2Spec> {
         StimteagainW::new(self, 4)
     }
     #[doc = "Bits 7:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stimteaperiod(&mut self) -> StimteaperiodW<Demmisc2Spec> {
+    pub fn stimteaperiod(&mut self) -> StimteaperiodW<'_, Demmisc2Spec> {
         StimteaperiodW::new(self, 7)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stimestonly(&mut self) -> StimestonlyW<Demmisc2Spec> {
+    pub fn stimestonly(&mut self) -> StimestonlyW<'_, Demmisc2Spec> {
         StimestonlyW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stimbypass(&mut self) -> StimbypassW<Demmisc2Spec> {
+    pub fn stimbypass(&mut self) -> StimbypassW<'_, Demmisc2Spec> {
         StimbypassW::new(self, 11)
     }
     #[doc = "Bits 12:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mafcgain(&mut self) -> MafcgainW<Demmisc2Spec> {
+    pub fn mafcgain(&mut self) -> MafcgainW<'_, Demmisc2Spec> {
         MafcgainW::new(self, 12)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mlserun(&mut self) -> MlserunW<Demmisc2Spec> {
+    pub fn mlserun(&mut self) -> MlserunW<'_, Demmisc2Spec> {
         MlserunW::new(self, 14)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmisc2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmisc2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmisc2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmisc2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demmisc2Spec;
 impl crate::RegisterSpec for Demmisc2Spec {
     type Ux = u32;
@@ -807,10 +797,6 @@ impl crate::Readable for Demmisc2Spec {}
 #[doc = "`write(|w| ..)` method takes [`demmisc2::W`](W) writer structure"]
 impl crate::Writable for Demmisc2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMMISC2 to value 0"]
-impl crate::Resettable for Demmisc2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demmisc2Spec {}

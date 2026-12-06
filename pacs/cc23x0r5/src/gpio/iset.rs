@@ -894,162 +894,136 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Set DIO0 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<IsetSpec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, IsetSpec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 1 - Set DIO1 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<IsetSpec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, IsetSpec> {
         Dio1W::new(self, 1)
     }
     #[doc = "Bit 2 - Set DIO2 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<IsetSpec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, IsetSpec> {
         Dio2W::new(self, 2)
     }
     #[doc = "Bit 3 - Set DIO3 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<IsetSpec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, IsetSpec> {
         Dio3W::new(self, 3)
     }
     #[doc = "Bit 4 - Set DIO4 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<IsetSpec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, IsetSpec> {
         Dio4W::new(self, 4)
     }
     #[doc = "Bit 5 - Set DIO5 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<IsetSpec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, IsetSpec> {
         Dio5W::new(self, 5)
     }
     #[doc = "Bit 6 - Set DIO6 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<IsetSpec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, IsetSpec> {
         Dio6W::new(self, 6)
     }
     #[doc = "Bit 7 - Set DIO7 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<IsetSpec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, IsetSpec> {
         Dio7W::new(self, 7)
     }
     #[doc = "Bit 8 - Set DIO8 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio8(&mut self) -> Dio8W<IsetSpec> {
+    pub fn dio8(&mut self) -> Dio8W<'_, IsetSpec> {
         Dio8W::new(self, 8)
     }
     #[doc = "Bit 9 - Set DIO9 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio9(&mut self) -> Dio9W<IsetSpec> {
+    pub fn dio9(&mut self) -> Dio9W<'_, IsetSpec> {
         Dio9W::new(self, 9)
     }
     #[doc = "Bit 10 - Set DIO10 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio10(&mut self) -> Dio10W<IsetSpec> {
+    pub fn dio10(&mut self) -> Dio10W<'_, IsetSpec> {
         Dio10W::new(self, 10)
     }
     #[doc = "Bit 11 - Set DIO11 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio11(&mut self) -> Dio11W<IsetSpec> {
+    pub fn dio11(&mut self) -> Dio11W<'_, IsetSpec> {
         Dio11W::new(self, 11)
     }
     #[doc = "Bit 12 - Set DIO12 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<IsetSpec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, IsetSpec> {
         Dio12W::new(self, 12)
     }
     #[doc = "Bit 13 - Set DIO13 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<IsetSpec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, IsetSpec> {
         Dio13W::new(self, 13)
     }
     #[doc = "Bit 14 - Set DIO14 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<IsetSpec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, IsetSpec> {
         Dio14W::new(self, 14)
     }
     #[doc = "Bit 15 - Set DIO15 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<IsetSpec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, IsetSpec> {
         Dio15W::new(self, 15)
     }
     #[doc = "Bit 16 - Set DIO16 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<IsetSpec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, IsetSpec> {
         Dio16W::new(self, 16)
     }
     #[doc = "Bit 17 - Set DIO17 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<IsetSpec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, IsetSpec> {
         Dio17W::new(self, 17)
     }
     #[doc = "Bit 18 - Set DIO18 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<IsetSpec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, IsetSpec> {
         Dio18W::new(self, 18)
     }
     #[doc = "Bit 19 - Set DIO19 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<IsetSpec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, IsetSpec> {
         Dio19W::new(self, 19)
     }
     #[doc = "Bit 20 - Set DIO20 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio20(&mut self) -> Dio20W<IsetSpec> {
+    pub fn dio20(&mut self) -> Dio20W<'_, IsetSpec> {
         Dio20W::new(self, 20)
     }
     #[doc = "Bit 21 - Set DIO21 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio21(&mut self) -> Dio21W<IsetSpec> {
+    pub fn dio21(&mut self) -> Dio21W<'_, IsetSpec> {
         Dio21W::new(self, 21)
     }
     #[doc = "Bit 22 - Set DIO22 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio22(&mut self) -> Dio22W<IsetSpec> {
+    pub fn dio22(&mut self) -> Dio22W<'_, IsetSpec> {
         Dio22W::new(self, 22)
     }
     #[doc = "Bit 23 - Set DIO23 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio23(&mut self) -> Dio23W<IsetSpec> {
+    pub fn dio23(&mut self) -> Dio23W<'_, IsetSpec> {
         Dio23W::new(self, 23)
     }
     #[doc = "Bit 24 - Set DIO24 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<IsetSpec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, IsetSpec> {
         Dio24W::new(self, 24)
     }
     #[doc = "Bit 25 - Set DIO25 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<IsetSpec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, IsetSpec> {
         Dio25W::new(self, 25)
     }
 }
-#[doc = "Set interrupt flag in RIS by writing a one\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Set interrupt flag in RIS by writing a one\n\nYou can [`read`](crate::Reg::read) this register and get [`iset::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IsetSpec;
 impl crate::RegisterSpec for IsetSpec {
     type Ux = u32;
@@ -1059,10 +1033,6 @@ impl crate::Readable for IsetSpec {}
 #[doc = "`write(|w| ..)` method takes [`iset::W`](W) writer structure"]
 impl crate::Writable for IsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET to value 0"]
-impl crate::Resettable for IsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IsetSpec {}

@@ -476,30 +476,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lnagain(&mut self) -> LnagainW<Magnacc0RxctrlSpec> {
+    pub fn lnagain(&mut self) -> LnagainW<'_, Magnacc0RxctrlSpec> {
         LnagainW::new(self, 0)
     }
     #[doc = "Bits 4:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifampgc(&mut self) -> IfampgcW<Magnacc0RxctrlSpec> {
+    pub fn ifampgc(&mut self) -> IfampgcW<'_, Magnacc0RxctrlSpec> {
         IfampgcW::new(self, 4)
     }
     #[doc = "Bits 9:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn attn(&mut self) -> AttnW<Magnacc0RxctrlSpec> {
+    pub fn attn(&mut self) -> AttnW<'_, Magnacc0RxctrlSpec> {
         AttnW::new(self, 9)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<Magnacc0RxctrlSpec> {
+    pub fn spare(&mut self) -> SpareW<'_, Magnacc0RxctrlSpec> {
         SpareW::new(self, 12)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`magnacc0_rxctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`magnacc0_rxctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`magnacc0_rxctrl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`magnacc0_rxctrl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Magnacc0RxctrlSpec;
 impl crate::RegisterSpec for Magnacc0RxctrlSpec {
     type Ux = u32;
@@ -509,10 +505,6 @@ impl crate::Readable for Magnacc0RxctrlSpec {}
 #[doc = "`write(|w| ..)` method takes [`magnacc0_rxctrl::W`](W) writer structure"]
 impl crate::Writable for Magnacc0RxctrlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MAGNACC0_RXCTRL to value 0"]
-impl crate::Resettable for Magnacc0RxctrlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Magnacc0RxctrlSpec {}

@@ -9,7 +9,7 @@ impl R {
         DataR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "ASC result register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ascres::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "ASC result register\n\nYou can [`read`](crate::Reg::read) this register and get [`ascres::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AscresSpec;
 impl crate::RegisterSpec for AscresSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for AscresSpec {
 #[doc = "`read()` method returns [`ascres::R`](R) reader structure"]
 impl crate::Readable for AscresSpec {}
 #[doc = "`reset()` method sets ASCRES to value 0"]
-impl crate::Resettable for AscresSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AscresSpec {}

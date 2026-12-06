@@ -37,7 +37,7 @@ impl R {
         MblnkablR::new(((self.bits >> 4) & 1) != 0)
     }
 }
-#[doc = "AIC Raw Source Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aicrsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AIC Raw Source Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`aicrsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AicrstaSpec;
 impl crate::RegisterSpec for AicrstaSpec {
     type Ux = u32;

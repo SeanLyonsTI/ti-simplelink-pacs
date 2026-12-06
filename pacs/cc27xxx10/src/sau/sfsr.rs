@@ -86,54 +86,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - This bit is set if a function call from the Non-secure state or exception targets a non-SG instruction in the Secure state. This bit is also set if the target address is a SG instruction, but there is no matching SAU/IDAU region with the NSC flag set"]
     #[inline(always)]
-    #[must_use]
-    pub fn invep(&mut self) -> InvepW<SfsrSpec> {
+    pub fn invep(&mut self) -> InvepW<'_, SfsrSpec> {
         InvepW::new(self, 0)
     }
     #[doc = "Bit 1 - This bit is set if the integrity signature in an exception stack frame is found to be invalid during the unstacking operation"]
     #[inline(always)]
-    #[must_use]
-    pub fn invis(&mut self) -> InvisW<SfsrSpec> {
+    pub fn invis(&mut self) -> InvisW<'_, SfsrSpec> {
         InvisW::new(self, 1)
     }
     #[doc = "Bit 2 - This can be caused by EXC_RETURN.DCRS being set to 0 when returning from an exception in the Non-secure state, or by EXC_RETURN.ES being set to 1 when returning from an exception in the Non-secure state"]
     #[inline(always)]
-    #[must_use]
-    pub fn inver(&mut self) -> InverW<SfsrSpec> {
+    pub fn inver(&mut self) -> InverW<'_, SfsrSpec> {
         InverW::new(self, 2)
     }
     #[doc = "Bit 3 - Sticky flag indicating that an attempt was made to access parts of the address space that are marked as Secure with NS-Req for the transaction set to Non-secure. This bit is not set if the violation occurred during lazy state preservation. See LSPERR"]
     #[inline(always)]
-    #[must_use]
-    pub fn auviol(&mut self) -> AuviolW<SfsrSpec> {
+    pub fn auviol(&mut self) -> AuviolW<'_, SfsrSpec> {
         AuviolW::new(self, 3)
     }
     #[doc = "Bit 4 - Sticky flag indicating that an exception was raised due to a branch that was not flagged as being domain crossing causing a transition from Secure to Non-secure memory"]
     #[inline(always)]
-    #[must_use]
-    pub fn invtran(&mut self) -> InvtranW<SfsrSpec> {
+    pub fn invtran(&mut self) -> InvtranW<'_, SfsrSpec> {
         InvtranW::new(self, 4)
     }
     #[doc = "Bit 5 - Stick flag indicating that an SAU or IDAU violation occurred during the lazy preservation of floating-point state"]
     #[inline(always)]
-    #[must_use]
-    pub fn lsperr(&mut self) -> LsperrW<SfsrSpec> {
+    pub fn lsperr(&mut self) -> LsperrW<'_, SfsrSpec> {
         LsperrW::new(self, 5)
     }
     #[doc = "Bit 6 - This bit is set when the SFAR register contains a valid value. As with similar fields, such as BFSR.BFARVALID and MMFSR.MMARVALID, this bit can be cleared by other exceptions, such as BusFault"]
     #[inline(always)]
-    #[must_use]
-    pub fn sfarvalid(&mut self) -> SfarvalidW<SfsrSpec> {
+    pub fn sfarvalid(&mut self) -> SfarvalidW<'_, SfsrSpec> {
         SfarvalidW::new(self, 6)
     }
     #[doc = "Bit 7 - Sticky flag indicating that an error occurred during lazy state activation or deactivation"]
     #[inline(always)]
-    #[must_use]
-    pub fn lserr(&mut self) -> LserrW<SfsrSpec> {
+    pub fn lserr(&mut self) -> LserrW<'_, SfsrSpec> {
         LserrW::new(self, 7)
     }
 }
-#[doc = "Provides information about any security related faults\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sfsr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`sfsr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Provides information about any security related faults\n\nYou can [`read`](crate::Reg::read) this register and get [`sfsr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`sfsr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SfsrSpec;
 impl crate::RegisterSpec for SfsrSpec {
     type Ux = u32;
@@ -143,10 +135,6 @@ impl crate::Readable for SfsrSpec {}
 #[doc = "`write(|w| ..)` method takes [`sfsr::W`](W) writer structure"]
 impl crate::Writable for SfsrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SFSR to value 0"]
-impl crate::Resettable for SfsrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SfsrSpec {}

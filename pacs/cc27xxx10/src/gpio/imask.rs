@@ -1805,192 +1805,161 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Interrupt mask for DIO0"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<ImaskSpec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, ImaskSpec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 1 - Interrupt mask for DIO1"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<ImaskSpec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, ImaskSpec> {
         Dio1W::new(self, 1)
     }
     #[doc = "Bit 2 - Interrupt mask for DIO2"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<ImaskSpec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, ImaskSpec> {
         Dio2W::new(self, 2)
     }
     #[doc = "Bit 3 - Interrupt mask for DIO3"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<ImaskSpec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, ImaskSpec> {
         Dio3W::new(self, 3)
     }
     #[doc = "Bit 4 - Interrupt mask for DIO4"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<ImaskSpec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, ImaskSpec> {
         Dio4W::new(self, 4)
     }
     #[doc = "Bit 5 - Interrupt mask for DIO5"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<ImaskSpec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, ImaskSpec> {
         Dio5W::new(self, 5)
     }
     #[doc = "Bit 6 - Interrupt mask for DIO6"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<ImaskSpec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, ImaskSpec> {
         Dio6W::new(self, 6)
     }
     #[doc = "Bit 7 - Interrupt mask for DIO7"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<ImaskSpec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, ImaskSpec> {
         Dio7W::new(self, 7)
     }
     #[doc = "Bit 8 - Interrupt mask for DIO8"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio8(&mut self) -> Dio8W<ImaskSpec> {
+    pub fn dio8(&mut self) -> Dio8W<'_, ImaskSpec> {
         Dio8W::new(self, 8)
     }
     #[doc = "Bit 9 - Interrupt mask for DIO9"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio9(&mut self) -> Dio9W<ImaskSpec> {
+    pub fn dio9(&mut self) -> Dio9W<'_, ImaskSpec> {
         Dio9W::new(self, 9)
     }
     #[doc = "Bit 10 - Interrupt mask for DIO10"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio10(&mut self) -> Dio10W<ImaskSpec> {
+    pub fn dio10(&mut self) -> Dio10W<'_, ImaskSpec> {
         Dio10W::new(self, 10)
     }
     #[doc = "Bit 11 - Interrupt mask for DIO11"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio11(&mut self) -> Dio11W<ImaskSpec> {
+    pub fn dio11(&mut self) -> Dio11W<'_, ImaskSpec> {
         Dio11W::new(self, 11)
     }
     #[doc = "Bit 12 - Interrupt mask for DIO12"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<ImaskSpec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, ImaskSpec> {
         Dio12W::new(self, 12)
     }
     #[doc = "Bit 13 - Interrupt mask for DIO13"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<ImaskSpec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, ImaskSpec> {
         Dio13W::new(self, 13)
     }
     #[doc = "Bit 14 - Interrupt mask for DIO14"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<ImaskSpec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, ImaskSpec> {
         Dio14W::new(self, 14)
     }
     #[doc = "Bit 15 - Interrupt mask for DIO15"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<ImaskSpec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, ImaskSpec> {
         Dio15W::new(self, 15)
     }
     #[doc = "Bit 16 - Interrupt mask for DIO16"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<ImaskSpec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, ImaskSpec> {
         Dio16W::new(self, 16)
     }
     #[doc = "Bit 17 - Interrupt mask for DIO17"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<ImaskSpec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, ImaskSpec> {
         Dio17W::new(self, 17)
     }
     #[doc = "Bit 18 - Interrupt mask for DIO18"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<ImaskSpec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, ImaskSpec> {
         Dio18W::new(self, 18)
     }
     #[doc = "Bit 19 - Interrupt mask for DIO19"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<ImaskSpec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, ImaskSpec> {
         Dio19W::new(self, 19)
     }
     #[doc = "Bit 20 - Interrupt mask for DIO20"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio20(&mut self) -> Dio20W<ImaskSpec> {
+    pub fn dio20(&mut self) -> Dio20W<'_, ImaskSpec> {
         Dio20W::new(self, 20)
     }
     #[doc = "Bit 21 - Interrupt mask for DIO21"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio21(&mut self) -> Dio21W<ImaskSpec> {
+    pub fn dio21(&mut self) -> Dio21W<'_, ImaskSpec> {
         Dio21W::new(self, 21)
     }
     #[doc = "Bit 22 - Interrupt mask for DIO22"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio22(&mut self) -> Dio22W<ImaskSpec> {
+    pub fn dio22(&mut self) -> Dio22W<'_, ImaskSpec> {
         Dio22W::new(self, 22)
     }
     #[doc = "Bit 23 - Interrupt mask for DIO23"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio23(&mut self) -> Dio23W<ImaskSpec> {
+    pub fn dio23(&mut self) -> Dio23W<'_, ImaskSpec> {
         Dio23W::new(self, 23)
     }
     #[doc = "Bit 24 - Interrupt mask for DIO24"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<ImaskSpec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, ImaskSpec> {
         Dio24W::new(self, 24)
     }
     #[doc = "Bit 25 - Interrupt mask for DIO25"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<ImaskSpec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, ImaskSpec> {
         Dio25W::new(self, 25)
     }
     #[doc = "Bit 26 - Interrupt mask for DIO26"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio26(&mut self) -> Dio26W<ImaskSpec> {
+    pub fn dio26(&mut self) -> Dio26W<'_, ImaskSpec> {
         Dio26W::new(self, 26)
     }
     #[doc = "Bit 27 - Interrupt mask for DIO27"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio27(&mut self) -> Dio27W<ImaskSpec> {
+    pub fn dio27(&mut self) -> Dio27W<'_, ImaskSpec> {
         Dio27W::new(self, 27)
     }
     #[doc = "Bit 28 - Interrupt mask for DIO28"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio28(&mut self) -> Dio28W<ImaskSpec> {
+    pub fn dio28(&mut self) -> Dio28W<'_, ImaskSpec> {
         Dio28W::new(self, 28)
     }
     #[doc = "Bit 29 - Interrupt mask for DIO29"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio29(&mut self) -> Dio29W<ImaskSpec> {
+    pub fn dio29(&mut self) -> Dio29W<'_, ImaskSpec> {
         Dio29W::new(self, 29)
     }
     #[doc = "Bit 30 - Interrupt mask for DIO30"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio30(&mut self) -> Dio30W<ImaskSpec> {
+    pub fn dio30(&mut self) -> Dio30W<'_, ImaskSpec> {
         Dio30W::new(self, 30)
     }
 }
-#[doc = "Interrupt mask for DIO pins\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask for DIO pins\n\nYou can [`read`](crate::Reg::read) this register and get [`imask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImaskSpec;
 impl crate::RegisterSpec for ImaskSpec {
     type Ux = u32;
@@ -2000,10 +1969,6 @@ impl crate::Readable for ImaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`imask::W`](W) writer structure"]
 impl crate::Writable for ImaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK to value 0"]
-impl crate::Resettable for ImaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImaskSpec {}

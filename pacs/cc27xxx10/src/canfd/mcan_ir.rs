@@ -268,180 +268,151 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Rx FIFO 0 New Message 0 No new message written to Rx FIFO 0 1 New message written to Rx FIFO 0"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0n(&mut self) -> Rf0nW<McanIrSpec> {
+    pub fn rf0n(&mut self) -> Rf0nW<'_, McanIrSpec> {
         Rf0nW::new(self, 0)
     }
     #[doc = "Bit 1 - Rx FIFO 0 Watermark Reached 0 Rx FIFO 0 fill level below watermark 1 Rx FIFO 0 fill level reached watermark"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0w(&mut self) -> Rf0wW<McanIrSpec> {
+    pub fn rf0w(&mut self) -> Rf0wW<'_, McanIrSpec> {
         Rf0wW::new(self, 1)
     }
     #[doc = "Bit 2 - Rx FIFO 0 Full 0 Rx FIFO 0 not full 1 Rx FIFO 0 full"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0f(&mut self) -> Rf0fW<McanIrSpec> {
+    pub fn rf0f(&mut self) -> Rf0fW<'_, McanIrSpec> {
         Rf0fW::new(self, 2)
     }
     #[doc = "Bit 3 - Rx FIFO 0 Message Lost 0 No Rx FIFO 0 message lost 1 Rx FIFO 0 message lost, also set after write attempt to Rx FIFO 0 of size zero"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0l(&mut self) -> Rf0lW<McanIrSpec> {
+    pub fn rf0l(&mut self) -> Rf0lW<'_, McanIrSpec> {
         Rf0lW::new(self, 3)
     }
     #[doc = "Bit 4 - Rx FIFO 1 New Message 0 No new message written to Rx FIFO 1 1 New message written to Rx FIFO 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1n(&mut self) -> Rf1nW<McanIrSpec> {
+    pub fn rf1n(&mut self) -> Rf1nW<'_, McanIrSpec> {
         Rf1nW::new(self, 4)
     }
     #[doc = "Bit 5 - Rx FIFO 1 Watermark Reached 0 Rx FIFO 1 fill level below watermark 1 Rx FIFO 1 fill level reached watermark"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1w(&mut self) -> Rf1wW<McanIrSpec> {
+    pub fn rf1w(&mut self) -> Rf1wW<'_, McanIrSpec> {
         Rf1wW::new(self, 5)
     }
     #[doc = "Bit 6 - Rx FIFO 1 Full 0 Rx FIFO 1 not full 1 Rx FIFO 1 full"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1f(&mut self) -> Rf1fW<McanIrSpec> {
+    pub fn rf1f(&mut self) -> Rf1fW<'_, McanIrSpec> {
         Rf1fW::new(self, 6)
     }
     #[doc = "Bit 7 - Rx FIFO 1 Message Lost 0 No Rx FIFO 1 message lost 1 Rx FIFO 1 message lost, also set after write attempt to Rx FIFO 1 of size zero"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1l(&mut self) -> Rf1lW<McanIrSpec> {
+    pub fn rf1l(&mut self) -> Rf1lW<'_, McanIrSpec> {
         Rf1lW::new(self, 7)
     }
     #[doc = "Bit 8 - High Priority Message 0 No high priority message received 1 High priority message received"]
     #[inline(always)]
-    #[must_use]
-    pub fn hpm(&mut self) -> HpmW<McanIrSpec> {
+    pub fn hpm(&mut self) -> HpmW<'_, McanIrSpec> {
         HpmW::new(self, 8)
     }
     #[doc = "Bit 9 - Transmission Completed 0 No transmission completed 1 Transmission completed"]
     #[inline(always)]
-    #[must_use]
-    pub fn tc(&mut self) -> TcW<McanIrSpec> {
+    pub fn tc(&mut self) -> TcW<'_, McanIrSpec> {
         TcW::new(self, 9)
     }
     #[doc = "Bit 10 - Transmission Cancellation Finished 0 No transmission cancellation finished 1 Transmission cancellation finished"]
     #[inline(always)]
-    #[must_use]
-    pub fn tcf(&mut self) -> TcfW<McanIrSpec> {
+    pub fn tcf(&mut self) -> TcfW<'_, McanIrSpec> {
         TcfW::new(self, 10)
     }
     #[doc = "Bit 11 - Tx FIFO Empty 0 Tx FIFO non-empty 1 Tx FIFO empty"]
     #[inline(always)]
-    #[must_use]
-    pub fn tfe(&mut self) -> TfeW<McanIrSpec> {
+    pub fn tfe(&mut self) -> TfeW<'_, McanIrSpec> {
         TfeW::new(self, 11)
     }
     #[doc = "Bit 12 - Tx Event FIFO New Entry 0 Tx Event FIFO unchanged 1 Tx Handler wrote Tx Event FIFO element"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefn(&mut self) -> TefnW<McanIrSpec> {
+    pub fn tefn(&mut self) -> TefnW<'_, McanIrSpec> {
         TefnW::new(self, 12)
     }
     #[doc = "Bit 13 - Tx Event FIFO Watermark Reached 0 Tx Event FIFO fill level below watermark 1 Tx Event FIFO fill level reached watermark"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefw(&mut self) -> TefwW<McanIrSpec> {
+    pub fn tefw(&mut self) -> TefwW<'_, McanIrSpec> {
         TefwW::new(self, 13)
     }
     #[doc = "Bit 14 - Tx Event FIFO Full 0 Tx Event FIFO not full 1 Tx Event FIFO full"]
     #[inline(always)]
-    #[must_use]
-    pub fn teff(&mut self) -> TeffW<McanIrSpec> {
+    pub fn teff(&mut self) -> TeffW<'_, McanIrSpec> {
         TeffW::new(self, 14)
     }
     #[doc = "Bit 15 - Tx Event FIFO Element Lost 0 No Tx Event FIFO element lost 1 Tx Event FIFO element lost, also set after write attempt to Tx Event FIFO of size zero"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefl(&mut self) -> TeflW<McanIrSpec> {
+    pub fn tefl(&mut self) -> TeflW<'_, McanIrSpec> {
         TeflW::new(self, 15)
     }
     #[doc = "Bit 16 - Timestamp Wraparound 0 No timestamp counter wrap-around 1 Timestamp counter wrapped around"]
     #[inline(always)]
-    #[must_use]
-    pub fn tsw(&mut self) -> TswW<McanIrSpec> {
+    pub fn tsw(&mut self) -> TswW<'_, McanIrSpec> {
         TswW::new(self, 16)
     }
     #[doc = "Bit 17 - Message RAM Access Failure. The flag is set, when the Rx Handler: - has not completed acceptance filtering or storage of an accepted message until the arbitration field of the following message has been received. In this case acceptance filtering or message storage is aborted and the Rx Handler starts processing of the following message. - was not able to write a message to the Message RAM. In this case message storage is aborted. In both cases the FIFO put index is not updated resp. the New Data flag for a dedicated Rx Buffer is not set, a partly stored message is overwritten when the next message is stored to this location. The flag is also set when the Tx Handler was not able to read a message from the Message RAM in time. In this case message transmission is aborted. In case of a Tx Handler access failure the MCAN is switched into Restricted Operation Mode. To leave Restricted Operation Mode, the Host CPU has to reset CCCR.ASM. 0 No Message RAM access failure occurred 1 Message RAM access failure occurred"]
     #[inline(always)]
-    #[must_use]
-    pub fn mraf(&mut self) -> MrafW<McanIrSpec> {
+    pub fn mraf(&mut self) -> MrafW<'_, McanIrSpec> {
         MrafW::new(self, 17)
     }
     #[doc = "Bit 18 - Timeout Occurred 0 No timeout 1 Timeout reached"]
     #[inline(always)]
-    #[must_use]
-    pub fn too(&mut self) -> TooW<McanIrSpec> {
+    pub fn too(&mut self) -> TooW<'_, McanIrSpec> {
         TooW::new(self, 18)
     }
     #[doc = "Bit 19 - Message Stored to Dedicated Rx Buffer. The flag is set whenever a received message has been stored into a dedicated Rx Buffer. 0 No Rx Buffer updated 1 At least one received message stored into an Rx Buffer"]
     #[inline(always)]
-    #[must_use]
-    pub fn drx(&mut self) -> DrxW<McanIrSpec> {
+    pub fn drx(&mut self) -> DrxW<'_, McanIrSpec> {
         DrxW::new(self, 19)
     }
     #[doc = "Bit 21 - Bit Error Uncorrected. Message RAM bit error detected, uncorrected. This bit is set when a double bit error is detected by the ECC aggregator attached to the Message RAM. An uncorrected Message RAM bit error sets CCCR.INIT to '1'. This is done to avoid transmission of corrupted data. 0 No bit error detected when reading from Message RAM 1 Bit error detected, uncorrected (e.g. parity logic)"]
     #[inline(always)]
-    #[must_use]
-    pub fn beu(&mut self) -> BeuW<McanIrSpec> {
+    pub fn beu(&mut self) -> BeuW<'_, McanIrSpec> {
         BeuW::new(self, 21)
     }
     #[doc = "Bit 22 - Error Logging Overflow 0 CAN Error Logging Counter did not overflow 1 Overflow of CAN Error Logging Counter occurred"]
     #[inline(always)]
-    #[must_use]
-    pub fn elo(&mut self) -> EloW<McanIrSpec> {
+    pub fn elo(&mut self) -> EloW<'_, McanIrSpec> {
         EloW::new(self, 22)
     }
     #[doc = "Bit 23 - Error Passive 0 Error_Passive status unchanged 1 Error_Passive status changed"]
     #[inline(always)]
-    #[must_use]
-    pub fn ep(&mut self) -> EpW<McanIrSpec> {
+    pub fn ep(&mut self) -> EpW<'_, McanIrSpec> {
         EpW::new(self, 23)
     }
     #[doc = "Bit 24 - Warning Status 0 Error_Warning status unchanged 1 Error_Warning status changed"]
     #[inline(always)]
-    #[must_use]
-    pub fn ew(&mut self) -> EwW<McanIrSpec> {
+    pub fn ew(&mut self) -> EwW<'_, McanIrSpec> {
         EwW::new(self, 24)
     }
     #[doc = "Bit 25 - Bus_Off Status 0 Bus_Off status unchanged 1 Bus_Off status changed"]
     #[inline(always)]
-    #[must_use]
-    pub fn bo(&mut self) -> BoW<McanIrSpec> {
+    pub fn bo(&mut self) -> BoW<'_, McanIrSpec> {
         BoW::new(self, 25)
     }
     #[doc = "Bit 26 - Watchdog Interrupt 0 No Message RAM Watchdog event occurred 1 Message RAM Watchdog event due to missing READY"]
     #[inline(always)]
-    #[must_use]
-    pub fn wdi(&mut self) -> WdiW<McanIrSpec> {
+    pub fn wdi(&mut self) -> WdiW<'_, McanIrSpec> {
         WdiW::new(self, 26)
     }
     #[doc = "Bit 27 - Protocol Error in Arbitration Phase (Nominal Bit Time is used) 0 No protocol error in arbitration phase 1 Protocol error in arbitration phase detected (PSR.LEC ? 0,7)"]
     #[inline(always)]
-    #[must_use]
-    pub fn pea(&mut self) -> PeaW<McanIrSpec> {
+    pub fn pea(&mut self) -> PeaW<'_, McanIrSpec> {
         PeaW::new(self, 27)
     }
     #[doc = "Bit 28 - Protocol Error in Data Phase (Data Bit Time is used) 0 No protocol error in data phase 1 Protocol error in data phase detected (PSR.DLEC ? 0,7)"]
     #[inline(always)]
-    #[must_use]
-    pub fn ped(&mut self) -> PedW<McanIrSpec> {
+    pub fn ped(&mut self) -> PedW<'_, McanIrSpec> {
         PedW::new(self, 28)
     }
     #[doc = "Bit 29 - Access to Reserved Address 0 No access to reserved address occurred 1 Access to reserved address occurred"]
     #[inline(always)]
-    #[must_use]
-    pub fn ara(&mut self) -> AraW<McanIrSpec> {
+    pub fn ara(&mut self) -> AraW<'_, McanIrSpec> {
         AraW::new(self, 29)
     }
 }
-#[doc = "The flags are set when one of the listed conditions is detected (edge-sensitive). The flags remain set until the Host clears them. Aflag is cleared by writing a '1' to the corresponding bit position. Writing a '0' has no effect. Ahard reset will clear the register. The configuration of IE controls whether an interrupt is generated. The configuration of ILS controls on which interrupt line an interrupt is signalled.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_ir::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_ir::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "The flags are set when one of the listed conditions is detected (edge-sensitive). The flags remain set until the Host clears them. Aflag is cleared by writing a '1' to the corresponding bit position. Writing a '0' has no effect. Ahard reset will clear the register. The configuration of IE controls whether an interrupt is generated. The configuration of ILS controls on which interrupt line an interrupt is signalled.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_ir::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_ir::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanIrSpec;
 impl crate::RegisterSpec for McanIrSpec {
     type Ux = u32;
@@ -451,10 +422,6 @@ impl crate::Readable for McanIrSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_ir::W`](W) writer structure"]
 impl crate::Writable for McanIrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_IR to value 0"]
-impl crate::Resettable for McanIrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanIrSpec {}

@@ -254,24 +254,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<GainctlRssioffsetSpec> {
+    pub fn val(&mut self) -> ValW<'_, GainctlRssioffsetSpec> {
         ValW::new(self, 0)
     }
     #[doc = "Bits 16:17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde1dvga(&mut self) -> Bde1dvgaW<GainctlRssioffsetSpec> {
+    pub fn bde1dvga(&mut self) -> Bde1dvgaW<'_, GainctlRssioffsetSpec> {
         Bde1dvgaW::new(self, 16)
     }
     #[doc = "Bits 18:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde2dvga(&mut self) -> Bde2dvgaW<GainctlRssioffsetSpec> {
+    pub fn bde2dvga(&mut self) -> Bde2dvgaW<'_, GainctlRssioffsetSpec> {
         Bde2dvgaW::new(self, 18)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gainctl_rssioffset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gainctl_rssioffset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`gainctl_rssioffset::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`gainctl_rssioffset::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct GainctlRssioffsetSpec;
 impl crate::RegisterSpec for GainctlRssioffsetSpec {
     type Ux = u32;
@@ -281,10 +278,6 @@ impl crate::Readable for GainctlRssioffsetSpec {}
 #[doc = "`write(|w| ..)` method takes [`gainctl_rssioffset::W`](W) writer structure"]
 impl crate::Writable for GainctlRssioffsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets GAINCTL_RSSIOFFSET to value 0"]
-impl crate::Resettable for GainctlRssioffsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for GainctlRssioffsetSpec {}

@@ -23,7 +23,7 @@ impl R {
         MinrmapR::new(((self.bits >> 8) & 1) != 0)
     }
 }
-#[doc = "AIC Options Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aicopt::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AIC Options Register\n\nYou can [`read`](crate::Reg::read) this register and get [`aicopt::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AicoptSpec;
 impl crate::RegisterSpec for AicoptSpec {
     type Ux = u32;

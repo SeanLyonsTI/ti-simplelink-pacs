@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Rx FIFO 0 Acknowledge Index. After the Host has read a message or a sequence of messages from Rx FIFO 0 it has to write the buffer index of the last element read from Rx FIFO 0 to F0AI. This will set the Rx FIFO 0 Get Index RXF0S.F0GI to F0AI + 1 and update the FIFO 0 Fill Level RXF0S.F0FL."]
     #[inline(always)]
-    #[must_use]
-    pub fn f0ai(&mut self) -> F0aiW<McanRxf0aSpec> {
+    pub fn f0ai(&mut self) -> F0aiW<'_, McanRxf0aSpec> {
         F0aiW::new(self, 0)
     }
 }
-#[doc = "MCAN Rx FIFO 0 Acknowledge\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_rxf0a::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_rxf0a::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Rx FIFO 0 Acknowledge\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_rxf0a::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_rxf0a::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanRxf0aSpec;
 impl crate::RegisterSpec for McanRxf0aSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for McanRxf0aSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_rxf0a::W`](W) writer structure"]
 impl crate::Writable for McanRxf0aSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_RXF0A to value 0"]
-impl crate::Resettable for McanRxf0aSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanRxf0aSpec {}

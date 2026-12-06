@@ -763,84 +763,79 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demdsxb0_b1srcsel(&mut self) -> Demdsxb0B1srcselW<Demd2xb0Demdsxb0Spec> {
+    pub fn demdsxb0_b1srcsel(&mut self) -> Demdsxb0B1srcselW<'_, Demd2xb0Demdsxb0Spec> {
         Demdsxb0B1srcselW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demdsxb0_b2srcsel(&mut self) -> Demdsxb0B2srcselW<Demd2xb0Demdsxb0Spec> {
+    pub fn demdsxb0_b2srcsel(&mut self) -> Demdsxb0B2srcselW<'_, Demd2xb0Demdsxb0Spec> {
         Demdsxb0B2srcselW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demdsxb0_outsrcsel1(&mut self) -> Demdsxb0Outsrcsel1W<Demd2xb0Demdsxb0Spec> {
+    pub fn demdsxb0_outsrcsel1(&mut self) -> Demdsxb0Outsrcsel1W<'_, Demd2xb0Demdsxb0Spec> {
         Demdsxb0Outsrcsel1W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demdsxb0_outsrcsel2(&mut self) -> Demdsxb0Outsrcsel2W<Demd2xb0Demdsxb0Spec> {
+    pub fn demdsxb0_outsrcsel2(&mut self) -> Demdsxb0Outsrcsel2W<'_, Demd2xb0Demdsxb0Spec> {
         Demdsxb0Outsrcsel2W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demdsxb0_out1passthrough(&mut self) -> Demdsxb0Out1passthroughW<Demd2xb0Demdsxb0Spec> {
+    pub fn demdsxb0_out1passthrough(
+        &mut self,
+    ) -> Demdsxb0Out1passthroughW<'_, Demd2xb0Demdsxb0Spec> {
         Demdsxb0Out1passthroughW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demdsxb0_out2passthrough(&mut self) -> Demdsxb0Out2passthroughW<Demd2xb0Demdsxb0Spec> {
+    pub fn demdsxb0_out2passthrough(
+        &mut self,
+    ) -> Demdsxb0Out2passthroughW<'_, Demd2xb0Demdsxb0Spec> {
         Demdsxb0Out2passthroughW::new(self, 5)
     }
     #[doc = "Bits 16:17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demd2xb0_b1srcsel(&mut self) -> Demd2xb0B1srcselW<Demd2xb0Demdsxb0Spec> {
+    pub fn demd2xb0_b1srcsel(&mut self) -> Demd2xb0B1srcselW<'_, Demd2xb0Demdsxb0Spec> {
         Demd2xb0B1srcselW::new(self, 16)
     }
     #[doc = "Bits 18:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demd2xb0_b2srcsel(&mut self) -> Demd2xb0B2srcselW<Demd2xb0Demdsxb0Spec> {
+    pub fn demd2xb0_b2srcsel(&mut self) -> Demd2xb0B2srcselW<'_, Demd2xb0Demdsxb0Spec> {
         Demd2xb0B2srcselW::new(self, 18)
     }
     #[doc = "Bits 20:21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demd2xb0_outsrcsel1(&mut self) -> Demd2xb0Outsrcsel1W<Demd2xb0Demdsxb0Spec> {
+    pub fn demd2xb0_outsrcsel1(&mut self) -> Demd2xb0Outsrcsel1W<'_, Demd2xb0Demdsxb0Spec> {
         Demd2xb0Outsrcsel1W::new(self, 20)
     }
     #[doc = "Bits 22:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demd2xb0_outsrcsel2(&mut self) -> Demd2xb0Outsrcsel2W<Demd2xb0Demdsxb0Spec> {
+    pub fn demd2xb0_outsrcsel2(&mut self) -> Demd2xb0Outsrcsel2W<'_, Demd2xb0Demdsxb0Spec> {
         Demd2xb0Outsrcsel2W::new(self, 22)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demd2xb0_out1passthrough(&mut self) -> Demd2xb0Out1passthroughW<Demd2xb0Demdsxb0Spec> {
+    pub fn demd2xb0_out1passthrough(
+        &mut self,
+    ) -> Demd2xb0Out1passthroughW<'_, Demd2xb0Demdsxb0Spec> {
         Demd2xb0Out1passthroughW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demd2xb0_out2passthrough(&mut self) -> Demd2xb0Out2passthroughW<Demd2xb0Demdsxb0Spec> {
+    pub fn demd2xb0_out2passthrough(
+        &mut self,
+    ) -> Demd2xb0Out2passthroughW<'_, Demd2xb0Demdsxb0Spec> {
         Demd2xb0Out2passthroughW::new(self, 25)
     }
     #[doc = "Bits 26:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn demd2xb0_b3srcsel(&mut self) -> Demd2xb0B3srcselW<Demd2xb0Demdsxb0Spec> {
+    pub fn demd2xb0_b3srcsel(&mut self) -> Demd2xb0B3srcselW<'_, Demd2xb0Demdsxb0Spec> {
         Demd2xb0B3srcselW::new(self, 26)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demd2xb0_demdsxb0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demd2xb0_demdsxb0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demd2xb0_demdsxb0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demd2xb0_demdsxb0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demd2xb0Demdsxb0Spec;
 impl crate::RegisterSpec for Demd2xb0Demdsxb0Spec {
     type Ux = u32;
@@ -850,10 +845,6 @@ impl crate::Readable for Demd2xb0Demdsxb0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demd2xb0_demdsxb0::W`](W) writer structure"]
 impl crate::Writable for Demd2xb0Demdsxb0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMD2XB0_DEMDSXB0 to value 0"]
-impl crate::Resettable for Demd2xb0Demdsxb0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demd2xb0Demdsxb0Spec {}

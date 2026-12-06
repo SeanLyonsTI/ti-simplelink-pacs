@@ -259,30 +259,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Decides the channel mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode(&mut self) -> ModeW<Ch0cfgSpec> {
+    pub fn mode(&mut self) -> ModeW<'_, Ch0cfgSpec> {
         ModeW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Decides the channel input signal's mode. Setting the Value as 2'b11 selects the Rise Function."]
     #[inline(always)]
-    #[must_use]
-    pub fn inp(&mut self) -> InpW<Ch0cfgSpec> {
+    pub fn inp(&mut self) -> InpW<'_, Ch0cfgSpec> {
         InpW::new(self, 1)
     }
     #[doc = "Bit 3 - When Rearm is enabled the channel remains in continous capture mode. Otherwise it'll be in one shot capture mode. Rearm is only valid for capture mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn rearm(&mut self) -> RearmW<Ch0cfgSpec> {
+    pub fn rearm(&mut self) -> RearmW<'_, Ch0cfgSpec> {
         RearmW::new(self, 3)
     }
     #[doc = "Bit 4 - This bit decides the RESOLUTION of the channel that will be used."]
     #[inline(always)]
-    #[must_use]
-    pub fn res(&mut self) -> ResW<Ch0cfgSpec> {
+    pub fn res(&mut self) -> ResW<'_, Ch0cfgSpec> {
         ResW::new(self, 4)
     }
 }
-#[doc = "Systimer channel 0 configuration. This channel has configurability for 250ns and 1us based capture and compare operations.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ch0cfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ch0cfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Systimer channel 0 configuration. This channel has configurability for 250ns and 1us based capture and compare operations.\n\nYou can [`read`](crate::Reg::read) this register and get [`ch0cfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ch0cfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ch0cfgSpec;
 impl crate::RegisterSpec for Ch0cfgSpec {
     type Ux = u32;
@@ -292,10 +288,6 @@ impl crate::Readable for Ch0cfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`ch0cfg::W`](W) writer structure"]
 impl crate::Writable for Ch0cfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CH0CFG to value 0"]
-impl crate::Resettable for Ch0cfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ch0cfgSpec {}

@@ -587,66 +587,56 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enable RIS.TGT interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn tgt(&mut self) -> TgtW<ImaskSpec> {
+    pub fn tgt(&mut self) -> TgtW<'_, ImaskSpec> {
         TgtW::new(self, 0)
     }
     #[doc = "Bit 1 - Enable RIS.ZERO interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn zero(&mut self) -> ZeroW<ImaskSpec> {
+    pub fn zero(&mut self) -> ZeroW<'_, ImaskSpec> {
         ZeroW::new(self, 1)
     }
     #[doc = "Bit 2 - Enable RIS.DBLTRANS interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbltrans(&mut self) -> DbltransW<ImaskSpec> {
+    pub fn dbltrans(&mut self) -> DbltransW<'_, ImaskSpec> {
         DbltransW::new(self, 2)
     }
     #[doc = "Bit 3 - Enable RIS.CNTRCHNG interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn cntrchng(&mut self) -> CntrchngW<ImaskSpec> {
+    pub fn cntrchng(&mut self) -> CntrchngW<'_, ImaskSpec> {
         CntrchngW::new(self, 3)
     }
     #[doc = "Bit 4 - Enable RIS.DIRCHNG interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn dirchng(&mut self) -> DirchngW<ImaskSpec> {
+    pub fn dirchng(&mut self) -> DirchngW<'_, ImaskSpec> {
         DirchngW::new(self, 4)
     }
     #[doc = "Bit 5 - Enable RIS.IDX interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn idx(&mut self) -> IdxW<ImaskSpec> {
+    pub fn idx(&mut self) -> IdxW<'_, ImaskSpec> {
         IdxW::new(self, 5)
     }
     #[doc = "Bit 6 - Enable RIS.FAULT interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn fault(&mut self) -> FaultW<ImaskSpec> {
+    pub fn fault(&mut self) -> FaultW<'_, ImaskSpec> {
         FaultW::new(self, 6)
     }
     #[doc = "Bit 8 - Enable RIS.C0CC interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn c0cc(&mut self) -> C0ccW<ImaskSpec> {
+    pub fn c0cc(&mut self) -> C0ccW<'_, ImaskSpec> {
         C0ccW::new(self, 8)
     }
     #[doc = "Bit 9 - Enable RIS.C1CC interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1cc(&mut self) -> C1ccW<ImaskSpec> {
+    pub fn c1cc(&mut self) -> C1ccW<'_, ImaskSpec> {
         C1ccW::new(self, 9)
     }
     #[doc = "Bit 10 - Enable RIS.C2CC interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn c2cc(&mut self) -> C2ccW<ImaskSpec> {
+    pub fn c2cc(&mut self) -> C2ccW<'_, ImaskSpec> {
         C2ccW::new(self, 10)
     }
 }
-#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`imask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImaskSpec;
 impl crate::RegisterSpec for ImaskSpec {
     type Ux = u32;
@@ -656,10 +646,6 @@ impl crate::Readable for ImaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`imask::W`](W) writer structure"]
 impl crate::Writable for ImaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK to value 0"]
-impl crate::Resettable for ImaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImaskSpec {}

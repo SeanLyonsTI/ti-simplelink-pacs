@@ -1515,30 +1515,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Select source of radio GPO line 4"]
     #[inline(always)]
-    #[must_use]
-    pub fn src4(&mut self) -> Src4W<Gposel1Spec> {
+    pub fn src4(&mut self) -> Src4W<'_, Gposel1Spec> {
         Src4W::new(self, 0)
     }
     #[doc = "Bits 8:12 - Select source of radio GPO line 5"]
     #[inline(always)]
-    #[must_use]
-    pub fn src5(&mut self) -> Src5W<Gposel1Spec> {
+    pub fn src5(&mut self) -> Src5W<'_, Gposel1Spec> {
         Src5W::new(self, 8)
     }
     #[doc = "Bits 16:20 - Select source of radio GPO line 6"]
     #[inline(always)]
-    #[must_use]
-    pub fn src6(&mut self) -> Src6W<Gposel1Spec> {
+    pub fn src6(&mut self) -> Src6W<'_, Gposel1Spec> {
         Src6W::new(self, 16)
     }
     #[doc = "Bits 24:28 - Select source of radio GPO line 7"]
     #[inline(always)]
-    #[must_use]
-    pub fn src7(&mut self) -> Src7W<Gposel1Spec> {
+    pub fn src7(&mut self) -> Src7W<'_, Gposel1Spec> {
         Src7W::new(self, 24)
     }
 }
-#[doc = "Controls routing of GPO signals from MDM, RFE and PBE to the radio GPO lines\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gposel1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gposel1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Controls routing of GPO signals from MDM, RFE and PBE to the radio GPO lines\n\nYou can [`read`](crate::Reg::read) this register and get [`gposel1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`gposel1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Gposel1Spec;
 impl crate::RegisterSpec for Gposel1Spec {
     type Ux = u32;
@@ -1548,10 +1544,6 @@ impl crate::Readable for Gposel1Spec {}
 #[doc = "`write(|w| ..)` method takes [`gposel1::W`](W) writer structure"]
 impl crate::Writable for Gposel1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets GPOSEL1 to value 0"]
-impl crate::Resettable for Gposel1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Gposel1Spec {}

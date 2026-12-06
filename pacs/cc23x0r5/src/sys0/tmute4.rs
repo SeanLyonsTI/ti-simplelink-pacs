@@ -106,72 +106,61 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hensel(&mut self) -> HenselW<Tmute4Spec> {
+    pub fn hensel(&mut self) -> HenselW<'_, Tmute4Spec> {
         HenselW::new(self, 0)
     }
     #[doc = "Bits 3:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lensel(&mut self) -> LenselW<Tmute4Spec> {
+    pub fn lensel(&mut self) -> LenselW<'_, Tmute4Spec> {
         LenselW::new(self, 3)
     }
     #[doc = "Bits 6:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dtime(&mut self) -> DtimeW<Tmute4Spec> {
+    pub fn dtime(&mut self) -> DtimeW<'_, Tmute4Spec> {
         DtimeW::new(self, 6)
     }
     #[doc = "Bits 8:10 - DCDC: Set inductor peak current Min = 0x0 Max = 0x7 DCDC load support increases from 0x0 to 0x7"]
     #[inline(always)]
-    #[must_use]
-    pub fn ipeak(&mut self) -> IpeakW<Tmute4Spec> {
+    pub fn ipeak(&mut self) -> IpeakW<'_, Tmute4Spec> {
         IpeakW::new(self, 8)
     }
     #[doc = "Bits 11:12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dcdcload(&mut self) -> DcdcloadW<Tmute4Spec> {
+    pub fn dcdcload(&mut self) -> DcdcloadW<'_, Tmute4Spec> {
         DcdcloadW::new(self, 11)
     }
     #[doc = "Bits 13:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn min(&mut self) -> MinW<Tmute4Spec> {
+    pub fn min(&mut self) -> MinW<'_, Tmute4Spec> {
         MinW::new(self, 13)
     }
     #[doc = "Bits 16:18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn med(&mut self) -> MedW<Tmute4Spec> {
+    pub fn med(&mut self) -> MedW<'_, Tmute4Spec> {
         MedW::new(self, 16)
     }
     #[doc = "Bits 19:21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn max(&mut self) -> MaxW<Tmute4Spec> {
+    pub fn max(&mut self) -> MaxW<'_, Tmute4Spec> {
         MaxW::new(self, 19)
     }
     #[doc = "Bits 22:25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iostrcfg1(&mut self) -> Iostrcfg1W<Tmute4Spec> {
+    pub fn iostrcfg1(&mut self) -> Iostrcfg1W<'_, Tmute4Spec> {
         Iostrcfg1W::new(self, 22)
     }
     #[doc = "Bits 26:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iostrcfg2(&mut self) -> Iostrcfg2W<Tmute4Spec> {
+    pub fn iostrcfg2(&mut self) -> Iostrcfg2W<'_, Tmute4Spec> {
         Iostrcfg2W::new(self, 26)
     }
     #[doc = "Bits 28:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rechcompreflvl(&mut self) -> RechcompreflvlW<Tmute4Spec> {
+    pub fn rechcompreflvl(&mut self) -> RechcompreflvlW<'_, Tmute4Spec> {
         RechcompreflvlW::new(self, 28)
     }
 }
-#[doc = "TMUTE4 trim Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute4::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute4::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "TMUTE4 trim Register\n\nYou can [`read`](crate::Reg::read) this register and get [`tmute4::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tmute4::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Tmute4Spec;
 impl crate::RegisterSpec for Tmute4Spec {
     type Ux = u32;
@@ -181,8 +170,6 @@ impl crate::Readable for Tmute4Spec {}
 #[doc = "`write(|w| ..)` method takes [`tmute4::W`](W) writer structure"]
 impl crate::Writable for Tmute4Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TMUTE4 to value 0xb02e_603f"]
 impl crate::Resettable for Tmute4Spec {

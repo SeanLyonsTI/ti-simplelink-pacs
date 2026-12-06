@@ -42,12 +42,11 @@ where
 impl W {
     #[doc = "Bits 0:17 - Write 1 to set AONRSTA1.FLAG"]
     #[inline(always)]
-    #[must_use]
-    pub fn flag(&mut self) -> FlagW<Aonrset1Spec> {
+    pub fn flag(&mut self) -> FlagW<'_, Aonrset1Spec> {
         FlagW::new(self, 0)
     }
 }
-#[doc = "AON Register Set 1. This register sets the AON flags that can be read through AONRSTA1.FLAG.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aonrset1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`aonrset1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AON Register Set 1. This register sets the AON flags that can be read through AONRSTA1.FLAG.\n\nYou can [`read`](crate::Reg::read) this register and get [`aonrset1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`aonrset1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Aonrset1Spec;
 impl crate::RegisterSpec for Aonrset1Spec {
     type Ux = u32;
@@ -57,10 +56,6 @@ impl crate::Readable for Aonrset1Spec {}
 #[doc = "`write(|w| ..)` method takes [`aonrset1::W`](W) writer structure"]
 impl crate::Writable for Aonrset1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AONRSET1 to value 0"]
-impl crate::Resettable for Aonrset1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Aonrset1Spec {}

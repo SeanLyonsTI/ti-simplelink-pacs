@@ -359,42 +359,36 @@ impl R {
 impl W {
     #[doc = "Bit 2 - Use a higher gear after re-enabling / wakeup. The filter will require 16-24 LFCLK periods to settle (depending on STOPGEAR), but may respond faster to frequency changes during STANDBY."]
     #[inline(always)]
-    #[must_use]
-    pub fn softrstrt(&mut self) -> SoftrstrtW<LfincctlSpec> {
+    pub fn softrstrt(&mut self) -> SoftrstrtW<'_, LfincctlSpec> {
         SoftrstrtW::new(self, 2)
     }
     #[doc = "Bits 3:4 - Controls gearing restart of the LFINC filter."]
     #[inline(always)]
-    #[must_use]
-    pub fn gearrstrt(&mut self) -> GearrstrtW<LfincctlSpec> {
+    pub fn gearrstrt(&mut self) -> GearrstrtW<'_, LfincctlSpec> {
         GearrstrtW::new(self, 3)
     }
     #[doc = "Bits 5:6 - Controls the threshold for gearing restart of the LFINC filter. Only effective if GEARRSTRT is not ONETHR or TWOTHR."]
     #[inline(always)]
-    #[must_use]
-    pub fn errthr(&mut self) -> ErrthrW<LfincctlSpec> {
+    pub fn errthr(&mut self) -> ErrthrW<'_, LfincctlSpec> {
         ErrthrW::new(self, 5)
     }
     #[doc = "Bit 7 - Controls the final gear of the LFINC filter."]
     #[inline(always)]
-    #[must_use]
-    pub fn stopgear(&mut self) -> StopgearW<LfincctlSpec> {
+    pub fn stopgear(&mut self) -> StopgearW<'_, LfincctlSpec> {
         StopgearW::new(self, 7)
     }
     #[doc = "Bits 8:29 - Integral part of the LFINC filter. This value is updated by Hardware to reflect the current state of the filter. It can also be written to change the current state."]
     #[inline(always)]
-    #[must_use]
-    pub fn int(&mut self) -> IntW<LfincctlSpec> {
+    pub fn int(&mut self) -> IntW<'_, LfincctlSpec> {
         IntW::new(self, 8)
     }
     #[doc = "Bit 31 - Controls if the LFINC filter prevents STANBY entry until settled."]
     #[inline(always)]
-    #[must_use]
-    pub fn preventstby(&mut self) -> PreventstbyW<LfincctlSpec> {
+    pub fn preventstby(&mut self) -> PreventstbyW<'_, LfincctlSpec> {
         PreventstbyW::new(self, 31)
     }
 }
-#[doc = "Low frequency time increment control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfincctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfincctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Low frequency time increment control\n\nYou can [`read`](crate::Reg::read) this register and get [`lfincctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lfincctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LfincctlSpec;
 impl crate::RegisterSpec for LfincctlSpec {
     type Ux = u32;
@@ -404,8 +398,6 @@ impl crate::Readable for LfincctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`lfincctl::W`](W) writer structure"]
 impl crate::Writable for LfincctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LFINCCTL to value 0x9e84_8014"]
 impl crate::Resettable for LfincctlSpec {

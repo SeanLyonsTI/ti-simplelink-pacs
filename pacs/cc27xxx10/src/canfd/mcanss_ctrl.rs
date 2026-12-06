@@ -43,30 +43,26 @@ impl R {
 impl W {
     #[doc = "Bit 3 - Debug Suspend Free Bit. Enables debug suspend. 0 Disable debug suspend 1 Enable debug suspend"]
     #[inline(always)]
-    #[must_use]
-    pub fn dbgsusp_free(&mut self) -> DbgsuspFreeW<McanssCtrlSpec> {
+    pub fn dbgsusp_free(&mut self) -> DbgsuspFreeW<'_, McanssCtrlSpec> {
         DbgsuspFreeW::new(self, 3)
     }
     #[doc = "Bit 4 - Wakeup Request Enable. Enables the MCANSS to wakeup on CAN RXD activity. 0 Disable wakeup request 1 Enables wakeup request"]
     #[inline(always)]
-    #[must_use]
-    pub fn wakeupreqen(&mut self) -> WakeupreqenW<McanssCtrlSpec> {
+    pub fn wakeupreqen(&mut self) -> WakeupreqenW<'_, McanssCtrlSpec> {
         WakeupreqenW::new(self, 4)
     }
     #[doc = "Bit 5 - Automatic Wakeup Enable. Enables the MCANSS to automatically clear the MCAN CCCR.INIT bit, fully waking the MCAN up, on an enabled wakeup request. 0 Disable the automatic write to CCCR.INIT 1 Enable the automatic write to CCCR.INIT"]
     #[inline(always)]
-    #[must_use]
-    pub fn autowakeup(&mut self) -> AutowakeupW<McanssCtrlSpec> {
+    pub fn autowakeup(&mut self) -> AutowakeupW<'_, McanssCtrlSpec> {
         AutowakeupW::new(self, 5)
     }
     #[doc = "Bit 6 - External Timestamp Counter Enable. When disabled, the counter is reset back to zero.While enabled, the counter keeps incrementing. 0 External timestamp counter disabled 1 External timestamp counter enabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn ext_ts_cntr_en(&mut self) -> ExtTsCntrEnW<McanssCtrlSpec> {
+    pub fn ext_ts_cntr_en(&mut self) -> ExtTsCntrEnW<'_, McanssCtrlSpec> {
         ExtTsCntrEnW::new(self, 6)
     }
 }
-#[doc = "MCAN Subsystem Control Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_ctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcanss_ctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Subsystem Control Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_ctrl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcanss_ctrl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssCtrlSpec;
 impl crate::RegisterSpec for McanssCtrlSpec {
     type Ux = u32;
@@ -76,8 +72,6 @@ impl crate::Readable for McanssCtrlSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcanss_ctrl::W`](W) writer structure"]
 impl crate::Writable for McanssCtrlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCANSS_CTRL to value 0x08"]
 impl crate::Resettable for McanssCtrlSpec {

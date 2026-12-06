@@ -123,18 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Turn on/off HFXT during STANDBY entry/exit."]
     #[inline(always)]
-    #[must_use]
-    pub fn auto(&mut self) -> AutoW<HfxtctlSpec> {
+    pub fn auto(&mut self) -> AutoW<'_, HfxtctlSpec> {
         AutoW::new(self, 0)
     }
     #[doc = "Bit 1 - LF Calibration Enable. Turn on/off HFXT periodically to perform LF oscillator calibration. LF oscillator period and measurement time is configured through LFCAL."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfcal(&mut self) -> LfcalW<HfxtctlSpec> {
+    pub fn lfcal(&mut self) -> LfcalW<'_, HfxtctlSpec> {
         LfcalW::new(self, 1)
     }
 }
-#[doc = "HFXT Control Register. This register controls features to turn on/off HFXT automatically.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxtctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "HFXT Control Register. This register controls features to turn on/off HFXT automatically.\n\nYou can [`read`](crate::Reg::read) this register and get [`hfxtctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`hfxtctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct HfxtctlSpec;
 impl crate::RegisterSpec for HfxtctlSpec {
     type Ux = u32;
@@ -144,8 +142,6 @@ impl crate::Readable for HfxtctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`hfxtctl::W`](W) writer structure"]
 impl crate::Writable for HfxtctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets HFXTCTL to value 0x01"]
 impl crate::Resettable for HfxtctlSpec {

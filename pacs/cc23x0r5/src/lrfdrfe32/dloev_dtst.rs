@@ -1055,42 +1055,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sig(&mut self) -> SigW<DloevDtstSpec> {
+    pub fn sig(&mut self) -> SigW<'_, DloevDtstSpec> {
         SigW::new(self, 0)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare5(&mut self) -> Spare5W<DloevDtstSpec> {
+    pub fn spare5(&mut self) -> Spare5W<'_, DloevDtstSpec> {
         Spare5W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trnseq(&mut self) -> TrnseqW<DloevDtstSpec> {
+    pub fn trnseq(&mut self) -> TrnseqW<'_, DloevDtstSpec> {
         TrnseqW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn reftgldly(&mut self) -> ReftgldlyW<DloevDtstSpec> {
+    pub fn reftgldly(&mut self) -> ReftgldlyW<'_, DloevDtstSpec> {
         ReftgldlyW::new(self, 7)
     }
     #[doc = "Bits 8:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vartgldly(&mut self) -> VartgldlyW<DloevDtstSpec> {
+    pub fn vartgldly(&mut self) -> VartgldlyW<'_, DloevDtstSpec> {
         VartgldlyW::new(self, 8)
     }
     #[doc = "Bits 11:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare11(&mut self) -> Spare11W<DloevDtstSpec> {
+    pub fn spare11(&mut self) -> Spare11W<'_, DloevDtstSpec> {
         Spare11W::new(self, 11)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dloev_dtst::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dloev_dtst::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dloev_dtst::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dloev_dtst::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DloevDtstSpec;
 impl crate::RegisterSpec for DloevDtstSpec {
     type Ux = u32;
@@ -1100,10 +1094,6 @@ impl crate::Readable for DloevDtstSpec {}
 #[doc = "`write(|w| ..)` method takes [`dloev_dtst::W`](W) writer structure"]
 impl crate::Writable for DloevDtstSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DLOEV_DTST to value 0"]
-impl crate::Resettable for DloevDtstSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DloevDtstSpec {}

@@ -40,12 +40,11 @@ where
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn valmsb(&mut self) -> ValmsbW<DividendhSpec> {
+    pub fn valmsb(&mut self) -> ValmsbW<'_, DividendhSpec> {
         ValmsbW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dividendh::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dividendh::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DividendhSpec;
 impl crate::RegisterSpec for DividendhSpec {
     type Ux = u32;
@@ -53,10 +52,6 @@ impl crate::RegisterSpec for DividendhSpec {
 #[doc = "`write(|w| ..)` method takes [`dividendh::W`](W) writer structure"]
 impl crate::Writable for DividendhSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DIVIDENDH to value 0"]
-impl crate::Resettable for DividendhSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DividendhSpec {}

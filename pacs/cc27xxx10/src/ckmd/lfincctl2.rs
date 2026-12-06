@@ -34,24 +34,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Specifies the number by which gear should be reduced post standby exit"]
     #[inline(always)]
-    #[must_use]
-    pub fn gearredcnt(&mut self) -> GearredcntW<Lfincctl2Spec> {
+    pub fn gearredcnt(&mut self) -> GearredcntW<'_, Lfincctl2Spec> {
         GearredcntW::new(self, 0)
     }
     #[doc = "Bits 4:9 - Specifies the number of times gear could be restarted before raising an interrupt. It has no impact on the number of times gear can be reduced. A value of 0 indicates that the interrupt mechanism is disabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn gearrstrtlim(&mut self) -> GearrstrtlimW<Lfincctl2Spec> {
+    pub fn gearrstrtlim(&mut self) -> GearrstrtlimW<'_, Lfincctl2Spec> {
         GearrstrtlimW::new(self, 4)
     }
     #[doc = "Bit 31 - Adjusts LFINC while transitioning from fake to real LF clock if necessary. For the adjustment to happen, tracking loop must be running."]
     #[inline(always)]
-    #[must_use]
-    pub fn adjustlfinc(&mut self) -> AdjustlfincW<Lfincctl2Spec> {
+    pub fn adjustlfinc(&mut self) -> AdjustlfincW<'_, Lfincctl2Spec> {
         AdjustlfincW::new(self, 31)
     }
 }
-#[doc = "Low frequency time increment control-2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfincctl2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfincctl2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Low frequency time increment control-2\n\nYou can [`read`](crate::Reg::read) this register and get [`lfincctl2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lfincctl2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lfincctl2Spec;
 impl crate::RegisterSpec for Lfincctl2Spec {
     type Ux = u32;
@@ -61,8 +58,6 @@ impl crate::Readable for Lfincctl2Spec {}
 #[doc = "`write(|w| ..)` method takes [`lfincctl2::W`](W) writer structure"]
 impl crate::Writable for Lfincctl2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LFINCCTL2 to value 0x02"]
 impl crate::Resettable for Lfincctl2Spec {

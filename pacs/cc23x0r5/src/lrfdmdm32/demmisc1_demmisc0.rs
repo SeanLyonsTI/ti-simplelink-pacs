@@ -429,42 +429,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cmixn(&mut self) -> CmixnW<Demmisc1Demmisc0Spec> {
+    pub fn cmixn(&mut self) -> CmixnW<'_, Demmisc1Demmisc0Spec> {
         CmixnW::new(self, 0)
     }
     #[doc = "Bits 16:17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn chfibw(&mut self) -> ChfibwW<Demmisc1Demmisc0Spec> {
+    pub fn chfibw(&mut self) -> ChfibwW<'_, Demmisc1Demmisc0Spec> {
         ChfibwW::new(self, 16)
     }
     #[doc = "Bits 18:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mge1srcsel(&mut self) -> Mge1srcselW<Demmisc1Demmisc0Spec> {
+    pub fn mge1srcsel(&mut self) -> Mge1srcselW<'_, Demmisc1Demmisc0Spec> {
         Mge1srcselW::new(self, 18)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cdccolrst(&mut self) -> CdccolrstW<Demmisc1Demmisc0Spec> {
+    pub fn cdccolrst(&mut self) -> CdccolrstW<'_, Demmisc1Demmisc0Spec> {
         CdccolrstW::new(self, 20)
     }
     #[doc = "Bits 21:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cdctgainex(&mut self) -> CdctgainexW<Demmisc1Demmisc0Spec> {
+    pub fn cdctgainex(&mut self) -> CdctgainexW<'_, Demmisc1Demmisc0Spec> {
         CdctgainexW::new(self, 21)
     }
     #[doc = "Bits 24:28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cdctgainma(&mut self) -> CdctgainmaW<Demmisc1Demmisc0Spec> {
+    pub fn cdctgainma(&mut self) -> CdctgainmaW<'_, Demmisc1Demmisc0Spec> {
         CdctgainmaW::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmisc1_demmisc0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmisc1_demmisc0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmisc1_demmisc0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmisc1_demmisc0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demmisc1Demmisc0Spec;
 impl crate::RegisterSpec for Demmisc1Demmisc0Spec {
     type Ux = u32;
@@ -474,10 +468,6 @@ impl crate::Readable for Demmisc1Demmisc0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demmisc1_demmisc0::W`](W) writer structure"]
 impl crate::Writable for Demmisc1Demmisc0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMMISC1_DEMMISC0 to value 0"]
-impl crate::Resettable for Demmisc1Demmisc0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demmisc1Demmisc0Spec {}

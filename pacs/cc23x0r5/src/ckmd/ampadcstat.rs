@@ -30,7 +30,7 @@ impl R {
         CompoutR::new(((self.bits >> 24) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampadcstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ampadcstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AmpadcstatSpec;
 impl crate::RegisterSpec for AmpadcstatSpec {
     type Ux = u32;
@@ -38,6 +38,4 @@ impl crate::RegisterSpec for AmpadcstatSpec {
 #[doc = "`read()` method returns [`ampadcstat::R`](R) reader structure"]
 impl crate::Readable for AmpadcstatSpec {}
 #[doc = "`reset()` method sets AMPADCSTAT to value 0"]
-impl crate::Resettable for AmpadcstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AmpadcstatSpec {}

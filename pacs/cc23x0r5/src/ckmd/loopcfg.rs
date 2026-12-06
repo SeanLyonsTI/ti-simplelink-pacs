@@ -79,54 +79,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Integral loop coefficient"]
     #[inline(always)]
-    #[must_use]
-    pub fn ki(&mut self) -> KiW<LoopcfgSpec> {
+    pub fn ki(&mut self) -> KiW<'_, LoopcfgSpec> {
         KiW::new(self, 0)
     }
     #[doc = "Bits 3:5 - Proportional loop coefficient"]
     #[inline(always)]
-    #[must_use]
-    pub fn kp(&mut self) -> KpW<LoopcfgSpec> {
+    pub fn kp(&mut self) -> KpW<'_, LoopcfgSpec> {
         KpW::new(self, 3)
     }
     #[doc = "Bits 6:9 - Out-of-range threshold"]
     #[inline(always)]
-    #[must_use]
-    pub fn oor_limit(&mut self) -> OorLimitW<LoopcfgSpec> {
+    pub fn oor_limit(&mut self) -> OorLimitW<'_, LoopcfgSpec> {
         OorLimitW::new(self, 6)
     }
     #[doc = "Bits 10:14 - Number of updates before HFOSC is considered \"settled\""]
     #[inline(always)]
-    #[must_use]
-    pub fn settled_target(&mut self) -> SettledTargetW<LoopcfgSpec> {
+    pub fn settled_target(&mut self) -> SettledTargetW<'_, LoopcfgSpec> {
         SettledTargetW::new(self, 10)
     }
     #[doc = "Bits 15:17 - Integral loop coefficient during BOOST"]
     #[inline(always)]
-    #[must_use]
-    pub fn ki_boost(&mut self) -> KiBoostW<LoopcfgSpec> {
+    pub fn ki_boost(&mut self) -> KiBoostW<'_, LoopcfgSpec> {
         KiBoostW::new(self, 15)
     }
     #[doc = "Bits 18:20 - Proportional loop coefficient during BOOST"]
     #[inline(always)]
-    #[must_use]
-    pub fn kp_boost(&mut self) -> KpBoostW<LoopcfgSpec> {
+    pub fn kp_boost(&mut self) -> KpBoostW<'_, LoopcfgSpec> {
         KpBoostW::new(self, 18)
     }
     #[doc = "Bits 21:25 - Number of error-updates using BOOST values, before using KI/KP"]
     #[inline(always)]
-    #[must_use]
-    pub fn boost_target(&mut self) -> BoostTargetW<LoopcfgSpec> {
+    pub fn boost_target(&mut self) -> BoostTargetW<'_, LoopcfgSpec> {
         BoostTargetW::new(self, 21)
     }
     #[doc = "Bits 26:31 - Initial value for the resistor fine trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn finetrim_init(&mut self) -> FinetrimInitW<LoopcfgSpec> {
+    pub fn finetrim_init(&mut self) -> FinetrimInitW<'_, LoopcfgSpec> {
         FinetrimInitW::new(self, 26)
     }
 }
-#[doc = "Configuration Register for the Tracking Loop\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`loopcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`loopcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration Register for the Tracking Loop\n\nYou can [`read`](crate::Reg::read) this register and get [`loopcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`loopcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LoopcfgSpec;
 impl crate::RegisterSpec for LoopcfgSpec {
     type Ux = u32;
@@ -136,8 +128,6 @@ impl crate::Readable for LoopcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`loopcfg::W`](W) writer structure"]
 impl crate::Writable for LoopcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LOOPCFG to value 0x605e_33b3"]
 impl crate::Resettable for LoopcfgSpec {

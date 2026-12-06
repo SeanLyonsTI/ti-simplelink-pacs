@@ -49,7 +49,7 @@ impl R {
         ValueR::new((self.bits & 0x03ff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitapmrdback::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitapmrdback::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct VitapmrdbackSpec;
 impl crate::RegisterSpec for VitapmrdbackSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for VitapmrdbackSpec {
 #[doc = "`read()` method returns [`vitapmrdback::R`](R) reader structure"]
 impl crate::Readable for VitapmrdbackSpec {}
 #[doc = "`reset()` method sets VITAPMRDBACK to value 0"]
-impl crate::Resettable for VitapmrdbackSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for VitapmrdbackSpec {}

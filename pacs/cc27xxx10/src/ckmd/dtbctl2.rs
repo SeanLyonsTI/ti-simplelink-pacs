@@ -230,30 +230,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enable divider on second clock path"]
     #[inline(always)]
-    #[must_use]
-    pub fn clk2diven(&mut self) -> Clk2divenW<Dtbctl2Spec> {
+    pub fn clk2diven(&mut self) -> Clk2divenW<'_, Dtbctl2Spec> {
         Clk2divenW::new(self, 0)
     }
     #[doc = "Bits 1:2 - These bits are used to configure the divider value."]
     #[inline(always)]
-    #[must_use]
-    pub fn clk2divval(&mut self) -> Clk2divvalW<Dtbctl2Spec> {
+    pub fn clk2divval(&mut self) -> Clk2divvalW<'_, Dtbctl2Spec> {
         Clk2divvalW::new(self, 1)
     }
     #[doc = "Bits 5:7 - Select the clock that needs to be routed to a DTB other than DTB0"]
     #[inline(always)]
-    #[must_use]
-    pub fn clksel2(&mut self) -> Clksel2W<Dtbctl2Spec> {
+    pub fn clksel2(&mut self) -> Clksel2W<'_, Dtbctl2Spec> {
         Clksel2W::new(self, 5)
     }
     #[doc = "Bits 10:13 - Select a DTB other than DTB0 to route the clock. Value of 0 indicates that clock 2 won't be sent to DTB."]
     #[inline(always)]
-    #[must_use]
-    pub fn clk2dtbsel(&mut self) -> Clk2dtbselW<Dtbctl2Spec> {
+    pub fn clk2dtbsel(&mut self) -> Clk2dtbselW<'_, Dtbctl2Spec> {
         Clk2dtbselW::new(self, 10)
     }
 }
-#[doc = "Digital test bus mux control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbctl2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtbctl2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Digital test bus mux control\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbctl2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtbctl2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dtbctl2Spec;
 impl crate::RegisterSpec for Dtbctl2Spec {
     type Ux = u32;
@@ -263,10 +259,6 @@ impl crate::Readable for Dtbctl2Spec {}
 #[doc = "`write(|w| ..)` method takes [`dtbctl2::W`](W) writer structure"]
 impl crate::Writable for Dtbctl2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DTBCTL2 to value 0"]
-impl crate::Resettable for Dtbctl2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dtbctl2Spec {}

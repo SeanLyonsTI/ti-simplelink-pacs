@@ -330,7 +330,7 @@ impl R {
         TxunflR::new(((self.bits >> 11) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FstatSpec;
 impl crate::RegisterSpec for FstatSpec {
     type Ux = u32;
@@ -338,6 +338,4 @@ impl crate::RegisterSpec for FstatSpec {
 #[doc = "`read()` method returns [`fstat::R`](R) reader structure"]
 impl crate::Readable for FstatSpec {}
 #[doc = "`reset()` method sets FSTAT to value 0"]
-impl crate::Resettable for FstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FstatSpec {}

@@ -675,48 +675,41 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<DemdebugDemsoftpdiffSpec> {
+    pub fn val(&mut self) -> ValW<'_, DemdebugDemsoftpdiffSpec> {
         ValW::new(self, 0)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loopbackmode(&mut self) -> LoopbackmodeW<DemdebugDemsoftpdiffSpec> {
+    pub fn loopbackmode(&mut self) -> LoopbackmodeW<'_, DemdebugDemsoftpdiffSpec> {
         LoopbackmodeW::new(self, 16)
     }
     #[doc = "Bits 17:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frontenddebug(&mut self) -> FrontenddebugW<DemdebugDemsoftpdiffSpec> {
+    pub fn frontenddebug(&mut self) -> FrontenddebugW<'_, DemdebugDemsoftpdiffSpec> {
         FrontenddebugW::new(self, 17)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frontendtrigger(&mut self) -> FrontendtriggerW<DemdebugDemsoftpdiffSpec> {
+    pub fn frontendtrigger(&mut self) -> FrontendtriggerW<'_, DemdebugDemsoftpdiffSpec> {
         FrontendtriggerW::new(self, 20)
     }
     #[doc = "Bits 21:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn decstagedebug(&mut self) -> DecstagedebugW<DemdebugDemsoftpdiffSpec> {
+    pub fn decstagedebug(&mut self) -> DecstagedebugW<'_, DemdebugDemsoftpdiffSpec> {
         DecstagedebugW::new(self, 21)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn decstagetrigger(&mut self) -> DecstagetriggerW<DemdebugDemsoftpdiffSpec> {
+    pub fn decstagetrigger(&mut self) -> DecstagetriggerW<'_, DemdebugDemsoftpdiffSpec> {
         DecstagetriggerW::new(self, 24)
     }
     #[doc = "Bits 25:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loopbackpin(&mut self) -> LoopbackpinW<DemdebugDemsoftpdiffSpec> {
+    pub fn loopbackpin(&mut self) -> LoopbackpinW<'_, DemdebugDemsoftpdiffSpec> {
         LoopbackpinW::new(self, 25)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdebug_demsoftpdiff::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdebug_demsoftpdiff::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdebug_demsoftpdiff::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdebug_demsoftpdiff::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DemdebugDemsoftpdiffSpec;
 impl crate::RegisterSpec for DemdebugDemsoftpdiffSpec {
     type Ux = u32;
@@ -726,10 +719,6 @@ impl crate::Readable for DemdebugDemsoftpdiffSpec {}
 #[doc = "`write(|w| ..)` method takes [`demdebug_demsoftpdiff::W`](W) writer structure"]
 impl crate::Writable for DemdebugDemsoftpdiffSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMDEBUG_DEMSOFTPDIFF to value 0"]
-impl crate::Resettable for DemdebugDemsoftpdiffSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DemdebugDemsoftpdiffSpec {}

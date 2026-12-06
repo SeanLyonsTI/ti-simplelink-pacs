@@ -83,24 +83,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Based on HFTRACKCTRL.UNDERCLK configuration, after an event is triggerred, KI of the HFOSC tracking loop will be reduced by this amount."]
     #[inline(always)]
-    #[must_use]
-    pub fn kioff(&mut self) -> KioffW<Loopcfg1Spec> {
+    pub fn kioff(&mut self) -> KioffW<'_, Loopcfg1Spec> {
         KioffW::new(self, 0)
     }
     #[doc = "Bits 6:24 - Timer to trigger HFOSC underclocking. The timer will run at approximately 32.768 KHz."]
     #[inline(always)]
-    #[must_use]
-    pub fn underclkcnt(&mut self) -> UnderclkcntW<Loopcfg1Spec> {
+    pub fn underclkcnt(&mut self) -> UnderclkcntW<'_, Loopcfg1Spec> {
         UnderclkcntW::new(self, 6)
     }
     #[doc = "Bit 25 - Configuration to enable the interrupt when the HFOSC tracking loop has settled. The interrupt will be based on LOOPCFG.SETTLED_TARGET."]
     #[inline(always)]
-    #[must_use]
-    pub fn settleirq(&mut self) -> SettleirqW<Loopcfg1Spec> {
+    pub fn settleirq(&mut self) -> SettleirqW<'_, Loopcfg1Spec> {
         SettleirqW::new(self, 25)
     }
 }
-#[doc = "Configuration Register for underclocking HFOSC\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`loopcfg1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`loopcfg1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration Register for underclocking HFOSC\n\nYou can [`read`](crate::Reg::read) this register and get [`loopcfg1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`loopcfg1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Loopcfg1Spec;
 impl crate::RegisterSpec for Loopcfg1Spec {
     type Ux = u32;
@@ -110,8 +107,6 @@ impl crate::Readable for Loopcfg1Spec {}
 #[doc = "`write(|w| ..)` method takes [`loopcfg1::W`](W) writer structure"]
 impl crate::Writable for Loopcfg1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LOOPCFG1 to value 0x3f"]
 impl crate::Resettable for Loopcfg1Spec {

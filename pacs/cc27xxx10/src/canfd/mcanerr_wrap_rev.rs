@@ -51,7 +51,7 @@ impl R {
         SchemeR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-#[doc = "This register is accessed through the ECC aggregator via an internal serial bus. To access, the appropriate procedure must be first followed in the MCAN ECC Vector Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanerr_wrap_rev::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is accessed through the ECC aggregator via an internal serial bus. To access, the appropriate procedure must be first followed in the MCAN ECC Vector Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanerr_wrap_rev::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanerrWrapRevSpec;
 impl crate::RegisterSpec for McanerrWrapRevSpec {
     type Ux = u32;

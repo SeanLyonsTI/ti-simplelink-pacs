@@ -79,7 +79,7 @@ impl R {
         TdcvR::new(((self.bits >> 16) & 0x7f) as u8)
     }
 }
-#[doc = "MCAN Protocol Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_psr::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Protocol Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_psr::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanPsrSpec;
 impl crate::RegisterSpec for McanPsrSpec {
     type Ux = u32;

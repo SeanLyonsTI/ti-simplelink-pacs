@@ -701,54 +701,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Selects usage of DIO26"]
     #[inline(always)]
-    #[must_use]
-    pub fn portcfg(&mut self) -> PortcfgW<Ioc26Spec> {
+    pub fn portcfg(&mut self) -> PortcfgW<'_, Ioc26Spec> {
         PortcfgW::new(self, 0)
     }
     #[doc = "Bits 13:14 - Pull control. Setting this to value 0x3 disables pull."]
     #[inline(always)]
-    #[must_use]
-    pub fn pullctl(&mut self) -> PullctlW<Ioc26Spec> {
+    pub fn pullctl(&mut self) -> PullctlW<'_, Ioc26Spec> {
         PullctlW::new(self, 13)
     }
     #[doc = "Bits 16:17 - Edge detect configuration"]
     #[inline(always)]
-    #[must_use]
-    pub fn edgedet(&mut self) -> EdgedetW<Ioc26Spec> {
+    pub fn edgedet(&mut self) -> EdgedetW<'_, Ioc26Spec> {
         EdgedetW::new(self, 16)
     }
     #[doc = "Bit 18 - Wakeup enable from standby"]
     #[inline(always)]
-    #[must_use]
-    pub fn wuensb(&mut self) -> WuensbW<Ioc26Spec> {
+    pub fn wuensb(&mut self) -> WuensbW<'_, Ioc26Spec> {
         WuensbW::new(self, 18)
     }
     #[doc = "Bits 20:21 - Wakeup configuration from shutdown"]
     #[inline(always)]
-    #[must_use]
-    pub fn wucfgsd(&mut self) -> WucfgsdW<Ioc26Spec> {
+    pub fn wucfgsd(&mut self) -> WucfgsdW<'_, Ioc26Spec> {
         WucfgsdW::new(self, 20)
     }
     #[doc = "Bits 24:26 - IO Mode. Setting this to value 0x6 or 0x7 will default to normal IO behavior."]
     #[inline(always)]
-    #[must_use]
-    pub fn iomode(&mut self) -> IomodeW<Ioc26Spec> {
+    pub fn iomode(&mut self) -> IomodeW<'_, Ioc26Spec> {
         IomodeW::new(self, 24)
     }
     #[doc = "Bit 29 - This field controls the input capability of DIO"]
     #[inline(always)]
-    #[must_use]
-    pub fn inpen(&mut self) -> InpenW<Ioc26Spec> {
+    pub fn inpen(&mut self) -> InpenW<'_, Ioc26Spec> {
         InpenW::new(self, 29)
     }
     #[doc = "Bit 30 - This field controls input hysteresis"]
     #[inline(always)]
-    #[must_use]
-    pub fn hysten(&mut self) -> HystenW<Ioc26Spec> {
+    pub fn hysten(&mut self) -> HystenW<'_, Ioc26Spec> {
         HystenW::new(self, 30)
     }
 }
-#[doc = "Configuration of DIO26\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc26::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc26::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration of DIO26\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc26::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc26::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ioc26Spec;
 impl crate::RegisterSpec for Ioc26Spec {
     type Ux = u32;
@@ -758,10 +750,6 @@ impl crate::Readable for Ioc26Spec {}
 #[doc = "`write(|w| ..)` method takes [`ioc26::W`](W) writer structure"]
 impl crate::Writable for Ioc26Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IOC26 to value 0"]
-impl crate::Resettable for Ioc26Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ioc26Spec {}

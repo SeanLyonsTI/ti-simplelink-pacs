@@ -16,7 +16,7 @@ impl R {
         DigwuR::new(((self.bits >> 16) & 0xff) as u8)
     }
 }
-#[doc = "WakeUp Time Register. This register contains the measured wakeup times from STANDBY mode.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wutime::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "WakeUp Time Register. This register contains the measured wakeup times from STANDBY mode.\n\nYou can [`read`](crate::Reg::read) this register and get [`wutime::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct WutimeSpec;
 impl crate::RegisterSpec for WutimeSpec {
     type Ux = u32;
@@ -24,6 +24,4 @@ impl crate::RegisterSpec for WutimeSpec {
 #[doc = "`read()` method returns [`wutime::R`](R) reader structure"]
 impl crate::Readable for WutimeSpec {}
 #[doc = "`reset()` method sets WUTIME to value 0"]
-impl crate::Resettable for WutimeSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for WutimeSpec {}

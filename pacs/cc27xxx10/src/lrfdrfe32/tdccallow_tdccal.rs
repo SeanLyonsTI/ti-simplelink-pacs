@@ -96,7 +96,7 @@ impl R {
         TdccallowValR::new(((self.bits >> 16) & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdccallow_tdccal::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tdccallow_tdccal::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TdccallowTdccalSpec;
 impl crate::RegisterSpec for TdccallowTdccalSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for TdccallowTdccalSpec {
 #[doc = "`read()` method returns [`tdccallow_tdccal::R`](R) reader structure"]
 impl crate::Readable for TdccallowTdccalSpec {}
 #[doc = "`reset()` method sets TDCCALLOW_TDCCAL to value 0"]
-impl crate::Resettable for TdccallowTdccalSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TdccallowTdccalSpec {}

@@ -163,18 +163,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn modlevels(&mut self) -> ModlevelsW<ModmainSpec> {
+    pub fn modlevels(&mut self) -> ModlevelsW<'_, ModmainSpec> {
         ModlevelsW::new(self, 0)
     }
     #[doc = "Bits 2:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fecselect(&mut self) -> FecselectW<ModmainSpec> {
+    pub fn fecselect(&mut self) -> FecselectW<'_, ModmainSpec> {
         FecselectW::new(self, 2)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modmain::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modmain::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modmain::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modmain::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ModmainSpec;
 impl crate::RegisterSpec for ModmainSpec {
     type Ux = u32;
@@ -184,10 +182,6 @@ impl crate::Readable for ModmainSpec {}
 #[doc = "`write(|w| ..)` method takes [`modmain::W`](W) writer structure"]
 impl crate::Writable for ModmainSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MODMAIN to value 0"]
-impl crate::Resettable for ModmainSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ModmainSpec {}

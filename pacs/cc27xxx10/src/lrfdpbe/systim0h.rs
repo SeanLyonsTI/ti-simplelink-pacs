@@ -49,7 +49,7 @@ impl R {
         ValmsbR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systim0h::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`systim0h::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Systim0hSpec;
 impl crate::RegisterSpec for Systim0hSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for Systim0hSpec {
 #[doc = "`read()` method returns [`systim0h::R`](R) reader structure"]
 impl crate::Readable for Systim0hSpec {}
 #[doc = "`reset()` method sets SYSTIM0H to value 0"]
-impl crate::Resettable for Systim0hSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Systim0hSpec {}

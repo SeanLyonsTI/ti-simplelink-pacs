@@ -9,7 +9,7 @@ impl R {
         MemR::new(self.bits)
     }
 }
-#[doc = "Input Mailbox 2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mb2in::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Input Mailbox 2\n\nYou can [`read`](crate::Reg::read) this register and get [`mb2in::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Mb2inSpec;
 impl crate::RegisterSpec for Mb2inSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for Mb2inSpec {
 #[doc = "`read()` method returns [`mb2in::R`](R) reader structure"]
 impl crate::Readable for Mb2inSpec {}
 #[doc = "`reset()` method sets MB2IN to value 0"]
-impl crate::Resettable for Mb2inSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Mb2inSpec {}

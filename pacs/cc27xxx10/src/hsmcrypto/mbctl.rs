@@ -195,54 +195,46 @@ where
 impl W {
     #[doc = "Bit 0 - The Host linked to input mailbox 1 can set after placing a token into Input Mailbox 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1in(&mut self) -> Mb1inW<MbctlSpec> {
+    pub fn mb1in(&mut self) -> Mb1inW<'_, MbctlSpec> {
         Mb1inW::new(self, 0)
     }
     #[doc = "Bit 1 - The Host for whom the token is in Output Mailbox 1 can clear the status"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1out(&mut self) -> Mb1outW<MbctlSpec> {
+    pub fn mb1out(&mut self) -> Mb1outW<'_, MbctlSpec> {
         Mb1outW::new(self, 1)
     }
     #[doc = "Bit 2 - Link Mailbox to this Host. Host can link to a mailbox only if it is not filled and not linked to another host"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1lnk(&mut self) -> Mb1lnkW<MbctlSpec> {
+    pub fn mb1lnk(&mut self) -> Mb1lnkW<'_, MbctlSpec> {
         Mb1lnkW::new(self, 2)
     }
     #[doc = "Bit 3 - Unlink the Mailbox from this host"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1unlnk(&mut self) -> Mb1unlnkW<MbctlSpec> {
+    pub fn mb1unlnk(&mut self) -> Mb1unlnkW<'_, MbctlSpec> {
         Mb1unlnkW::new(self, 3)
     }
     #[doc = "Bit 4 - The Host linked to input mailbox 2 can set after placing a token into Input Mailbox 2"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2in(&mut self) -> Mb2inW<MbctlSpec> {
+    pub fn mb2in(&mut self) -> Mb2inW<'_, MbctlSpec> {
         Mb2inW::new(self, 4)
     }
     #[doc = "Bit 5 - The Host for whom the token is in Output Mailbox 1 can clear the status"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2out(&mut self) -> Mb2outW<MbctlSpec> {
+    pub fn mb2out(&mut self) -> Mb2outW<'_, MbctlSpec> {
         Mb2outW::new(self, 5)
     }
     #[doc = "Bit 6 - Link Mailbox to this Host. Host can link to a mailbox only if it is not filled and not linked to another host"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2lnk(&mut self) -> Mb2lnkW<MbctlSpec> {
+    pub fn mb2lnk(&mut self) -> Mb2lnkW<'_, MbctlSpec> {
         Mb2lnkW::new(self, 6)
     }
     #[doc = "Bit 7 - Unlink the Mailbox from this host"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2ulnk(&mut self) -> Mb2ulnkW<MbctlSpec> {
+    pub fn mb2ulnk(&mut self) -> Mb2ulnkW<'_, MbctlSpec> {
         Mb2ulnkW::new(self, 7)
     }
 }
-#[doc = "Mailbox Control Register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mbctl::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Mailbox Control Register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mbctl::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MbctlSpec;
 impl crate::RegisterSpec for MbctlSpec {
     type Ux = u32;
@@ -250,10 +242,6 @@ impl crate::RegisterSpec for MbctlSpec {
 #[doc = "`write(|w| ..)` method takes [`mbctl::W`](W) writer structure"]
 impl crate::Writable for MbctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MBCTL to value 0"]
-impl crate::Resettable for MbctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MbctlSpec {}

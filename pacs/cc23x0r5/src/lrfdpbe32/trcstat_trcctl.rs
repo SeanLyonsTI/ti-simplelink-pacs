@@ -79,12 +79,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn send(&mut self) -> SendW<TrcstatTrcctlSpec> {
+    pub fn send(&mut self) -> SendW<'_, TrcstatTrcctlSpec> {
         SendW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trcstat_trcctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trcstat_trcctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`trcstat_trcctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`trcstat_trcctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TrcstatTrcctlSpec;
 impl crate::RegisterSpec for TrcstatTrcctlSpec {
     type Ux = u32;
@@ -94,10 +93,6 @@ impl crate::Readable for TrcstatTrcctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`trcstat_trcctl::W`](W) writer structure"]
 impl crate::Writable for TrcstatTrcctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TRCSTAT_TRCCTL to value 0"]
-impl crate::Resettable for TrcstatTrcctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TrcstatTrcctlSpec {}

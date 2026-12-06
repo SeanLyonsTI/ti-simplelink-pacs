@@ -49,7 +49,7 @@ impl R {
         BytesR::new((self.bits & 0x03ff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxfreadable::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxfreadable::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxfreadableSpec;
 impl crate::RegisterSpec for RxfreadableSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RxfreadableSpec {
 #[doc = "`read()` method returns [`rxfreadable::R`](R) reader structure"]
 impl crate::Readable for RxfreadableSpec {}
 #[doc = "`reset()` method sets RXFREADABLE to value 0"]
-impl crate::Resettable for RxfreadableSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxfreadableSpec {}

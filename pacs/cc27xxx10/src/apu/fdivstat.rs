@@ -43,7 +43,7 @@ impl R {
         DivzeroR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fdivstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fdivstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FdivstatSpec;
 impl crate::RegisterSpec for FdivstatSpec {
     type Ux = u32;
@@ -51,6 +51,4 @@ impl crate::RegisterSpec for FdivstatSpec {
 #[doc = "`read()` method returns [`fdivstat::R`](R) reader structure"]
 impl crate::Readable for FdivstatSpec {}
 #[doc = "`reset()` method sets FDIVSTAT to value 0"]
-impl crate::Resettable for FdivstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FdivstatSpec {}

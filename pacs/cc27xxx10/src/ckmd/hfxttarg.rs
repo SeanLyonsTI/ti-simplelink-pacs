@@ -1785,42 +1785,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Target HFXT Q1 cap trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn q1cap(&mut self) -> Q1capW<HfxttargSpec> {
+    pub fn q1cap(&mut self) -> Q1capW<'_, HfxttargSpec> {
         Q1capW::new(self, 0)
     }
     #[doc = "Bits 6:11 - Target HFXT Q2 cap trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn q2cap(&mut self) -> Q2capW<HfxttargSpec> {
+    pub fn q2cap(&mut self) -> Q2capW<'_, HfxttargSpec> {
         Q2capW::new(self, 6)
     }
     #[doc = "Bits 12:15 - Target HFXT IREF current"]
     #[inline(always)]
-    #[must_use]
-    pub fn iref(&mut self) -> IrefW<HfxttargSpec> {
+    pub fn iref(&mut self) -> IrefW<'_, HfxttargSpec> {
         IrefW::new(self, 12)
     }
     #[doc = "Bits 16:22 - Minimum IDAC current"]
     #[inline(always)]
-    #[must_use]
-    pub fn idac(&mut self) -> IdacW<HfxttargSpec> {
+    pub fn idac(&mut self) -> IdacW<'_, HfxttargSpec> {
         IdacW::new(self, 16)
     }
     #[doc = "Bits 23:29 - Minimum HFXT amplitude"]
     #[inline(always)]
-    #[must_use]
-    pub fn ampthr(&mut self) -> AmpthrW<HfxttargSpec> {
+    pub fn ampthr(&mut self) -> AmpthrW<'_, HfxttargSpec> {
         AmpthrW::new(self, 23)
     }
     #[doc = "Bits 30:31 - ADC hysteresis used during IDAC updates. Every AMPCFG1.INTERVAL, IDAC will be regulated - up as long as ADC $lt; AMPTHR - down as long as ADC $gt; AMPTHR+AMPHYST"]
     #[inline(always)]
-    #[must_use]
-    pub fn amphyst(&mut self) -> AmphystW<HfxttargSpec> {
+    pub fn amphyst(&mut self) -> AmphystW<'_, HfxttargSpec> {
         AmphystW::new(self, 30)
     }
 }
-#[doc = "Target values for HFXT ramping\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxttarg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxttarg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Target values for HFXT ramping\n\nYou can [`read`](crate::Reg::read) this register and get [`hfxttarg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`hfxttarg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct HfxttargSpec;
 impl crate::RegisterSpec for HfxttargSpec {
     type Ux = u32;
@@ -1830,8 +1824,6 @@ impl crate::Readable for HfxttargSpec {}
 #[doc = "`write(|w| ..)` method takes [`hfxttarg::W`](W) writer structure"]
 impl crate::Writable for HfxttargSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets HFXTTARG to value 0x5446_4b6d"]
 impl crate::Resettable for HfxttargSpec {

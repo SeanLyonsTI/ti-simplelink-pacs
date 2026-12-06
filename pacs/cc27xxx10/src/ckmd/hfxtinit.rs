@@ -1776,36 +1776,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Initial HFXT Q1 cap trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn q1cap(&mut self) -> Q1capW<HfxtinitSpec> {
+    pub fn q1cap(&mut self) -> Q1capW<'_, HfxtinitSpec> {
         Q1capW::new(self, 0)
     }
     #[doc = "Bits 6:11 - Initial HFXT Q2 cap trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn q2cap(&mut self) -> Q2capW<HfxtinitSpec> {
+    pub fn q2cap(&mut self) -> Q2capW<'_, HfxtinitSpec> {
         Q2capW::new(self, 6)
     }
     #[doc = "Bits 12:15 - Initial HFXT IREF current"]
     #[inline(always)]
-    #[must_use]
-    pub fn iref(&mut self) -> IrefW<HfxtinitSpec> {
+    pub fn iref(&mut self) -> IrefW<'_, HfxtinitSpec> {
         IrefW::new(self, 12)
     }
     #[doc = "Bits 16:22 - Initial HFXT IDAC current"]
     #[inline(always)]
-    #[must_use]
-    pub fn idac(&mut self) -> IdacW<HfxtinitSpec> {
+    pub fn idac(&mut self) -> IdacW<'_, HfxtinitSpec> {
         IdacW::new(self, 16)
     }
     #[doc = "Bits 23:29 - Amplitude threshold during HFXT ramping"]
     #[inline(always)]
-    #[must_use]
-    pub fn ampthr(&mut self) -> AmpthrW<HfxtinitSpec> {
+    pub fn ampthr(&mut self) -> AmpthrW<'_, HfxtinitSpec> {
         AmpthrW::new(self, 23)
     }
 }
-#[doc = "Initial values for HFXT ramping\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtinit::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxtinit::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Initial values for HFXT ramping\n\nYou can [`read`](crate::Reg::read) this register and get [`hfxtinit::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`hfxtinit::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct HfxtinitSpec;
 impl crate::RegisterSpec for HfxtinitSpec {
     type Ux = u32;
@@ -1815,8 +1810,6 @@ impl crate::Readable for HfxtinitSpec {}
 #[doc = "`write(|w| ..)` method takes [`hfxtinit::W`](W) writer structure"]
 impl crate::Writable for HfxtinitSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets HFXTINIT to value 0x147f_8000"]
 impl crate::Resettable for HfxtinitSpec {

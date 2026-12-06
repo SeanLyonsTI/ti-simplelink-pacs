@@ -215,24 +215,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txstrt(&mut self) -> TxstrtW<Fcfg2Fcfg1Spec> {
+    pub fn txstrt(&mut self) -> TxstrtW<'_, Fcfg2Fcfg1Spec> {
         TxstrtW::new(self, 0)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txsize(&mut self) -> TxsizeW<Fcfg2Fcfg1Spec> {
+    pub fn txsize(&mut self) -> TxsizeW<'_, Fcfg2Fcfg1Spec> {
         TxsizeW::new(self, 16)
     }
     #[doc = "Bits 24:26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txhsize(&mut self) -> TxhsizeW<Fcfg2Fcfg1Spec> {
+    pub fn txhsize(&mut self) -> TxhsizeW<'_, Fcfg2Fcfg1Spec> {
         TxhsizeW::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fcfg2_fcfg1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fcfg2_fcfg1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fcfg2_fcfg1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fcfg2_fcfg1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Fcfg2Fcfg1Spec;
 impl crate::RegisterSpec for Fcfg2Fcfg1Spec {
     type Ux = u32;
@@ -242,10 +239,6 @@ impl crate::Readable for Fcfg2Fcfg1Spec {}
 #[doc = "`write(|w| ..)` method takes [`fcfg2_fcfg1::W`](W) writer structure"]
 impl crate::Writable for Fcfg2Fcfg1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FCFG2_FCFG1 to value 0"]
-impl crate::Resettable for Fcfg2Fcfg1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Fcfg2Fcfg1Spec {}

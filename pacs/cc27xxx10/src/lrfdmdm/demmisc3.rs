@@ -574,54 +574,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde2decratio(&mut self) -> Bde2decratioW<Demmisc3Spec> {
+    pub fn bde2decratio(&mut self) -> Bde2decratioW<'_, Demmisc3Spec> {
         Bde2decratioW::new(self, 0)
     }
     #[doc = "Bits 5:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdifdecim(&mut self) -> PdifdecimW<Demmisc3Spec> {
+    pub fn pdifdecim(&mut self) -> PdifdecimW<'_, Demmisc3Spec> {
         PdifdecimW::new(self, 5)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde1numstages(&mut self) -> Bde1numstagesW<Demmisc3Spec> {
+    pub fn bde1numstages(&mut self) -> Bde1numstagesW<'_, Demmisc3Spec> {
         Bde1numstagesW::new(self, 7)
     }
     #[doc = "Bits 8:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde1dvga(&mut self) -> Bde1dvgaW<Demmisc3Spec> {
+    pub fn bde1dvga(&mut self) -> Bde1dvgaW<'_, Demmisc3Spec> {
         Bde1dvgaW::new(self, 8)
     }
     #[doc = "Bits 10:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lqiperiod(&mut self) -> LqiperiodW<Demmisc3Spec> {
+    pub fn lqiperiod(&mut self) -> LqiperiodW<'_, Demmisc3Spec> {
         LqiperiodW::new(self, 10)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde1filtmode(&mut self) -> Bde1filtmodeW<Demmisc3Spec> {
+    pub fn bde1filtmode(&mut self) -> Bde1filtmodeW<'_, Demmisc3Spec> {
         Bde1filtmodeW::new(self, 12)
     }
     #[doc = "Bits 13:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde2dvga(&mut self) -> Bde2dvgaW<Demmisc3Spec> {
+    pub fn bde2dvga(&mut self) -> Bde2dvgaW<'_, Demmisc3Spec> {
         Bde2dvgaW::new(self, 13)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cdcoverride(&mut self) -> CdcoverrideW<Demmisc3Spec> {
+    pub fn cdcoverride(&mut self) -> CdcoverrideW<'_, Demmisc3Spec> {
         CdcoverrideW::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmisc3::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmisc3::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmisc3::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmisc3::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demmisc3Spec;
 impl crate::RegisterSpec for Demmisc3Spec {
     type Ux = u32;
@@ -631,10 +623,6 @@ impl crate::Readable for Demmisc3Spec {}
 #[doc = "`write(|w| ..)` method takes [`demmisc3::W`](W) writer structure"]
 impl crate::Writable for Demmisc3Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMMISC3 to value 0"]
-impl crate::Resettable for Demmisc3Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demmisc3Spec {}

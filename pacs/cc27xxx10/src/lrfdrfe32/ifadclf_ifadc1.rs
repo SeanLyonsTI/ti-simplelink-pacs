@@ -745,78 +745,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn invclkout(&mut self) -> InvclkoutW<IfadclfIfadc1Spec> {
+    pub fn invclkout(&mut self) -> InvclkoutW<'_, IfadclfIfadc1Spec> {
         InvclkoutW::new(self, 0)
     }
     #[doc = "Bits 1:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lpftstmode(&mut self) -> LpftstmodeW<IfadclfIfadc1Spec> {
+    pub fn lpftstmode(&mut self) -> LpftstmodeW<'_, IfadclfIfadc1Spec> {
         LpftstmodeW::new(self, 1)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adclfsrout(&mut self) -> AdclfsroutW<IfadclfIfadc1Spec> {
+    pub fn adclfsrout(&mut self) -> AdclfsroutW<'_, IfadclfIfadc1Spec> {
         AdclfsroutW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcdigclk(&mut self) -> AdcdigclkW<IfadclfIfadc1Spec> {
+    pub fn adcdigclk(&mut self) -> AdcdigclkW<'_, IfadclfIfadc1Spec> {
         AdcdigclkW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkgen(&mut self) -> ClkgenW<IfadclfIfadc1Spec> {
+    pub fn clkgen(&mut self) -> ClkgenW<'_, IfadclfIfadc1Spec> {
         ClkgenW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rstn(&mut self) -> RstnW<IfadclfIfadc1Spec> {
+    pub fn rstn(&mut self) -> RstnW<'_, IfadclfIfadc1Spec> {
         RstnW::new(self, 7)
     }
     #[doc = "Bits 9:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trim(&mut self) -> TrimW<IfadclfIfadc1Spec> {
+    pub fn trim(&mut self) -> TrimW<'_, IfadclfIfadc1Spec> {
         TrimW::new(self, 9)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn nrz(&mut self) -> NrzW<IfadclfIfadc1Spec> {
+    pub fn nrz(&mut self) -> NrzW<'_, IfadclfIfadc1Spec> {
         NrzW::new(self, 15)
     }
     #[doc = "Bits 16:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn int3(&mut self) -> Int3W<IfadclfIfadc1Spec> {
+    pub fn int3(&mut self) -> Int3W<'_, IfadclfIfadc1Spec> {
         Int3W::new(self, 16)
     }
     #[doc = "Bits 20:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ff1(&mut self) -> Ff1W<IfadclfIfadc1Spec> {
+    pub fn ff1(&mut self) -> Ff1W<'_, IfadclfIfadc1Spec> {
         Ff1W::new(self, 20)
     }
     #[doc = "Bits 24:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ff2(&mut self) -> Ff2W<IfadclfIfadc1Spec> {
+    pub fn ff2(&mut self) -> Ff2W<'_, IfadclfIfadc1Spec> {
         Ff2W::new(self, 24)
     }
     #[doc = "Bits 28:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ff3(&mut self) -> Ff3W<IfadclfIfadc1Spec> {
+    pub fn ff3(&mut self) -> Ff3W<'_, IfadclfIfadc1Spec> {
         Ff3W::new(self, 28)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadclf_ifadc1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadclf_ifadc1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadclf_ifadc1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadclf_ifadc1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfadclfIfadc1Spec;
 impl crate::RegisterSpec for IfadclfIfadc1Spec {
     type Ux = u32;
@@ -826,10 +814,6 @@ impl crate::Readable for IfadclfIfadc1Spec {}
 #[doc = "`write(|w| ..)` method takes [`ifadclf_ifadc1::W`](W) writer structure"]
 impl crate::Writable for IfadclfIfadc1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADCLF_IFADC1 to value 0"]
-impl crate::Resettable for IfadclfIfadc1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfadclfIfadc1Spec {}

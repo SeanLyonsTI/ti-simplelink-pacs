@@ -65,12 +65,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - The boot code will set this bit field and disable sleep mode, automatically unless waking up from a SHUTDOWN RSTSTA.SDDET is set. Application software must reconfigure the state for all IO's before setting this bit field upon waking up from a SHUTDOWN to avoid glitches on pins."]
     #[inline(always)]
-    #[must_use]
-    pub fn slpn(&mut self) -> SlpnW<SlpctlSpec> {
+    pub fn slpn(&mut self) -> SlpnW<'_, SlpctlSpec> {
         SlpnW::new(self, 0)
     }
 }
-#[doc = "Sleep Control Register. This register controls I/O pad sleep mode. When I/O pad sleep mode is enabled all I/O pad outputs and I/O pad configurations are latched. Inputs are transparent if I/O pad is configured as input.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`slpctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`slpctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Sleep Control Register. This register controls I/O pad sleep mode. When I/O pad sleep mode is enabled all I/O pad outputs and I/O pad configurations are latched. Inputs are transparent if I/O pad is configured as input.\n\nYou can [`read`](crate::Reg::read) this register and get [`slpctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`slpctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SlpctlSpec;
 impl crate::RegisterSpec for SlpctlSpec {
     type Ux = u32;
@@ -80,10 +79,6 @@ impl crate::Readable for SlpctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`slpctl::W`](W) writer structure"]
 impl crate::Writable for SlpctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SLPCTL to value 0"]
-impl crate::Resettable for SlpctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SlpctlSpec {}

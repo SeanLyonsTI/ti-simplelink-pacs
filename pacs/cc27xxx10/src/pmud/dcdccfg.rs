@@ -141,30 +141,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - This bit is used to enable DCDC load meter. Software can obtain DCDC load meter value from DCDCSTAT regiser and adjust IPEAK setting in SYS0.TDCDC register accordingly."]
     #[inline(always)]
-    #[must_use]
-    pub fn lmen(&mut self) -> LmenW<DcdccfgSpec> {
+    pub fn lmen(&mut self) -> LmenW<'_, DcdccfgSpec> {
         LmenW::new(self, 0)
     }
     #[doc = "Bit 4 - This bit is used to enable adaptive IPEAK adjustment scheme in hardware. When this bit is set, DCDC IPEAK value is automatically adjusted to suitable value by sensing the DCDC load meter output for better DCDC operational efficiency."]
     #[inline(always)]
-    #[must_use]
-    pub fn adp_ipeak_en(&mut self) -> AdpIpeakEnW<DcdccfgSpec> {
+    pub fn adp_ipeak_en(&mut self) -> AdpIpeakEnW<'_, DcdccfgSpec> {
         AdpIpeakEnW::new(self, 4)
     }
     #[doc = "Bits 8:14 - DCDC load meter low threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
     #[inline(always)]
-    #[must_use]
-    pub fn lm_lowth(&mut self) -> LmLowthW<DcdccfgSpec> {
+    pub fn lm_lowth(&mut self) -> LmLowthW<'_, DcdccfgSpec> {
         LmLowthW::new(self, 8)
     }
     #[doc = "Bits 16:22 - DCDC load meter high threshold value for adaptive IPEAK adjustment. DCDC load meter output is in percentage scale so the applicable values are 'd1 to 'd100. Values from 'd101 to 'd127 are invalid and not to be used."]
     #[inline(always)]
-    #[must_use]
-    pub fn lm_highth(&mut self) -> LmHighthW<DcdccfgSpec> {
+    pub fn lm_highth(&mut self) -> LmHighthW<'_, DcdccfgSpec> {
         LmHighthW::new(self, 16)
     }
 }
-#[doc = "DCDC configuration register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dcdccfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dcdccfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DCDC configuration register\n\nYou can [`read`](crate::Reg::read) this register and get [`dcdccfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dcdccfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DcdccfgSpec;
 impl crate::RegisterSpec for DcdccfgSpec {
     type Ux = u32;
@@ -174,10 +170,6 @@ impl crate::Readable for DcdccfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`dcdccfg::W`](W) writer structure"]
 impl crate::Writable for DcdccfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DCDCCFG to value 0"]
-impl crate::Resettable for DcdccfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DcdccfgSpec {}

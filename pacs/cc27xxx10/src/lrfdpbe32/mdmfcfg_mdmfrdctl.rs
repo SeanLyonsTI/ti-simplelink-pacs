@@ -384,24 +384,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn wordszrd(&mut self) -> WordszrdW<MdmfcfgMdmfrdctlSpec> {
+    pub fn wordszrd(&mut self) -> WordszrdW<'_, MdmfcfgMdmfrdctlSpec> {
         WordszrdW::new(self, 0)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn aemptythr(&mut self) -> AemptythrW<MdmfcfgMdmfrdctlSpec> {
+    pub fn aemptythr(&mut self) -> AemptythrW<'_, MdmfcfgMdmfrdctlSpec> {
         AemptythrW::new(self, 16)
     }
     #[doc = "Bits 24:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn afullthr(&mut self) -> AfullthrW<MdmfcfgMdmfrdctlSpec> {
+    pub fn afullthr(&mut self) -> AfullthrW<'_, MdmfcfgMdmfrdctlSpec> {
         AfullthrW::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mdmfcfg_mdmfrdctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mdmfcfg_mdmfrdctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mdmfcfg_mdmfrdctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mdmfcfg_mdmfrdctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MdmfcfgMdmfrdctlSpec;
 impl crate::RegisterSpec for MdmfcfgMdmfrdctlSpec {
     type Ux = u32;
@@ -411,10 +408,6 @@ impl crate::Readable for MdmfcfgMdmfrdctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`mdmfcfg_mdmfrdctl::W`](W) writer structure"]
 impl crate::Writable for MdmfcfgMdmfrdctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MDMFCFG_MDMFRDCTL to value 0"]
-impl crate::Resettable for MdmfcfgMdmfrdctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MdmfcfgMdmfrdctlSpec {}

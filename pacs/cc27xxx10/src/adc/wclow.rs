@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - If DF = 0, unsigned binary format has to be used. The value based on the resolution has to be right aligned with the MSB on the left. For 10-bits and 8-bits resolution, unused bits have to be 0s. If DF = 1, 2s-complement format has to be used. The value based on the resolution has to be left aligned with the LSB on the right. For 10-bits and 8-bits resolution, unused bits have to be 0s."]
     #[inline(always)]
-    #[must_use]
-    pub fn data(&mut self) -> DataW<WclowSpec> {
+    pub fn data(&mut self) -> DataW<'_, WclowSpec> {
         DataW::new(self, 0)
     }
 }
-#[doc = "Window Comparator Low Threshold Register. The data format that is used to write and read WCLOW depends on the value of DF bit in CTL2 register. CTL0.ENC must be 0 to write to this register. Note: Change in ADC data format or resolution does not reset WCLOW.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wclow::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`wclow::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Window Comparator Low Threshold Register. The data format that is used to write and read WCLOW depends on the value of DF bit in CTL2 register. CTL0.ENC must be 0 to write to this register. Note: Change in ADC data format or resolution does not reset WCLOW.\n\nYou can [`read`](crate::Reg::read) this register and get [`wclow::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`wclow::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct WclowSpec;
 impl crate::RegisterSpec for WclowSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for WclowSpec {}
 #[doc = "`write(|w| ..)` method takes [`wclow::W`](W) writer structure"]
 impl crate::Writable for WclowSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets WCLOW to value 0"]
-impl crate::Resettable for WclowSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for WclowSpec {}

@@ -888,90 +888,76 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_ifamp(&mut self) -> IfamprfldoIfampW<Pa0IfamprfldoSpec> {
+    pub fn ifamprfldo_ifamp(&mut self) -> IfamprfldoIfampW<'_, Pa0IfamprfldoSpec> {
         IfamprfldoIfampW::new(self, 0)
     }
     #[doc = "Bits 1:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_ifampib(&mut self) -> IfamprfldoIfampibW<Pa0IfamprfldoSpec> {
+    pub fn ifamprfldo_ifampib(&mut self) -> IfamprfldoIfampibW<'_, Pa0IfamprfldoSpec> {
         IfamprfldoIfampibW::new(self, 1)
     }
     #[doc = "Bits 4:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_aafcap(&mut self) -> IfamprfldoAafcapW<Pa0IfamprfldoSpec> {
+    pub fn ifamprfldo_aafcap(&mut self) -> IfamprfldoAafcapW<'_, Pa0IfamprfldoSpec> {
         IfamprfldoAafcapW::new(self, 4)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_en(&mut self) -> IfamprfldoEnW<Pa0IfamprfldoSpec> {
+    pub fn ifamprfldo_en(&mut self) -> IfamprfldoEnW<'_, Pa0IfamprfldoSpec> {
         IfamprfldoEnW::new(self, 8)
     }
     #[doc = "Bits 9:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_trim(&mut self) -> IfamprfldoTrimW<Pa0IfamprfldoSpec> {
+    pub fn ifamprfldo_trim(&mut self) -> IfamprfldoTrimW<'_, Pa0IfamprfldoSpec> {
         IfamprfldoTrimW::new(self, 9)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_en(&mut self) -> Pa0EnW<Pa0IfamprfldoSpec> {
+    pub fn pa0_en(&mut self) -> Pa0EnW<'_, Pa0IfamprfldoSpec> {
         Pa0EnW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_ramp(&mut self) -> Pa0RampW<Pa0IfamprfldoSpec> {
+    pub fn pa0_ramp(&mut self) -> Pa0RampW<'_, Pa0IfamprfldoSpec> {
         Pa0RampW::new(self, 17)
     }
     #[doc = "Bits 18:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_spare2(&mut self) -> Pa0Spare2W<Pa0IfamprfldoSpec> {
+    pub fn pa0_spare2(&mut self) -> Pa0Spare2W<'_, Pa0IfamprfldoSpec> {
         Pa0Spare2W::new(self, 18)
     }
     #[doc = "Bits 20:21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_rc(&mut self) -> Pa0RcW<Pa0IfamprfldoSpec> {
+    pub fn pa0_rc(&mut self) -> Pa0RcW<'_, Pa0IfamprfldoSpec> {
         Pa0RcW::new(self, 20)
     }
     #[doc = "Bits 22:24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_vcadjfrst(&mut self) -> Pa0VcadjfrstW<Pa0IfamprfldoSpec> {
+    pub fn pa0_vcadjfrst(&mut self) -> Pa0VcadjfrstW<'_, Pa0IfamprfldoSpec> {
         Pa0VcadjfrstW::new(self, 22)
     }
     #[doc = "Bits 25:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_vcadjscnd(&mut self) -> Pa0VcadjscndW<Pa0IfamprfldoSpec> {
+    pub fn pa0_vcadjscnd(&mut self) -> Pa0VcadjscndW<'_, Pa0IfamprfldoSpec> {
         Pa0VcadjscndW::new(self, 25)
     }
     #[doc = "Bit 28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_pa20dbmesdctl(&mut self) -> Pa0Pa20dbmesdctlW<Pa0IfamprfldoSpec> {
+    pub fn pa0_pa20dbmesdctl(&mut self) -> Pa0Pa20dbmesdctlW<'_, Pa0IfamprfldoSpec> {
         Pa0Pa20dbmesdctlW::new(self, 28)
     }
     #[doc = "Bit 29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_biassel(&mut self) -> Pa0BiasselW<Pa0IfamprfldoSpec> {
+    pub fn pa0_biassel(&mut self) -> Pa0BiasselW<'_, Pa0IfamprfldoSpec> {
         Pa0BiasselW::new(self, 29)
     }
     #[doc = "Bits 30:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa0_spare14(&mut self) -> Pa0Spare14W<Pa0IfamprfldoSpec> {
+    pub fn pa0_spare14(&mut self) -> Pa0Spare14W<'_, Pa0IfamprfldoSpec> {
         Pa0Spare14W::new(self, 30)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pa0_ifamprfldo::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pa0_ifamprfldo::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pa0_ifamprfldo::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pa0_ifamprfldo::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pa0IfamprfldoSpec;
 impl crate::RegisterSpec for Pa0IfamprfldoSpec {
     type Ux = u32;
@@ -981,10 +967,6 @@ impl crate::Readable for Pa0IfamprfldoSpec {}
 #[doc = "`write(|w| ..)` method takes [`pa0_ifamprfldo::W`](W) writer structure"]
 impl crate::Writable for Pa0IfamprfldoSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PA0_IFAMPRFLDO to value 0"]
-impl crate::Resettable for Pa0IfamprfldoSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pa0IfamprfldoSpec {}

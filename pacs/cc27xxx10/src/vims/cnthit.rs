@@ -9,7 +9,7 @@ impl R {
         ValR::new(self.bits)
     }
 }
-#[doc = "Cache Hit Counter\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cnthit::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Cache Hit Counter\n\nYou can [`read`](crate::Reg::read) this register and get [`cnthit::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CnthitSpec;
 impl crate::RegisterSpec for CnthitSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for CnthitSpec {
 #[doc = "`read()` method returns [`cnthit::R`](R) reader structure"]
 impl crate::Readable for CnthitSpec {}
 #[doc = "`reset()` method sets CNTHIT to value 0"]
-impl crate::Resettable for CnthitSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CnthitSpec {}

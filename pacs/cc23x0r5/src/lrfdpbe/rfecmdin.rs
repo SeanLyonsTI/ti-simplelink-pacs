@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfecmdin::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfecmdin::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RfecmdinSpec;
 impl crate::RegisterSpec for RfecmdinSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RfecmdinSpec {
 #[doc = "`read()` method returns [`rfecmdin::R`](R) reader structure"]
 impl crate::Readable for RfecmdinSpec {}
 #[doc = "`reset()` method sets RFECMDIN to value 0"]
-impl crate::Resettable for RfecmdinSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RfecmdinSpec {}

@@ -106,72 +106,61 @@ impl R {
 impl W {
     #[doc = "Bit 1 - Clear to Send (CTS) modem interrupt mask. A read returns the current mask for UART's clear to send interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.CTSM. A write of 0 clears the mask which means MIS.CTSM will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctsm(&mut self) -> CtsmW<ImscSpec> {
+    pub fn ctsm(&mut self) -> CtsmW<'_, ImscSpec> {
         CtsmW::new(self, 1)
     }
     #[doc = "Bit 4 - Receive interrupt mask. A read returns the current mask for UART's receive interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RX. A write of 0 clears the mask which means MIS.RX will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn rx(&mut self) -> RxW<ImscSpec> {
+    pub fn rx(&mut self) -> RxW<'_, ImscSpec> {
         RxW::new(self, 4)
     }
     #[doc = "Bit 5 - Transmit interrupt mask. A read returns the current mask for UART's transmit interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.TX. A write of 0 clears the mask which means MIS.TX will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn tx(&mut self) -> TxW<ImscSpec> {
+    pub fn tx(&mut self) -> TxW<'_, ImscSpec> {
         TxW::new(self, 5)
     }
     #[doc = "Bit 6 - Receive timeout interrupt mask. A read returns the current mask for UART's receive timeout interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.RT. A write of 0 clears the mask which means this bitfield will not reflect the interrupt. The raw interrupt for receive timeout RIS.RT cannot be set unless the mask is set (RT = 1). This is because the mask acts as an enable for power saving. That is, the same status can be read from MIS.RT and RIS.RT."]
     #[inline(always)]
-    #[must_use]
-    pub fn rt(&mut self) -> RtW<ImscSpec> {
+    pub fn rt(&mut self) -> RtW<'_, ImscSpec> {
         RtW::new(self, 6)
     }
     #[doc = "Bit 7 - Framing error interrupt mask. A read returns the current mask for UART's framing error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.FE. A write of 0 clears the mask which means MIS.FE will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn fe(&mut self) -> FeW<ImscSpec> {
+    pub fn fe(&mut self) -> FeW<'_, ImscSpec> {
         FeW::new(self, 7)
     }
     #[doc = "Bit 8 - Parity error interrupt mask. A read returns the current mask for UART's parity error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.PE. A write of 0 clears the mask which means MIS.PE will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn pe(&mut self) -> PeW<ImscSpec> {
+    pub fn pe(&mut self) -> PeW<'_, ImscSpec> {
         PeW::new(self, 8)
     }
     #[doc = "Bit 9 - Break error interrupt mask. A read returns the current mask for UART's break error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.BE. A write of 0 clears the mask which means MIS.BE will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn be(&mut self) -> BeW<ImscSpec> {
+    pub fn be(&mut self) -> BeW<'_, ImscSpec> {
         BeW::new(self, 9)
     }
     #[doc = "Bit 10 - Overrun error interrupt mask. A read returns the current mask for UART's overrun error interrupt. On a write of 1, the mask of the overrun error interrupt is set which means the interrupt state will be reflected in MIS.OE. A write of 0 clears the mask which means MIS.OE will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn oe(&mut self) -> OeW<ImscSpec> {
+    pub fn oe(&mut self) -> OeW<'_, ImscSpec> {
         OeW::new(self, 10)
     }
     #[doc = "Bit 11 - End of Transmission interrupt mask. A read returns the current mask for UART's EoT interrupt. On a write of 1, the mask of the EoT interrupt is set which means the interrupt state will be reflected in MIS.EOT. A write of 0 clears the mask which means MIS.EOT will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn eot(&mut self) -> EotW<ImscSpec> {
+    pub fn eot(&mut self) -> EotW<'_, ImscSpec> {
         EotW::new(self, 11)
     }
     #[doc = "Bit 12 - TX DMA done interrupt mask. A read returns the current mask for UART's TXDMADONE interrupt. On a write of 1, the mask of the TXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.TXDMADONE. A write of 0 clears the mask which means MIS.TXDMADONE will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn txdmadone(&mut self) -> TxdmadoneW<ImscSpec> {
+    pub fn txdmadone(&mut self) -> TxdmadoneW<'_, ImscSpec> {
         TxdmadoneW::new(self, 12)
     }
     #[doc = "Bit 13 - RX DMA done interrupt mask. A read returns the current mask for UART's RXDMADONE interrupt. On a write of 1, the mask of the RXDMADONE interrupt is set which means the interrupt state will be reflected in MIS.RXDMADONE. A write of 0 clears the mask which means MIS.RXDMADONE will not reflect the interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxdmadone(&mut self) -> RxdmadoneW<ImscSpec> {
+    pub fn rxdmadone(&mut self) -> RxdmadoneW<'_, ImscSpec> {
         RxdmadoneW::new(self, 13)
     }
 }
-#[doc = "Interrupt Mask Set/Clear\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imsc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imsc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Mask Set/Clear\n\nYou can [`read`](crate::Reg::read) this register and get [`imsc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imsc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImscSpec;
 impl crate::RegisterSpec for ImscSpec {
     type Ux = u32;
@@ -181,10 +170,6 @@ impl crate::Readable for ImscSpec {}
 #[doc = "`write(|w| ..)` method takes [`imsc::W`](W) writer structure"]
 impl crate::Writable for ImscSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMSC to value 0"]
-impl crate::Resettable for ImscSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImscSpec {}

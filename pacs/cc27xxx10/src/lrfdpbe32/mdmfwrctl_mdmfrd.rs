@@ -208,7 +208,7 @@ impl R {
         WordszwrR::new(((self.bits >> 16) & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mdmfwrctl_mdmfrd::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mdmfwrctl_mdmfrd::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MdmfwrctlMdmfrdSpec;
 impl crate::RegisterSpec for MdmfwrctlMdmfrdSpec {
     type Ux = u32;
@@ -216,6 +216,4 @@ impl crate::RegisterSpec for MdmfwrctlMdmfrdSpec {
 #[doc = "`read()` method returns [`mdmfwrctl_mdmfrd::R`](R) reader structure"]
 impl crate::Readable for MdmfwrctlMdmfrdSpec {}
 #[doc = "`reset()` method sets MDMFWRCTL_MDMFRD to value 0"]
-impl crate::Resettable for MdmfwrctlMdmfrdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MdmfwrctlMdmfrdSpec {}

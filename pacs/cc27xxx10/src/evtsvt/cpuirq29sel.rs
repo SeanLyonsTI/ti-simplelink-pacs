@@ -41,7 +41,7 @@ impl R {
         PubidR::new((self.bits & 0x7f) as u8)
     }
 }
-#[doc = "Output Selection for CPU Interrupt CPUIRQ29\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cpuirq29sel::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Output Selection for CPU Interrupt CPUIRQ29\n\nYou can [`read`](crate::Reg::read) this register and get [`cpuirq29sel::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cpuirq29selSpec;
 impl crate::RegisterSpec for Cpuirq29selSpec {
     type Ux = u32;

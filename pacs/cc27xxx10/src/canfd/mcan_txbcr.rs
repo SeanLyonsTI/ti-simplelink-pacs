@@ -295,198 +295,166 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Cancellation Request 0. Each Tx Buffer has its own Cancellation Request bit. Writing a '1' will set the corresponding Cancellation Request bit; writing a '0' has no impact. This enables the Host to set cancellation requests for multiple Tx Buffers with one write to TXBCR. TXBCR bits are set only for those Tx Buffers configured via TXBC. The bits remain set until the corresponding bit of TXBRP is reset. 0 No cancellation pending 1 Cancellation pending Qualified Write is possible only with CCCR.CCE='0'"]
     #[inline(always)]
-    #[must_use]
-    pub fn cr0(&mut self) -> Cr0W<McanTxbcrSpec> {
+    pub fn cr0(&mut self) -> Cr0W<'_, McanTxbcrSpec> {
         Cr0W::new(self, 0)
     }
     #[doc = "Bit 1 - Cancellation Request 1. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr1(&mut self) -> Cr1W<McanTxbcrSpec> {
+    pub fn cr1(&mut self) -> Cr1W<'_, McanTxbcrSpec> {
         Cr1W::new(self, 1)
     }
     #[doc = "Bit 2 - Cancellation Request 2. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr2(&mut self) -> Cr2W<McanTxbcrSpec> {
+    pub fn cr2(&mut self) -> Cr2W<'_, McanTxbcrSpec> {
         Cr2W::new(self, 2)
     }
     #[doc = "Bit 3 - Cancellation Request 3. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr3(&mut self) -> Cr3W<McanTxbcrSpec> {
+    pub fn cr3(&mut self) -> Cr3W<'_, McanTxbcrSpec> {
         Cr3W::new(self, 3)
     }
     #[doc = "Bit 4 - Cancellation Request 4. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr4(&mut self) -> Cr4W<McanTxbcrSpec> {
+    pub fn cr4(&mut self) -> Cr4W<'_, McanTxbcrSpec> {
         Cr4W::new(self, 4)
     }
     #[doc = "Bit 5 - Cancellation Request 5. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr5(&mut self) -> Cr5W<McanTxbcrSpec> {
+    pub fn cr5(&mut self) -> Cr5W<'_, McanTxbcrSpec> {
         Cr5W::new(self, 5)
     }
     #[doc = "Bit 6 - Cancellation Request 6. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr6(&mut self) -> Cr6W<McanTxbcrSpec> {
+    pub fn cr6(&mut self) -> Cr6W<'_, McanTxbcrSpec> {
         Cr6W::new(self, 6)
     }
     #[doc = "Bit 7 - Cancellation Request 7. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr7(&mut self) -> Cr7W<McanTxbcrSpec> {
+    pub fn cr7(&mut self) -> Cr7W<'_, McanTxbcrSpec> {
         Cr7W::new(self, 7)
     }
     #[doc = "Bit 8 - Cancellation Request 8. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr8(&mut self) -> Cr8W<McanTxbcrSpec> {
+    pub fn cr8(&mut self) -> Cr8W<'_, McanTxbcrSpec> {
         Cr8W::new(self, 8)
     }
     #[doc = "Bit 9 - Cancellation Request 9. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr9(&mut self) -> Cr9W<McanTxbcrSpec> {
+    pub fn cr9(&mut self) -> Cr9W<'_, McanTxbcrSpec> {
         Cr9W::new(self, 9)
     }
     #[doc = "Bit 10 - Cancellation Request 10. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr10(&mut self) -> Cr10W<McanTxbcrSpec> {
+    pub fn cr10(&mut self) -> Cr10W<'_, McanTxbcrSpec> {
         Cr10W::new(self, 10)
     }
     #[doc = "Bit 11 - Cancellation Request 11. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr11(&mut self) -> Cr11W<McanTxbcrSpec> {
+    pub fn cr11(&mut self) -> Cr11W<'_, McanTxbcrSpec> {
         Cr11W::new(self, 11)
     }
     #[doc = "Bit 12 - Cancellation Request 12. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr12(&mut self) -> Cr12W<McanTxbcrSpec> {
+    pub fn cr12(&mut self) -> Cr12W<'_, McanTxbcrSpec> {
         Cr12W::new(self, 12)
     }
     #[doc = "Bit 13 - Cancellation Request 13. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr13(&mut self) -> Cr13W<McanTxbcrSpec> {
+    pub fn cr13(&mut self) -> Cr13W<'_, McanTxbcrSpec> {
         Cr13W::new(self, 13)
     }
     #[doc = "Bit 14 - Cancellation Request 14. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr14(&mut self) -> Cr14W<McanTxbcrSpec> {
+    pub fn cr14(&mut self) -> Cr14W<'_, McanTxbcrSpec> {
         Cr14W::new(self, 14)
     }
     #[doc = "Bit 15 - Cancellation Request 15. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr15(&mut self) -> Cr15W<McanTxbcrSpec> {
+    pub fn cr15(&mut self) -> Cr15W<'_, McanTxbcrSpec> {
         Cr15W::new(self, 15)
     }
     #[doc = "Bit 16 - Cancellation Request 16. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr16(&mut self) -> Cr16W<McanTxbcrSpec> {
+    pub fn cr16(&mut self) -> Cr16W<'_, McanTxbcrSpec> {
         Cr16W::new(self, 16)
     }
     #[doc = "Bit 17 - Cancellation Request 17. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr17(&mut self) -> Cr17W<McanTxbcrSpec> {
+    pub fn cr17(&mut self) -> Cr17W<'_, McanTxbcrSpec> {
         Cr17W::new(self, 17)
     }
     #[doc = "Bit 18 - Cancellation Request 18. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr18(&mut self) -> Cr18W<McanTxbcrSpec> {
+    pub fn cr18(&mut self) -> Cr18W<'_, McanTxbcrSpec> {
         Cr18W::new(self, 18)
     }
     #[doc = "Bit 19 - Cancellation Request 19. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr19(&mut self) -> Cr19W<McanTxbcrSpec> {
+    pub fn cr19(&mut self) -> Cr19W<'_, McanTxbcrSpec> {
         Cr19W::new(self, 19)
     }
     #[doc = "Bit 20 - Cancellation Request 20. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr20(&mut self) -> Cr20W<McanTxbcrSpec> {
+    pub fn cr20(&mut self) -> Cr20W<'_, McanTxbcrSpec> {
         Cr20W::new(self, 20)
     }
     #[doc = "Bit 21 - Cancellation Request 21. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr21(&mut self) -> Cr21W<McanTxbcrSpec> {
+    pub fn cr21(&mut self) -> Cr21W<'_, McanTxbcrSpec> {
         Cr21W::new(self, 21)
     }
     #[doc = "Bit 22 - Cancellation Request 22. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr22(&mut self) -> Cr22W<McanTxbcrSpec> {
+    pub fn cr22(&mut self) -> Cr22W<'_, McanTxbcrSpec> {
         Cr22W::new(self, 22)
     }
     #[doc = "Bit 23 - Cancellation Request 23. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr23(&mut self) -> Cr23W<McanTxbcrSpec> {
+    pub fn cr23(&mut self) -> Cr23W<'_, McanTxbcrSpec> {
         Cr23W::new(self, 23)
     }
     #[doc = "Bit 24 - Cancellation Request 24. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr24(&mut self) -> Cr24W<McanTxbcrSpec> {
+    pub fn cr24(&mut self) -> Cr24W<'_, McanTxbcrSpec> {
         Cr24W::new(self, 24)
     }
     #[doc = "Bit 25 - Cancellation Request 25. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr25(&mut self) -> Cr25W<McanTxbcrSpec> {
+    pub fn cr25(&mut self) -> Cr25W<'_, McanTxbcrSpec> {
         Cr25W::new(self, 25)
     }
     #[doc = "Bit 26 - Cancellation Request 26. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr26(&mut self) -> Cr26W<McanTxbcrSpec> {
+    pub fn cr26(&mut self) -> Cr26W<'_, McanTxbcrSpec> {
         Cr26W::new(self, 26)
     }
     #[doc = "Bit 27 - Cancellation Request 27. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr27(&mut self) -> Cr27W<McanTxbcrSpec> {
+    pub fn cr27(&mut self) -> Cr27W<'_, McanTxbcrSpec> {
         Cr27W::new(self, 27)
     }
     #[doc = "Bit 28 - Cancellation Request 28. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr28(&mut self) -> Cr28W<McanTxbcrSpec> {
+    pub fn cr28(&mut self) -> Cr28W<'_, McanTxbcrSpec> {
         Cr28W::new(self, 28)
     }
     #[doc = "Bit 29 - Cancellation Request 29. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr29(&mut self) -> Cr29W<McanTxbcrSpec> {
+    pub fn cr29(&mut self) -> Cr29W<'_, McanTxbcrSpec> {
         Cr29W::new(self, 29)
     }
     #[doc = "Bit 30 - Cancellation Request 30. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr30(&mut self) -> Cr30W<McanTxbcrSpec> {
+    pub fn cr30(&mut self) -> Cr30W<'_, McanTxbcrSpec> {
         Cr30W::new(self, 30)
     }
     #[doc = "Bit 31 - Cancellation Request 31. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn cr31(&mut self) -> Cr31W<McanTxbcrSpec> {
+    pub fn cr31(&mut self) -> Cr31W<'_, McanTxbcrSpec> {
         Cr31W::new(self, 31)
     }
 }
-#[doc = "MCAN Tx Buffer Cancellation Request\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txbcr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_txbcr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Tx Buffer Cancellation Request\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txbcr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_txbcr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxbcrSpec;
 impl crate::RegisterSpec for McanTxbcrSpec {
     type Ux = u32;
@@ -496,10 +464,6 @@ impl crate::Readable for McanTxbcrSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_txbcr::W`](W) writer structure"]
 impl crate::Writable for McanTxbcrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_TXBCR to value 0"]
-impl crate::Resettable for McanTxbcrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxbcrSpec {}

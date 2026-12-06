@@ -163,12 +163,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Protection configuration value. Undefined values will read protect whole protectable region"]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<RdprmnSpec> {
+    pub fn val(&mut self) -> ValW<'_, RdprmnSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Read Protect Main. First 16KB of flash main region can be protected with granularity of 2KB. This register is sticky 0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rdprmn::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rdprmn::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Read Protect Main. First 16KB of flash main region can be protected with granularity of 2KB. This register is sticky 0\n\nYou can [`read`](crate::Reg::read) this register and get [`rdprmn::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rdprmn::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RdprmnSpec;
 impl crate::RegisterSpec for RdprmnSpec {
     type Ux = u32;
@@ -178,8 +177,6 @@ impl crate::Readable for RdprmnSpec {}
 #[doc = "`write(|w| ..)` method takes [`rdprmn::W`](W) writer structure"]
 impl crate::Writable for RdprmnSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RDPRMN to value 0x0f"]
 impl crate::Resettable for RdprmnSpec {

@@ -143,18 +143,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode0(&mut self) -> Mode0W<PhacfgSpec> {
+    pub fn mode0(&mut self) -> Mode0W<'_, PhacfgSpec> {
         Mode0W::new(self, 0)
     }
     #[doc = "Bits 1:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode1(&mut self) -> Mode1W<PhacfgSpec> {
+    pub fn mode1(&mut self) -> Mode1W<'_, PhacfgSpec> {
         Mode1W::new(self, 1)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`phacfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`phacfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`phacfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`phacfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct PhacfgSpec;
 impl crate::RegisterSpec for PhacfgSpec {
     type Ux = u32;
@@ -164,10 +162,6 @@ impl crate::Readable for PhacfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`phacfg::W`](W) writer structure"]
 impl crate::Writable for PhacfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PHACFG to value 0"]
-impl crate::Resettable for PhacfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for PhacfgSpec {}

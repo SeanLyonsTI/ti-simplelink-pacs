@@ -171,7 +171,7 @@ impl R {
         StateR::new(((self.bits >> 25) & 0x0f) as u8)
     }
 }
-#[doc = "HFXT Amplitude Compensation Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "HFXT Amplitude Compensation Status\n\nYou can [`read`](crate::Reg::read) this register and get [`ampstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AmpstatSpec;
 impl crate::RegisterSpec for AmpstatSpec {
     type Ux = u32;
@@ -179,6 +179,4 @@ impl crate::RegisterSpec for AmpstatSpec {
 #[doc = "`read()` method returns [`ampstat::R`](R) reader structure"]
 impl crate::Readable for AmpstatSpec {}
 #[doc = "`reset()` method sets AMPSTAT to value 0"]
-impl crate::Resettable for AmpstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AmpstatSpec {}

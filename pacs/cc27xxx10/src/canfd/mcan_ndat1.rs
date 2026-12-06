@@ -295,198 +295,166 @@ impl R {
 impl W {
     #[doc = "Bit 0 - New Data RX Buffer 0 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd0(&mut self) -> Nd0W<McanNdat1Spec> {
+    pub fn nd0(&mut self) -> Nd0W<'_, McanNdat1Spec> {
         Nd0W::new(self, 0)
     }
     #[doc = "Bit 1 - New Data RX Buffer 1 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd1(&mut self) -> Nd1W<McanNdat1Spec> {
+    pub fn nd1(&mut self) -> Nd1W<'_, McanNdat1Spec> {
         Nd1W::new(self, 1)
     }
     #[doc = "Bit 2 - New Data RX Buffer 2 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd2(&mut self) -> Nd2W<McanNdat1Spec> {
+    pub fn nd2(&mut self) -> Nd2W<'_, McanNdat1Spec> {
         Nd2W::new(self, 2)
     }
     #[doc = "Bit 3 - New Data RX Buffer 3 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd3(&mut self) -> Nd3W<McanNdat1Spec> {
+    pub fn nd3(&mut self) -> Nd3W<'_, McanNdat1Spec> {
         Nd3W::new(self, 3)
     }
     #[doc = "Bit 4 - New Data RX Buffer 4 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd4(&mut self) -> Nd4W<McanNdat1Spec> {
+    pub fn nd4(&mut self) -> Nd4W<'_, McanNdat1Spec> {
         Nd4W::new(self, 4)
     }
     #[doc = "Bit 5 - New Data RX Buffer 5 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd5(&mut self) -> Nd5W<McanNdat1Spec> {
+    pub fn nd5(&mut self) -> Nd5W<'_, McanNdat1Spec> {
         Nd5W::new(self, 5)
     }
     #[doc = "Bit 6 - New Data RX Buffer 6 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd6(&mut self) -> Nd6W<McanNdat1Spec> {
+    pub fn nd6(&mut self) -> Nd6W<'_, McanNdat1Spec> {
         Nd6W::new(self, 6)
     }
     #[doc = "Bit 7 - New Data RX Buffer 7 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd7(&mut self) -> Nd7W<McanNdat1Spec> {
+    pub fn nd7(&mut self) -> Nd7W<'_, McanNdat1Spec> {
         Nd7W::new(self, 7)
     }
     #[doc = "Bit 8 - New Data RX Buffer 8 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd8(&mut self) -> Nd8W<McanNdat1Spec> {
+    pub fn nd8(&mut self) -> Nd8W<'_, McanNdat1Spec> {
         Nd8W::new(self, 8)
     }
     #[doc = "Bit 9 - New Data RX Buffer 9 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd9(&mut self) -> Nd9W<McanNdat1Spec> {
+    pub fn nd9(&mut self) -> Nd9W<'_, McanNdat1Spec> {
         Nd9W::new(self, 9)
     }
     #[doc = "Bit 10 - New Data RX Buffer 10 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd10(&mut self) -> Nd10W<McanNdat1Spec> {
+    pub fn nd10(&mut self) -> Nd10W<'_, McanNdat1Spec> {
         Nd10W::new(self, 10)
     }
     #[doc = "Bit 11 - New Data RX Buffer 11 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd11(&mut self) -> Nd11W<McanNdat1Spec> {
+    pub fn nd11(&mut self) -> Nd11W<'_, McanNdat1Spec> {
         Nd11W::new(self, 11)
     }
     #[doc = "Bit 12 - New Data RX Buffer 12 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd12(&mut self) -> Nd12W<McanNdat1Spec> {
+    pub fn nd12(&mut self) -> Nd12W<'_, McanNdat1Spec> {
         Nd12W::new(self, 12)
     }
     #[doc = "Bit 13 - New Data RX Buffer 13 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd13(&mut self) -> Nd13W<McanNdat1Spec> {
+    pub fn nd13(&mut self) -> Nd13W<'_, McanNdat1Spec> {
         Nd13W::new(self, 13)
     }
     #[doc = "Bit 14 - New Data RX Buffer 14 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd14(&mut self) -> Nd14W<McanNdat1Spec> {
+    pub fn nd14(&mut self) -> Nd14W<'_, McanNdat1Spec> {
         Nd14W::new(self, 14)
     }
     #[doc = "Bit 15 - New Data RX Buffer 15 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd15(&mut self) -> Nd15W<McanNdat1Spec> {
+    pub fn nd15(&mut self) -> Nd15W<'_, McanNdat1Spec> {
         Nd15W::new(self, 15)
     }
     #[doc = "Bit 16 - New Data RX Buffer 16 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd16(&mut self) -> Nd16W<McanNdat1Spec> {
+    pub fn nd16(&mut self) -> Nd16W<'_, McanNdat1Spec> {
         Nd16W::new(self, 16)
     }
     #[doc = "Bit 17 - New Data RX Buffer 17 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd17(&mut self) -> Nd17W<McanNdat1Spec> {
+    pub fn nd17(&mut self) -> Nd17W<'_, McanNdat1Spec> {
         Nd17W::new(self, 17)
     }
     #[doc = "Bit 18 - New Data RX Buffer 18 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd18(&mut self) -> Nd18W<McanNdat1Spec> {
+    pub fn nd18(&mut self) -> Nd18W<'_, McanNdat1Spec> {
         Nd18W::new(self, 18)
     }
     #[doc = "Bit 19 - New Data RX Buffer 19 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd19(&mut self) -> Nd19W<McanNdat1Spec> {
+    pub fn nd19(&mut self) -> Nd19W<'_, McanNdat1Spec> {
         Nd19W::new(self, 19)
     }
     #[doc = "Bit 20 - New Data RX Buffer 20 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd20(&mut self) -> Nd20W<McanNdat1Spec> {
+    pub fn nd20(&mut self) -> Nd20W<'_, McanNdat1Spec> {
         Nd20W::new(self, 20)
     }
     #[doc = "Bit 21 - New Data RX Buffer 21 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd21(&mut self) -> Nd21W<McanNdat1Spec> {
+    pub fn nd21(&mut self) -> Nd21W<'_, McanNdat1Spec> {
         Nd21W::new(self, 21)
     }
     #[doc = "Bit 22 - New Data RX Buffer 22 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd22(&mut self) -> Nd22W<McanNdat1Spec> {
+    pub fn nd22(&mut self) -> Nd22W<'_, McanNdat1Spec> {
         Nd22W::new(self, 22)
     }
     #[doc = "Bit 23 - New Data RX Buffer 23 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd23(&mut self) -> Nd23W<McanNdat1Spec> {
+    pub fn nd23(&mut self) -> Nd23W<'_, McanNdat1Spec> {
         Nd23W::new(self, 23)
     }
     #[doc = "Bit 24 - New Data RX Buffer 24 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd24(&mut self) -> Nd24W<McanNdat1Spec> {
+    pub fn nd24(&mut self) -> Nd24W<'_, McanNdat1Spec> {
         Nd24W::new(self, 24)
     }
     #[doc = "Bit 25 - New Data RX Buffer 25 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd25(&mut self) -> Nd25W<McanNdat1Spec> {
+    pub fn nd25(&mut self) -> Nd25W<'_, McanNdat1Spec> {
         Nd25W::new(self, 25)
     }
     #[doc = "Bit 26 - New Data RX Buffer 26 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd26(&mut self) -> Nd26W<McanNdat1Spec> {
+    pub fn nd26(&mut self) -> Nd26W<'_, McanNdat1Spec> {
         Nd26W::new(self, 26)
     }
     #[doc = "Bit 27 - New Data RX Buffer 27 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd27(&mut self) -> Nd27W<McanNdat1Spec> {
+    pub fn nd27(&mut self) -> Nd27W<'_, McanNdat1Spec> {
         Nd27W::new(self, 27)
     }
     #[doc = "Bit 28 - New Data RX Buffer 28 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd28(&mut self) -> Nd28W<McanNdat1Spec> {
+    pub fn nd28(&mut self) -> Nd28W<'_, McanNdat1Spec> {
         Nd28W::new(self, 28)
     }
     #[doc = "Bit 29 - New Data RX Buffer 29 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd29(&mut self) -> Nd29W<McanNdat1Spec> {
+    pub fn nd29(&mut self) -> Nd29W<'_, McanNdat1Spec> {
         Nd29W::new(self, 29)
     }
     #[doc = "Bit 30 - New Data RX Buffer 30 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd30(&mut self) -> Nd30W<McanNdat1Spec> {
+    pub fn nd30(&mut self) -> Nd30W<'_, McanNdat1Spec> {
         Nd30W::new(self, 30)
     }
     #[doc = "Bit 31 - New Data RX Buffer 31 0 Rx Buffer not updated 1 Rx Buffer updated from new message"]
     #[inline(always)]
-    #[must_use]
-    pub fn nd31(&mut self) -> Nd31W<McanNdat1Spec> {
+    pub fn nd31(&mut self) -> Nd31W<'_, McanNdat1Spec> {
         Nd31W::new(self, 31)
     }
 }
-#[doc = "MCAN New Data 1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_ndat1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_ndat1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN New Data 1\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_ndat1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_ndat1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanNdat1Spec;
 impl crate::RegisterSpec for McanNdat1Spec {
     type Ux = u32;
@@ -496,10 +464,6 @@ impl crate::Readable for McanNdat1Spec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_ndat1::W`](W) writer structure"]
 impl crate::Writable for McanNdat1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_NDAT1 to value 0"]
-impl crate::Resettable for McanNdat1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanNdat1Spec {}

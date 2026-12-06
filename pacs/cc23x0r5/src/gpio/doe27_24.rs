@@ -123,19 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Data output enable for DIO24"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<Doe27_24Spec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, Doe27_24Spec> {
         Dio24W::new(self, 0)
     }
     #[doc = "Bit 8 - Data output enable for DIO25"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<Doe27_24Spec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, Doe27_24Spec> {
         Dio25W::new(self, 8)
     }
 }
-#[doc = "Alias register for byte access to DOUT31_0\\[27:24\\]
-bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`doe27_24::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`doe27_24::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias register for byte access to DOUT31_0\\[27:24\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe27_24::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe27_24::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Doe27_24Spec;
 impl crate::RegisterSpec for Doe27_24Spec {
     type Ux = u32;
@@ -145,10 +142,6 @@ impl crate::Readable for Doe27_24Spec {}
 #[doc = "`write(|w| ..)` method takes [`doe27_24::W`](W) writer structure"]
 impl crate::Writable for Doe27_24Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOE27_24 to value 0"]
-impl crate::Resettable for Doe27_24Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Doe27_24Spec {}

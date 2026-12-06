@@ -125,7 +125,7 @@ impl R {
         FbrR::new(((self.bits >> 2) & 1) != 0)
     }
 }
-#[doc = "Target status This register functions as a status register of the target.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Target status This register functions as a status register of the target.\n\nYou can [`read`](crate::Reg::read) this register and get [`tsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TstaSpec;
 impl crate::RegisterSpec for TstaSpec {
     type Ux = u32;
@@ -133,6 +133,4 @@ impl crate::RegisterSpec for TstaSpec {
 #[doc = "`read()` method returns [`tsta::R`](R) reader structure"]
 impl crate::Readable for TstaSpec {}
 #[doc = "`reset()` method sets TSTA to value 0"]
-impl crate::Resettable for TstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TstaSpec {}

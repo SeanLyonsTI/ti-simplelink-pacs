@@ -96,7 +96,7 @@ impl R {
         Rfedatout0ValR::new(((self.bits >> 16) & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfedatout0_mdmlqi::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfedatout0_mdmlqi::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Rfedatout0MdmlqiSpec;
 impl crate::RegisterSpec for Rfedatout0MdmlqiSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for Rfedatout0MdmlqiSpec {
 #[doc = "`read()` method returns [`rfedatout0_mdmlqi::R`](R) reader structure"]
 impl crate::Readable for Rfedatout0MdmlqiSpec {}
 #[doc = "`reset()` method sets RFEDATOUT0_MDMLQI to value 0"]
-impl crate::Resettable for Rfedatout0MdmlqiSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Rfedatout0MdmlqiSpec {}

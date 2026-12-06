@@ -282,60 +282,51 @@ where
 impl W {
     #[doc = "Bit 0 - Clear RXFIFO overflow event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn rxovf(&mut self) -> RxovfW<ImclrSpec> {
+    pub fn rxovf(&mut self) -> RxovfW<'_, ImclrSpec> {
         RxovfW::new(self, 0)
     }
     #[doc = "Bit 1 - Clear Parity error event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn per(&mut self) -> PerW<ImclrSpec> {
+    pub fn per(&mut self) -> PerW<'_, ImclrSpec> {
         PerW::new(self, 1)
     }
     #[doc = "Bit 2 - Clear SPI Receive Time-Out event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn rtout(&mut self) -> RtoutW<ImclrSpec> {
+    pub fn rtout(&mut self) -> RtoutW<'_, ImclrSpec> {
         RtoutW::new(self, 2)
     }
     #[doc = "Bit 3 - Clear Receive FIFO event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn rx(&mut self) -> RxW<ImclrSpec> {
+    pub fn rx(&mut self) -> RxW<'_, ImclrSpec> {
         RxW::new(self, 3)
     }
     #[doc = "Bit 4 - Clear Transmit FIFO event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn tx(&mut self) -> TxW<ImclrSpec> {
+    pub fn tx(&mut self) -> TxW<'_, ImclrSpec> {
         TxW::new(self, 4)
     }
     #[doc = "Bit 5 - Clear Transmit FIFO Empty event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn txempty(&mut self) -> TxemptyW<ImclrSpec> {
+    pub fn txempty(&mut self) -> TxemptyW<'_, ImclrSpec> {
         TxemptyW::new(self, 5)
     }
     #[doc = "Bit 6 - Clear SPI IDLE event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn idle(&mut self) -> IdleW<ImclrSpec> {
+    pub fn idle(&mut self) -> IdleW<'_, ImclrSpec> {
         IdleW::new(self, 6)
     }
     #[doc = "Bit 7 - Clear DMA Done for RX event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmarx(&mut self) -> DmarxW<ImclrSpec> {
+    pub fn dmarx(&mut self) -> DmarxW<'_, ImclrSpec> {
         DmarxW::new(self, 7)
     }
     #[doc = "Bit 8 - Clear DMA Done for TX event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmatx(&mut self) -> DmatxW<ImclrSpec> {
+    pub fn dmatx(&mut self) -> DmatxW<'_, ImclrSpec> {
         DmatxW::new(self, 8)
     }
 }
-#[doc = "Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImclrSpec;
 impl crate::RegisterSpec for ImclrSpec {
     type Ux = u32;
@@ -343,10 +334,6 @@ impl crate::RegisterSpec for ImclrSpec {
 #[doc = "`write(|w| ..)` method takes [`imclr::W`](W) writer structure"]
 impl crate::Writable for ImclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMCLR to value 0"]
-impl crate::Resettable for ImclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImclrSpec {}

@@ -665,72 +665,61 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn preambleinsert(&mut self) -> PreambleinsertW<ModctrlSpec> {
+    pub fn preambleinsert(&mut self) -> PreambleinsertW<'_, ModctrlSpec> {
         PreambleinsertW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn toneinsert(&mut self) -> ToneinsertW<ModctrlSpec> {
+    pub fn toneinsert(&mut self) -> ToneinsertW<'_, ModctrlSpec> {
         ToneinsertW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fec5terminate(&mut self) -> Fec5terminateW<ModctrlSpec> {
+    pub fn fec5terminate(&mut self) -> Fec5terminateW<'_, ModctrlSpec> {
         Fec5terminateW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fecenable(&mut self) -> FecenableW<ModctrlSpec> {
+    pub fn fecenable(&mut self) -> FecenableW<'_, ModctrlSpec> {
         FecenableW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn softtxenable(&mut self) -> SofttxenableW<ModctrlSpec> {
+    pub fn softtxenable(&mut self) -> SofttxenableW<'_, ModctrlSpec> {
         SofttxenableW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn softpdiffmode(&mut self) -> SoftpdiffmodeW<ModctrlSpec> {
+    pub fn softpdiffmode(&mut self) -> SoftpdiffmodeW<'_, ModctrlSpec> {
         SoftpdiffmodeW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bemode(&mut self) -> C1bemodeW<ModctrlSpec> {
+    pub fn c1bemode(&mut self) -> C1bemodeW<'_, ModctrlSpec> {
         C1bemodeW::new(self, 6)
     }
     #[doc = "Bits 7:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stimmode(&mut self) -> StimmodeW<ModctrlSpec> {
+    pub fn stimmode(&mut self) -> StimmodeW<'_, ModctrlSpec> {
         StimmodeW::new(self, 7)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn parbitqualen(&mut self) -> ParbitqualenW<ModctrlSpec> {
+    pub fn parbitqualen(&mut self) -> ParbitqualenW<'_, ModctrlSpec> {
         ParbitqualenW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hdismode(&mut self) -> HdismodeW<ModctrlSpec> {
+    pub fn hdismode(&mut self) -> HdismodeW<'_, ModctrlSpec> {
         HdismodeW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsbusel(&mut self) -> DsbuselW<ModctrlSpec> {
+    pub fn dsbusel(&mut self) -> DsbuselW<'_, ModctrlSpec> {
         DsbuselW::new(self, 11)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modctrl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modctrl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ModctrlSpec;
 impl crate::RegisterSpec for ModctrlSpec {
     type Ux = u32;
@@ -740,10 +729,6 @@ impl crate::Readable for ModctrlSpec {}
 #[doc = "`write(|w| ..)` method takes [`modctrl::W`](W) writer structure"]
 impl crate::Writable for ModctrlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MODCTRL to value 0"]
-impl crate::Resettable for ModctrlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ModctrlSpec {}

@@ -330,7 +330,7 @@ impl R {
         DmaDone1R::new(((self.bits >> 7) & 1) != 0)
     }
 }
-#[doc = "Masked interrupt status. This is an AND of the IMASK and RIS registers.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mis0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Masked interrupt status. This is an AND of the IMASK and RIS registers.\n\nYou can [`read`](crate::Reg::read) this register and get [`mis0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Mis0Spec;
 impl crate::RegisterSpec for Mis0Spec {
     type Ux = u32;
@@ -338,6 +338,4 @@ impl crate::RegisterSpec for Mis0Spec {
 #[doc = "`read()` method returns [`mis0::R`](R) reader structure"]
 impl crate::Readable for Mis0Spec {}
 #[doc = "`reset()` method sets MIS0 to value 0"]
-impl crate::Resettable for Mis0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Mis0Spec {}

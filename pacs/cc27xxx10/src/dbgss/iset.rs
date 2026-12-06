@@ -127,30 +127,26 @@ where
 impl W {
     #[doc = "Bit 0 - Sets TXIFG in RIS register"]
     #[inline(always)]
-    #[must_use]
-    pub fn txifg(&mut self) -> TxifgW<IsetSpec> {
+    pub fn txifg(&mut self) -> TxifgW<'_, IsetSpec> {
         TxifgW::new(self, 0)
     }
     #[doc = "Bit 1 - Sets RXIFG in RIS register"]
     #[inline(always)]
-    #[must_use]
-    pub fn rxifg(&mut self) -> RxifgW<IsetSpec> {
+    pub fn rxifg(&mut self) -> RxifgW<'_, IsetSpec> {
         RxifgW::new(self, 1)
     }
     #[doc = "Bit 2 - Sets PWRUPIFG in RIS register"]
     #[inline(always)]
-    #[must_use]
-    pub fn pwrupifg(&mut self) -> PwrupifgW<IsetSpec> {
+    pub fn pwrupifg(&mut self) -> PwrupifgW<'_, IsetSpec> {
         PwrupifgW::new(self, 2)
     }
     #[doc = "Bit 3 - Sets PWRDWNIFG in RIS register"]
     #[inline(always)]
-    #[must_use]
-    pub fn pwrdwnifg(&mut self) -> PwrdwnifgW<IsetSpec> {
+    pub fn pwrdwnifg(&mut self) -> PwrdwnifgW<'_, IsetSpec> {
         PwrdwnifgW::new(self, 3)
     }
 }
-#[doc = "Interrupt set register. This register can be used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt set register. This register can be used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IsetSpec;
 impl crate::RegisterSpec for IsetSpec {
     type Ux = u32;
@@ -158,10 +154,6 @@ impl crate::RegisterSpec for IsetSpec {
 #[doc = "`write(|w| ..)` method takes [`iset::W`](W) writer structure"]
 impl crate::Writable for IsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET to value 0"]
-impl crate::Resettable for IsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IsetSpec {}

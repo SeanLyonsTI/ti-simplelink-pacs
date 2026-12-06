@@ -471,54 +471,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe0(&mut self) -> Gpoe0W<GpoeSpec> {
+    pub fn gpoe0(&mut self) -> Gpoe0W<'_, GpoeSpec> {
         Gpoe0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe1(&mut self) -> Gpoe1W<GpoeSpec> {
+    pub fn gpoe1(&mut self) -> Gpoe1W<'_, GpoeSpec> {
         Gpoe1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe2(&mut self) -> Gpoe2W<GpoeSpec> {
+    pub fn gpoe2(&mut self) -> Gpoe2W<'_, GpoeSpec> {
         Gpoe2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe3(&mut self) -> Gpoe3W<GpoeSpec> {
+    pub fn gpoe3(&mut self) -> Gpoe3W<'_, GpoeSpec> {
         Gpoe3W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe4(&mut self) -> Gpoe4W<GpoeSpec> {
+    pub fn gpoe4(&mut self) -> Gpoe4W<'_, GpoeSpec> {
         Gpoe4W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe5(&mut self) -> Gpoe5W<GpoeSpec> {
+    pub fn gpoe5(&mut self) -> Gpoe5W<'_, GpoeSpec> {
         Gpoe5W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe6(&mut self) -> Gpoe6W<GpoeSpec> {
+    pub fn gpoe6(&mut self) -> Gpoe6W<'_, GpoeSpec> {
         Gpoe6W::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpoe7(&mut self) -> Gpoe7W<GpoeSpec> {
+    pub fn gpoe7(&mut self) -> Gpoe7W<'_, GpoeSpec> {
         Gpoe7W::new(self, 7)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gpoe::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gpoe::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`gpoe::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`gpoe::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct GpoeSpec;
 impl crate::RegisterSpec for GpoeSpec {
     type Ux = u32;
@@ -528,10 +520,6 @@ impl crate::Readable for GpoeSpec {}
 #[doc = "`write(|w| ..)` method takes [`gpoe::W`](W) writer structure"]
 impl crate::Writable for GpoeSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets GPOE to value 0"]
-impl crate::Resettable for GpoeSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for GpoeSpec {}

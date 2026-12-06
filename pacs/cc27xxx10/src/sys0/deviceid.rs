@@ -30,7 +30,7 @@ impl R {
         VersionR::new(((self.bits >> 28) & 0x0f) as u8)
     }
 }
-#[doc = "Device ID This register provides Device ID information. Note: This 32-bit register value is provided as output to DEBUGSS.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`deviceid::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Device ID This register provides Device ID information. Note: This 32-bit register value is provided as output to DEBUGSS.\n\nYou can [`read`](crate::Reg::read) this register and get [`deviceid::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DeviceidSpec;
 impl crate::RegisterSpec for DeviceidSpec {
     type Ux = u32;

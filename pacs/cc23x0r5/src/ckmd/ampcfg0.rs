@@ -178,48 +178,41 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Update rate for the AMPCOMP update rate. Also affects the clock rate for the Amplitude ADC. The update rate is 6MHz / (FSMRATE+1)."]
     #[inline(always)]
-    #[must_use]
-    pub fn fsmrate(&mut self) -> FsmrateW<Ampcfg0Spec> {
+    pub fn fsmrate(&mut self) -> FsmrateW<'_, Ampcfg0Spec> {
         FsmrateW::new(self, 0)
     }
     #[doc = "Bits 5:9 - Inject HFOSC for faster HFXT startup. This value specifies the number of clock cycles the injection is enabled. The clock speed is defined in FSMRATE. Set to 0 to disable injection."]
     #[inline(always)]
-    #[must_use]
-    pub fn injtime(&mut self) -> InjtimeW<Ampcfg0Spec> {
+    pub fn injtime(&mut self) -> InjtimeW<'_, Ampcfg0Spec> {
         InjtimeW::new(self, 5)
     }
     #[doc = "Bits 10:14 - Inject HFOSC for faster HFXT startup. This value specifies the number of clock cycles to wait after injection is done. The clock speed is defined in FSMRATE."]
     #[inline(always)]
-    #[must_use]
-    pub fn injwait(&mut self) -> InjwaitW<Ampcfg0Spec> {
+    pub fn injwait(&mut self) -> InjwaitW<'_, Ampcfg0Spec> {
         InjwaitW::new(self, 10)
     }
     #[doc = "Bits 15:19 - LDO startup time. Number of clock cycles to bypass the LDO resistors for faster startup. Clock frequency defined in FSMRATE."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldostart(&mut self) -> LdostartW<Ampcfg0Spec> {
+    pub fn ldostart(&mut self) -> LdostartW<'_, Ampcfg0Spec> {
         LdostartW::new(self, 15)
     }
     #[doc = "Bits 20:23 - ADC and PEAKDET startup time. Number of clock cycles to wait after enabling the PEAKDET and ADC before the first measurement. Clock frequency defined in FSMRATE."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcdly(&mut self) -> AdcdlyW<Ampcfg0Spec> {
+    pub fn adcdly(&mut self) -> AdcdlyW<'_, Ampcfg0Spec> {
         AdcdlyW::new(self, 20)
     }
     #[doc = "Bits 24:27 - Q1CAP change delay. Number of clock cycles to wait before changing Q1CAP by one step. Clock frequency defined in FSMRATE."]
     #[inline(always)]
-    #[must_use]
-    pub fn q1dly(&mut self) -> Q1dlyW<Ampcfg0Spec> {
+    pub fn q1dly(&mut self) -> Q1dlyW<'_, Ampcfg0Spec> {
         Q1dlyW::new(self, 24)
     }
     #[doc = "Bits 28:31 - Q2CAP change delay. Number of clock cycles to wait before changing Q2CAP by one step. Clock frequency defined in FSMRATE."]
     #[inline(always)]
-    #[must_use]
-    pub fn q2dly(&mut self) -> Q2dlyW<Ampcfg0Spec> {
+    pub fn q2dly(&mut self) -> Q2dlyW<'_, Ampcfg0Spec> {
         Q2dlyW::new(self, 28)
     }
 }
-#[doc = "Amplitude Compensation Configuration 0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ampcfg0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ampcfg0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Amplitude Compensation Configuration 0\n\nYou can [`read`](crate::Reg::read) this register and get [`ampcfg0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ampcfg0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ampcfg0Spec;
 impl crate::RegisterSpec for Ampcfg0Spec {
     type Ux = u32;
@@ -229,8 +222,6 @@ impl crate::Readable for Ampcfg0Spec {}
 #[doc = "`write(|w| ..)` method takes [`ampcfg0::W`](W) writer structure"]
 impl crate::Writable for Ampcfg0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AMPCFG0 to value 0x0034_8882"]
 impl crate::Resettable for Ampcfg0Spec {

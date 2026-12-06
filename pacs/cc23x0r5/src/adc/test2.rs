@@ -43,30 +43,26 @@ impl R {
 impl W {
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mux_test_sel(&mut self) -> MuxTestSelW<Test2Spec> {
+    pub fn mux_test_sel(&mut self) -> MuxTestSelW<'_, Test2Spec> {
         MuxTestSelW::new(self, 8)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn comp_gain_trim(&mut self) -> CompGainTrimW<Test2Spec> {
+    pub fn comp_gain_trim(&mut self) -> CompGainTrimW<'_, Test2Spec> {
         CompGainTrimW::new(self, 20)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn latch_trim_en(&mut self) -> LatchTrimEnW<Test2Spec> {
+    pub fn latch_trim_en(&mut self) -> LatchTrimEnW<'_, Test2Spec> {
         LatchTrimEnW::new(self, 24)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cdac_ovst_en(&mut self) -> CdacOvstEnW<Test2Spec> {
+    pub fn cdac_ovst_en(&mut self) -> CdacOvstEnW<'_, Test2Spec> {
         CdacOvstEnW::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`test2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`test2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`test2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`test2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Test2Spec;
 impl crate::RegisterSpec for Test2Spec {
     type Ux = u32;
@@ -76,10 +72,6 @@ impl crate::Readable for Test2Spec {}
 #[doc = "`write(|w| ..)` method takes [`test2::W`](W) writer structure"]
 impl crate::Writable for Test2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TEST2 to value 0"]
-impl crate::Resettable for Test2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Test2Spec {}

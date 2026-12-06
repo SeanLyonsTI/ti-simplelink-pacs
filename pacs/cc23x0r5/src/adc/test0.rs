@@ -331,30 +331,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atest0_muxsel(&mut self) -> Atest0MuxselW<Test0Spec> {
+    pub fn atest0_muxsel(&mut self) -> Atest0MuxselW<'_, Test0Spec> {
         Atest0MuxselW::new(self, 0)
     }
     #[doc = "Bits 8:12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atest1_muxsel(&mut self) -> Atest1MuxselW<Test0Spec> {
+    pub fn atest1_muxsel(&mut self) -> Atest1MuxselW<'_, Test0Spec> {
         Atest1MuxselW::new(self, 8)
     }
     #[doc = "Bit 29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atest1_en(&mut self) -> Atest1EnW<Test0Spec> {
+    pub fn atest1_en(&mut self) -> Atest1EnW<'_, Test0Spec> {
         Atest1EnW::new(self, 29)
     }
     #[doc = "Bit 30 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atest0_en(&mut self) -> Atest0EnW<Test0Spec> {
+    pub fn atest0_en(&mut self) -> Atest0EnW<'_, Test0Spec> {
         Atest0EnW::new(self, 30)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`test0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`test0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`test0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`test0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Test0Spec;
 impl crate::RegisterSpec for Test0Spec {
     type Ux = u32;
@@ -364,10 +360,6 @@ impl crate::Readable for Test0Spec {}
 #[doc = "`write(|w| ..)` method takes [`test0::W`](W) writer structure"]
 impl crate::Writable for Test0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TEST0 to value 0"]
-impl crate::Resettable for Test0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Test0Spec {}

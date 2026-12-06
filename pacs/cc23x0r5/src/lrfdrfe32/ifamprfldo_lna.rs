@@ -642,66 +642,56 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lna_en(&mut self) -> LnaEnW<IfamprfldoLnaSpec> {
+    pub fn lna_en(&mut self) -> LnaEnW<'_, IfamprfldoLnaSpec> {
         LnaEnW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lna_ib(&mut self) -> LnaIbW<IfamprfldoLnaSpec> {
+    pub fn lna_ib(&mut self) -> LnaIbW<'_, IfamprfldoLnaSpec> {
         LnaIbW::new(self, 1)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lna_bias(&mut self) -> LnaBiasW<IfamprfldoLnaSpec> {
+    pub fn lna_bias(&mut self) -> LnaBiasW<'_, IfamprfldoLnaSpec> {
         LnaBiasW::new(self, 3)
     }
     #[doc = "Bits 4:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lna_trim(&mut self) -> LnaTrimW<IfamprfldoLnaSpec> {
+    pub fn lna_trim(&mut self) -> LnaTrimW<'_, IfamprfldoLnaSpec> {
         LnaTrimW::new(self, 4)
     }
     #[doc = "Bits 8:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lna_spare(&mut self) -> LnaSpareW<IfamprfldoLnaSpec> {
+    pub fn lna_spare(&mut self) -> LnaSpareW<'_, IfamprfldoLnaSpec> {
         LnaSpareW::new(self, 8)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_ifamp(&mut self) -> IfamprfldoIfampW<IfamprfldoLnaSpec> {
+    pub fn ifamprfldo_ifamp(&mut self) -> IfamprfldoIfampW<'_, IfamprfldoLnaSpec> {
         IfamprfldoIfampW::new(self, 16)
     }
     #[doc = "Bits 17:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_ifampib(&mut self) -> IfamprfldoIfampibW<IfamprfldoLnaSpec> {
+    pub fn ifamprfldo_ifampib(&mut self) -> IfamprfldoIfampibW<'_, IfamprfldoLnaSpec> {
         IfamprfldoIfampibW::new(self, 17)
     }
     #[doc = "Bits 20:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_aafcap(&mut self) -> IfamprfldoAafcapW<IfamprfldoLnaSpec> {
+    pub fn ifamprfldo_aafcap(&mut self) -> IfamprfldoAafcapW<'_, IfamprfldoLnaSpec> {
         IfamprfldoAafcapW::new(self, 20)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_en(&mut self) -> IfamprfldoEnW<IfamprfldoLnaSpec> {
+    pub fn ifamprfldo_en(&mut self) -> IfamprfldoEnW<'_, IfamprfldoLnaSpec> {
         IfamprfldoEnW::new(self, 24)
     }
     #[doc = "Bits 25:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifamprfldo_trim(&mut self) -> IfamprfldoTrimW<IfamprfldoLnaSpec> {
+    pub fn ifamprfldo_trim(&mut self) -> IfamprfldoTrimW<'_, IfamprfldoLnaSpec> {
         IfamprfldoTrimW::new(self, 25)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifamprfldo_lna::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifamprfldo_lna::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifamprfldo_lna::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifamprfldo_lna::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfamprfldoLnaSpec;
 impl crate::RegisterSpec for IfamprfldoLnaSpec {
     type Ux = u32;
@@ -711,10 +701,6 @@ impl crate::Readable for IfamprfldoLnaSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifamprfldo_lna::W`](W) writer structure"]
 impl crate::Writable for IfamprfldoLnaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFAMPRFLDO_LNA to value 0"]
-impl crate::Resettable for IfamprfldoLnaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfamprfldoLnaSpec {}

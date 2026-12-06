@@ -41,7 +41,7 @@ impl R {
         PubidR::new((self.bits & 0x3f) as u8)
     }
 }
-#[doc = "Output Selection for LRFDIN2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lrfdin2sel::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Output Selection for LRFDIN2\n\nYou can [`read`](crate::Reg::read) this register and get [`lrfdin2sel::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lrfdin2selSpec;
 impl crate::RegisterSpec for Lrfdin2selSpec {
     type Ux = u32;

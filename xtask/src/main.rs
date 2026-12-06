@@ -43,17 +43,17 @@ install-deps        Install the required dependencies for generating PACs and bu
 
 fn install_deps() -> Result<(), DynError> {
     run(Command::new("cargo")
-        .args(["install", "svd2rust@0.33.1", "--locked"])
+        .args(["install", "svd2rust@0.37.1", "--locked"])
         .stdout(io::stdout())
         .stderr(io::stdout()))?;
 
     run(Command::new("cargo")
-        .args(["install", "form@0.12.1", "--locked"])
+        .args(["install", "form@0.13.0", "--locked"])
         .stdout(io::stdout())
         .stderr(io::stdout()))?;
 
     run(Command::new("cargo")
-        .args(["install", "probe-rs-tools@0.28.0", "--locked"])
+        .args(["install", "probe-rs-tools@0.32.0", "--locked"])
         .stdout(io::stdout())
         .stderr(io::stdout()))?;
 

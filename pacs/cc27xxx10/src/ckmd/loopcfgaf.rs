@@ -79,54 +79,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Integral loop coefficient"]
     #[inline(always)]
-    #[must_use]
-    pub fn ki(&mut self) -> KiW<LoopcfgafSpec> {
+    pub fn ki(&mut self) -> KiW<'_, LoopcfgafSpec> {
         KiW::new(self, 0)
     }
     #[doc = "Bits 3:5 - Proportional loop coefficient"]
     #[inline(always)]
-    #[must_use]
-    pub fn kp(&mut self) -> KpW<LoopcfgafSpec> {
+    pub fn kp(&mut self) -> KpW<'_, LoopcfgafSpec> {
         KpW::new(self, 3)
     }
     #[doc = "Bits 6:9 - Out-of-range threshold. Out-of-range threshold. OOR_LIMIT is compared with absolute value of 5 MSB bits of loop filter error."]
     #[inline(always)]
-    #[must_use]
-    pub fn oor_limit(&mut self) -> OorLimitW<LoopcfgafSpec> {
+    pub fn oor_limit(&mut self) -> OorLimitW<'_, LoopcfgafSpec> {
         OorLimitW::new(self, 6)
     }
     #[doc = "Bits 10:14 - Number of updates before AFOSC is considered \"settled\""]
     #[inline(always)]
-    #[must_use]
-    pub fn settled_target(&mut self) -> SettledTargetW<LoopcfgafSpec> {
+    pub fn settled_target(&mut self) -> SettledTargetW<'_, LoopcfgafSpec> {
         SettledTargetW::new(self, 10)
     }
     #[doc = "Bits 15:17 - Integral loop coefficient during BOOST"]
     #[inline(always)]
-    #[must_use]
-    pub fn ki_boost(&mut self) -> KiBoostW<LoopcfgafSpec> {
+    pub fn ki_boost(&mut self) -> KiBoostW<'_, LoopcfgafSpec> {
         KiBoostW::new(self, 15)
     }
     #[doc = "Bits 18:20 - Proportional loop coefficient during BOOST"]
     #[inline(always)]
-    #[must_use]
-    pub fn kp_boost(&mut self) -> KpBoostW<LoopcfgafSpec> {
+    pub fn kp_boost(&mut self) -> KpBoostW<'_, LoopcfgafSpec> {
         KpBoostW::new(self, 18)
     }
     #[doc = "Bits 21:25 - Number of error-updates using BOOST values, before using KI/KP"]
     #[inline(always)]
-    #[must_use]
-    pub fn boost_target(&mut self) -> BoostTargetW<LoopcfgafSpec> {
+    pub fn boost_target(&mut self) -> BoostTargetW<'_, LoopcfgafSpec> {
         BoostTargetW::new(self, 21)
     }
     #[doc = "Bits 26:31 - Initial value for the resistor fine trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn finetrim_init(&mut self) -> FinetrimInitW<LoopcfgafSpec> {
+    pub fn finetrim_init(&mut self) -> FinetrimInitW<'_, LoopcfgafSpec> {
         FinetrimInitW::new(self, 26)
     }
 }
-#[doc = "Configuration Register for the Audio frequency Tracking Loop\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`loopcfgaf::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`loopcfgaf::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration Register for the Audio frequency Tracking Loop\n\nYou can [`read`](crate::Reg::read) this register and get [`loopcfgaf::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`loopcfgaf::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LoopcfgafSpec;
 impl crate::RegisterSpec for LoopcfgafSpec {
     type Ux = u32;
@@ -136,8 +128,6 @@ impl crate::Readable for LoopcfgafSpec {}
 #[doc = "`write(|w| ..)` method takes [`loopcfgaf::W`](W) writer structure"]
 impl crate::Writable for LoopcfgafSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LOOPCFGAF to value 0x305e_33b3"]
 impl crate::Resettable for LoopcfgafSpec {

@@ -9,7 +9,7 @@ impl R {
         ValR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "DTB status register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DTB status register.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DtbstatSpec;
 impl crate::RegisterSpec for DtbstatSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for DtbstatSpec {
 #[doc = "`read()` method returns [`dtbstat::R`](R) reader structure"]
 impl crate::Readable for DtbstatSpec {}
 #[doc = "`reset()` method sets DTBSTAT to value 0"]
-impl crate::Resettable for DtbstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DtbstatSpec {}

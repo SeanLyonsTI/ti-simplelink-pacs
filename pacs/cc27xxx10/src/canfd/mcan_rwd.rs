@@ -23,12 +23,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Watchdog Configuration. Start value of the Message RAM Watchdog Counter. With the reset value of \"00\" the counter is disabled. Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn wdc(&mut self) -> WdcW<McanRwdSpec> {
+    pub fn wdc(&mut self) -> WdcW<'_, McanRwdSpec> {
         WdcW::new(self, 0)
     }
 }
-#[doc = "MCAN RAM Watchdog\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_rwd::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_rwd::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN RAM Watchdog\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_rwd::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_rwd::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanRwdSpec;
 impl crate::RegisterSpec for McanRwdSpec {
     type Ux = u32;
@@ -38,10 +37,6 @@ impl crate::Readable for McanRwdSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_rwd::W`](W) writer structure"]
 impl crate::Writable for McanRwdSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_RWD to value 0"]
-impl crate::Resettable for McanRwdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanRwdSpec {}

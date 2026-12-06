@@ -9,7 +9,7 @@ impl R {
         AddrR::new(self.bits)
     }
 }
-#[doc = "Parity error\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`parerr::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Parity error\n\nYou can [`read`](crate::Reg::read) this register and get [`parerr::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ParerrSpec;
 impl crate::RegisterSpec for ParerrSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for ParerrSpec {
 #[doc = "`read()` method returns [`parerr::R`](R) reader structure"]
 impl crate::Readable for ParerrSpec {}
 #[doc = "`reset()` method sets PARERR to value 0"]
-impl crate::Resettable for ParerrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ParerrSpec {}

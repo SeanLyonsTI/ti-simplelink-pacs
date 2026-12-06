@@ -9,8 +9,7 @@ impl R {
         ValR::new(self.bits & 0x001f_ffff)
     }
 }
-#[doc = "Channel 1 capture value. This register captures the RTC time slice \\[34:3\\]
-on each selected edge of the capture event when the ARMSET.CH1 = 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ch1cc8u::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Channel 1 capture value. This register captures the RTC time slice \\[34:3\\] on each selected edge of the capture event when the ARMSET.CH1 = 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`ch1cc8u::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ch1cc8uSpec;
 impl crate::RegisterSpec for Ch1cc8uSpec {
     type Ux = u32;
@@ -18,6 +17,4 @@ impl crate::RegisterSpec for Ch1cc8uSpec {
 #[doc = "`read()` method returns [`ch1cc8u::R`](R) reader structure"]
 impl crate::Readable for Ch1cc8uSpec {}
 #[doc = "`reset()` method sets CH1CC8U to value 0"]
-impl crate::Resettable for Ch1cc8uSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ch1cc8uSpec {}

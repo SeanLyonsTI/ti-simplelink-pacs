@@ -143,7 +143,7 @@ impl R {
         ProtocolidR::new(((self.bits >> 20) & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfeapi_rfecmdin::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfeapi_rfecmdin::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RfeapiRfecmdinSpec;
 impl crate::RegisterSpec for RfeapiRfecmdinSpec {
     type Ux = u32;
@@ -151,6 +151,4 @@ impl crate::RegisterSpec for RfeapiRfecmdinSpec {
 #[doc = "`read()` method returns [`rfeapi_rfecmdin::R`](R) reader structure"]
 impl crate::Readable for RfeapiRfecmdinSpec {}
 #[doc = "`reset()` method sets RFEAPI_RFECMDIN to value 0"]
-impl crate::Resettable for RfeapiRfecmdinSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RfeapiRfecmdinSpec {}

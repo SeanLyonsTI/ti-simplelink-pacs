@@ -1061,84 +1061,71 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Used to enable comparator module."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<LpcmpcfgSpec> {
+    pub fn en(&mut self) -> EnW<'_, LpcmpcfgSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bits 1:3 - Used to configure reference divider. Setting values 0x5-0x7 will set the divide value to 1."]
     #[inline(always)]
-    #[must_use]
-    pub fn div(&mut self) -> DivW<LpcmpcfgSpec> {
+    pub fn div(&mut self) -> DivW<'_, LpcmpcfgSpec> {
         DivW::new(self, 1)
     }
     #[doc = "Bit 4 - Used to select the path on which voltage divider is applied"]
     #[inline(always)]
-    #[must_use]
-    pub fn divpath(&mut self) -> DivpathW<LpcmpcfgSpec> {
+    pub fn divpath(&mut self) -> DivpathW<'_, LpcmpcfgSpec> {
         DivpathW::new(self, 4)
     }
     #[doc = "Bits 5:7 - Used to enable and select hysteresis level Hysteresis is disabled when HYSSEL = 0 and enabled for other values of HYSSEL from 1 to 7. Refer to device specific datasheet for individual hysteresis values."]
     #[inline(always)]
-    #[must_use]
-    pub fn hyssel(&mut self) -> HysselW<LpcmpcfgSpec> {
+    pub fn hyssel(&mut self) -> HysselW<'_, LpcmpcfgSpec> {
         HysselW::new(self, 5)
     }
     #[doc = "Bits 8:11 - Positive input selection. Setting values 0x9-0xF will open all the switches."]
     #[inline(always)]
-    #[must_use]
-    pub fn psel(&mut self) -> PselW<LpcmpcfgSpec> {
+    pub fn psel(&mut self) -> PselW<'_, LpcmpcfgSpec> {
         PselW::new(self, 8)
     }
     #[doc = "Bits 12:14 - Negative input selection. Setting values 0x5-0x7 will open all the switches."]
     #[inline(always)]
-    #[must_use]
-    pub fn nsel(&mut self) -> NselW<LpcmpcfgSpec> {
+    pub fn nsel(&mut self) -> NselW<'_, LpcmpcfgSpec> {
         NselW::new(self, 12)
     }
     #[doc = "Bit 16 - Selects positive edge or negative edge detection on comparator output to set the event flag"]
     #[inline(always)]
-    #[must_use]
-    pub fn edgcfg(&mut self) -> EdgcfgW<LpcmpcfgSpec> {
+    pub fn edgcfg(&mut self) -> EdgcfgW<'_, LpcmpcfgSpec> {
         EdgcfgW::new(self, 16)
     }
     #[doc = "Bit 17 - Enables event generation. Comparator module will produce event on ULL event fabric when EVTIFG is set."]
     #[inline(always)]
-    #[must_use]
-    pub fn evten(&mut self) -> EvtenW<LpcmpcfgSpec> {
+    pub fn evten(&mut self) -> EvtenW<'_, LpcmpcfgSpec> {
         EvtenW::new(self, 17)
     }
     #[doc = "Bit 18 - Enables lpcmpcfg output to wake device from standby."]
     #[inline(always)]
-    #[must_use]
-    pub fn wuensb(&mut self) -> WuensbW<LpcmpcfgSpec> {
+    pub fn wuensb(&mut self) -> WuensbW<'_, LpcmpcfgSpec> {
         WuensbW::new(self, 18)
     }
     #[doc = "Bit 21 - Enables LPCOMP output on device pin."]
     #[inline(always)]
-    #[must_use]
-    pub fn couten(&mut self) -> CoutenW<LpcmpcfgSpec> {
+    pub fn couten(&mut self) -> CoutenW<'_, LpcmpcfgSpec> {
         CoutenW::new(self, 21)
     }
     #[doc = "Bit 24 - Event flag The event flag is set when the comparator output transition is qualified based on the edge polarity configuration in EDGCFG."]
     #[inline(always)]
-    #[must_use]
-    pub fn evtifg(&mut self) -> EvtifgW<LpcmpcfgSpec> {
+    pub fn evtifg(&mut self) -> EvtifgW<'_, LpcmpcfgSpec> {
         EvtifgW::new(self, 24)
     }
     #[doc = "Bits 28:29 - Used to configure ATEST mux in comparator module and provides chosen output on VA_ATEST_A0. Note: This bit field is write-protected using global lock indicator on production device."]
     #[inline(always)]
-    #[must_use]
-    pub fn atestmux(&mut self) -> AtestmuxW<LpcmpcfgSpec> {
+    pub fn atestmux(&mut self) -> AtestmuxW<'_, LpcmpcfgSpec> {
         AtestmuxW::new(self, 28)
     }
     #[doc = "Bit 30 - Spare bit for LPCOMP"]
     #[inline(always)]
-    #[must_use]
-    pub fn hyspol(&mut self) -> HyspolW<LpcmpcfgSpec> {
+    pub fn hyspol(&mut self) -> HyspolW<'_, LpcmpcfgSpec> {
         HyspolW::new(self, 30)
     }
 }
-#[doc = "LPCMP configuration This register is used to configure and check the status of low-power comparator (LPCOMP) module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lpcmpcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lpcmpcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "LPCMP configuration This register is used to configure and check the status of low-power comparator (LPCOMP) module.\n\nYou can [`read`](crate::Reg::read) this register and get [`lpcmpcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lpcmpcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LpcmpcfgSpec;
 impl crate::RegisterSpec for LpcmpcfgSpec {
     type Ux = u32;
@@ -1148,10 +1135,6 @@ impl crate::Readable for LpcmpcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`lpcmpcfg::W`](W) writer structure"]
 impl crate::Writable for LpcmpcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LPCMPCFG to value 0"]
-impl crate::Resettable for LpcmpcfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LpcmpcfgSpec {}

@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vallsb(&mut self) -> VallsbW<Poly1lSpec> {
+    pub fn vallsb(&mut self) -> VallsbW<'_, Poly1lSpec> {
         VallsbW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`poly1l::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`poly1l::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`poly1l::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`poly1l::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Poly1lSpec;
 impl crate::RegisterSpec for Poly1lSpec {
     type Ux = u32;
@@ -87,10 +86,6 @@ impl crate::Readable for Poly1lSpec {}
 #[doc = "`write(|w| ..)` method takes [`poly1l::W`](W) writer structure"]
 impl crate::Writable for Poly1lSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets POLY1L to value 0"]
-impl crate::Resettable for Poly1lSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Poly1lSpec {}

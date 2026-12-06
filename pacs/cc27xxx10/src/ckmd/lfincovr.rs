@@ -25,18 +25,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:21 - LF increment value This value is used when OVERRIDE is set to 1. Otherwise the value is calculated automatically. The current LFINC value can be read from \\[CKM.LFCLKSTAT.LFINC\\]."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfinc(&mut self) -> LfincW<LfincovrSpec> {
+    pub fn lfinc(&mut self) -> LfincW<'_, LfincovrSpec> {
         LfincW::new(self, 0)
     }
     #[doc = "Bit 31 - Override LF increment Use the value provided in LFINC instead of the value calculated by Hardware."]
     #[inline(always)]
-    #[must_use]
-    pub fn override_(&mut self) -> OverrideW<LfincovrSpec> {
+    pub fn override_(&mut self) -> OverrideW<'_, LfincovrSpec> {
         OverrideW::new(self, 31)
     }
 }
-#[doc = "Low frequency time increment override control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfincovr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfincovr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Low frequency time increment override control\n\nYou can [`read`](crate::Reg::read) this register and get [`lfincovr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lfincovr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LfincovrSpec;
 impl crate::RegisterSpec for LfincovrSpec {
     type Ux = u32;
@@ -46,10 +44,6 @@ impl crate::Readable for LfincovrSpec {}
 #[doc = "`write(|w| ..)` method takes [`lfincovr::W`](W) writer structure"]
 impl crate::Writable for LfincovrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LFINCOVR to value 0"]
-impl crate::Resettable for LfincovrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LfincovrSpec {}

@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn shp0(&mut self) -> Shp0W<Dtx0Spec> {
+    pub fn shp0(&mut self) -> Shp0W<'_, Dtx0Spec> {
         Shp0W::new(self, 0)
     }
     #[doc = "Bits 8:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn shp1(&mut self) -> Shp1W<Dtx0Spec> {
+    pub fn shp1(&mut self) -> Shp1W<'_, Dtx0Spec> {
         Shp1W::new(self, 8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtx0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtx0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtx0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtx0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dtx0Spec;
 impl crate::RegisterSpec for Dtx0Spec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for Dtx0Spec {}
 #[doc = "`write(|w| ..)` method takes [`dtx0::W`](W) writer structure"]
 impl crate::Writable for Dtx0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DTX0 to value 0"]
-impl crate::Resettable for Dtx0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dtx0Spec {}

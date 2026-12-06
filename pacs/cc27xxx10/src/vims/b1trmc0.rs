@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - Flash bank trim value."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<B1trmc0Spec> {
+    pub fn val(&mut self) -> ValW<'_, B1trmc0Spec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "FLASH Bank 1 Trim \\[31:0\\]. This register stores different bank trims. This register is writable only when CFG.LOCK is 1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`b1trmc0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`b1trmc0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "FLASH Bank 1 Trim \\[31:0\\]. This register stores different bank trims. This register is writable only when CFG.LOCK is 1\n\nYou can [`read`](crate::Reg::read) this register and get [`b1trmc0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`b1trmc0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct B1trmc0Spec;
 impl crate::RegisterSpec for B1trmc0Spec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for B1trmc0Spec {}
 #[doc = "`write(|w| ..)` method takes [`b1trmc0::W`](W) writer structure"]
 impl crate::Writable for B1trmc0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets B1TRMC0 to value 0"]
-impl crate::Resettable for B1trmc0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for B1trmc0Spec {}

@@ -96,7 +96,7 @@ impl R {
         MsgboxValR::new(((self.bits >> 16) & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`msgbox_cmdpar2::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`msgbox_cmdpar2::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MsgboxCmdpar2Spec;
 impl crate::RegisterSpec for MsgboxCmdpar2Spec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for MsgboxCmdpar2Spec {
 #[doc = "`read()` method returns [`msgbox_cmdpar2::R`](R) reader structure"]
 impl crate::Readable for MsgboxCmdpar2Spec {}
 #[doc = "`reset()` method sets MSGBOX_CMDPAR2 to value 0"]
-impl crate::Resettable for MsgboxCmdpar2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MsgboxCmdpar2Spec {}

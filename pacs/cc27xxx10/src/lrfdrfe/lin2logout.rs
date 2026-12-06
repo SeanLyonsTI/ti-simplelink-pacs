@@ -49,7 +49,7 @@ impl R {
         LogvalR::new((self.bits & 0x7f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lin2logout::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lin2logout::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lin2logoutSpec;
 impl crate::RegisterSpec for Lin2logoutSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for Lin2logoutSpec {
 #[doc = "`read()` method returns [`lin2logout::R`](R) reader structure"]
 impl crate::Readable for Lin2logoutSpec {}
 #[doc = "`reset()` method sets LIN2LOGOUT to value 0"]
-impl crate::Resettable for Lin2logoutSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Lin2logoutSpec {}

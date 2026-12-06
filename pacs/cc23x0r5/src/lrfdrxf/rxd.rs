@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - RX FIFO data. When written the register data is pushed to the RX FIFO. When read, data is popped from the RX FIFO. When writing or reading this register the access size will determine how many bytes are pushed to or popped from the FIFO. It is possible to push or pop 1,2 or 4 bytes depending on the access being done."]
     #[inline(always)]
-    #[must_use]
-    pub fn data(&mut self) -> DataW<RxdSpec> {
+    pub fn data(&mut self) -> DataW<'_, RxdSpec> {
         DataW::new(self, 0)
     }
 }
-#[doc = "RX FIFO data. When written the register data is pushed to the RX FIFO. When read, data is popped from the RX FIFO\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxd::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rxd::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "RX FIFO data. When written the register data is pushed to the RX FIFO. When read, data is popped from the RX FIFO\n\nYou can [`read`](crate::Reg::read) this register and get [`rxd::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rxd::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxdSpec;
 impl crate::RegisterSpec for RxdSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for RxdSpec {}
 #[doc = "`write(|w| ..)` method takes [`rxd::W`](W) writer structure"]
 impl crate::Writable for RxdSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RXD to value 0"]
-impl crate::Resettable for RxdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxdSpec {}

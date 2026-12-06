@@ -88,60 +88,51 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - These bits are used to trim VGM undershoot detector."]
     #[inline(always)]
-    #[must_use]
-    pub fn ushtdettrim(&mut self) -> UshtdettrimW<VgmtrimdbgSpec> {
+    pub fn ushtdettrim(&mut self) -> UshtdettrimW<'_, VgmtrimdbgSpec> {
         UshtdettrimW::new(self, 0)
     }
     #[doc = "Bits 4:7 - These bits are used to trim VGM overshoot detector."]
     #[inline(always)]
-    #[must_use]
-    pub fn oshdettrim(&mut self) -> OshdettrimW<VgmtrimdbgSpec> {
+    pub fn oshdettrim(&mut self) -> OshdettrimW<'_, VgmtrimdbgSpec> {
         OshdettrimW::new(self, 4)
     }
     #[doc = "Bits 8:11 - These bits are used to program VGM bias current generator."]
     #[inline(always)]
-    #[must_use]
-    pub fn ibprog(&mut self) -> IbprogW<VgmtrimdbgSpec> {
+    pub fn ibprog(&mut self) -> IbprogW<'_, VgmtrimdbgSpec> {
         IbprogW::new(self, 8)
     }
     #[doc = "Bits 16:17 - Test mode bits for 3V SR latch reset."]
     #[inline(always)]
-    #[must_use]
-    pub fn tmode0(&mut self) -> Tmode0W<VgmtrimdbgSpec> {
+    pub fn tmode0(&mut self) -> Tmode0W<'_, VgmtrimdbgSpec> {
         Tmode0W::new(self, 16)
     }
     #[doc = "Bits 18:19 - Test mode bits for low voltage SR latch reset."]
     #[inline(always)]
-    #[must_use]
-    pub fn tmode1(&mut self) -> Tmode1W<VgmtrimdbgSpec> {
+    pub fn tmode1(&mut self) -> Tmode1W<'_, VgmtrimdbgSpec> {
         Tmode1W::new(self, 18)
     }
     #[doc = "Bits 20:21 - Test mode for level shifter isolation."]
     #[inline(always)]
-    #[must_use]
-    pub fn tmode2(&mut self) -> Tmode2W<VgmtrimdbgSpec> {
+    pub fn tmode2(&mut self) -> Tmode2W<'_, VgmtrimdbgSpec> {
         Tmode2W::new(self, 20)
     }
     #[doc = "Bits 24:26 - Test mode bits for VREF mux selection for undershoot detector."]
     #[inline(always)]
-    #[must_use]
-    pub fn tmode3(&mut self) -> Tmode3W<VgmtrimdbgSpec> {
+    pub fn tmode3(&mut self) -> Tmode3W<'_, VgmtrimdbgSpec> {
         Tmode3W::new(self, 24)
     }
     #[doc = "Bits 27:29 - Test mode bits for VREF mux selection for overshoot detector."]
     #[inline(always)]
-    #[must_use]
-    pub fn tmode4(&mut self) -> Tmode4W<VgmtrimdbgSpec> {
+    pub fn tmode4(&mut self) -> Tmode4W<'_, VgmtrimdbgSpec> {
         Tmode4W::new(self, 27)
     }
     #[doc = "Bit 30 - Test mode bit for glitchy supply mux selection."]
     #[inline(always)]
-    #[must_use]
-    pub fn tmode5(&mut self) -> Tmode5W<VgmtrimdbgSpec> {
+    pub fn tmode5(&mut self) -> Tmode5W<'_, VgmtrimdbgSpec> {
         Tmode5W::new(self, 30)
     }
 }
-#[doc = "This register is used to trim and debug VGM module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vgmtrimdbg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vgmtrimdbg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is used to trim and debug VGM module.\n\nYou can [`read`](crate::Reg::read) this register and get [`vgmtrimdbg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vgmtrimdbg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct VgmtrimdbgSpec;
 impl crate::RegisterSpec for VgmtrimdbgSpec {
     type Ux = u32;
@@ -151,10 +142,6 @@ impl crate::Readable for VgmtrimdbgSpec {}
 #[doc = "`write(|w| ..)` method takes [`vgmtrimdbg::W`](W) writer structure"]
 impl crate::Writable for VgmtrimdbgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets VGMTRIMDBG to value 0"]
-impl crate::Resettable for VgmtrimdbgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for VgmtrimdbgSpec {}

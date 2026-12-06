@@ -964,192 +964,161 @@ where
 impl W {
     #[doc = "Bit 0 - Sets DIO0 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<ImsetSpec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, ImsetSpec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 1 - Sets DIO1 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<ImsetSpec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, ImsetSpec> {
         Dio1W::new(self, 1)
     }
     #[doc = "Bit 2 - Sets DIO2 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<ImsetSpec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, ImsetSpec> {
         Dio2W::new(self, 2)
     }
     #[doc = "Bit 3 - Sets DIO3 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<ImsetSpec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, ImsetSpec> {
         Dio3W::new(self, 3)
     }
     #[doc = "Bit 4 - Sets DIO4 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<ImsetSpec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, ImsetSpec> {
         Dio4W::new(self, 4)
     }
     #[doc = "Bit 5 - Sets DIO5 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<ImsetSpec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, ImsetSpec> {
         Dio5W::new(self, 5)
     }
     #[doc = "Bit 6 - Sets DIO6 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<ImsetSpec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, ImsetSpec> {
         Dio6W::new(self, 6)
     }
     #[doc = "Bit 7 - Sets DIO7 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<ImsetSpec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, ImsetSpec> {
         Dio7W::new(self, 7)
     }
     #[doc = "Bit 8 - Sets DIO8 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio8(&mut self) -> Dio8W<ImsetSpec> {
+    pub fn dio8(&mut self) -> Dio8W<'_, ImsetSpec> {
         Dio8W::new(self, 8)
     }
     #[doc = "Bit 9 - Sets DIO9 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio9(&mut self) -> Dio9W<ImsetSpec> {
+    pub fn dio9(&mut self) -> Dio9W<'_, ImsetSpec> {
         Dio9W::new(self, 9)
     }
     #[doc = "Bit 10 - Sets DIO10 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio10(&mut self) -> Dio10W<ImsetSpec> {
+    pub fn dio10(&mut self) -> Dio10W<'_, ImsetSpec> {
         Dio10W::new(self, 10)
     }
     #[doc = "Bit 11 - Sets DIO11 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio11(&mut self) -> Dio11W<ImsetSpec> {
+    pub fn dio11(&mut self) -> Dio11W<'_, ImsetSpec> {
         Dio11W::new(self, 11)
     }
     #[doc = "Bit 12 - Sets DIO12 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<ImsetSpec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, ImsetSpec> {
         Dio12W::new(self, 12)
     }
     #[doc = "Bit 13 - Sets DIO13 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<ImsetSpec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, ImsetSpec> {
         Dio13W::new(self, 13)
     }
     #[doc = "Bit 14 - Sets DIO14 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<ImsetSpec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, ImsetSpec> {
         Dio14W::new(self, 14)
     }
     #[doc = "Bit 15 - Sets DIO15 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<ImsetSpec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, ImsetSpec> {
         Dio15W::new(self, 15)
     }
     #[doc = "Bit 16 - Sets DIO16 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<ImsetSpec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, ImsetSpec> {
         Dio16W::new(self, 16)
     }
     #[doc = "Bit 17 - Sets DIO17 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<ImsetSpec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, ImsetSpec> {
         Dio17W::new(self, 17)
     }
     #[doc = "Bit 18 - Sets DIO18 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<ImsetSpec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, ImsetSpec> {
         Dio18W::new(self, 18)
     }
     #[doc = "Bit 19 - Sets DIO19 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<ImsetSpec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, ImsetSpec> {
         Dio19W::new(self, 19)
     }
     #[doc = "Bit 20 - Sets DIO20 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio20(&mut self) -> Dio20W<ImsetSpec> {
+    pub fn dio20(&mut self) -> Dio20W<'_, ImsetSpec> {
         Dio20W::new(self, 20)
     }
     #[doc = "Bit 21 - Sets DIO21 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio21(&mut self) -> Dio21W<ImsetSpec> {
+    pub fn dio21(&mut self) -> Dio21W<'_, ImsetSpec> {
         Dio21W::new(self, 21)
     }
     #[doc = "Bit 22 - Sets DIO22 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio22(&mut self) -> Dio22W<ImsetSpec> {
+    pub fn dio22(&mut self) -> Dio22W<'_, ImsetSpec> {
         Dio22W::new(self, 22)
     }
     #[doc = "Bit 23 - Sets DIO23 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio23(&mut self) -> Dio23W<ImsetSpec> {
+    pub fn dio23(&mut self) -> Dio23W<'_, ImsetSpec> {
         Dio23W::new(self, 23)
     }
     #[doc = "Bit 24 - Sets DIO24 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<ImsetSpec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, ImsetSpec> {
         Dio24W::new(self, 24)
     }
     #[doc = "Bit 25 - Sets DIO25 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<ImsetSpec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, ImsetSpec> {
         Dio25W::new(self, 25)
     }
     #[doc = "Bit 26 - Sets DIO26 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio26(&mut self) -> Dio26W<ImsetSpec> {
+    pub fn dio26(&mut self) -> Dio26W<'_, ImsetSpec> {
         Dio26W::new(self, 26)
     }
     #[doc = "Bit 27 - Sets DIO27 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio27(&mut self) -> Dio27W<ImsetSpec> {
+    pub fn dio27(&mut self) -> Dio27W<'_, ImsetSpec> {
         Dio27W::new(self, 27)
     }
     #[doc = "Bit 28 - Sets DIO28 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio28(&mut self) -> Dio28W<ImsetSpec> {
+    pub fn dio28(&mut self) -> Dio28W<'_, ImsetSpec> {
         Dio28W::new(self, 28)
     }
     #[doc = "Bit 29 - Sets DIO29 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio29(&mut self) -> Dio29W<ImsetSpec> {
+    pub fn dio29(&mut self) -> Dio29W<'_, ImsetSpec> {
         Dio29W::new(self, 29)
     }
     #[doc = "Bit 30 - Sets DIO30 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio30(&mut self) -> Dio30W<ImsetSpec> {
+    pub fn dio30(&mut self) -> Dio30W<'_, ImsetSpec> {
         Dio30W::new(self, 30)
     }
 }
-#[doc = "Set interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Set interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImsetSpec;
 impl crate::RegisterSpec for ImsetSpec {
     type Ux = u32;
@@ -1157,10 +1126,6 @@ impl crate::RegisterSpec for ImsetSpec {
 #[doc = "`write(|w| ..)` method takes [`imset::W`](W) writer structure"]
 impl crate::Writable for ImsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMSET to value 0"]
-impl crate::Resettable for ImsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImsetSpec {}

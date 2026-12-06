@@ -23,12 +23,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Indicates the SAU region accessed by SAU_RBAR and SAU_RLAR"]
     #[inline(always)]
-    #[must_use]
-    pub fn region(&mut self) -> RegionW<SauRnrSpec> {
+    pub fn region(&mut self) -> RegionW<'_, SauRnrSpec> {
         RegionW::new(self, 0)
     }
 }
-#[doc = "Selects the region currently accessed by SAU_RBAR and SAU_RLAR\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sau_rnr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`sau_rnr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Selects the region currently accessed by SAU_RBAR and SAU_RLAR\n\nYou can [`read`](crate::Reg::read) this register and get [`sau_rnr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`sau_rnr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SauRnrSpec;
 impl crate::RegisterSpec for SauRnrSpec {
     type Ux = u32;
@@ -38,10 +37,6 @@ impl crate::Readable for SauRnrSpec {}
 #[doc = "`write(|w| ..)` method takes [`sau_rnr::W`](W) writer structure"]
 impl crate::Writable for SauRnrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SAU_RNR to value 0"]
-impl crate::Resettable for SauRnrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SauRnrSpec {}

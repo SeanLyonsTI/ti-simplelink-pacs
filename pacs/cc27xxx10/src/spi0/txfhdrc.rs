@@ -239,30 +239,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Header enable field. When CSGATE is set to BLK, this bit has to be set by software to enable atomic header feature. When CSGATE is set to UNBLK, this field is set automatically whenever a write to header update registers TXFHDRn occurs."]
     #[inline(always)]
-    #[must_use]
-    pub fn hdren(&mut self) -> HdrenW<TxfhdrcSpec> {
+    pub fn hdren(&mut self) -> HdrenW<'_, TxfhdrcSpec> {
         HdrenW::new(self, 0)
     }
     #[doc = "Bit 1 - Header Ignored field. When CSGATE is set to BLK, this bit is set when the last Header update register TXFHDRn is written when CS is low or HDRCMT is already set. When CSGATE is set to UNBLK, this bit is set only when the header update register is written when HDRCMT is already set. This bit remains 0 otherwise. When set, this bit can be written to a value of 0 to clear."]
     #[inline(always)]
-    #[must_use]
-    pub fn hdrign(&mut self) -> HdrignW<TxfhdrcSpec> {
+    pub fn hdrign(&mut self) -> HdrignW<'_, TxfhdrcSpec> {
         HdrignW::new(self, 1)
     }
     #[doc = "Bit 2 - Header Committed field. This bit is set when the HDREN bit is set and CS is sampled low. This bit remains 0 otherwise. When set, this bit can be written to a value of 0 to clear."]
     #[inline(always)]
-    #[must_use]
-    pub fn hdrcmt(&mut self) -> HdrcmtW<TxfhdrcSpec> {
+    pub fn hdrcmt(&mut self) -> HdrcmtW<'_, TxfhdrcSpec> {
         HdrcmtW::new(self, 2)
     }
     #[doc = "Bit 3 - Chip Select Gating control register. If this bit is set, header update register writes are blocked when chip select (CS) is active low, and HDRIGN bit is set. This bit resets to 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn csgate(&mut self) -> CsgateW<TxfhdrcSpec> {
+    pub fn csgate(&mut self) -> CsgateW<'_, TxfhdrcSpec> {
         CsgateW::new(self, 3)
     }
 }
-#[doc = "Atomic Header Control register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txfhdrc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txfhdrc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Atomic Header Control register\n\nYou can [`read`](crate::Reg::read) this register and get [`txfhdrc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txfhdrc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TxfhdrcSpec;
 impl crate::RegisterSpec for TxfhdrcSpec {
     type Ux = u32;
@@ -272,10 +268,6 @@ impl crate::Readable for TxfhdrcSpec {}
 #[doc = "`write(|w| ..)` method takes [`txfhdrc::W`](W) writer structure"]
 impl crate::Writable for TxfhdrcSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TXFHDRC to value 0"]
-impl crate::Resettable for TxfhdrcSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TxfhdrcSpec {}

@@ -181,24 +181,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Trigger system reset, which will reset the entire device and causes a reboot of the system. The system reset event is captured as RSTSTA.RESETSRC set to SYSRESET and RSTSTA.SYSSRC set to SYSRSTEV."]
     #[inline(always)]
-    #[must_use]
-    pub fn sysrst(&mut self) -> SysrstW<RstctlSpec> {
+    pub fn sysrst(&mut self) -> SysrstW<'_, RstctlSpec> {
         SysrstW::new(self, 0)
     }
     #[doc = "Bit 1 - TSD (Thermal Shutdown) enable. TSD will trigger an immediate system reset, which reset the entire device and causes a reboot of the system. The device will be in reset until released by the TSD IP. The system reset event is captured as RSTSTA.TSDEV flag set."]
     #[inline(always)]
-    #[must_use]
-    pub fn tsden(&mut self) -> TsdenW<RstctlSpec> {
+    pub fn tsden(&mut self) -> TsdenW<'_, RstctlSpec> {
         TsdenW::new(self, 1)
     }
     #[doc = "Bit 2 - LF clock loss reset enable. Trigger system reset when LF clock loss is detected, which reset the entire device and causes a reboot of the system. The system reset event is captured as RSTSTA.RESETSRC set to SYSRESET and RSTSTA.SYSSRC set to LFLOSSEV."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfloss(&mut self) -> LflossW<RstctlSpec> {
+    pub fn lfloss(&mut self) -> LflossW<'_, RstctlSpec> {
         LflossW::new(self, 2)
     }
 }
-#[doc = "Reset Control Register. This register configures and controls system reset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rstctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rstctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Reset Control Register. This register configures and controls system reset.\n\nYou can [`read`](crate::Reg::read) this register and get [`rstctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rstctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RstctlSpec;
 impl crate::RegisterSpec for RstctlSpec {
     type Ux = u32;
@@ -208,10 +205,6 @@ impl crate::Readable for RstctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`rstctl::W`](W) writer structure"]
 impl crate::Writable for RstctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RSTCTL to value 0"]
-impl crate::Resettable for RstctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RstctlSpec {}

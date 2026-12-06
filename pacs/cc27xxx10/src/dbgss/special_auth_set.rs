@@ -188,42 +188,36 @@ where
 impl W {
     #[doc = "Bit 0 - This bit sets SECAPEN bit in SPECIAL_AUTH register."]
     #[inline(always)]
-    #[must_use]
-    pub fn secapen(&mut self) -> SecapenW<SpecialAuthSetSpec> {
+    pub fn secapen(&mut self) -> SecapenW<'_, SpecialAuthSetSpec> {
         SecapenW::new(self, 0)
     }
     #[doc = "Bit 2 - This bit sets DFTAPEN in SPECIAL_AUTH register."]
     #[inline(always)]
-    #[must_use]
-    pub fn dftapen(&mut self) -> DftapenW<SpecialAuthSetSpec> {
+    pub fn dftapen(&mut self) -> DftapenW<'_, SpecialAuthSetSpec> {
         DftapenW::new(self, 2)
     }
     #[doc = "Bit 4 - This bit sets CFGAPEN in SPECIAL_AUTH register."]
     #[inline(always)]
-    #[must_use]
-    pub fn cfgapen(&mut self) -> CfgapenW<SpecialAuthSetSpec> {
+    pub fn cfgapen(&mut self) -> CfgapenW<'_, SpecialAuthSetSpec> {
         CfgapenW::new(self, 4)
     }
     #[doc = "Bit 5 - This bit sets AHBAPEN in SPECIAL_AUTH register."]
     #[inline(always)]
-    #[must_use]
-    pub fn ahbapen(&mut self) -> AhbapenW<SpecialAuthSetSpec> {
+    pub fn ahbapen(&mut self) -> AhbapenW<'_, SpecialAuthSetSpec> {
         AhbapenW::new(self, 5)
     }
     #[doc = "Bit 6 - This bit sets DBGDIS in SPECIAL_AUTH register."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbgdis(&mut self) -> DbgdisW<SpecialAuthSetSpec> {
+    pub fn dbgdis(&mut self) -> DbgdisW<'_, SpecialAuthSetSpec> {
         DbgdisW::new(self, 6)
     }
     #[doc = "Bits 24:31 - This field must be configured with 0xA5 in order to access this register."]
     #[inline(always)]
-    #[must_use]
-    pub fn key(&mut self) -> KeyW<SpecialAuthSetSpec> {
+    pub fn key(&mut self) -> KeyW<'_, SpecialAuthSetSpec> {
         KeyW::new(self, 24)
     }
 }
-#[doc = "This register is used for setting bits in SPECIAL_AUTH register. This register is configured and locked during device boot.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`special_auth_set::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is used for setting bits in SPECIAL_AUTH register. This register is configured and locked during device boot.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`special_auth_set::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SpecialAuthSetSpec;
 impl crate::RegisterSpec for SpecialAuthSetSpec {
     type Ux = u32;
@@ -231,8 +225,6 @@ impl crate::RegisterSpec for SpecialAuthSetSpec {
 #[doc = "`write(|w| ..)` method takes [`special_auth_set::W`](W) writer structure"]
 impl crate::Writable for SpecialAuthSetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SPECIAL_AUTH_SET to value 0x13"]
 impl crate::Resettable for SpecialAuthSetSpec {

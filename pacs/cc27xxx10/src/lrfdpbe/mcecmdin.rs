@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcecmdin::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcecmdin::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McecmdinSpec;
 impl crate::RegisterSpec for McecmdinSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for McecmdinSpec {
 #[doc = "`read()` method returns [`mcecmdin::R`](R) reader structure"]
 impl crate::Readable for McecmdinSpec {}
 #[doc = "`reset()` method sets MCECMDIN to value 0"]
-impl crate::Resettable for McecmdinSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McecmdinSpec {}

@@ -65,18 +65,16 @@ where
 impl W {
     #[doc = "Bit 0 - Clears Channel 0 event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev0(&mut self) -> Ev0W<ImclrSpec> {
+    pub fn ev0(&mut self) -> Ev0W<'_, ImclrSpec> {
         Ev0W::new(self, 0)
     }
     #[doc = "Bit 1 - Clears Channel 1 event interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev1(&mut self) -> Ev1W<ImclrSpec> {
+    pub fn ev1(&mut self) -> Ev1W<'_, ImclrSpec> {
         Ev1W::new(self, 1)
     }
 }
-#[doc = "Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask clear register. Writing a 1 to a bit in this register will clear the corresponding IMASK bit.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImclrSpec;
 impl crate::RegisterSpec for ImclrSpec {
     type Ux = u32;
@@ -84,10 +82,6 @@ impl crate::RegisterSpec for ImclrSpec {
 #[doc = "`write(|w| ..)` method takes [`imclr::W`](W) writer structure"]
 impl crate::Writable for ImclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMCLR to value 0"]
-impl crate::Resettable for ImclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImclrSpec {}

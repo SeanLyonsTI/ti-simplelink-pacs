@@ -460,48 +460,41 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sdmoovr(&mut self) -> SdmoovrW<Misc1Spec> {
+    pub fn sdmoovr(&mut self) -> SdmoovrW<'_, Misc1Spec> {
         SdmoovrW::new(self, 0)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sdmoovrctl(&mut self) -> SdmoovrctlW<Misc1Spec> {
+    pub fn sdmoovrctl(&mut self) -> SdmoovrctlW<'_, Misc1Spec> {
         SdmoovrctlW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phinit(&mut self) -> PhinitW<Misc1Spec> {
+    pub fn phinit(&mut self) -> PhinitW<'_, Misc1Spec> {
         PhinitW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcinlctl(&mut self) -> TdcinlctlW<Misc1Spec> {
+    pub fn tdcinlctl(&mut self) -> TdcinlctlW<'_, Misc1Spec> {
         TdcinlctlW::new(self, 5)
     }
     #[doc = "Bits 6:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcinl(&mut self) -> TdcinlW<Misc1Spec> {
+    pub fn tdcinl(&mut self) -> TdcinlW<'_, Misc1Spec> {
         TdcinlW::new(self, 6)
     }
     #[doc = "Bits 12:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcdemupd(&mut self) -> FcdemupdW<Misc1Spec> {
+    pub fn fcdemupd(&mut self) -> FcdemupdW<'_, Misc1Spec> {
         FcdemupdW::new(self, 12)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcdemclk(&mut self) -> FcdemclkW<Misc1Spec> {
+    pub fn fcdemclk(&mut self) -> FcdemclkW<'_, Misc1Spec> {
         FcdemclkW::new(self, 14)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`misc1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`misc1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`misc1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`misc1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Misc1Spec;
 impl crate::RegisterSpec for Misc1Spec {
     type Ux = u32;
@@ -511,10 +504,6 @@ impl crate::Readable for Misc1Spec {}
 #[doc = "`write(|w| ..)` method takes [`misc1::W`](W) writer structure"]
 impl crate::Writable for Misc1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MISC1 to value 0"]
-impl crate::Resettable for Misc1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Misc1Spec {}

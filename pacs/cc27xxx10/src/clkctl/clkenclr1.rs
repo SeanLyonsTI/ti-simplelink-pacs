@@ -96,24 +96,21 @@ where
 impl W {
     #[doc = "Bit 4 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn hsm(&mut self) -> HsmW<Clkenclr1Spec> {
+    pub fn hsm(&mut self) -> HsmW<'_, Clkenclr1Spec> {
         HsmW::new(self, 4)
     }
     #[doc = "Bit 5 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn apu(&mut self) -> ApuW<Clkenclr1Spec> {
+    pub fn apu(&mut self) -> ApuW<'_, Clkenclr1Spec> {
         ApuW::new(self, 5)
     }
     #[doc = "Bit 6 - Configure IP clock enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn mcan(&mut self) -> McanW<Clkenclr1Spec> {
+    pub fn mcan(&mut self) -> McanW<'_, Clkenclr1Spec> {
         McanW::new(self, 6)
     }
 }
-#[doc = "Clock Enable Clear Register 1. This register disables IP clocks in the system. Used to clear the corresponding fields in CLKCFG1 to 0.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clkenclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clock Enable Clear Register 1. This register disables IP clocks in the system. Used to clear the corresponding fields in CLKCFG1 to 0.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clkenclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Clkenclr1Spec;
 impl crate::RegisterSpec for Clkenclr1Spec {
     type Ux = u32;
@@ -121,10 +118,6 @@ impl crate::RegisterSpec for Clkenclr1Spec {
 #[doc = "`write(|w| ..)` method takes [`clkenclr1::W`](W) writer structure"]
 impl crate::Writable for Clkenclr1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CLKENCLR1 to value 0"]
-impl crate::Resettable for Clkenclr1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Clkenclr1Spec {}

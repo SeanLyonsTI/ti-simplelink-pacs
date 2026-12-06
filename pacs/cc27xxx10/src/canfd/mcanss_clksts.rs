@@ -84,7 +84,7 @@ impl R {
         StopreqHwOvrR::new(((self.bits >> 4) & 1) != 0)
     }
 }
-#[doc = "MCANSS clock stop status register to indicate status of clock stop mechanism\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_clksts::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCANSS clock stop status register to indicate status of clock stop mechanism\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_clksts::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssClkstsSpec;
 impl crate::RegisterSpec for McanssClkstsSpec {
     type Ux = u32;
@@ -92,6 +92,4 @@ impl crate::RegisterSpec for McanssClkstsSpec {
 #[doc = "`read()` method returns [`mcanss_clksts::R`](R) reader structure"]
 impl crate::Readable for McanssClkstsSpec {}
 #[doc = "`reset()` method sets MCANSS_CLKSTS to value 0"]
-impl crate::Resettable for McanssClkstsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanssClkstsSpec {}

@@ -282,60 +282,51 @@ where
 impl W {
     #[doc = "Bit 0 - Set RXFIFO overflow event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn rxovf(&mut self) -> RxovfW<ImsetSpec> {
+    pub fn rxovf(&mut self) -> RxovfW<'_, ImsetSpec> {
         RxovfW::new(self, 0)
     }
     #[doc = "Bit 1 - Set Parity error event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn per(&mut self) -> PerW<ImsetSpec> {
+    pub fn per(&mut self) -> PerW<'_, ImsetSpec> {
         PerW::new(self, 1)
     }
     #[doc = "Bit 2 - Set SPI Receive Time-Out event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn rtout(&mut self) -> RtoutW<ImsetSpec> {
+    pub fn rtout(&mut self) -> RtoutW<'_, ImsetSpec> {
         RtoutW::new(self, 2)
     }
     #[doc = "Bit 3 - Set Receive FIFO event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn rx(&mut self) -> RxW<ImsetSpec> {
+    pub fn rx(&mut self) -> RxW<'_, ImsetSpec> {
         RxW::new(self, 3)
     }
     #[doc = "Bit 4 - Set Transmit FIFO event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn tx(&mut self) -> TxW<ImsetSpec> {
+    pub fn tx(&mut self) -> TxW<'_, ImsetSpec> {
         TxW::new(self, 4)
     }
     #[doc = "Bit 5 - Set Transmit FIFO Empty event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn txempty(&mut self) -> TxemptyW<ImsetSpec> {
+    pub fn txempty(&mut self) -> TxemptyW<'_, ImsetSpec> {
         TxemptyW::new(self, 5)
     }
     #[doc = "Bit 6 - Set SPI IDLE event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn idle(&mut self) -> IdleW<ImsetSpec> {
+    pub fn idle(&mut self) -> IdleW<'_, ImsetSpec> {
         IdleW::new(self, 6)
     }
     #[doc = "Bit 7 - Set DMA Done for RX event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmarx(&mut self) -> DmarxW<ImsetSpec> {
+    pub fn dmarx(&mut self) -> DmarxW<'_, ImsetSpec> {
         DmarxW::new(self, 7)
     }
     #[doc = "Bit 8 - Set DMA Done for TX event mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmatx(&mut self) -> DmatxW<ImsetSpec> {
+    pub fn dmatx(&mut self) -> DmatxW<'_, ImsetSpec> {
         DmatxW::new(self, 8)
     }
 }
-#[doc = "Interrupt mask set register. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask set register. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImsetSpec;
 impl crate::RegisterSpec for ImsetSpec {
     type Ux = u32;
@@ -343,10 +334,6 @@ impl crate::RegisterSpec for ImsetSpec {
 #[doc = "`write(|w| ..)` method takes [`imset::W`](W) writer structure"]
 impl crate::Writable for ImsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMSET to value 0"]
-impl crate::Resettable for ImsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImsetSpec {}

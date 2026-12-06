@@ -406,84 +406,71 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi0(&mut self) -> Pbegpi0W<Evtclr1Spec> {
+    pub fn pbegpi0(&mut self) -> Pbegpi0W<'_, Evtclr1Spec> {
         Pbegpi0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi1(&mut self) -> Pbegpi1W<Evtclr1Spec> {
+    pub fn pbegpi1(&mut self) -> Pbegpi1W<'_, Evtclr1Spec> {
         Pbegpi1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi2(&mut self) -> Pbegpi2W<Evtclr1Spec> {
+    pub fn pbegpi2(&mut self) -> Pbegpi2W<'_, Evtclr1Spec> {
         Pbegpi2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi3(&mut self) -> Pbegpi3W<Evtclr1Spec> {
+    pub fn pbegpi3(&mut self) -> Pbegpi3W<'_, Evtclr1Spec> {
         Pbegpi3W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi4(&mut self) -> Pbegpi4W<Evtclr1Spec> {
+    pub fn pbegpi4(&mut self) -> Pbegpi4W<'_, Evtclr1Spec> {
         Pbegpi4W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi5(&mut self) -> Pbegpi5W<Evtclr1Spec> {
+    pub fn pbegpi5(&mut self) -> Pbegpi5W<'_, Evtclr1Spec> {
         Pbegpi5W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi6(&mut self) -> Pbegpi6W<Evtclr1Spec> {
+    pub fn pbegpi6(&mut self) -> Pbegpi6W<'_, Evtclr1Spec> {
         Pbegpi6W::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi7(&mut self) -> Pbegpi7W<Evtclr1Spec> {
+    pub fn pbegpi7(&mut self) -> Pbegpi7W<'_, Evtclr1Spec> {
         Pbegpi7W::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmprog(&mut self) -> MdmprogW<Evtclr1Spec> {
+    pub fn mdmprog(&mut self) -> MdmprogW<'_, Evtclr1Spec> {
         MdmprogW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxwrbthr(&mut self) -> RxwrbthrW<Evtclr1Spec> {
+    pub fn rxwrbthr(&mut self) -> RxwrbthrW<'_, Evtclr1Spec> {
         RxwrbthrW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxrdbthr(&mut self) -> RxrdbthrW<Evtclr1Spec> {
+    pub fn rxrdbthr(&mut self) -> RxrdbthrW<'_, Evtclr1Spec> {
         RxrdbthrW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txwrbthr(&mut self) -> TxwrbthrW<Evtclr1Spec> {
+    pub fn txwrbthr(&mut self) -> TxwrbthrW<'_, Evtclr1Spec> {
         TxwrbthrW::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txrdbthr(&mut self) -> TxrdbthrW<Evtclr1Spec> {
+    pub fn txrdbthr(&mut self) -> TxrdbthrW<'_, Evtclr1Spec> {
         TxrdbthrW::new(self, 12)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evtclr1Spec;
 impl crate::RegisterSpec for Evtclr1Spec {
     type Ux = u32;
@@ -491,10 +478,6 @@ impl crate::RegisterSpec for Evtclr1Spec {
 #[doc = "`write(|w| ..)` method takes [`evtclr1::W`](W) writer structure"]
 impl crate::Writable for Evtclr1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTCLR1 to value 0"]
-impl crate::Resettable for Evtclr1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evtclr1Spec {}

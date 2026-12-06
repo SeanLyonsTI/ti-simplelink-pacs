@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - Address value"]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<CmdaddrSpec> {
+    pub fn val(&mut self) -> ValW<'_, CmdaddrSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Command Address Register: This register forms the target address of a command. The use cases are as follows: 1) For single-word program, this address indicates the flash bank word to be programmed. 2) For multi-word program, this address indicates the first flash bank address for the program. The address will be incremented for further words. 3) For sector erase, this address indicates the sector to be erased. 4) For bank erase, the address indicates the bank to be erased. Note the address written to this register will be submitted for translation to the flash wrapper address translation interface, and the translated address will be used to access the bank. However, if the CMDCTL.ADDRXLATEOVR bit is set, then the address written to this register will be used directly as the bank address. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to STATCMD.DONE being set by the flash wrapper hardware.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdaddr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cmdaddr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Address Register: This register forms the target address of a command. The use cases are as follows: 1) For single-word program, this address indicates the flash bank word to be programmed. 2) For multi-word program, this address indicates the first flash bank address for the program. The address will be incremented for further words. 3) For sector erase, this address indicates the sector to be erased. 4) For bank erase, the address indicates the bank to be erased. Note the address written to this register will be submitted for translation to the flash wrapper address translation interface, and the translated address will be used to access the bank. However, if the CMDCTL.ADDRXLATEOVR bit is set, then the address written to this register will be used directly as the bank address. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to STATCMD.DONE being set by the flash wrapper hardware.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmdaddr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cmdaddr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CmdaddrSpec;
 impl crate::RegisterSpec for CmdaddrSpec {
     type Ux = u32;
@@ -87,10 +86,6 @@ impl crate::Readable for CmdaddrSpec {}
 #[doc = "`write(|w| ..)` method takes [`cmdaddr::W`](W) writer structure"]
 impl crate::Writable for CmdaddrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CMDADDR to value 0"]
-impl crate::Resettable for CmdaddrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CmdaddrSpec {}

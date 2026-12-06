@@ -261,42 +261,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hfosc(&mut self) -> HfoscW<Atbctl1Spec> {
+    pub fn hfosc(&mut self) -> HfoscW<'_, Atbctl1Spec> {
         HfoscW::new(self, 0)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hfxt(&mut self) -> HfxtW<Atbctl1Spec> {
+    pub fn hfxt(&mut self) -> HfxtW<'_, Atbctl1Spec> {
         HfxtW::new(self, 7)
     }
     #[doc = "Bits 8:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfmon(&mut self) -> LfmonW<Atbctl1Spec> {
+    pub fn lfmon(&mut self) -> LfmonW<'_, Atbctl1Spec> {
         LfmonW::new(self, 8)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfxt(&mut self) -> LfxtW<Atbctl1Spec> {
+    pub fn lfxt(&mut self) -> LfxtW<'_, Atbctl1Spec> {
         LfxtW::new(self, 10)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn nabias(&mut self) -> NabiasW<Atbctl1Spec> {
+    pub fn nabias(&mut self) -> NabiasW<'_, Atbctl1Spec> {
         NabiasW::new(self, 12)
     }
     #[doc = "Bits 13:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfosc(&mut self) -> LfoscW<Atbctl1Spec> {
+    pub fn lfosc(&mut self) -> LfoscW<'_, Atbctl1Spec> {
         LfoscW::new(self, 13)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`atbctl1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`atbctl1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`atbctl1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`atbctl1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Atbctl1Spec;
 impl crate::RegisterSpec for Atbctl1Spec {
     type Ux = u32;
@@ -306,10 +300,6 @@ impl crate::Readable for Atbctl1Spec {}
 #[doc = "`write(|w| ..)` method takes [`atbctl1::W`](W) writer structure"]
 impl crate::Writable for Atbctl1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ATBCTL1 to value 0"]
-impl crate::Resettable for Atbctl1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Atbctl1Spec {}

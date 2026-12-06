@@ -43,7 +43,7 @@ impl R {
         BusyR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcetrcstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcetrcstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McetrcstatSpec;
 impl crate::RegisterSpec for McetrcstatSpec {
     type Ux = u32;
@@ -51,6 +51,4 @@ impl crate::RegisterSpec for McetrcstatSpec {
 #[doc = "`read()` method returns [`mcetrcstat::R`](R) reader structure"]
 impl crate::Readable for McetrcstatSpec {}
 #[doc = "`reset()` method sets MCETRCSTAT to value 0"]
-impl crate::Resettable for McetrcstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McetrcstatSpec {}

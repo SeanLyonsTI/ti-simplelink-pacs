@@ -282,60 +282,51 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn topsm(&mut self) -> TopsmW<InitSpec> {
+    pub fn topsm(&mut self) -> TopsmW<'_, InitSpec> {
         TopsmW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lse(&mut self) -> LseW<InitSpec> {
+    pub fn lse(&mut self) -> LseW<'_, InitSpec> {
         LseW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn arbiter(&mut self) -> ArbiterW<InitSpec> {
+    pub fn arbiter(&mut self) -> ArbiterW<'_, InitSpec> {
         ArbiterW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fmul0(&mut self) -> Fmul0W<InitSpec> {
+    pub fn fmul0(&mut self) -> Fmul0W<'_, InitSpec> {
         Fmul0W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fmul1(&mut self) -> Fmul1W<InitSpec> {
+    pub fn fmul1(&mut self) -> Fmul1W<'_, InitSpec> {
         Fmul1W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ucrd(&mut self) -> UcrdW<InitSpec> {
+    pub fn ucrd(&mut self) -> UcrdW<'_, InitSpec> {
         UcrdW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn addsub(&mut self) -> AddsubW<InitSpec> {
+    pub fn addsub(&mut self) -> AddsubW<'_, InitSpec> {
         AddsubW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn maxmin(&mut self) -> MaxminW<InitSpec> {
+    pub fn maxmin(&mut self) -> MaxminW<'_, InitSpec> {
         MaxminW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fdiv(&mut self) -> FdivW<InitSpec> {
+    pub fn fdiv(&mut self) -> FdivW<'_, InitSpec> {
         FdivW::new(self, 8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`init::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`init::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct InitSpec;
 impl crate::RegisterSpec for InitSpec {
     type Ux = u32;
@@ -343,10 +334,6 @@ impl crate::RegisterSpec for InitSpec {
 #[doc = "`write(|w| ..)` method takes [`init::W`](W) writer structure"]
 impl crate::Writable for InitSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets INIT to value 0"]
-impl crate::Resettable for InitSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for InitSpec {}

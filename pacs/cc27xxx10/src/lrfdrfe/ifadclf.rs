@@ -267,30 +267,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn int3(&mut self) -> Int3W<IfadclfSpec> {
+    pub fn int3(&mut self) -> Int3W<'_, IfadclfSpec> {
         Int3W::new(self, 0)
     }
     #[doc = "Bits 4:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ff1(&mut self) -> Ff1W<IfadclfSpec> {
+    pub fn ff1(&mut self) -> Ff1W<'_, IfadclfSpec> {
         Ff1W::new(self, 4)
     }
     #[doc = "Bits 8:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ff2(&mut self) -> Ff2W<IfadclfSpec> {
+    pub fn ff2(&mut self) -> Ff2W<'_, IfadclfSpec> {
         Ff2W::new(self, 8)
     }
     #[doc = "Bits 12:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ff3(&mut self) -> Ff3W<IfadclfSpec> {
+    pub fn ff3(&mut self) -> Ff3W<'_, IfadclfSpec> {
         Ff3W::new(self, 12)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadclf::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadclf::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadclf::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadclf::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfadclfSpec;
 impl crate::RegisterSpec for IfadclfSpec {
     type Ux = u32;
@@ -300,10 +296,6 @@ impl crate::Readable for IfadclfSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifadclf::W`](W) writer structure"]
 impl crate::Writable for IfadclfSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADCLF to value 0"]
-impl crate::Resettable for IfadclfSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfadclfSpec {}

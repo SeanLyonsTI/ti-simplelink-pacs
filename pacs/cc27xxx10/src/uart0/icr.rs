@@ -31,90 +31,76 @@ pub type LinsynctoeW<'a, REG> = crate::BitWriter<'a, REG>;
 impl W {
     #[doc = "Bit 1 - Clear to Send (CTS) modem interrupt clear: Writing 1 to this field clears the clear to send interrupt (RIS.CTS). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctsm(&mut self) -> CtsmW<IcrSpec> {
+    pub fn ctsm(&mut self) -> CtsmW<'_, IcrSpec> {
         CtsmW::new(self, 1)
     }
     #[doc = "Bit 4 - Receive interrupt clear: Writing 1 to this field clears the receive interrupt (RIS.RX). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn rx(&mut self) -> RxW<IcrSpec> {
+    pub fn rx(&mut self) -> RxW<'_, IcrSpec> {
         RxW::new(self, 4)
     }
     #[doc = "Bit 5 - Transmit interrupt clear: Writing 1 to this field clears the transmit interrupt (RIS.TX). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn tx(&mut self) -> TxW<IcrSpec> {
+    pub fn tx(&mut self) -> TxW<'_, IcrSpec> {
         TxW::new(self, 5)
     }
     #[doc = "Bit 6 - Receive timeout interrupt clear: Writing 1 to this field clears the receive timeout interrupt (RIS.RT). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn rt(&mut self) -> RtW<IcrSpec> {
+    pub fn rt(&mut self) -> RtW<'_, IcrSpec> {
         RtW::new(self, 6)
     }
     #[doc = "Bit 7 - Framing error interrupt clear: Writing 1 to this field clears the framing error interrupt (RIS.FE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn fe(&mut self) -> FeW<IcrSpec> {
+    pub fn fe(&mut self) -> FeW<'_, IcrSpec> {
         FeW::new(self, 7)
     }
     #[doc = "Bit 8 - Parity error interrupt clear: Writing 1 to this field clears the parity error interrupt (RIS.PE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn pe(&mut self) -> PeW<IcrSpec> {
+    pub fn pe(&mut self) -> PeW<'_, IcrSpec> {
         PeW::new(self, 8)
     }
     #[doc = "Bit 9 - Break error interrupt clear: Writing 1 to this field clears the break error interrupt (RIS.BE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn be(&mut self) -> BeW<IcrSpec> {
+    pub fn be(&mut self) -> BeW<'_, IcrSpec> {
         BeW::new(self, 9)
     }
     #[doc = "Bit 10 - Overrun error interrupt clear: Writing 1 to this field clears the overrun error interrupt (RIS.OE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn oe(&mut self) -> OeW<IcrSpec> {
+    pub fn oe(&mut self) -> OeW<'_, IcrSpec> {
         OeW::new(self, 10)
     }
     #[doc = "Bit 11 - End of Transmission interrupt clear: Writing 1 to this field clears the End of Transmission interrupt (RIS.EOT). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn eot(&mut self) -> EotW<IcrSpec> {
+    pub fn eot(&mut self) -> EotW<'_, IcrSpec> {
         EotW::new(self, 11)
     }
     #[doc = "Bit 12 - TX DMA Done interrupt clear: Writing 1 to this field clears the TX DMA done interrupt (RIS.TXDMADONE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn txdmadone(&mut self) -> TxdmadoneW<IcrSpec> {
+    pub fn txdmadone(&mut self) -> TxdmadoneW<'_, IcrSpec> {
         TxdmadoneW::new(self, 12)
     }
     #[doc = "Bit 13 - RX DMA Done interrupt clear: Writing 1 to this field clears the RX DMA done interrupt (RIS.RXDMADONE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxdmadone(&mut self) -> RxdmadoneW<IcrSpec> {
+    pub fn rxdmadone(&mut self) -> RxdmadoneW<'_, IcrSpec> {
         RxdmadoneW::new(self, 13)
     }
     #[doc = "Bit 14 - LIN BRK field detected interrupt clear: Writing 1 to this field clears the rxdma done interrupt (RIS.LINBRK). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn linbrk(&mut self) -> LinbrkW<IcrSpec> {
+    pub fn linbrk(&mut self) -> LinbrkW<'_, IcrSpec> {
         LinbrkW::new(self, 14)
     }
     #[doc = "Bit 15 - LIN BRK field timeout interrupt clear: Writing 1 to this field clears the rxdma done interrupt (RIS.LINBRKTOE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn linbrktoe(&mut self) -> LinbrktoeW<IcrSpec> {
+    pub fn linbrktoe(&mut self) -> LinbrktoeW<'_, IcrSpec> {
         LinbrktoeW::new(self, 15)
     }
     #[doc = "Bit 16 - LIN SYNC timeout interrupt clear: Writing 1 to this field clears the rxdma done interrupt (RIS.LINSYNCTOE). Writing 0 has no effect."]
     #[inline(always)]
-    #[must_use]
-    pub fn linsynctoe(&mut self) -> LinsynctoeW<IcrSpec> {
+    pub fn linsynctoe(&mut self) -> LinsynctoeW<'_, IcrSpec> {
         LinsynctoeW::new(self, 16)
     }
 }
-#[doc = "Interrupt Clear On a write of 1, the corresponding interrupt is cleared. A write of 0 has no effect.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`icr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Clear On a write of 1, the corresponding interrupt is cleared. A write of 0 has no effect.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`icr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IcrSpec;
 impl crate::RegisterSpec for IcrSpec {
     type Ux = u32;
@@ -122,10 +108,6 @@ impl crate::RegisterSpec for IcrSpec {
 #[doc = "`write(|w| ..)` method takes [`icr::W`](W) writer structure"]
 impl crate::Writable for IcrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ICR to value 0"]
-impl crate::Resettable for IcrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IcrSpec {}

@@ -248,7 +248,7 @@ impl R {
         OverflowR::new(((self.bits >> 21) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fifosta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fifosta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FifostaSpec;
 impl crate::RegisterSpec for FifostaSpec {
     type Ux = u32;
@@ -256,6 +256,4 @@ impl crate::RegisterSpec for FifostaSpec {
 #[doc = "`read()` method returns [`fifosta::R`](R) reader structure"]
 impl crate::Readable for FifostaSpec {}
 #[doc = "`reset()` method sets FIFOSTA to value 0"]
-impl crate::Resettable for FifostaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FifostaSpec {}

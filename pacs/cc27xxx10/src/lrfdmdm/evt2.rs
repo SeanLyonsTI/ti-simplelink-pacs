@@ -617,7 +617,7 @@ impl R {
         Gpi1R::new(((self.bits >> 15) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evt2::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evt2::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evt2Spec;
 impl crate::RegisterSpec for Evt2Spec {
     type Ux = u32;
@@ -625,6 +625,4 @@ impl crate::RegisterSpec for Evt2Spec {
 #[doc = "`read()` method returns [`evt2::R`](R) reader structure"]
 impl crate::Readable for Evt2Spec {}
 #[doc = "`reset()` method sets EVT2 to value 0"]
-impl crate::Resettable for Evt2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evt2Spec {}

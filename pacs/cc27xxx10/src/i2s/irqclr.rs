@@ -220,48 +220,41 @@ where
 impl W {
     #[doc = "Bit 0 - This field clears the interrupt IRQFLAGS.PTRERR (unless a set criteria was given at the same time in which the clear will be ignored)"]
     #[inline(always)]
-    #[must_use]
-    pub fn ptrerr(&mut self) -> PtrerrW<IrqclrSpec> {
+    pub fn ptrerr(&mut self) -> PtrerrW<'_, IrqclrSpec> {
         PtrerrW::new(self, 0)
     }
     #[doc = "Bit 1 - This field clears the interrupt IRQFLAGS.WCLKERR (unless a set criteria was given at the same time in which the clear will be ignored)"]
     #[inline(always)]
-    #[must_use]
-    pub fn wclkerr(&mut self) -> WclkerrW<IrqclrSpec> {
+    pub fn wclkerr(&mut self) -> WclkerrW<'_, IrqclrSpec> {
         WclkerrW::new(self, 1)
     }
     #[doc = "Bit 2 - This field clears the interrupt IRQFLAGS.BUSERR (unless a set criteria was given at the same time in which the clear will be ignored)"]
     #[inline(always)]
-    #[must_use]
-    pub fn buserr(&mut self) -> BuserrW<IrqclrSpec> {
+    pub fn buserr(&mut self) -> BuserrW<'_, IrqclrSpec> {
         BuserrW::new(self, 2)
     }
     #[doc = "Bit 3 - 1: Clears the interrupt of IRQFLAGS.WCLKTIMEOUT (unless a set criteria was given at the same time in which the clear will be ignored)"]
     #[inline(always)]
-    #[must_use]
-    pub fn wclktimeout(&mut self) -> WclktimeoutW<IrqclrSpec> {
+    pub fn wclktimeout(&mut self) -> WclktimeoutW<'_, IrqclrSpec> {
         WclktimeoutW::new(self, 3)
     }
     #[doc = "Bit 4 - This field clears the interrupt IRQFLAGS.DMAOUT (unless a set criteria was given at the same time in which the clear will be ignored)"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmaout(&mut self) -> DmaoutW<IrqclrSpec> {
+    pub fn dmaout(&mut self) -> DmaoutW<'_, IrqclrSpec> {
         DmaoutW::new(self, 4)
     }
     #[doc = "Bit 5 - This field clears the interrupt of IRQFLAGS.DMAIN (unless a set criteria was given at the same time in which the clear will be ignored)"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmain(&mut self) -> DmainW<IrqclrSpec> {
+    pub fn dmain(&mut self) -> DmainW<'_, IrqclrSpec> {
         DmainW::new(self, 5)
     }
     #[doc = "Bit 6 - Ths field clears the interrupt IRQFLAGS.XCNTCAPT (unless a set criteria was given at the same time in which the clear will be ignored)"]
     #[inline(always)]
-    #[must_use]
-    pub fn xcntcapt(&mut self) -> XcntcaptW<IrqclrSpec> {
+    pub fn xcntcapt(&mut self) -> XcntcaptW<'_, IrqclrSpec> {
         XcntcaptW::new(self, 6)
     }
 }
-#[doc = "Interrupt clear register. This register allows software to clear interrupts.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`irqclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt clear register. This register allows software to clear interrupts.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`irqclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IrqclrSpec;
 impl crate::RegisterSpec for IrqclrSpec {
     type Ux = u32;
@@ -269,10 +262,6 @@ impl crate::RegisterSpec for IrqclrSpec {
 #[doc = "`write(|w| ..)` method takes [`irqclr::W`](W) writer structure"]
 impl crate::Writable for IrqclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IRQCLR to value 0"]
-impl crate::Resettable for IrqclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IrqclrSpec {}

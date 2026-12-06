@@ -220,48 +220,41 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt0(&mut self) -> Systcapt0W<Strobes0Spec> {
+    pub fn systcapt0(&mut self) -> Systcapt0W<'_, Strobes0Spec> {
         Systcapt0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt1(&mut self) -> Systcapt1W<Strobes0Spec> {
+    pub fn systcapt1(&mut self) -> Systcapt1W<'_, Strobes0Spec> {
         Systcapt1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt2(&mut self) -> Systcapt2W<Strobes0Spec> {
+    pub fn systcapt2(&mut self) -> Systcapt2W<'_, Strobes0Spec> {
         Systcapt2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmatrig(&mut self) -> DmatrigW<Strobes0Spec> {
+    pub fn dmatrig(&mut self) -> DmatrigW<'_, Strobes0Spec> {
         DmatrigW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rtrig(&mut self) -> S2rtrigW<Strobes0Spec> {
+    pub fn s2rtrig(&mut self) -> S2rtrigW<'_, Strobes0Spec> {
         S2rtrigW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timcapt0(&mut self) -> Timcapt0W<Strobes0Spec> {
+    pub fn timcapt0(&mut self) -> Timcapt0W<'_, Strobes0Spec> {
         Timcapt0W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timcapt1(&mut self) -> Timcapt1W<Strobes0Spec> {
+    pub fn timcapt1(&mut self) -> Timcapt1W<'_, Strobes0Spec> {
         Timcapt1W::new(self, 6)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`strobes0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`strobes0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Strobes0Spec;
 impl crate::RegisterSpec for Strobes0Spec {
     type Ux = u32;
@@ -269,10 +262,6 @@ impl crate::RegisterSpec for Strobes0Spec {
 #[doc = "`write(|w| ..)` method takes [`strobes0::W`](W) writer structure"]
 impl crate::Writable for Strobes0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets STROBES0 to value 0"]
-impl crate::Resettable for Strobes0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Strobes0Spec {}

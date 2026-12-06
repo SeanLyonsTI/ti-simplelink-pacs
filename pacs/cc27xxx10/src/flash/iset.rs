@@ -34,12 +34,11 @@ where
 impl W {
     #[doc = "Bit 0 - 0: No effect 1: Set the DONE interrupt in the RIS register"]
     #[inline(always)]
-    #[must_use]
-    pub fn done(&mut self) -> DoneW<IsetSpec> {
+    pub fn done(&mut self) -> DoneW<'_, IsetSpec> {
         DoneW::new(self, 0)
     }
 }
-#[doc = "Interrupt Set Register: The ISET register allows software to write a 1 to set corresponding interrupt. Safety: This meets a safety requirement to allow software diagnostics to trigger interrupts. PSD compliant register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Set Register: The ISET register allows software to write a 1 to set corresponding interrupt. Safety: This meets a safety requirement to allow software diagnostics to trigger interrupts. PSD compliant register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IsetSpec;
 impl crate::RegisterSpec for IsetSpec {
     type Ux = u32;
@@ -47,10 +46,6 @@ impl crate::RegisterSpec for IsetSpec {
 #[doc = "`write(|w| ..)` method takes [`iset::W`](W) writer structure"]
 impl crate::Writable for IsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET to value 0"]
-impl crate::Resettable for IsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IsetSpec {}

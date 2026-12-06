@@ -16,7 +16,7 @@ impl R {
         SubgearR::new(((self.bits >> 4) & 7) as u8)
     }
 }
-#[doc = "Low-frequency clock status-2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfclkstat2::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Low-frequency clock status-2\n\nYou can [`read`](crate::Reg::read) this register and get [`lfclkstat2::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lfclkstat2Spec;
 impl crate::RegisterSpec for Lfclkstat2Spec {
     type Ux = u32;
@@ -24,6 +24,4 @@ impl crate::RegisterSpec for Lfclkstat2Spec {
 #[doc = "`read()` method returns [`lfclkstat2::R`](R) reader structure"]
 impl crate::Readable for Lfclkstat2Spec {}
 #[doc = "`reset()` method sets LFCLKSTAT2 to value 0"]
-impl crate::Resettable for Lfclkstat2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Lfclkstat2Spec {}

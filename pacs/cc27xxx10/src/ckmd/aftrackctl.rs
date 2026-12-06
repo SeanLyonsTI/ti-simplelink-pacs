@@ -129,24 +129,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:29 - Ratio. Ratio format is 0b.30b"]
     #[inline(always)]
-    #[must_use]
-    pub fn ratio(&mut self) -> RatioW<AftrackctlSpec> {
+    pub fn ratio(&mut self) -> RatioW<'_, AftrackctlSpec> {
         RatioW::new(self, 0)
     }
     #[doc = "Bit 30 - Bypass Delta-Sigma-Modulation of fine trim."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsmbyp(&mut self) -> DsmbypW<AftrackctlSpec> {
+    pub fn dsmbyp(&mut self) -> DsmbypW<'_, AftrackctlSpec> {
         DsmbypW::new(self, 30)
     }
     #[doc = "Bit 31 - Enable tracking loop."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<AftrackctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, AftrackctlSpec> {
         EnW::new(self, 31)
     }
 }
-#[doc = "Audio frequency tracking loop control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aftrackctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`aftrackctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Audio frequency tracking loop control\n\nYou can [`read`](crate::Reg::read) this register and get [`aftrackctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`aftrackctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AftrackctlSpec;
 impl crate::RegisterSpec for AftrackctlSpec {
     type Ux = u32;
@@ -156,8 +153,6 @@ impl crate::Readable for AftrackctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`aftrackctl::W`](W) writer structure"]
 impl crate::Writable for AftrackctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AFTRACKCTL to value 0x0999_999a"]
 impl crate::Resettable for AftrackctlSpec {

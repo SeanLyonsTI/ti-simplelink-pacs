@@ -41,7 +41,7 @@ impl R {
         PubidR::new((self.bits & 0x3f) as u8)
     }
 }
-#[doc = "Output Selection for SYSTIMC4\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimc4sel::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Output Selection for SYSTIMC4\n\nYou can [`read`](crate::Reg::read) this register and get [`systimc4sel::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Systimc4selSpec;
 impl crate::RegisterSpec for Systimc4selSpec {
     type Ux = u32;

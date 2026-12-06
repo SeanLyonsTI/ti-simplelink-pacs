@@ -96,7 +96,7 @@ impl R {
         Cmdpar1ValR::new(((self.bits >> 16) & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdpar1_cmdpar0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmdpar1_cmdpar0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cmdpar1Cmdpar0Spec;
 impl crate::RegisterSpec for Cmdpar1Cmdpar0Spec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for Cmdpar1Cmdpar0Spec {
 #[doc = "`read()` method returns [`cmdpar1_cmdpar0::R`](R) reader structure"]
 impl crate::Readable for Cmdpar1Cmdpar0Spec {}
 #[doc = "`reset()` method sets CMDPAR1_CMDPAR0 to value 0"]
-impl crate::Resettable for Cmdpar1Cmdpar0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Cmdpar1Cmdpar0Spec {}

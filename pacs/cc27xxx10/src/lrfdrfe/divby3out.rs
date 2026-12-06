@@ -49,7 +49,7 @@ impl R {
         Div3R::new((self.bits & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`divby3out::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`divby3out::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Divby3outSpec;
 impl crate::RegisterSpec for Divby3outSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for Divby3outSpec {
 #[doc = "`read()` method returns [`divby3out::R`](R) reader structure"]
 impl crate::Readable for Divby3outSpec {}
 #[doc = "`reset()` method sets DIVBY3OUT to value 0"]
-impl crate::Resettable for Divby3outSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Divby3outSpec {}

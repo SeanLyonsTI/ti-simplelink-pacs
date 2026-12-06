@@ -654,78 +654,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test0(&mut self) -> Test0W<PrefsysSpec> {
+    pub fn test0(&mut self) -> Test0W<'_, PrefsysSpec> {
         Test0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test1(&mut self) -> Test1W<PrefsysSpec> {
+    pub fn test1(&mut self) -> Test1W<'_, PrefsysSpec> {
         Test1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test2(&mut self) -> Test2W<PrefsysSpec> {
+    pub fn test2(&mut self) -> Test2W<'_, PrefsysSpec> {
         Test2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test3(&mut self) -> Test3W<PrefsysSpec> {
+    pub fn test3(&mut self) -> Test3W<'_, PrefsysSpec> {
         Test3W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test4(&mut self) -> Test4W<PrefsysSpec> {
+    pub fn test4(&mut self) -> Test4W<'_, PrefsysSpec> {
         Test4W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test5(&mut self) -> Test5W<PrefsysSpec> {
+    pub fn test5(&mut self) -> Test5W<'_, PrefsysSpec> {
         Test5W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test6(&mut self) -> Test6W<PrefsysSpec> {
+    pub fn test6(&mut self) -> Test6W<'_, PrefsysSpec> {
         Test6W::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test7(&mut self) -> Test7W<PrefsysSpec> {
+    pub fn test7(&mut self) -> Test7W<'_, PrefsysSpec> {
         Test7W::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test8(&mut self) -> Test8W<PrefsysSpec> {
+    pub fn test8(&mut self) -> Test8W<'_, PrefsysSpec> {
         Test8W::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test9(&mut self) -> Test9W<PrefsysSpec> {
+    pub fn test9(&mut self) -> Test9W<'_, PrefsysSpec> {
         Test9W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test10(&mut self) -> Test10W<PrefsysSpec> {
+    pub fn test10(&mut self) -> Test10W<'_, PrefsysSpec> {
         Test10W::new(self, 10)
     }
     #[doc = "Bits 11:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<PrefsysSpec> {
+    pub fn spare(&mut self) -> SpareW<'_, PrefsysSpec> {
         SpareW::new(self, 11)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`prefsys::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`prefsys::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`prefsys::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`prefsys::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct PrefsysSpec;
 impl crate::RegisterSpec for PrefsysSpec {
     type Ux = u32;
@@ -735,10 +723,6 @@ impl crate::Readable for PrefsysSpec {}
 #[doc = "`write(|w| ..)` method takes [`prefsys::W`](W) writer structure"]
 impl crate::Writable for PrefsysSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PREFSYS to value 0"]
-impl crate::Resettable for PrefsysSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for PrefsysSpec {}

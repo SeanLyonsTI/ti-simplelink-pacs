@@ -258,48 +258,41 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Rdcapt0Mcetrcpar1Spec> {
+    pub fn val(&mut self) -> ValW<'_, Rdcapt0Mcetrcpar1Spec> {
         ValW::new(self, 0)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn codc(&mut self) -> CodcW<Rdcapt0Mcetrcpar1Spec> {
+    pub fn codc(&mut self) -> CodcW<'_, Rdcapt0Mcetrcpar1Spec> {
         CodcW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mgex(&mut self) -> MgexW<Rdcapt0Mcetrcpar1Spec> {
+    pub fn mgex(&mut self) -> MgexW<'_, Rdcapt0Mcetrcpar1Spec> {
         MgexW::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frac(&mut self) -> FracW<Rdcapt0Mcetrcpar1Spec> {
+    pub fn frac(&mut self) -> FracW<'_, Rdcapt0Mcetrcpar1Spec> {
         FracW::new(self, 18)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fidc(&mut self) -> FidcW<Rdcapt0Mcetrcpar1Spec> {
+    pub fn fidc(&mut self) -> FidcW<'_, Rdcapt0Mcetrcpar1Spec> {
         FidcW::new(self, 19)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde2(&mut self) -> Bde2W<Rdcapt0Mcetrcpar1Spec> {
+    pub fn bde2(&mut self) -> Bde2W<'_, Rdcapt0Mcetrcpar1Spec> {
         Bde2W::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn chfi(&mut self) -> ChfiW<Rdcapt0Mcetrcpar1Spec> {
+    pub fn chfi(&mut self) -> ChfiW<'_, Rdcapt0Mcetrcpar1Spec> {
         ChfiW::new(self, 21)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rdcapt0_mcetrcpar1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rdcapt0_mcetrcpar1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rdcapt0_mcetrcpar1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rdcapt0_mcetrcpar1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Rdcapt0Mcetrcpar1Spec;
 impl crate::RegisterSpec for Rdcapt0Mcetrcpar1Spec {
     type Ux = u32;
@@ -309,10 +302,6 @@ impl crate::Readable for Rdcapt0Mcetrcpar1Spec {}
 #[doc = "`write(|w| ..)` method takes [`rdcapt0_mcetrcpar1::W`](W) writer structure"]
 impl crate::Writable for Rdcapt0Mcetrcpar1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RDCAPT0_MCETRCPAR1 to value 0"]
-impl crate::Resettable for Rdcapt0Mcetrcpar1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Rdcapt0Mcetrcpar1Spec {}

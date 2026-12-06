@@ -1254,48 +1254,41 @@ impl R {
 impl W {
     #[doc = "Bit 0 - DMA_TRIG_EN is used to enable/disable MCAN RX, TX triggers to MCANSS fixed DMA channel. $lt;Note to design$gt; check if this bit is needed depending on if similar functionality is enabled in the EXT_DMA aperture."]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_trig_en(&mut self) -> DmaTrigEnW<McanssDma1CtlSpec> {
+    pub fn dma_trig_en(&mut self) -> DmaTrigEnW<'_, McanssDma1CtlSpec> {
         DmaTrigEnW::new(self, 0)
     }
     #[doc = "Bits 2:3 - DMA trigger select bits used to select between MCAN TX one-to-one mapping, MCAN TX multi-to-one round robin mapping and MCAN Rx one-to-one mapping options"]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_trig_sel(&mut self) -> DmaTrigSelW<McanssDma1CtlSpec> {
+    pub fn dma_trig_sel(&mut self) -> DmaTrigSelW<'_, McanssDma1CtlSpec> {
         DmaTrigSelW::new(self, 2)
     }
     #[doc = "Bits 4:8 - TX_BRP_OTO_SEL is used to select the MCAN TX buffer request pending (BRP) signal mapped to trigger fixed MCANSS DMA channel trigger"]
     #[inline(always)]
-    #[must_use]
-    pub fn tx_brp_oto_sel(&mut self) -> TxBrpOtoSelW<McanssDma1CtlSpec> {
+    pub fn tx_brp_oto_sel(&mut self) -> TxBrpOtoSelW<'_, McanssDma1CtlSpec> {
         TxBrpOtoSelW::new(self, 4)
     }
     #[doc = "Bits 10:14 - TX_BRP_MTO_OFFST selects the Tx buffer offset number for the multi-to-one round robin DMA trigger mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn tx_brp_mto_offst(&mut self) -> TxBrpMtoOffstW<McanssDma1CtlSpec> {
+    pub fn tx_brp_mto_offst(&mut self) -> TxBrpMtoOffstW<'_, McanssDma1CtlSpec> {
         TxBrpMtoOffstW::new(self, 10)
     }
     #[doc = "Bits 16:21 - Number of TX buffer request pending (BRP) signals for multi-to-one DMA trigger mapping sequence, starting from the buffer offset number selected by TX_BRP_MTO_OFFST bits"]
     #[inline(always)]
-    #[must_use]
-    pub fn tx_brp_mto_num(&mut self) -> TxBrpMtoNumW<McanssDma1CtlSpec> {
+    pub fn tx_brp_mto_num(&mut self) -> TxBrpMtoNumW<'_, McanssDma1CtlSpec> {
         TxBrpMtoNumW::new(self, 16)
     }
     #[doc = "Bit 24 - RX_FE_OTO_SEL is used to select the MCAN RX buffer filter event signal mapped to trigger fixed MCANSS DMA channel trigger"]
     #[inline(always)]
-    #[must_use]
-    pub fn rx_fe_oto_sel(&mut self) -> RxFeOtoSelW<McanssDma1CtlSpec> {
+    pub fn rx_fe_oto_sel(&mut self) -> RxFeOtoSelW<'_, McanssDma1CtlSpec> {
         RxFeOtoSelW::new(self, 24)
     }
     #[doc = "Bits 27:31 - Indicates the Rx-buffer (index x) to be mapped to FE_0 (FE001) and automatically maps and Rx buffer (index x+1) to FE_1 (FE010) Valid range: Rxbuffer (0) to Rxbuffer (30)"]
     #[inline(always)]
-    #[must_use]
-    pub fn rx_buf_tto_offst(&mut self) -> RxBufTtoOffstW<McanssDma1CtlSpec> {
+    pub fn rx_buf_tto_offst(&mut self) -> RxBufTtoOffstW<'_, McanssDma1CtlSpec> {
         RxBufTtoOffstW::new(self, 27)
     }
 }
-#[doc = "MCANSS fixed DMA1 control and configuration register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_dma1_ctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcanss_dma1_ctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCANSS fixed DMA1 control and configuration register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_dma1_ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcanss_dma1_ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssDma1CtlSpec;
 impl crate::RegisterSpec for McanssDma1CtlSpec {
     type Ux = u32;
@@ -1305,8 +1298,6 @@ impl crate::Readable for McanssDma1CtlSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcanss_dma1_ctl::W`](W) writer structure"]
 impl crate::Writable for McanssDma1CtlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCANSS_DMA1_CTL to value 0x0002_0000"]
 impl crate::Resettable for McanssDma1CtlSpec {

@@ -30,7 +30,7 @@ impl R {
         CelR::new(((self.bits >> 16) & 0xff) as u8)
     }
 }
-#[doc = "MCAN Error Counter Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_ecr::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Error Counter Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_ecr::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanEcrSpec;
 impl crate::RegisterSpec for McanEcrSpec {
     type Ux = u32;
@@ -38,6 +38,4 @@ impl crate::RegisterSpec for McanEcrSpec {
 #[doc = "`read()` method returns [`mcan_ecr::R`](R) reader structure"]
 impl crate::Readable for McanEcrSpec {}
 #[doc = "`reset()` method sets MCAN_ECR to value 0"]
-impl crate::Resettable for McanEcrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanEcrSpec {}

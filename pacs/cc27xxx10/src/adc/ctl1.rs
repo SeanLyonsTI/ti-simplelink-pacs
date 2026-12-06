@@ -272,30 +272,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Sample trigger source"]
     #[inline(always)]
-    #[must_use]
-    pub fn trigsrc(&mut self) -> TrigsrcW<Ctl1Spec> {
+    pub fn trigsrc(&mut self) -> TrigsrcW<'_, Ctl1Spec> {
         TrigsrcW::new(self, 0)
     }
     #[doc = "Bit 8 - Start of conversion"]
     #[inline(always)]
-    #[must_use]
-    pub fn sc(&mut self) -> ScW<Ctl1Spec> {
+    pub fn sc(&mut self) -> ScW<'_, Ctl1Spec> {
         ScW::new(self, 8)
     }
     #[doc = "Bits 16:17 - Conversion sequence mode"]
     #[inline(always)]
-    #[must_use]
-    pub fn conseq(&mut self) -> ConseqW<Ctl1Spec> {
+    pub fn conseq(&mut self) -> ConseqW<'_, Ctl1Spec> {
         ConseqW::new(self, 16)
     }
     #[doc = "Bit 20 - Sample mode. This bit selects the source of the sampling signal. MANUAL option is not applicable when TRIGSRC is selected as hardware event trigger."]
     #[inline(always)]
-    #[must_use]
-    pub fn sampmode(&mut self) -> SampmodeW<Ctl1Spec> {
+    pub fn sampmode(&mut self) -> SampmodeW<'_, Ctl1Spec> {
         SampmodeW::new(self, 20)
     }
 }
-#[doc = "Control Register 1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control Register 1\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ctl1Spec;
 impl crate::RegisterSpec for Ctl1Spec {
     type Ux = u32;
@@ -305,10 +301,6 @@ impl crate::Readable for Ctl1Spec {}
 #[doc = "`write(|w| ..)` method takes [`ctl1::W`](W) writer structure"]
 impl crate::Writable for Ctl1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL1 to value 0"]
-impl crate::Resettable for Ctl1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ctl1Spec {}

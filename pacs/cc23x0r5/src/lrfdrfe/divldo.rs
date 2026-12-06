@@ -511,54 +511,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<DivldoSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, DivldoSpec> {
         CtlW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bypass(&mut self) -> BypassW<DivldoSpec> {
+    pub fn bypass(&mut self) -> BypassW<'_, DivldoSpec> {
         BypassW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode(&mut self) -> ModeW<DivldoSpec> {
+    pub fn mode(&mut self) -> ModeW<'_, DivldoSpec> {
         ModeW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare3(&mut self) -> Spare3W<DivldoSpec> {
+    pub fn spare3(&mut self) -> Spare3W<'_, DivldoSpec> {
         Spare3W::new(self, 3)
     }
     #[doc = "Bits 4:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tmux(&mut self) -> TmuxW<DivldoSpec> {
+    pub fn tmux(&mut self) -> TmuxW<'_, DivldoSpec> {
         TmuxW::new(self, 4)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn itst(&mut self) -> ItstW<DivldoSpec> {
+    pub fn itst(&mut self) -> ItstW<'_, DivldoSpec> {
         ItstW::new(self, 7)
     }
     #[doc = "Bits 8:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vouttrim(&mut self) -> VouttrimW<DivldoSpec> {
+    pub fn vouttrim(&mut self) -> VouttrimW<'_, DivldoSpec> {
         VouttrimW::new(self, 8)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare15(&mut self) -> Spare15W<DivldoSpec> {
+    pub fn spare15(&mut self) -> Spare15W<'_, DivldoSpec> {
         Spare15W::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`divldo::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`divldo::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`divldo::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`divldo::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DivldoSpec;
 impl crate::RegisterSpec for DivldoSpec {
     type Ux = u32;
@@ -568,10 +560,6 @@ impl crate::Readable for DivldoSpec {}
 #[doc = "`write(|w| ..)` method takes [`divldo::W`](W) writer structure"]
 impl crate::Writable for DivldoSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DIVLDO to value 0"]
-impl crate::Resettable for DivldoSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DivldoSpec {}

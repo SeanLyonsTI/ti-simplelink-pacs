@@ -43,7 +43,7 @@ impl R {
         RisR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "Controller raw interrupt status This register shows the unmasked interrupt status.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cris::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Controller raw interrupt status This register shows the unmasked interrupt status.\n\nYou can [`read`](crate::Reg::read) this register and get [`cris::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CrisSpec;
 impl crate::RegisterSpec for CrisSpec {
     type Ux = u32;
@@ -51,6 +51,4 @@ impl crate::RegisterSpec for CrisSpec {
 #[doc = "`read()` method returns [`cris::R`](R) reader structure"]
 impl crate::Readable for CrisSpec {}
 #[doc = "`reset()` method sets CRIS to value 0"]
-impl crate::Resettable for CrisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CrisSpec {}

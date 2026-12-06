@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - A 32-bit data value is placed in this field."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Cmddata1Spec> {
+    pub fn val(&mut self) -> ValW<'_, Cmddata1Spec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Command Data Register 1 This register forms the data for a command. For DATAWIDTH == 128: This register represents bits 63:32 of flash word data register 0. For DATAWIDTH == 64: This register represents bits 63:32 of flash word data register 0. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to CMDSTAT.DONE being set by the flash wrapper hardware. This register is used to aggregate masking for bits that do not require additional program pulses during program operations, and will be written to all 1 after the completion of all flash wrapper commands. Use cases for the CMDDATA* registers are as follows: 1) Program - These registers contain the data to be programmed. 2) Erase - These registers are not used.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmddata1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cmddata1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Data Register 1 This register forms the data for a command. For DATAWIDTH == 128: This register represents bits 63:32 of flash word data register 0. For DATAWIDTH == 64: This register represents bits 63:32 of flash word data register 0. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to CMDSTAT.DONE being set by the flash wrapper hardware. This register is used to aggregate masking for bits that do not require additional program pulses during program operations, and will be written to all 1 after the completion of all flash wrapper commands. Use cases for the CMDDATA* registers are as follows: 1) Program - These registers contain the data to be programmed. 2) Erase - These registers are not used.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmddata1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cmddata1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cmddata1Spec;
 impl crate::RegisterSpec for Cmddata1Spec {
     type Ux = u32;
@@ -87,8 +86,6 @@ impl crate::Readable for Cmddata1Spec {}
 #[doc = "`write(|w| ..)` method takes [`cmddata1::W`](W) writer structure"]
 impl crate::Writable for Cmddata1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CMDDATA1 to value 0xffff_ffff"]
 impl crate::Resettable for Cmddata1Spec {

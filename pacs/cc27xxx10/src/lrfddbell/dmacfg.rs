@@ -156,18 +156,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enables the DMA interface"]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<DmacfgSpec> {
+    pub fn en(&mut self) -> EnW<'_, DmacfgSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Select DMA trigger source"]
     #[inline(always)]
-    #[must_use]
-    pub fn trigsrc(&mut self) -> TrigsrcW<DmacfgSpec> {
+    pub fn trigsrc(&mut self) -> TrigsrcW<'_, DmacfgSpec> {
         TrigsrcW::new(self, 1)
     }
 }
-#[doc = "DMA Configuration\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmacfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmacfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DMA Configuration\n\nYou can [`read`](crate::Reg::read) this register and get [`dmacfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmacfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DmacfgSpec;
 impl crate::RegisterSpec for DmacfgSpec {
     type Ux = u32;
@@ -177,10 +175,6 @@ impl crate::Readable for DmacfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`dmacfg::W`](W) writer structure"]
 impl crate::Writable for DmacfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DMACFG to value 0"]
-impl crate::Resettable for DmacfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DmacfgSpec {}

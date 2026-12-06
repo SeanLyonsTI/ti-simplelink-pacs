@@ -44,7 +44,7 @@ impl R {
         DmsR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-#[doc = "MCAN Rx FIFO 1 Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_rxf1s::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Rx FIFO 1 Status\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_rxf1s::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanRxf1sSpec;
 impl crate::RegisterSpec for McanRxf1sSpec {
     type Ux = u32;
@@ -52,6 +52,4 @@ impl crate::RegisterSpec for McanRxf1sSpec {
 #[doc = "`read()` method returns [`mcan_rxf1s::R`](R) reader structure"]
 impl crate::Readable for McanRxf1sSpec {}
 #[doc = "`reset()` method sets MCAN_RXF1S to value 0"]
-impl crate::Resettable for McanRxf1sSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanRxf1sSpec {}

@@ -213,7 +213,7 @@ impl R {
         LockR::new(((self.bits >> 7) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dloev::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dloev::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DloevSpec;
 impl crate::RegisterSpec for DloevSpec {
     type Ux = u32;
@@ -221,6 +221,4 @@ impl crate::RegisterSpec for DloevSpec {
 #[doc = "`read()` method returns [`dloev::R`](R) reader structure"]
 impl crate::Readable for DloevSpec {}
 #[doc = "`reset()` method sets DLOEV to value 0"]
-impl crate::Resettable for DloevSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DloevSpec {}

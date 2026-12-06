@@ -49,7 +49,7 @@ impl R {
         Ndat1ValR::new(self.bits)
     }
 }
-#[doc = "Rx Buffer two-to-one DMA mode, hardware NDAT1 value register. The address of this register is programmed as the DMA source address register for moving NDAT1 value during DMA operation. This register is automatically updated on the fly depending on FE001/FE010 (Rxbuf(x)/Rxbuf(x+1)) ongoing transfer.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxdma_tto_ndat1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Rx Buffer two-to-one DMA mode, hardware NDAT1 value register. The address of this register is programmed as the DMA source address register for moving NDAT1 value during DMA operation. This register is automatically updated on the fly depending on FE001/FE010 (Rxbuf(x)/Rxbuf(x+1)) ongoing transfer.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxdma_tto_ndat1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxdmaTtoNdat1Spec;
 impl crate::RegisterSpec for RxdmaTtoNdat1Spec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RxdmaTtoNdat1Spec {
 #[doc = "`read()` method returns [`rxdma_tto_ndat1::R`](R) reader structure"]
 impl crate::Readable for RxdmaTtoNdat1Spec {}
 #[doc = "`reset()` method sets RXDMA_TTO_NDAT1 to value 0"]
-impl crate::Resettable for RxdmaTtoNdat1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxdmaTtoNdat1Spec {}

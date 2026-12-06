@@ -324,36 +324,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atst(&mut self) -> AtstW<Dcoldo1Spec> {
+    pub fn atst(&mut self) -> AtstW<'_, Dcoldo1Spec> {
         AtstW::new(self, 0)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn chrgfilt(&mut self) -> ChrgfiltW<Dcoldo1Spec> {
+    pub fn chrgfilt(&mut self) -> ChrgfiltW<'_, Dcoldo1Spec> {
         ChrgfiltW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn perfm(&mut self) -> PerfmW<Dcoldo1Spec> {
+    pub fn perfm(&mut self) -> PerfmW<'_, Dcoldo1Spec> {
         PerfmW::new(self, 7)
     }
     #[doc = "Bits 8:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn divatst(&mut self) -> DivatstW<Dcoldo1Spec> {
+    pub fn divatst(&mut self) -> DivatstW<'_, Dcoldo1Spec> {
         DivatstW::new(self, 8)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn refsrc(&mut self) -> RefsrcW<Dcoldo1Spec> {
+    pub fn refsrc(&mut self) -> RefsrcW<'_, Dcoldo1Spec> {
         RefsrcW::new(self, 10)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dcoldo1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dcoldo1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dcoldo1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dcoldo1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dcoldo1Spec;
 impl crate::RegisterSpec for Dcoldo1Spec {
     type Ux = u32;
@@ -363,10 +358,6 @@ impl crate::Readable for Dcoldo1Spec {}
 #[doc = "`write(|w| ..)` method takes [`dcoldo1::W`](W) writer structure"]
 impl crate::Writable for Dcoldo1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DCOLDO1 to value 0"]
-impl crate::Resettable for Dcoldo1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dcoldo1Spec {}

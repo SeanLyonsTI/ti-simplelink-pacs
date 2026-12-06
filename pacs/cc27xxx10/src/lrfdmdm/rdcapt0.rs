@@ -189,42 +189,36 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn codc(&mut self) -> CodcW<Rdcapt0Spec> {
+    pub fn codc(&mut self) -> CodcW<'_, Rdcapt0Spec> {
         CodcW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mgex(&mut self) -> MgexW<Rdcapt0Spec> {
+    pub fn mgex(&mut self) -> MgexW<'_, Rdcapt0Spec> {
         MgexW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frac(&mut self) -> FracW<Rdcapt0Spec> {
+    pub fn frac(&mut self) -> FracW<'_, Rdcapt0Spec> {
         FracW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fidc(&mut self) -> FidcW<Rdcapt0Spec> {
+    pub fn fidc(&mut self) -> FidcW<'_, Rdcapt0Spec> {
         FidcW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bde2(&mut self) -> Bde2W<Rdcapt0Spec> {
+    pub fn bde2(&mut self) -> Bde2W<'_, Rdcapt0Spec> {
         Bde2W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn chfi(&mut self) -> ChfiW<Rdcapt0Spec> {
+    pub fn chfi(&mut self) -> ChfiW<'_, Rdcapt0Spec> {
         ChfiW::new(self, 5)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rdcapt0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rdcapt0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Rdcapt0Spec;
 impl crate::RegisterSpec for Rdcapt0Spec {
     type Ux = u32;
@@ -232,10 +226,6 @@ impl crate::RegisterSpec for Rdcapt0Spec {
 #[doc = "`write(|w| ..)` method takes [`rdcapt0::W`](W) writer structure"]
 impl crate::Writable for Rdcapt0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RDCAPT0 to value 0"]
-impl crate::Resettable for Rdcapt0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Rdcapt0Spec {}

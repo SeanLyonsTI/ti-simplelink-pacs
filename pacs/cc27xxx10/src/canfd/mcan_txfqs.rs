@@ -30,7 +30,7 @@ impl R {
         TfqfR::new(((self.bits >> 21) & 1) != 0)
     }
 }
-#[doc = "The Tx FIFO/Queue status is related to the pending Tx requests listed in register TXBRP. Therefore the effect of Add/Cancellation requests may be delayed due to a running Tx scan (TXBRP not yet updated).\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txfqs::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "The Tx FIFO/Queue status is related to the pending Tx requests listed in register TXBRP. Therefore the effect of Add/Cancellation requests may be delayed due to a running Tx scan (TXBRP not yet updated).\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txfqs::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxfqsSpec;
 impl crate::RegisterSpec for McanTxfqsSpec {
     type Ux = u32;
@@ -38,6 +38,4 @@ impl crate::RegisterSpec for McanTxfqsSpec {
 #[doc = "`read()` method returns [`mcan_txfqs::R`](R) reader structure"]
 impl crate::Readable for McanTxfqsSpec {}
 #[doc = "`reset()` method sets MCAN_TXFQS to value 0"]
-impl crate::Resettable for McanTxfqsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxfqsSpec {}

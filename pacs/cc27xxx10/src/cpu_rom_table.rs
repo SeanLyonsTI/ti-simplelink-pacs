@@ -137,134 +137,112 @@ impl RegisterBlock {
         &self.cidr3
     }
 }
-#[doc = "SCS_ENTRY (rw) register accessor: SCS component\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`scs_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`scs_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@scs_entry`]
-module"]
+#[doc = "SCS_ENTRY (rw) register accessor: SCS component\n\nYou can [`read`](crate::Reg::read) this register and get [`scs_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`scs_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@scs_entry`] module"]
 #[doc(alias = "SCS_ENTRY")]
 pub type ScsEntry = crate::Reg<scs_entry::ScsEntrySpec>;
 #[doc = "SCS component"]
 pub mod scs_entry;
-#[doc = "DWT_ENTRY (rw) register accessor: Data watchpoint unit\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dwt_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dwt_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dwt_entry`]
-module"]
+#[doc = "DWT_ENTRY (rw) register accessor: Data watchpoint unit\n\nYou can [`read`](crate::Reg::read) this register and get [`dwt_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dwt_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dwt_entry`] module"]
 #[doc(alias = "DWT_ENTRY")]
 pub type DwtEntry = crate::Reg<dwt_entry::DwtEntrySpec>;
 #[doc = "Data watchpoint unit"]
 pub mod dwt_entry;
-#[doc = "FPB_ENTRY (rw) register accessor: Flash Patch and Breakpoint unit\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fpb_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fpb_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fpb_entry`]
-module"]
+#[doc = "FPB_ENTRY (rw) register accessor: Flash Patch and Breakpoint unit\n\nYou can [`read`](crate::Reg::read) this register and get [`fpb_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fpb_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fpb_entry`] module"]
 #[doc(alias = "FPB_ENTRY")]
 pub type FpbEntry = crate::Reg<fpb_entry::FpbEntrySpec>;
 #[doc = "Flash Patch and Breakpoint unit"]
 pub mod fpb_entry;
-#[doc = "ITM_ENTRY (rw) register accessor: never implemented\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`itm_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`itm_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@itm_entry`]
-module"]
+#[doc = "ITM_ENTRY (rw) register accessor: never implemented\n\nYou can [`read`](crate::Reg::read) this register and get [`itm_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`itm_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@itm_entry`] module"]
 #[doc(alias = "ITM_ENTRY")]
 pub type ItmEntry = crate::Reg<itm_entry::ItmEntrySpec>;
 #[doc = "never implemented"]
 pub mod itm_entry;
-#[doc = "TPIU_ENTRY (rw) register accessor: Trace Port Interface unit\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tpiu_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tpiu_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tpiu_entry`]
-module"]
+#[doc = "TPIU_ENTRY (rw) register accessor: Trace Port Interface unit\n\nYou can [`read`](crate::Reg::read) this register and get [`tpiu_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tpiu_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tpiu_entry`] module"]
 #[doc(alias = "TPIU_ENTRY")]
 pub type TpiuEntry = crate::Reg<tpiu_entry::TpiuEntrySpec>;
 #[doc = "Trace Port Interface unit"]
 pub mod tpiu_entry;
-#[doc = "ETM_ENTRY (rw) register accessor: Embedded Trace Macrocell\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`etm_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`etm_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@etm_entry`]
-module"]
+#[doc = "ETM_ENTRY (rw) register accessor: Embedded Trace Macrocell\n\nYou can [`read`](crate::Reg::read) this register and get [`etm_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`etm_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@etm_entry`] module"]
 #[doc(alias = "ETM_ENTRY")]
 pub type EtmEntry = crate::Reg<etm_entry::EtmEntrySpec>;
 #[doc = "Embedded Trace Macrocell"]
 pub mod etm_entry;
-#[doc = "CTI_ENTRY (rw) register accessor: Cross Trigger Interface\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cti_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cti_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cti_entry`]
-module"]
+#[doc = "CTI_ENTRY (rw) register accessor: Cross Trigger Interface\n\nYou can [`read`](crate::Reg::read) this register and get [`cti_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cti_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cti_entry`] module"]
 #[doc(alias = "CTI_ENTRY")]
 pub type CtiEntry = crate::Reg<cti_entry::CtiEntrySpec>;
 #[doc = "Cross Trigger Interface"]
 pub mod cti_entry;
-#[doc = "MTB_ENTRY (rw) register accessor: Micro Trace Buffer\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mtb_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mtb_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mtb_entry`]
-module"]
+#[doc = "MTB_ENTRY (rw) register accessor: Micro Trace Buffer\n\nYou can [`read`](crate::Reg::read) this register and get [`mtb_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mtb_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mtb_entry`] module"]
 #[doc(alias = "MTB_ENTRY")]
 pub type MtbEntry = crate::Reg<mtb_entry::MtbEntrySpec>;
 #[doc = "Micro Trace Buffer"]
 pub mod mtb_entry;
-#[doc = "END_MARKER (rw) register accessor: end of the rom for discovery\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`end_marker::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`end_marker::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@end_marker`]
-module"]
+#[doc = "END_MARKER (rw) register accessor: end of the rom for discovery\n\nYou can [`read`](crate::Reg::read) this register and get [`end_marker::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`end_marker::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@end_marker`] module"]
 #[doc(alias = "END_MARKER")]
 pub type EndMarker = crate::Reg<end_marker::EndMarkerSpec>;
 #[doc = "end of the rom for discovery"]
 pub mod end_marker;
-#[doc = "SYSTEM_ACCESS_ENTRY (rw) register accessor: SYSTEM ACCESS\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`system_access_entry::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`system_access_entry::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@system_access_entry`]
-module"]
+#[doc = "SYSTEM_ACCESS_ENTRY (rw) register accessor: SYSTEM ACCESS\n\nYou can [`read`](crate::Reg::read) this register and get [`system_access_entry::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`system_access_entry::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@system_access_entry`] module"]
 #[doc(alias = "SYSTEM_ACCESS_ENTRY")]
 pub type SystemAccessEntry = crate::Reg<system_access_entry::SystemAccessEntrySpec>;
 #[doc = "SYSTEM ACCESS"]
 pub mod system_access_entry;
-#[doc = "PIDR4 (rw) register accessor: CoreSight Periperal ID4\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr4::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr4::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr4`]
-module"]
+#[doc = "PIDR4 (rw) register accessor: CoreSight Periperal ID4\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr4`] module"]
 #[doc(alias = "PIDR4")]
 pub type Pidr4 = crate::Reg<pidr4::Pidr4Spec>;
 #[doc = "CoreSight Periperal ID4"]
 pub mod pidr4;
-#[doc = "PIDR5 (rw) register accessor: CoreSight Periperal ID5\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr5::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr5::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr5`]
-module"]
+#[doc = "PIDR5 (rw) register accessor: CoreSight Periperal ID5\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr5`] module"]
 #[doc(alias = "PIDR5")]
 pub type Pidr5 = crate::Reg<pidr5::Pidr5Spec>;
 #[doc = "CoreSight Periperal ID5"]
 pub mod pidr5;
-#[doc = "PIDR6 (rw) register accessor: CoreSight Periperal ID6\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr6::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr6::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr6`]
-module"]
+#[doc = "PIDR6 (rw) register accessor: CoreSight Periperal ID6\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr6`] module"]
 #[doc(alias = "PIDR6")]
 pub type Pidr6 = crate::Reg<pidr6::Pidr6Spec>;
 #[doc = "CoreSight Periperal ID6"]
 pub mod pidr6;
-#[doc = "PIDR7 (rw) register accessor: CoreSight Periperal ID7\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr7::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr7::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr7`]
-module"]
+#[doc = "PIDR7 (rw) register accessor: CoreSight Periperal ID7\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr7`] module"]
 #[doc(alias = "PIDR7")]
 pub type Pidr7 = crate::Reg<pidr7::Pidr7Spec>;
 #[doc = "CoreSight Periperal ID7"]
 pub mod pidr7;
-#[doc = "PIDR0 (rw) register accessor: CoreSight Periperal ID0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr0`]
-module"]
+#[doc = "PIDR0 (rw) register accessor: CoreSight Periperal ID0\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr0`] module"]
 #[doc(alias = "PIDR0")]
 pub type Pidr0 = crate::Reg<pidr0::Pidr0Spec>;
 #[doc = "CoreSight Periperal ID0"]
 pub mod pidr0;
-#[doc = "PIDR1 (rw) register accessor: CoreSight Periperal ID1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr1`]
-module"]
+#[doc = "PIDR1 (rw) register accessor: CoreSight Periperal ID1\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr1`] module"]
 #[doc(alias = "PIDR1")]
 pub type Pidr1 = crate::Reg<pidr1::Pidr1Spec>;
 #[doc = "CoreSight Periperal ID1"]
 pub mod pidr1;
-#[doc = "PIDR2 (rw) register accessor: CoreSight Periperal ID2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr2`]
-module"]
+#[doc = "PIDR2 (rw) register accessor: CoreSight Periperal ID2\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr2`] module"]
 #[doc(alias = "PIDR2")]
 pub type Pidr2 = crate::Reg<pidr2::Pidr2Spec>;
 #[doc = "CoreSight Periperal ID2"]
 pub mod pidr2;
-#[doc = "PIDR3 (rw) register accessor: CoreSight Periperal ID3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr3`]
-module"]
+#[doc = "PIDR3 (rw) register accessor: CoreSight Periperal ID3\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pidr3`] module"]
 #[doc(alias = "PIDR3")]
 pub type Pidr3 = crate::Reg<pidr3::Pidr3Spec>;
 #[doc = "CoreSight Periperal ID3"]
 pub mod pidr3;
-#[doc = "CIDR0 (rw) register accessor: CoreSight Component ID0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cidr0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cidr0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr0`]
-module"]
+#[doc = "CIDR0 (rw) register accessor: CoreSight Component ID0\n\nYou can [`read`](crate::Reg::read) this register and get [`cidr0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cidr0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr0`] module"]
 #[doc(alias = "CIDR0")]
 pub type Cidr0 = crate::Reg<cidr0::Cidr0Spec>;
 #[doc = "CoreSight Component ID0"]
 pub mod cidr0;
-#[doc = "CIDR1 (rw) register accessor: CoreSight Component ID1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cidr1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cidr1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr1`]
-module"]
+#[doc = "CIDR1 (rw) register accessor: CoreSight Component ID1\n\nYou can [`read`](crate::Reg::read) this register and get [`cidr1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cidr1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr1`] module"]
 #[doc(alias = "CIDR1")]
 pub type Cidr1 = crate::Reg<cidr1::Cidr1Spec>;
 #[doc = "CoreSight Component ID1"]
 pub mod cidr1;
-#[doc = "CIDR2 (rw) register accessor: CoreSight Component ID2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cidr2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cidr2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr2`]
-module"]
+#[doc = "CIDR2 (rw) register accessor: CoreSight Component ID2\n\nYou can [`read`](crate::Reg::read) this register and get [`cidr2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cidr2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr2`] module"]
 #[doc(alias = "CIDR2")]
 pub type Cidr2 = crate::Reg<cidr2::Cidr2Spec>;
 #[doc = "CoreSight Component ID2"]
 pub mod cidr2;
-#[doc = "CIDR3 (rw) register accessor: CoreSight Component ID3\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cidr3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cidr3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr3`]
-module"]
+#[doc = "CIDR3 (rw) register accessor: CoreSight Component ID3\n\nYou can [`read`](crate::Reg::read) this register and get [`cidr3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cidr3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cidr3`] module"]
 #[doc(alias = "CIDR3")]
 pub type Cidr3 = crate::Reg<cidr3::Cidr3Spec>;
 #[doc = "CoreSight Component ID3"]

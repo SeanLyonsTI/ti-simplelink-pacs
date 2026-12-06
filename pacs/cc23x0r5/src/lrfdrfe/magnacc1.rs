@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`magnacc1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`magnacc1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Magnacc1Spec;
 impl crate::RegisterSpec for Magnacc1Spec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for Magnacc1Spec {
 #[doc = "`read()` method returns [`magnacc1::R`](R) reader structure"]
 impl crate::Readable for Magnacc1Spec {}
 #[doc = "`reset()` method sets MAGNACC1 to value 0"]
-impl crate::Resettable for Magnacc1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Magnacc1Spec {}

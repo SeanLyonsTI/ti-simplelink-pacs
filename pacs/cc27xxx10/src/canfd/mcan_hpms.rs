@@ -30,7 +30,7 @@ impl R {
         FlstR::new(((self.bits >> 15) & 1) != 0)
     }
 }
-#[doc = "This register is updated every time a Message ID filter element configured to generate a priority event matches. This can be used to monitor the status of incoming high priority messages and to enable fast access to these messages.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_hpms::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is updated every time a Message ID filter element configured to generate a priority event matches. This can be used to monitor the status of incoming high priority messages and to enable fast access to these messages.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_hpms::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanHpmsSpec;
 impl crate::RegisterSpec for McanHpmsSpec {
     type Ux = u32;
@@ -38,6 +38,4 @@ impl crate::RegisterSpec for McanHpmsSpec {
 #[doc = "`read()` method returns [`mcan_hpms::R`](R) reader structure"]
 impl crate::Readable for McanHpmsSpec {}
 #[doc = "`reset()` method sets MCAN_HPMS to value 0"]
-impl crate::Resettable for McanHpmsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanHpmsSpec {}

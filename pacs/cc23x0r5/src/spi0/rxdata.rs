@@ -9,7 +9,7 @@ impl R {
         DataR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "RXDATA Register. Reading this register returns first value in the RX FIFO. If the FIFO is empty the last read value is returned. Writing has no effect and is ignored.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxdata::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "RXDATA Register. Reading this register returns first value in the RX FIFO. If the FIFO is empty the last read value is returned. Writing has no effect and is ignored.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxdata::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxdataSpec;
 impl crate::RegisterSpec for RxdataSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for RxdataSpec {
 #[doc = "`read()` method returns [`rxdata::R`](R) reader structure"]
 impl crate::Readable for RxdataSpec {}
 #[doc = "`reset()` method sets RXDATA to value 0"]
-impl crate::Resettable for RxdataSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxdataSpec {}

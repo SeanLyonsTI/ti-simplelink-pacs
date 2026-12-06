@@ -673,72 +673,61 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<LnaSpare5Spec> {
+    pub fn val(&mut self) -> ValW<'_, LnaSpare5Spec> {
         ValW::new(self, 0)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<LnaSpare5Spec> {
+    pub fn en(&mut self) -> EnW<'_, LnaSpare5Spec> {
         EnW::new(self, 16)
     }
     #[doc = "Bits 17:18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ib(&mut self) -> IbW<LnaSpare5Spec> {
+    pub fn ib(&mut self) -> IbW<'_, LnaSpare5Spec> {
         IbW::new(self, 17)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mixcap(&mut self) -> MixcapW<LnaSpare5Spec> {
+    pub fn mixcap(&mut self) -> MixcapW<'_, LnaSpare5Spec> {
         MixcapW::new(self, 19)
     }
     #[doc = "Bits 20:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trim(&mut self) -> TrimW<LnaSpare5Spec> {
+    pub fn trim(&mut self) -> TrimW<'_, LnaSpare5Spec> {
         TrimW::new(self, 20)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldoatst(&mut self) -> LdoatstW<LnaSpare5Spec> {
+    pub fn ldoatst(&mut self) -> LdoatstW<'_, LnaSpare5Spec> {
         LdoatstW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldoitst(&mut self) -> LdoitstW<LnaSpare5Spec> {
+    pub fn ldoitst(&mut self) -> LdoitstW<'_, LnaSpare5Spec> {
         LdoitstW::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mixatst(&mut self) -> MixatstW<LnaSpare5Spec> {
+    pub fn mixatst(&mut self) -> MixatstW<'_, LnaSpare5Spec> {
         MixatstW::new(self, 26)
     }
     #[doc = "Bit 27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa20dbmatst(&mut self) -> Pa20dbmatstW<LnaSpare5Spec> {
+    pub fn pa20dbmatst(&mut self) -> Pa20dbmatstW<'_, LnaSpare5Spec> {
         Pa20dbmatstW::new(self, 27)
     }
     #[doc = "Bit 28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa20dbmatstsel(&mut self) -> Pa20dbmatstselW<LnaSpare5Spec> {
+    pub fn pa20dbmatstsel(&mut self) -> Pa20dbmatstselW<'_, LnaSpare5Spec> {
         Pa20dbmatstselW::new(self, 28)
     }
     #[doc = "Bits 29:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<LnaSpare5Spec> {
+    pub fn spare(&mut self) -> SpareW<'_, LnaSpare5Spec> {
         SpareW::new(self, 29)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lna_spare5::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lna_spare5::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lna_spare5::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lna_spare5::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LnaSpare5Spec;
 impl crate::RegisterSpec for LnaSpare5Spec {
     type Ux = u32;
@@ -748,10 +737,6 @@ impl crate::Readable for LnaSpare5Spec {}
 #[doc = "`write(|w| ..)` method takes [`lna_spare5::W`](W) writer structure"]
 impl crate::Writable for LnaSpare5Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LNA_SPARE5 to value 0"]
-impl crate::Resettable for LnaSpare5Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LnaSpare5Spec {}

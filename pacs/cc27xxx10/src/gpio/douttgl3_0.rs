@@ -127,31 +127,26 @@ where
 impl W {
     #[doc = "Bit 0 - Toggles bit DOUT31_0.DIO0"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<Douttgl3_0Spec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, Douttgl3_0Spec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 8 - Toggles bit DOUT31_0.DIO1"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<Douttgl3_0Spec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, Douttgl3_0Spec> {
         Dio1W::new(self, 8)
     }
     #[doc = "Bit 16 - Toggles bit DOUT31_0.DIO2"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<Douttgl3_0Spec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, Douttgl3_0Spec> {
         Dio2W::new(self, 16)
     }
     #[doc = "Bit 24 - Toggles bit DOUT31_0.DIO3"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<Douttgl3_0Spec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, Douttgl3_0Spec> {
         Dio3W::new(self, 24)
     }
 }
-#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[3:0\\]
-register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`douttgl3_0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[3:0\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl3_0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Douttgl3_0Spec;
 impl crate::RegisterSpec for Douttgl3_0Spec {
     type Ux = u32;
@@ -159,10 +154,6 @@ impl crate::RegisterSpec for Douttgl3_0Spec {
 #[doc = "`write(|w| ..)` method takes [`douttgl3_0::W`](W) writer structure"]
 impl crate::Writable for Douttgl3_0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOUTTGL3_0 to value 0"]
-impl crate::Resettable for Douttgl3_0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Douttgl3_0Spec {}

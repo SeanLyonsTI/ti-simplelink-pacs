@@ -239,30 +239,26 @@ impl R {
 impl W {
     #[doc = "Bit 8 - MEMRES0 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg0(&mut self) -> Memresifg0W<Imask2Spec> {
+    pub fn memresifg0(&mut self) -> Memresifg0W<'_, Imask2Spec> {
         Memresifg0W::new(self, 8)
     }
     #[doc = "Bit 9 - MEMRES1 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg1(&mut self) -> Memresifg1W<Imask2Spec> {
+    pub fn memresifg1(&mut self) -> Memresifg1W<'_, Imask2Spec> {
         Memresifg1W::new(self, 9)
     }
     #[doc = "Bit 10 - MEMRES2 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg2(&mut self) -> Memresifg2W<Imask2Spec> {
+    pub fn memresifg2(&mut self) -> Memresifg2W<'_, Imask2Spec> {
         Memresifg2W::new(self, 10)
     }
     #[doc = "Bit 11 - MEMRES3 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg3(&mut self) -> Memresifg3W<Imask2Spec> {
+    pub fn memresifg3(&mut self) -> Memresifg3W<'_, Imask2Spec> {
         Memresifg3W::new(self, 11)
     }
 }
-#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS0 to MIS0 when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS0 to MIS0 when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`imask2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Imask2Spec;
 impl crate::RegisterSpec for Imask2Spec {
     type Ux = u32;
@@ -272,10 +268,6 @@ impl crate::Readable for Imask2Spec {}
 #[doc = "`write(|w| ..)` method takes [`imask2::W`](W) writer structure"]
 impl crate::Writable for Imask2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK2 to value 0"]
-impl crate::Resettable for Imask2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Imask2Spec {}

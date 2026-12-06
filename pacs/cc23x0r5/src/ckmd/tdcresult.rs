@@ -9,7 +9,7 @@ impl R {
         ValueR::new(self.bits)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcresult::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tdcresult::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TdcresultSpec;
 impl crate::RegisterSpec for TdcresultSpec {
     type Ux = u32;

@@ -135,7 +135,7 @@ impl R {
         Addce10R::new(((self.bits >> 25) & 1) != 0)
     }
 }
-#[doc = "Configured options(2)\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`options2::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configured options(2)\n\nYou can [`read`](crate::Reg::read) this register and get [`options2::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Options2Spec;
 impl crate::RegisterSpec for Options2Spec {
     type Ux = u32;

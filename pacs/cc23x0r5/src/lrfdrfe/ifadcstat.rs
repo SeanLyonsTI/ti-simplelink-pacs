@@ -90,7 +90,7 @@ impl R {
         QuantcalvalR::new(((self.bits >> 2) & 0x1f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadcstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadcstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfadcstatSpec;
 impl crate::RegisterSpec for IfadcstatSpec {
     type Ux = u32;
@@ -98,6 +98,4 @@ impl crate::RegisterSpec for IfadcstatSpec {
 #[doc = "`read()` method returns [`ifadcstat::R`](R) reader structure"]
 impl crate::Readable for IfadcstatSpec {}
 #[doc = "`reset()` method sets IFADCSTAT to value 0"]
-impl crate::Resettable for IfadcstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfadcstatSpec {}
