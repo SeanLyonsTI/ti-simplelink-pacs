@@ -9,9 +9,9 @@ members = [
 resolver = "2"
 
 [workspace.package]
-description = "Peripheral Access Crates (PACs) for TI SimpleLink Microcontrollers"
 version = "0.4.0"
-keywords = ["no-std", "cortex-m", "ti", "cc23xx", "cc27xx"]
+keywords = ["no-std", "cortex-m", "ti", "embedded", "cc23xx_cc27xx"]
+categories = ["embedded", "hardware-support", "no-std"]
 license = "BSD-3-Clause"
 repository = "https://github.com/TexasInstruments/ti-simplelink-pacs"
 edition = "2021"

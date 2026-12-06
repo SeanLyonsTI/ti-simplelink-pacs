@@ -1,8 +1,9 @@
 [package]
 name = "cc27xxx10_pac"
-description.workspace = true
+description = "Peripheral Access Crate for TI SimpleLink CC27xxx10 microcontrollers"
 version.workspace = true
 keywords.workspace = true
+categories.workspace = true
 license.workspace = true
 repository.workspace = true
 edition.workspace = true
@@ -25,3 +26,9 @@ workspace = true
 [features]
 default = []
 rt = ["cortex-m-rt/device"]
+
+# docs.rs settings recommended by svd2rust, for the embedded target only
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--generate-link-to-definition"]
+targets = ["thumbv8m.main-none-eabihf"]

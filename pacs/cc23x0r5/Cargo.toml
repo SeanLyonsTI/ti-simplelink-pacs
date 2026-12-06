@@ -1,8 +1,9 @@
 [package]
 name = "cc23x0r5_pac"
-description.workspace = true
+description = "Peripheral Access Crate for TI SimpleLink CC23x0R5 microcontrollers"
 version.workspace = true
 keywords.workspace = true
+categories.workspace = true
 license.workspace = true
 repository.workspace = true
 edition.workspace = true
@@ -26,3 +27,9 @@ workspace = true
 
 [features]
 rt = ["cortex-m-rt/device"]
+
+# docs.rs settings recommended by svd2rust, for the embedded target only
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--generate-link-to-definition"]
+targets = ["thumbv6m-none-eabi"]
