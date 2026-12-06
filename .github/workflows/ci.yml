@@ -1,0 +1,147 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  # Weekly, to catch a new stable Rust breaking the build
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+# A new push to a PR cancels its older runs
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  fmt:
+    name: Format
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Installs the toolchain pinned in rust-toolchain.toml
+      - run: rustup toolchain install
+      - run: cargo fmt --all --check
+
+  pac:
+    name: PAC ${{ matrix.pac }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - pac: cc23x0r5
+            target: thumbv6m-none-eabi
+          - pac: cc27xxx10
+            target: thumbv8m.main-none-eabihf
+    env:
+      RUSTFLAGS: -D warnings
+      RUSTDOCFLAGS: -D warnings
+      PAC: ${{ matrix.pac }}_pac
+      TARGET: ${{ matrix.target }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          key: ${{ matrix.pac }}
+      - run: cargo build -p "$PAC" --target "$TARGET"
+      - run: cargo build -p "$PAC" --target "$TARGET" --features rt,critical-section
+      # should_implement_trait: svd2rust names some field writers `neg`
+      - run: cargo clippy -p "$PAC" --target "$TARGET" --features rt,critical-section -- -A clippy::should_implement_trait
+      - run: cargo doc --no-deps -p "$PAC" --target "$TARGET" --features rt,critical-section
+      - run: cargo package -p "$PAC" --target "$TARGET"
+
+  stable:
+    name: Stable Rust ${{ matrix.pac }}
+    # Latest stable Rust, not the pinned toolchain, as the Embedded WG
+    # recommends (rust-embedded/wg RFC 0523)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - pac: cc23x0r5
+            target: thumbv6m-none-eabi
+          - pac: cc27xxx10
+            target: thumbv8m.main-none-eabihf
+    env:
+      RUSTUP_TOOLCHAIN: stable
+      RUSTFLAGS: -D warnings
+      PAC: ${{ matrix.pac }}_pac
+      TARGET: ${{ matrix.target }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install stable --profile minimal --target "$TARGET"
+      - run: cargo build -p "$PAC" --target "$TARGET" --features rt,critical-section
+
+  tests:
+    name: Test app ${{ matrix.pac }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pac: [cc23x0r5, cc27xxx10]
+    env:
+      RUSTFLAGS: -D warnings
+    defaults:
+      run:
+        working-directory: tests/${{ matrix.pac }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          key: tests-${{ matrix.pac }}
+      # Build only: running them needs a board
+      - run: cargo build --all-targets
+
+  generated:
+    name: Generated code
+    # The PACs must match what `cargo xtask generate` makes from svds/ and input/
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          cache-bin: true
+      # Same versions as `cargo xtask install-deps`
+      - run: cargo install --locked svd2rust@0.37.1 form@0.13.0
+      - run: cargo xtask generate
+      - name: Check for differences
+        run: |
+          git status --porcelain
+          test -z "$(git status --porcelain)"
+
+  ci:
+    # The one check to require in branch protection, so that adding or
+    # renaming a job never means changing the repo settings
+    name: CI
+    runs-on: ubuntu-latest
+    if: always()
+    needs: [fmt, pac, stable, tests, generated]
+    steps:
+      - name: Check that every job passed
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          echo "$RESULTS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          echo "$RESULTS" | jq -e 'all(.[]; .result == "success")' > /dev/null
