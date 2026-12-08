@@ -65,12 +65,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Halt control."]
     #[inline(always)]
-    #[must_use]
-    pub fn halt(&mut self) -> HaltW<EmuSpec> {
+    pub fn halt(&mut self) -> HaltW<'_, EmuSpec> {
         HaltW::new(self, 0)
     }
 }
-#[doc = "Emulation control register. This register controls the behavior of the IP related to core halted input.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`emu::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`emu::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Emulation control register. This register controls the behavior of the IP related to core halted input.\n\nYou can [`read`](crate::Reg::read) this register and get [`emu::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`emu::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EmuSpec;
 impl crate::RegisterSpec for EmuSpec {
     type Ux = u32;
@@ -80,10 +79,6 @@ impl crate::Readable for EmuSpec {}
 #[doc = "`write(|w| ..)` method takes [`emu::W`](W) writer structure"]
 impl crate::Writable for EmuSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EMU to value 0"]
-impl crate::Resettable for EmuSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EmuSpec {}

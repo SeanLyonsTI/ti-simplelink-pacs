@@ -376,42 +376,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn crscapcm(&mut self) -> CrscapcmW<DcoSpec> {
+    pub fn crscapcm(&mut self) -> CrscapcmW<'_, DcoSpec> {
         CrscapcmW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cnrcap(&mut self) -> CnrcapW<DcoSpec> {
+    pub fn cnrcap(&mut self) -> CnrcapW<'_, DcoSpec> {
         CnrcapW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rtrimcap(&mut self) -> RtrimcapW<DcoSpec> {
+    pub fn rtrimcap(&mut self) -> RtrimcapW<'_, DcoSpec> {
         RtrimcapW::new(self, 2)
     }
     #[doc = "Bits 3:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tailrestrim(&mut self) -> TailrestrimW<DcoSpec> {
+    pub fn tailrestrim(&mut self) -> TailrestrimW<'_, DcoSpec> {
         TailrestrimW::new(self, 3)
     }
     #[doc = "Bits 7:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare7(&mut self) -> Spare7W<DcoSpec> {
+    pub fn spare7(&mut self) -> Spare7W<'_, DcoSpec> {
         Spare7W::new(self, 7)
     }
     #[doc = "Bits 9:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mtdcspare(&mut self) -> MtdcspareW<DcoSpec> {
+    pub fn mtdcspare(&mut self) -> MtdcspareW<'_, DcoSpec> {
         MtdcspareW::new(self, 9)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dco::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dco::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dco::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dco::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DcoSpec;
 impl crate::RegisterSpec for DcoSpec {
     type Ux = u32;
@@ -421,10 +415,6 @@ impl crate::Readable for DcoSpec {}
 #[doc = "`write(|w| ..)` method takes [`dco::W`](W) writer structure"]
 impl crate::Writable for DcoSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DCO to value 0"]
-impl crate::Resettable for DcoSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DcoSpec {}

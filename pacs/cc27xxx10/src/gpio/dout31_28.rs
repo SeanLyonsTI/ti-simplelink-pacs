@@ -181,25 +181,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Data output for DIO28"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio28(&mut self) -> Dio28W<Dout31_28Spec> {
+    pub fn dio28(&mut self) -> Dio28W<'_, Dout31_28Spec> {
         Dio28W::new(self, 0)
     }
     #[doc = "Bit 8 - Data output for DIO29"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio29(&mut self) -> Dio29W<Dout31_28Spec> {
+    pub fn dio29(&mut self) -> Dio29W<'_, Dout31_28Spec> {
         Dio29W::new(self, 8)
     }
     #[doc = "Bit 16 - Data output for DIO30"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio30(&mut self) -> Dio30W<Dout31_28Spec> {
+    pub fn dio30(&mut self) -> Dio30W<'_, Dout31_28Spec> {
         Dio30W::new(self, 16)
     }
 }
-#[doc = "Alias register for byte access to DOUT31_0\\[31:28\\]
-bits\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dout31_28::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dout31_28::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias register for byte access to DOUT31_0\\[31:28\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout31_28::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout31_28::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dout31_28Spec;
 impl crate::RegisterSpec for Dout31_28Spec {
     type Ux = u32;
@@ -209,10 +205,6 @@ impl crate::Readable for Dout31_28Spec {}
 #[doc = "`write(|w| ..)` method takes [`dout31_28::W`](W) writer structure"]
 impl crate::Writable for Dout31_28Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOUT31_28 to value 0"]
-impl crate::Resettable for Dout31_28Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dout31_28Spec {}

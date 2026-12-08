@@ -416,42 +416,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn multcfg_mode(&mut self) -> MultcfgModeW<Pa1MultcfgSpec> {
+    pub fn multcfg_mode(&mut self) -> MultcfgModeW<'_, Pa1MultcfgSpec> {
         MultcfgModeW::new(self, 0)
     }
     #[doc = "Bits 16:17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa1_ibboost(&mut self) -> Pa1IbboostW<Pa1MultcfgSpec> {
+    pub fn pa1_ibboost(&mut self) -> Pa1IbboostW<'_, Pa1MultcfgSpec> {
         Pa1IbboostW::new(self, 16)
     }
     #[doc = "Bits 18:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa1_ib(&mut self) -> Pa1IbW<Pa1MultcfgSpec> {
+    pub fn pa1_ib(&mut self) -> Pa1IbW<'_, Pa1MultcfgSpec> {
         Pa1IbW::new(self, 18)
     }
     #[doc = "Bits 24:26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa1_gain(&mut self) -> Pa1GainW<Pa1MultcfgSpec> {
+    pub fn pa1_gain(&mut self) -> Pa1GainW<'_, Pa1MultcfgSpec> {
         Pa1GainW::new(self, 24)
     }
     #[doc = "Bits 27:28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa1_mode(&mut self) -> Pa1ModeW<Pa1MultcfgSpec> {
+    pub fn pa1_mode(&mut self) -> Pa1ModeW<'_, Pa1MultcfgSpec> {
         Pa1ModeW::new(self, 27)
     }
     #[doc = "Bits 29:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa1_spare0(&mut self) -> Pa1Spare0W<Pa1MultcfgSpec> {
+    pub fn pa1_spare0(&mut self) -> Pa1Spare0W<'_, Pa1MultcfgSpec> {
         Pa1Spare0W::new(self, 29)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pa1_multcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pa1_multcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pa1_multcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pa1_multcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pa1MultcfgSpec;
 impl crate::RegisterSpec for Pa1MultcfgSpec {
     type Ux = u32;
@@ -461,10 +455,6 @@ impl crate::Readable for Pa1MultcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`pa1_multcfg::W`](W) writer structure"]
 impl crate::Writable for Pa1MultcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PA1_MULTCFG to value 0"]
-impl crate::Resettable for Pa1MultcfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pa1MultcfgSpec {}

@@ -1257,180 +1257,151 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi0(&mut self) -> Pbegpi0W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi0(&mut self) -> Pbegpi0W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi1(&mut self) -> Pbegpi1W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi1(&mut self) -> Pbegpi1W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi2(&mut self) -> Pbegpi2W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi2(&mut self) -> Pbegpi2W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi3(&mut self) -> Pbegpi3W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi3(&mut self) -> Pbegpi3W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi3W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi4(&mut self) -> Pbegpi4W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi4(&mut self) -> Pbegpi4W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi4W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi5(&mut self) -> Pbegpi5W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi5(&mut self) -> Pbegpi5W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi5W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi6(&mut self) -> Pbegpi6W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi6(&mut self) -> Pbegpi6W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi6W::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbegpi7(&mut self) -> Pbegpi7W<Evtclr0Evtmsk1Spec> {
+    pub fn pbegpi7(&mut self) -> Pbegpi7W<'_, Evtclr0Evtmsk1Spec> {
         Pbegpi7W::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmprog(&mut self) -> MdmprogW<Evtclr0Evtmsk1Spec> {
+    pub fn mdmprog(&mut self) -> MdmprogW<'_, Evtclr0Evtmsk1Spec> {
         MdmprogW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxwrbthr(&mut self) -> RxwrbthrW<Evtclr0Evtmsk1Spec> {
+    pub fn rxwrbthr(&mut self) -> RxwrbthrW<'_, Evtclr0Evtmsk1Spec> {
         RxwrbthrW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxrdbthr(&mut self) -> RxrdbthrW<Evtclr0Evtmsk1Spec> {
+    pub fn rxrdbthr(&mut self) -> RxrdbthrW<'_, Evtclr0Evtmsk1Spec> {
         RxrdbthrW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txwrbthr(&mut self) -> TxwrbthrW<Evtclr0Evtmsk1Spec> {
+    pub fn txwrbthr(&mut self) -> TxwrbthrW<'_, Evtclr0Evtmsk1Spec> {
         TxwrbthrW::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txrdbthr(&mut self) -> TxrdbthrW<Evtclr0Evtmsk1Spec> {
+    pub fn txrdbthr(&mut self) -> TxrdbthrW<'_, Evtclr0Evtmsk1Spec> {
         TxrdbthrW::new(self, 12)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbeapi(&mut self) -> PbeapiW<Evtclr0Evtmsk1Spec> {
+    pub fn pbeapi(&mut self) -> PbeapiW<'_, Evtclr0Evtmsk1Spec> {
         PbeapiW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timer0(&mut self) -> Timer0W<Evtclr0Evtmsk1Spec> {
+    pub fn timer0(&mut self) -> Timer0W<'_, Evtclr0Evtmsk1Spec> {
         Timer0W::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timer1(&mut self) -> Timer1W<Evtclr0Evtmsk1Spec> {
+    pub fn timer1(&mut self) -> Timer1W<'_, Evtclr0Evtmsk1Spec> {
         Timer1W::new(self, 18)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmcmd(&mut self) -> MdmcmdW<Evtclr0Evtmsk1Spec> {
+    pub fn mdmcmd(&mut self) -> MdmcmdW<'_, Evtclr0Evtmsk1Spec> {
         MdmcmdW::new(self, 19)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmdat(&mut self) -> MdmdatW<Evtclr0Evtmsk1Spec> {
+    pub fn mdmdat(&mut self) -> MdmdatW<'_, Evtclr0Evtmsk1Spec> {
         MdmdatW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rfecmd(&mut self) -> RfecmdW<Evtclr0Evtmsk1Spec> {
+    pub fn rfecmd(&mut self) -> RfecmdW<'_, Evtclr0Evtmsk1Spec> {
         RfecmdW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rfedat(&mut self) -> RfedatW<Evtclr0Evtmsk1Spec> {
+    pub fn rfedat(&mut self) -> RfedatW<'_, Evtclr0Evtmsk1Spec> {
         RfedatW::new(self, 22)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rfemsgbox(&mut self) -> RfemsgboxW<Evtclr0Evtmsk1Spec> {
+    pub fn rfemsgbox(&mut self) -> RfemsgboxW<'_, Evtclr0Evtmsk1Spec> {
         RfemsgboxW::new(self, 23)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmmsgbox(&mut self) -> MdmmsgboxW<Evtclr0Evtmsk1Spec> {
+    pub fn mdmmsgbox(&mut self) -> MdmmsgboxW<'_, Evtclr0Evtmsk1Spec> {
         MdmmsgboxW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcmp0(&mut self) -> Systcmp0W<Evtclr0Evtmsk1Spec> {
+    pub fn systcmp0(&mut self) -> Systcmp0W<'_, Evtclr0Evtmsk1Spec> {
         Systcmp0W::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcmp1(&mut self) -> Systcmp1W<Evtclr0Evtmsk1Spec> {
+    pub fn systcmp1(&mut self) -> Systcmp1W<'_, Evtclr0Evtmsk1Spec> {
         Systcmp1W::new(self, 26)
     }
     #[doc = "Bit 27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcmp2(&mut self) -> Systcmp2W<Evtclr0Evtmsk1Spec> {
+    pub fn systcmp2(&mut self) -> Systcmp2W<'_, Evtclr0Evtmsk1Spec> {
         Systcmp2W::new(self, 27)
     }
     #[doc = "Bit 28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmfafull(&mut self) -> MdmfafullW<Evtclr0Evtmsk1Spec> {
+    pub fn mdmfafull(&mut self) -> MdmfafullW<'_, Evtclr0Evtmsk1Spec> {
         MdmfafullW::new(self, 28)
     }
     #[doc = "Bit 29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifoerr(&mut self) -> FifoerrW<Evtclr0Evtmsk1Spec> {
+    pub fn fifoerr(&mut self) -> FifoerrW<'_, Evtclr0Evtmsk1Spec> {
         FifoerrW::new(self, 29)
     }
     #[doc = "Bit 30 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rstop(&mut self) -> S2rstopW<Evtclr0Evtmsk1Spec> {
+    pub fn s2rstop(&mut self) -> S2rstopW<'_, Evtclr0Evtmsk1Spec> {
         S2rstopW::new(self, 30)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmfaempty(&mut self) -> MdmfaemptyW<Evtclr0Evtmsk1Spec> {
+    pub fn mdmfaempty(&mut self) -> MdmfaemptyW<'_, Evtclr0Evtmsk1Spec> {
         MdmfaemptyW::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtclr0_evtmsk1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr0_evtmsk1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtclr0_evtmsk1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr0_evtmsk1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evtclr0Evtmsk1Spec;
 impl crate::RegisterSpec for Evtclr0Evtmsk1Spec {
     type Ux = u32;
@@ -1440,10 +1411,6 @@ impl crate::Readable for Evtclr0Evtmsk1Spec {}
 #[doc = "`write(|w| ..)` method takes [`evtclr0_evtmsk1::W`](W) writer structure"]
 impl crate::Writable for Evtclr0Evtmsk1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTCLR0_EVTMSK1 to value 0"]
-impl crate::Resettable for Evtclr0Evtmsk1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evtclr0Evtmsk1Spec {}

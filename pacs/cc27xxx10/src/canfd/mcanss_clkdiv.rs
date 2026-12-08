@@ -85,12 +85,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Clock divide ratio specification. Enables configuring clock divide settings for the MCAN functional clock input to the MCAN-SS."]
     #[inline(always)]
-    #[must_use]
-    pub fn ratio(&mut self) -> RatioW<McanssClkdivSpec> {
+    pub fn ratio(&mut self) -> RatioW<'_, McanssClkdivSpec> {
         RatioW::new(self, 0)
     }
 }
-#[doc = "Clock Divider. Configuring Clock divider setting for MCAN functional clock.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_clkdiv::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcanss_clkdiv::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clock Divider. Configuring Clock divider setting for MCAN functional clock.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_clkdiv::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcanss_clkdiv::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssClkdivSpec;
 impl crate::RegisterSpec for McanssClkdivSpec {
     type Ux = u32;
@@ -100,10 +99,6 @@ impl crate::Readable for McanssClkdivSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcanss_clkdiv::W`](W) writer structure"]
 impl crate::Writable for McanssClkdivSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCANSS_CLKDIV to value 0"]
-impl crate::Resettable for McanssClkdivSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanssClkdivSpec {}

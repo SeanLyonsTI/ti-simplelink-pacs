@@ -412,84 +412,71 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mlsebit(&mut self) -> MlsebitW<Fecapt0Rdcapt1Spec> {
+    pub fn mlsebit(&mut self) -> MlsebitW<'_, Fecapt0Rdcapt1Spec> {
         MlsebitW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsbu(&mut self) -> DsbuW<Fecapt0Rdcapt1Spec> {
+    pub fn dsbu(&mut self) -> DsbuW<'_, Fecapt0Rdcapt1Spec> {
         DsbuW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mafi(&mut self) -> MafiW<Fecapt0Rdcapt1Spec> {
+    pub fn mafi(&mut self) -> MafiW<'_, Fecapt0Rdcapt1Spec> {
         MafiW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ca2p(&mut self) -> Ca2pW<Fecapt0Rdcapt1Spec> {
+    pub fn ca2p(&mut self) -> Ca2pW<'_, Fecapt0Rdcapt1Spec> {
         Ca2pW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdif(&mut self) -> PdifW<Fecapt0Rdcapt1Spec> {
+    pub fn pdif(&mut self) -> PdifW<'_, Fecapt0Rdcapt1Spec> {
         PdifW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fife(&mut self) -> FifeW<Fecapt0Rdcapt1Spec> {
+    pub fn fife(&mut self) -> FifeW<'_, Fecapt0Rdcapt1Spec> {
         FifeW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stim(&mut self) -> StimW<Fecapt0Rdcapt1Spec> {
+    pub fn stim(&mut self) -> StimW<'_, Fecapt0Rdcapt1Spec> {
         StimW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lqie(&mut self) -> LqieW<Fecapt0Rdcapt1Spec> {
+    pub fn lqie(&mut self) -> LqieW<'_, Fecapt0Rdcapt1Spec> {
         LqieW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sofd(&mut self) -> SofdW<Fecapt0Rdcapt1Spec> {
+    pub fn sofd(&mut self) -> SofdW<'_, Fecapt0Rdcapt1Spec> {
         SofdW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bex0(&mut self) -> C1bex0W<Fecapt0Rdcapt1Spec> {
+    pub fn c1bex0(&mut self) -> C1bex0W<'_, Fecapt0Rdcapt1Spec> {
         C1bex0W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bex1(&mut self) -> C1bex1W<Fecapt0Rdcapt1Spec> {
+    pub fn c1bex1(&mut self) -> C1bex1W<'_, Fecapt0Rdcapt1Spec> {
         C1bex1W::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bex2(&mut self) -> C1bex2W<Fecapt0Rdcapt1Spec> {
+    pub fn c1bex2(&mut self) -> C1bex2W<'_, Fecapt0Rdcapt1Spec> {
         C1bex2W::new(self, 11)
     }
     #[doc = "Bits 16:28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Fecapt0Rdcapt1Spec> {
+    pub fn val(&mut self) -> ValW<'_, Fecapt0Rdcapt1Spec> {
         ValW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fecapt0_rdcapt1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fecapt0_rdcapt1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Fecapt0Rdcapt1Spec;
 impl crate::RegisterSpec for Fecapt0Rdcapt1Spec {
     type Ux = u32;
@@ -497,10 +484,6 @@ impl crate::RegisterSpec for Fecapt0Rdcapt1Spec {
 #[doc = "`write(|w| ..)` method takes [`fecapt0_rdcapt1::W`](W) writer structure"]
 impl crate::Writable for Fecapt0Rdcapt1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FECAPT0_RDCAPT1 to value 0"]
-impl crate::Resettable for Fecapt0Rdcapt1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Fecapt0Rdcapt1Spec {}

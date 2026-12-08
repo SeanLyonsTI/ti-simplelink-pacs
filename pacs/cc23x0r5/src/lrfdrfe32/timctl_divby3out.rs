@@ -386,7 +386,7 @@ impl R {
         CptsrcR::new(((self.bits >> 24) & 0x3f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timctl_divby3out::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timctl_divby3out::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TimctlDivby3outSpec;
 impl crate::RegisterSpec for TimctlDivby3outSpec {
     type Ux = u32;
@@ -394,6 +394,4 @@ impl crate::RegisterSpec for TimctlDivby3outSpec {
 #[doc = "`read()` method returns [`timctl_divby3out::R`](R) reader structure"]
 impl crate::Readable for TimctlDivby3outSpec {}
 #[doc = "`reset()` method sets TIMCTL_DIVBY3OUT to value 0"]
-impl crate::Resettable for TimctlDivby3outSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TimctlDivby3outSpec {}

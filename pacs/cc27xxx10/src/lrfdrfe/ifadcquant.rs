@@ -500,48 +500,41 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn quantthr(&mut self) -> QuantthrW<IfadcquantSpec> {
+    pub fn quantthr(&mut self) -> QuantthrW<'_, IfadcquantSpec> {
         QuantthrW::new(self, 0)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn autocal(&mut self) -> AutocalW<IfadcquantSpec> {
+    pub fn autocal(&mut self) -> AutocalW<'_, IfadcquantSpec> {
         AutocalW::new(self, 3)
     }
     #[doc = "Bits 4:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbgcalmi(&mut self) -> DbgcalmiW<IfadcquantSpec> {
+    pub fn dbgcalmi(&mut self) -> DbgcalmiW<'_, IfadcquantSpec> {
         DbgcalmiW::new(self, 4)
     }
     #[doc = "Bits 6:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbgcalmq(&mut self) -> DbgcalmqW<IfadcquantSpec> {
+    pub fn dbgcalmq(&mut self) -> DbgcalmqW<'_, IfadcquantSpec> {
         DbgcalmqW::new(self, 6)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbgcalleg(&mut self) -> DbgcallegW<IfadcquantSpec> {
+    pub fn dbgcalleg(&mut self) -> DbgcallegW<'_, IfadcquantSpec> {
         DbgcallegW::new(self, 8)
     }
     #[doc = "Bits 9:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbgcalvalin(&mut self) -> DbgcalvalinW<IfadcquantSpec> {
+    pub fn dbgcalvalin(&mut self) -> DbgcalvalinW<'_, IfadcquantSpec> {
         DbgcalvalinW::new(self, 9)
     }
     #[doc = "Bits 14:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkdlytrim(&mut self) -> ClkdlytrimW<IfadcquantSpec> {
+    pub fn clkdlytrim(&mut self) -> ClkdlytrimW<'_, IfadcquantSpec> {
         ClkdlytrimW::new(self, 14)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadcquant::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadcquant::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadcquant::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadcquant::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfadcquantSpec;
 impl crate::RegisterSpec for IfadcquantSpec {
     type Ux = u32;
@@ -551,10 +544,6 @@ impl crate::Readable for IfadcquantSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifadcquant::W`](W) writer structure"]
 impl crate::Writable for IfadcquantSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADCQUANT to value 0"]
-impl crate::Resettable for IfadcquantSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfadcquantSpec {}

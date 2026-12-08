@@ -9,7 +9,7 @@ impl R {
         ValR::new(self.bits)
     }
 }
-#[doc = "Cache Miss Counter\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cntmiss::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Cache Miss Counter\n\nYou can [`read`](crate::Reg::read) this register and get [`cntmiss::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CntmissSpec;
 impl crate::RegisterSpec for CntmissSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for CntmissSpec {
 #[doc = "`read()` method returns [`cntmiss::R`](R) reader structure"]
 impl crate::Readable for CntmissSpec {}
 #[doc = "`reset()` method sets CNTMISS to value 0"]
-impl crate::Resettable for CntmissSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CntmissSpec {}

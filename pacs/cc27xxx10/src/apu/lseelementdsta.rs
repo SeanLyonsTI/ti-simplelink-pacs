@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<LseelementdstaSpec> {
+    pub fn val(&mut self) -> ValW<'_, LseelementdstaSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lseelementdsta::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lseelementdsta::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lseelementdsta::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lseelementdsta::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LseelementdstaSpec;
 impl crate::RegisterSpec for LseelementdstaSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for LseelementdstaSpec {}
 #[doc = "`write(|w| ..)` method takes [`lseelementdsta::W`](W) writer structure"]
 impl crate::Writable for LseelementdstaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LSEELEMENTDSTA to value 0"]
-impl crate::Resettable for LseelementdstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LseelementdstaSpec {}

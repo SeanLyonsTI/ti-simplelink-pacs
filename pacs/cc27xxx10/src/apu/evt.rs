@@ -207,7 +207,7 @@ impl R {
         LsepushfinishR::new(((self.bits >> 4) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evt::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evt::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EvtSpec;
 impl crate::RegisterSpec for EvtSpec {
     type Ux = u32;
@@ -215,6 +215,4 @@ impl crate::RegisterSpec for EvtSpec {
 #[doc = "`read()` method returns [`evt::R`](R) reader structure"]
 impl crate::Readable for EvtSpec {}
 #[doc = "`reset()` method sets EVT to value 0"]
-impl crate::Resettable for EvtSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EvtSpec {}

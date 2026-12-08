@@ -551,42 +551,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mux(&mut self) -> MuxW<AtstrefSpec> {
+    pub fn mux(&mut self) -> MuxW<'_, AtstrefSpec> {
         MuxW::new(self, 0)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn output2(&mut self) -> Output2W<AtstrefSpec> {
+    pub fn output2(&mut self) -> Output2W<'_, AtstrefSpec> {
         Output2W::new(self, 23)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn output1(&mut self) -> Output1W<AtstrefSpec> {
+    pub fn output1(&mut self) -> Output1W<'_, AtstrefSpec> {
         Output1W::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bias(&mut self) -> BiasW<AtstrefSpec> {
+    pub fn bias(&mut self) -> BiasW<'_, AtstrefSpec> {
         BiasW::new(self, 25)
     }
     #[doc = "Bits 26:30 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ireftrim(&mut self) -> IreftrimW<AtstrefSpec> {
+    pub fn ireftrim(&mut self) -> IreftrimW<'_, AtstrefSpec> {
         IreftrimW::new(self, 26)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vrefbpdis(&mut self) -> VrefbpdisW<AtstrefSpec> {
+    pub fn vrefbpdis(&mut self) -> VrefbpdisW<'_, AtstrefSpec> {
         VrefbpdisW::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`atstref::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`atstref::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`atstref::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`atstref::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AtstrefSpec;
 impl crate::RegisterSpec for AtstrefSpec {
     type Ux = u32;
@@ -596,10 +590,6 @@ impl crate::Readable for AtstrefSpec {}
 #[doc = "`write(|w| ..)` method takes [`atstref::W`](W) writer structure"]
 impl crate::Writable for AtstrefSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ATSTREF to value 0"]
-impl crate::Resettable for AtstrefSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AtstrefSpec {}

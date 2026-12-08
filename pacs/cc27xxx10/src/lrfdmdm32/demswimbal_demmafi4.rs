@@ -202,24 +202,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn termval(&mut self) -> TermvalW<DemswimbalDemmafi4Spec> {
+    pub fn termval(&mut self) -> TermvalW<'_, DemswimbalDemmafi4Spec> {
         TermvalW::new(self, 0)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn imbala(&mut self) -> ImbalaW<DemswimbalDemmafi4Spec> {
+    pub fn imbala(&mut self) -> ImbalaW<'_, DemswimbalDemmafi4Spec> {
         ImbalaW::new(self, 16)
     }
     #[doc = "Bits 24:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn imbalb(&mut self) -> ImbalbW<DemswimbalDemmafi4Spec> {
+    pub fn imbalb(&mut self) -> ImbalbW<'_, DemswimbalDemmafi4Spec> {
         ImbalbW::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demswimbal_demmafi4::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demswimbal_demmafi4::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demswimbal_demmafi4::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demswimbal_demmafi4::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DemswimbalDemmafi4Spec;
 impl crate::RegisterSpec for DemswimbalDemmafi4Spec {
     type Ux = u32;
@@ -229,10 +226,6 @@ impl crate::Readable for DemswimbalDemmafi4Spec {}
 #[doc = "`write(|w| ..)` method takes [`demswimbal_demmafi4::W`](W) writer structure"]
 impl crate::Writable for DemswimbalDemmafi4Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMSWIMBAL_DEMMAFI4 to value 0"]
-impl crate::Resettable for DemswimbalDemmafi4Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DemswimbalDemmafi4Spec {}

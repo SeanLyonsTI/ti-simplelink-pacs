@@ -143,7 +143,7 @@ impl R {
         EngrsizeR::new(((self.bits >> 16) & 0xff) as u8)
     }
 }
-#[doc = "Bank Info1 Register for bank 1. Read only register detailing information about Non-Main, Trim, and Engr region sizes in the bank.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bank1info1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Bank Info1 Register for bank 1. Read only register detailing information about Non-Main, Trim, and Engr region sizes in the bank.\n\nYou can [`read`](crate::Reg::read) this register and get [`bank1info1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Bank1info1Spec;
 impl crate::RegisterSpec for Bank1info1Spec {
     type Ux = u32;

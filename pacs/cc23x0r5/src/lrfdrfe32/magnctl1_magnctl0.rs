@@ -565,42 +565,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn magnctl0_per(&mut self) -> Magnctl0PerW<Magnctl1Magnctl0Spec> {
+    pub fn magnctl0_per(&mut self) -> Magnctl0PerW<'_, Magnctl1Magnctl0Spec> {
         Magnctl0PerW::new(self, 0)
     }
     #[doc = "Bits 8:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn magnctl0_scl(&mut self) -> Magnctl0SclW<Magnctl1Magnctl0Spec> {
+    pub fn magnctl0_scl(&mut self) -> Magnctl0SclW<'_, Magnctl1Magnctl0Spec> {
         Magnctl0SclW::new(self, 8)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn magnctl0_permode(&mut self) -> Magnctl0PermodeW<Magnctl1Magnctl0Spec> {
+    pub fn magnctl0_permode(&mut self) -> Magnctl0PermodeW<'_, Magnctl1Magnctl0Spec> {
         Magnctl0PermodeW::new(self, 12)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn magnctl1_per(&mut self) -> Magnctl1PerW<Magnctl1Magnctl0Spec> {
+    pub fn magnctl1_per(&mut self) -> Magnctl1PerW<'_, Magnctl1Magnctl0Spec> {
         Magnctl1PerW::new(self, 16)
     }
     #[doc = "Bits 24:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn magnctl1_scl(&mut self) -> Magnctl1SclW<Magnctl1Magnctl0Spec> {
+    pub fn magnctl1_scl(&mut self) -> Magnctl1SclW<'_, Magnctl1Magnctl0Spec> {
         Magnctl1SclW::new(self, 24)
     }
     #[doc = "Bit 28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn magnctl1_permode(&mut self) -> Magnctl1PermodeW<Magnctl1Magnctl0Spec> {
+    pub fn magnctl1_permode(&mut self) -> Magnctl1PermodeW<'_, Magnctl1Magnctl0Spec> {
         Magnctl1PermodeW::new(self, 28)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`magnctl1_magnctl0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`magnctl1_magnctl0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`magnctl1_magnctl0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`magnctl1_magnctl0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Magnctl1Magnctl0Spec;
 impl crate::RegisterSpec for Magnctl1Magnctl0Spec {
     type Ux = u32;
@@ -610,10 +604,6 @@ impl crate::Readable for Magnctl1Magnctl0Spec {}
 #[doc = "`write(|w| ..)` method takes [`magnctl1_magnctl0::W`](W) writer structure"]
 impl crate::Writable for Magnctl1Magnctl0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MAGNCTL1_MAGNCTL0 to value 0"]
-impl crate::Resettable for Magnctl1Magnctl0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Magnctl1Magnctl0Spec {}

@@ -16,7 +16,7 @@ impl R {
         IntR::new(((self.bits >> 8) & 7) as u8)
     }
 }
-#[doc = "Last Measured Battery Voltage This register should be read when BATUPD.STA = 1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Last Measured Battery Voltage This register should be read when BATUPD.STA = 1\n\nYou can [`read`](crate::Reg::read) this register and get [`bat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BatSpec;
 impl crate::RegisterSpec for BatSpec {
     type Ux = u32;
@@ -24,6 +24,4 @@ impl crate::RegisterSpec for BatSpec {
 #[doc = "`read()` method returns [`bat::R`](R) reader structure"]
 impl crate::Readable for BatSpec {}
 #[doc = "`reset()` method sets BAT to value 0"]
-impl crate::Resettable for BatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for BatSpec {}

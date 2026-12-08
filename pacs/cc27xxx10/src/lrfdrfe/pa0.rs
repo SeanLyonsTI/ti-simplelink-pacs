@@ -564,60 +564,51 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<Pa0Spec> {
+    pub fn en(&mut self) -> EnW<'_, Pa0Spec> {
         EnW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ramp(&mut self) -> RampW<Pa0Spec> {
+    pub fn ramp(&mut self) -> RampW<'_, Pa0Spec> {
         RampW::new(self, 1)
     }
     #[doc = "Bits 2:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare2(&mut self) -> Spare2W<Pa0Spec> {
+    pub fn spare2(&mut self) -> Spare2W<'_, Pa0Spec> {
         Spare2W::new(self, 2)
     }
     #[doc = "Bits 4:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rc(&mut self) -> RcW<Pa0Spec> {
+    pub fn rc(&mut self) -> RcW<'_, Pa0Spec> {
         RcW::new(self, 4)
     }
     #[doc = "Bits 6:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vcadjfrst(&mut self) -> VcadjfrstW<Pa0Spec> {
+    pub fn vcadjfrst(&mut self) -> VcadjfrstW<'_, Pa0Spec> {
         VcadjfrstW::new(self, 6)
     }
     #[doc = "Bits 9:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vcadjscnd(&mut self) -> VcadjscndW<Pa0Spec> {
+    pub fn vcadjscnd(&mut self) -> VcadjscndW<'_, Pa0Spec> {
         VcadjscndW::new(self, 9)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa20dbmesdctl(&mut self) -> Pa20dbmesdctlW<Pa0Spec> {
+    pub fn pa20dbmesdctl(&mut self) -> Pa20dbmesdctlW<'_, Pa0Spec> {
         Pa20dbmesdctlW::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn biassel(&mut self) -> BiasselW<Pa0Spec> {
+    pub fn biassel(&mut self) -> BiasselW<'_, Pa0Spec> {
         BiasselW::new(self, 13)
     }
     #[doc = "Bits 14:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare14(&mut self) -> Spare14W<Pa0Spec> {
+    pub fn spare14(&mut self) -> Spare14W<'_, Pa0Spec> {
         Spare14W::new(self, 14)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pa0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pa0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pa0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pa0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pa0Spec;
 impl crate::RegisterSpec for Pa0Spec {
     type Ux = u32;
@@ -627,10 +618,6 @@ impl crate::Readable for Pa0Spec {}
 #[doc = "`write(|w| ..)` method takes [`pa0::W`](W) writer structure"]
 impl crate::Writable for Pa0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PA0 to value 0"]
-impl crate::Resettable for Pa0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pa0Spec {}

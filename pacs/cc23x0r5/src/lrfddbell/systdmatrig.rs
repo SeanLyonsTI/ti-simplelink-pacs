@@ -127,30 +127,26 @@ where
 impl W {
     #[doc = "Bit 0 - Trigger a capture event on systimer event 0 from the radio"]
     #[inline(always)]
-    #[must_use]
-    pub fn syst0(&mut self) -> Syst0W<SystdmatrigSpec> {
+    pub fn syst0(&mut self) -> Syst0W<'_, SystdmatrigSpec> {
         Syst0W::new(self, 0)
     }
     #[doc = "Bit 1 - Trigger a capture event on systimer event 0 from the radio"]
     #[inline(always)]
-    #[must_use]
-    pub fn syst1(&mut self) -> Syst1W<SystdmatrigSpec> {
+    pub fn syst1(&mut self) -> Syst1W<'_, SystdmatrigSpec> {
         Syst1W::new(self, 1)
     }
     #[doc = "Bit 2 - Trigger a capture event on systimer event 0 from the radio"]
     #[inline(always)]
-    #[must_use]
-    pub fn syst2(&mut self) -> Syst2W<SystdmatrigSpec> {
+    pub fn syst2(&mut self) -> Syst2W<'_, SystdmatrigSpec> {
         Syst2W::new(self, 2)
     }
     #[doc = "Bit 3 - Trigger a DMA request from the Radio"]
     #[inline(always)]
-    #[must_use]
-    pub fn dma(&mut self) -> DmaW<SystdmatrigSpec> {
+    pub fn dma(&mut self) -> DmaW<'_, SystdmatrigSpec> {
         DmaW::new(self, 3)
     }
 }
-#[doc = "System DMA Trigger Manual triggering of systimer capture event or DMA trigger This comes on top of any HW driven sources configured in SYSTIMOEV\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`systdmatrig::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "System DMA Trigger Manual triggering of systimer capture event or DMA trigger This comes on top of any HW driven sources configured in SYSTIMOEV\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`systdmatrig::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SystdmatrigSpec;
 impl crate::RegisterSpec for SystdmatrigSpec {
     type Ux = u32;
@@ -158,10 +154,6 @@ impl crate::RegisterSpec for SystdmatrigSpec {
 #[doc = "`write(|w| ..)` method takes [`systdmatrig::W`](W) writer structure"]
 impl crate::Writable for SystdmatrigSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SYSTDMATRIG to value 0"]
-impl crate::Resettable for SystdmatrigSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SystdmatrigSpec {}

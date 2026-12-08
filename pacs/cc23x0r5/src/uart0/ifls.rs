@@ -163,18 +163,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Transmit interrupt FIFO level select: This field sets the trigger points for the transmit interrupt. Values 0b101-0b111 are reserved."]
     #[inline(always)]
-    #[must_use]
-    pub fn txsel(&mut self) -> TxselW<IflsSpec> {
+    pub fn txsel(&mut self) -> TxselW<'_, IflsSpec> {
         TxselW::new(self, 0)
     }
     #[doc = "Bits 3:5 - Receive interrupt FIFO level select: This field sets the trigger points for the receive interrupt. Values 0b101-0b111 are reserved."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxsel(&mut self) -> RxselW<IflsSpec> {
+    pub fn rxsel(&mut self) -> RxselW<'_, IflsSpec> {
         RxselW::new(self, 3)
     }
 }
-#[doc = "Interrupt FIFO Level Select\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifls::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifls::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt FIFO Level Select\n\nYou can [`read`](crate::Reg::read) this register and get [`ifls::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifls::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IflsSpec;
 impl crate::RegisterSpec for IflsSpec {
     type Ux = u32;
@@ -184,8 +182,6 @@ impl crate::Readable for IflsSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifls::W`](W) writer structure"]
 impl crate::Writable for IflsSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFLS to value 0x12"]
 impl crate::Resettable for IflsSpec {

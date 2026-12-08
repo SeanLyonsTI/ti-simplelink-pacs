@@ -471,54 +471,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - MCAN Interrupt Line 0 mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn intl0(&mut self) -> Intl0W<Imask1Spec> {
+    pub fn intl0(&mut self) -> Intl0W<'_, Imask1Spec> {
         Intl0W::new(self, 0)
     }
     #[doc = "Bit 1 - MCAN Interrupt Line1 mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn intl1(&mut self) -> Intl1W<Imask1Spec> {
+    pub fn intl1(&mut self) -> Intl1W<'_, Imask1Spec> {
         Intl1W::new(self, 1)
     }
     #[doc = "Bit 2 - Message RAM SEC interrupt mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn sec(&mut self) -> SecW<Imask1Spec> {
+    pub fn sec(&mut self) -> SecW<'_, Imask1Spec> {
         SecW::new(self, 2)
     }
     #[doc = "Bit 3 - Message RAM DED interrupt mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn ded(&mut self) -> DedW<Imask1Spec> {
+    pub fn ded(&mut self) -> DedW<'_, Imask1Spec> {
         DedW::new(self, 3)
     }
     #[doc = "Bit 4 - External Timestamp Counter Overflow interrupt mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn ext_ts_or_wake(&mut self) -> ExtTsOrWakeW<Imask1Spec> {
+    pub fn ext_ts_or_wake(&mut self) -> ExtTsOrWakeW<'_, Imask1Spec> {
         ExtTsOrWakeW::new(self, 4)
     }
     #[doc = "Bit 5 - Filter event 2 interrupt mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn fe2(&mut self) -> Fe2W<Imask1Spec> {
+    pub fn fe2(&mut self) -> Fe2W<'_, Imask1Spec> {
         Fe2W::new(self, 5)
     }
     #[doc = "Bit 6 - DMA DONE channel 0 interrupt mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_done0(&mut self) -> DmaDone0W<Imask1Spec> {
+    pub fn dma_done0(&mut self) -> DmaDone0W<'_, Imask1Spec> {
         DmaDone0W::new(self, 6)
     }
     #[doc = "Bit 7 - DMA DONE channel 1 interrupt mask for MIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_done1(&mut self) -> DmaDone1W<Imask1Spec> {
+    pub fn dma_done1(&mut self) -> DmaDone1W<'_, Imask1Spec> {
         DmaDone1W::new(self, 7)
     }
 }
-#[doc = "Interrupt Mask. If a bit is set, then corresponding interrupt is un-masked. Un-masking the interrupt causes the raw interrupt to be visible in IIDX, as well as MIS.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Mask. If a bit is set, then corresponding interrupt is un-masked. Un-masking the interrupt causes the raw interrupt to be visible in IIDX, as well as MIS.\n\nYou can [`read`](crate::Reg::read) this register and get [`imask1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Imask1Spec;
 impl crate::RegisterSpec for Imask1Spec {
     type Ux = u32;
@@ -528,10 +520,6 @@ impl crate::Readable for Imask1Spec {}
 #[doc = "`write(|w| ..)` method takes [`imask1::W`](W) writer structure"]
 impl crate::Writable for Imask1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK1 to value 0"]
-impl crate::Resettable for Imask1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Imask1Spec {}

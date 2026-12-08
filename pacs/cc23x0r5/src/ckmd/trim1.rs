@@ -88,60 +88,51 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfosc_cap(&mut self) -> LfoscCapW<Trim1Spec> {
+    pub fn lfosc_cap(&mut self) -> LfoscCapW<'_, Trim1Spec> {
         LfoscCapW::new(self, 0)
     }
     #[doc = "Bits 8:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn nabias_res(&mut self) -> NabiasResW<Trim1Spec> {
+    pub fn nabias_res(&mut self) -> NabiasResW<'_, Trim1Spec> {
         NabiasResW::new(self, 8)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn nabias_lfosc(&mut self) -> NabiasLfoscW<Trim1Spec> {
+    pub fn nabias_lfosc(&mut self) -> NabiasLfoscW<'_, Trim1Spec> {
         NabiasLfoscW::new(self, 15)
     }
     #[doc = "Bits 16:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfdly(&mut self) -> LfdlyW<Trim1Spec> {
+    pub fn lfdly(&mut self) -> LfdlyW<'_, Trim1Spec> {
         LfdlyW::new(self, 16)
     }
     #[doc = "Bits 20:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldofb(&mut self) -> LdofbW<Trim1Spec> {
+    pub fn ldofb(&mut self) -> LdofbW<'_, Trim1Spec> {
         LdofbW::new(self, 20)
     }
     #[doc = "Bits 24:26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldobw(&mut self) -> LdobwW<Trim1Spec> {
+    pub fn ldobw(&mut self) -> LdobwW<'_, Trim1Spec> {
         LdobwW::new(self, 24)
     }
     #[doc = "Bit 27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn nabias_udigldo(&mut self) -> NabiasUdigldoW<Trim1Spec> {
+    pub fn nabias_udigldo(&mut self) -> NabiasUdigldoW<'_, Trim1Spec> {
         NabiasUdigldoW::new(self, 27)
     }
     #[doc = "Bits 28:29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn peakibias(&mut self) -> PeakibiasW<Trim1Spec> {
+    pub fn peakibias(&mut self) -> PeakibiasW<'_, Trim1Spec> {
         PeakibiasW::new(self, 28)
     }
     #[doc = "Bits 30:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hfxtslicer(&mut self) -> HfxtslicerW<Trim1Spec> {
+    pub fn hfxtslicer(&mut self) -> HfxtslicerW<'_, Trim1Spec> {
         HfxtslicerW::new(self, 30)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trim1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trim1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`trim1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`trim1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Trim1Spec;
 impl crate::RegisterSpec for Trim1Spec {
     type Ux = u32;
@@ -151,8 +142,6 @@ impl crate::Readable for Trim1Spec {}
 #[doc = "`write(|w| ..)` method takes [`trim1::W`](W) writer structure"]
 impl crate::Writable for Trim1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TRIM1 to value 0x006f_94d6"]
 impl crate::Resettable for Trim1Spec {

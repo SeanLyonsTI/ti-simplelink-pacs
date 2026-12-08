@@ -226,7 +226,7 @@ impl R {
         Trp31R::new(((self.bits >> 31) & 1) != 0)
     }
 }
-#[doc = "MCAN Tx Buffer Request Pending\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txbrp::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Tx Buffer Request Pending\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txbrp::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxbrpSpec;
 impl crate::RegisterSpec for McanTxbrpSpec {
     type Ux = u32;
@@ -234,6 +234,4 @@ impl crate::RegisterSpec for McanTxbrpSpec {
 #[doc = "`read()` method returns [`mcan_txbrp::R`](R) reader structure"]
 impl crate::Readable for McanTxbrpSpec {}
 #[doc = "`reset()` method sets MCAN_TXBRP to value 0"]
-impl crate::Resettable for McanTxbrpSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxbrpSpec {}

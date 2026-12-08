@@ -143,18 +143,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - This field selects WCLK/BCLK source for I2S."]
     #[inline(always)]
-    #[must_use]
-    pub fn wbclksrc(&mut self) -> WbclksrcW<WclksrcSpec> {
+    pub fn wbclksrc(&mut self) -> WbclksrcW<'_, WclksrcSpec> {
         WbclksrcW::new(self, 0)
     }
     #[doc = "Bit 2 - This field Inverts WCLK source (pad or internal)."]
     #[inline(always)]
-    #[must_use]
-    pub fn wclkinv(&mut self) -> WclkinvW<WclksrcSpec> {
+    pub fn wclkinv(&mut self) -> WclkinvW<'_, WclksrcSpec> {
         WclkinvW::new(self, 2)
     }
 }
-#[doc = "This register configures the WCLK Source\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wclksrc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`wclksrc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register configures the WCLK Source\n\nYou can [`read`](crate::Reg::read) this register and get [`wclksrc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`wclksrc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct WclksrcSpec;
 impl crate::RegisterSpec for WclksrcSpec {
     type Ux = u32;
@@ -164,10 +162,6 @@ impl crate::Readable for WclksrcSpec {}
 #[doc = "`write(|w| ..)` method takes [`wclksrc::W`](W) writer structure"]
 impl crate::Writable for WclksrcSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets WCLKSRC to value 0"]
-impl crate::Resettable for WclksrcSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for WclksrcSpec {}

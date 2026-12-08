@@ -248,7 +248,7 @@ impl R {
         OvflR::new(((self.bits >> 5) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mdmfsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mdmfsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MdmfstaSpec;
 impl crate::RegisterSpec for MdmfstaSpec {
     type Ux = u32;
@@ -256,6 +256,4 @@ impl crate::RegisterSpec for MdmfstaSpec {
 #[doc = "`read()` method returns [`mdmfsta::R`](R) reader structure"]
 impl crate::Readable for MdmfstaSpec {}
 #[doc = "`reset()` method sets MDMFSTA to value 0"]
-impl crate::Resettable for MdmfstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MdmfstaSpec {}

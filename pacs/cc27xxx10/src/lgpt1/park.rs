@@ -446,48 +446,41 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Park Control."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<ParkSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, ParkSpec> {
         CtlW::new(self, 0)
     }
     #[doc = "Bit 2 - IO Park State 0 Park state for IO output 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn iops0(&mut self) -> Iops0W<ParkSpec> {
+    pub fn iops0(&mut self) -> Iops0W<'_, ParkSpec> {
         Iops0W::new(self, 2)
     }
     #[doc = "Bit 3 - IO Complementary Park State 0 Park state for IO Complementary output 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn iocps0(&mut self) -> Iocps0W<ParkSpec> {
+    pub fn iocps0(&mut self) -> Iocps0W<'_, ParkSpec> {
         Iocps0W::new(self, 3)
     }
     #[doc = "Bit 4 - IO Park State 1 Park state for IO output 1."]
     #[inline(always)]
-    #[must_use]
-    pub fn iops1(&mut self) -> Iops1W<ParkSpec> {
+    pub fn iops1(&mut self) -> Iops1W<'_, ParkSpec> {
         Iops1W::new(self, 4)
     }
     #[doc = "Bit 5 - IO Complementary Park State 1 Park state for IO Complementary output 1."]
     #[inline(always)]
-    #[must_use]
-    pub fn iocps1(&mut self) -> Iocps1W<ParkSpec> {
+    pub fn iocps1(&mut self) -> Iocps1W<'_, ParkSpec> {
         Iocps1W::new(self, 5)
     }
     #[doc = "Bit 6 - IO Park State 2 Park state for IO output 2."]
     #[inline(always)]
-    #[must_use]
-    pub fn iops2(&mut self) -> Iops2W<ParkSpec> {
+    pub fn iops2(&mut self) -> Iops2W<'_, ParkSpec> {
         Iops2W::new(self, 6)
     }
     #[doc = "Bit 7 - IO Complementary Park State 2 Park state for IO Complementary output 2."]
     #[inline(always)]
-    #[must_use]
-    pub fn iocps2(&mut self) -> Iocps2W<ParkSpec> {
+    pub fn iocps2(&mut self) -> Iocps2W<'_, ParkSpec> {
         Iocps2W::new(self, 7)
     }
 }
-#[doc = "Park This register configures how the outputs should be set in Park mode. Park mode is either entered by debug halt or fault. Park mode is activated when the counter stops. Park mode is inactive when the counter starts. When park mode is active all outputs are set to their predefined states. For IO output signals which have enabled dead band, a dead band insertion will be done before switching to the predefined state.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`park::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`park::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Park This register configures how the outputs should be set in Park mode. Park mode is either entered by debug halt or fault. Park mode is activated when the counter stops. Park mode is inactive when the counter starts. When park mode is active all outputs are set to their predefined states. For IO output signals which have enabled dead band, a dead band insertion will be done before switching to the predefined state.\n\nYou can [`read`](crate::Reg::read) this register and get [`park::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`park::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ParkSpec;
 impl crate::RegisterSpec for ParkSpec {
     type Ux = u32;
@@ -497,10 +490,6 @@ impl crate::Readable for ParkSpec {}
 #[doc = "`write(|w| ..)` method takes [`park::W`](W) writer structure"]
 impl crate::Writable for ParkSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PARK to value 0"]
-impl crate::Resettable for ParkSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ParkSpec {}

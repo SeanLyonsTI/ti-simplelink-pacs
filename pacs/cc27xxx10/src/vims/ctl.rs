@@ -123,18 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Swaps the logical to physical bank mapping. This bit has no effect if CTL.SPLMODE is 0 and is writable ony when CTL.SWAPLOCK is 0"]
     #[inline(always)]
-    #[must_use]
-    pub fn swap(&mut self) -> SwapW<CtlSpec> {
+    pub fn swap(&mut self) -> SwapW<'_, CtlSpec> {
         SwapW::new(self, 0)
     }
     #[doc = "Bit 31 - Swap Lock. If set, CTL.SWAP bit is blocked for writing. This bit is sticky 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn swaplock(&mut self) -> SwaplockW<CtlSpec> {
+    pub fn swaplock(&mut self) -> SwaplockW<'_, CtlSpec> {
         SwaplockW::new(self, 31)
     }
 }
-#[doc = "Control Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CtlSpec;
 impl crate::RegisterSpec for CtlSpec {
     type Ux = u32;
@@ -144,10 +142,6 @@ impl crate::Readable for CtlSpec {}
 #[doc = "`write(|w| ..)` method takes [`ctl::W`](W) writer structure"]
 impl crate::Writable for CtlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL to value 0"]
-impl crate::Resettable for CtlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CtlSpec {}

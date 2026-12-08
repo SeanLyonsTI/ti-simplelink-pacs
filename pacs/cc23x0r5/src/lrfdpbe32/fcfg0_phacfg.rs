@@ -491,54 +491,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode0(&mut self) -> Mode0W<Fcfg0PhacfgSpec> {
+    pub fn mode0(&mut self) -> Mode0W<'_, Fcfg0PhacfgSpec> {
         Mode0W::new(self, 0)
     }
     #[doc = "Bits 1:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode1(&mut self) -> Mode1W<Fcfg0PhacfgSpec> {
+    pub fn mode1(&mut self) -> Mode1W<'_, Fcfg0PhacfgSpec> {
         Mode1W::new(self, 1)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxadeal(&mut self) -> RxadealW<Fcfg0PhacfgSpec> {
+    pub fn rxadeal(&mut self) -> RxadealW<'_, Fcfg0PhacfgSpec> {
         RxadealW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxacom(&mut self) -> RxacomW<Fcfg0PhacfgSpec> {
+    pub fn rxacom(&mut self) -> RxacomW<'_, Fcfg0PhacfgSpec> {
         RxacomW::new(self, 17)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txadeal(&mut self) -> TxadealW<Fcfg0PhacfgSpec> {
+    pub fn txadeal(&mut self) -> TxadealW<'_, Fcfg0PhacfgSpec> {
         TxadealW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txacom(&mut self) -> TxacomW<Fcfg0PhacfgSpec> {
+    pub fn txacom(&mut self) -> TxacomW<'_, Fcfg0PhacfgSpec> {
         TxacomW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxirqmet(&mut self) -> RxirqmetW<Fcfg0PhacfgSpec> {
+    pub fn rxirqmet(&mut self) -> RxirqmetW<'_, Fcfg0PhacfgSpec> {
         RxirqmetW::new(self, 22)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txirqmet(&mut self) -> TxirqmetW<Fcfg0PhacfgSpec> {
+    pub fn txirqmet(&mut self) -> TxirqmetW<'_, Fcfg0PhacfgSpec> {
         TxirqmetW::new(self, 23)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fcfg0_phacfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fcfg0_phacfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fcfg0_phacfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fcfg0_phacfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Fcfg0PhacfgSpec;
 impl crate::RegisterSpec for Fcfg0PhacfgSpec {
     type Ux = u32;
@@ -548,8 +540,6 @@ impl crate::Readable for Fcfg0PhacfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`fcfg0_phacfg::W`](W) writer structure"]
 impl crate::Writable for Fcfg0PhacfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FCFG0_PHACFG to value 0x0021_0000"]
 impl crate::Resettable for Fcfg0PhacfgSpec {

@@ -550,60 +550,51 @@ impl R {
 impl W {
     #[doc = "Bits 0:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bytes(&mut self) -> BytesW<TimctlTxfrbthrsSpec> {
+    pub fn bytes(&mut self) -> BytesW<'_, TimctlTxfrbthrsSpec> {
         BytesW::new(self, 0)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en0(&mut self) -> En0W<TimctlTxfrbthrsSpec> {
+    pub fn en0(&mut self) -> En0W<'_, TimctlTxfrbthrsSpec> {
         En0W::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn src0(&mut self) -> Src0W<TimctlTxfrbthrsSpec> {
+    pub fn src0(&mut self) -> Src0W<'_, TimctlTxfrbthrsSpec> {
         Src0W::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn encpt0(&mut self) -> Encpt0W<TimctlTxfrbthrsSpec> {
+    pub fn encpt0(&mut self) -> Encpt0W<'_, TimctlTxfrbthrsSpec> {
         Encpt0W::new(self, 18)
     }
     #[doc = "Bits 19:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cptsrc0(&mut self) -> Cptsrc0W<TimctlTxfrbthrsSpec> {
+    pub fn cptsrc0(&mut self) -> Cptsrc0W<'_, TimctlTxfrbthrsSpec> {
         Cptsrc0W::new(self, 19)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en1(&mut self) -> En1W<TimctlTxfrbthrsSpec> {
+    pub fn en1(&mut self) -> En1W<'_, TimctlTxfrbthrsSpec> {
         En1W::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn src1(&mut self) -> Src1W<TimctlTxfrbthrsSpec> {
+    pub fn src1(&mut self) -> Src1W<'_, TimctlTxfrbthrsSpec> {
         Src1W::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn encpt1(&mut self) -> Encpt1W<TimctlTxfrbthrsSpec> {
+    pub fn encpt1(&mut self) -> Encpt1W<'_, TimctlTxfrbthrsSpec> {
         Encpt1W::new(self, 26)
     }
     #[doc = "Bits 27:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cptsrc1(&mut self) -> Cptsrc1W<TimctlTxfrbthrsSpec> {
+    pub fn cptsrc1(&mut self) -> Cptsrc1W<'_, TimctlTxfrbthrsSpec> {
         Cptsrc1W::new(self, 27)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timctl_txfrbthrs::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`timctl_txfrbthrs::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timctl_txfrbthrs::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`timctl_txfrbthrs::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TimctlTxfrbthrsSpec;
 impl crate::RegisterSpec for TimctlTxfrbthrsSpec {
     type Ux = u32;
@@ -613,10 +604,6 @@ impl crate::Readable for TimctlTxfrbthrsSpec {}
 #[doc = "`write(|w| ..)` method takes [`timctl_txfrbthrs::W`](W) writer structure"]
 impl crate::Writable for TimctlTxfrbthrsSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TIMCTL_TXFRBTHRS to value 0"]
-impl crate::Resettable for TimctlTxfrbthrsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TimctlTxfrbthrsSpec {}

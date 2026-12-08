@@ -123,36 +123,31 @@ where
 impl W {
     #[doc = "Bit 0 - Mailbox 1 Free Interrupt Acknowledge"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1free(&mut self) -> Mb1freeW<AicackSpec> {
+    pub fn mb1free(&mut self) -> Mb1freeW<'_, AicackSpec> {
         Mb1freeW::new(self, 0)
     }
     #[doc = "Bit 1 - MailBox 1 Token Done Interrupt Acknowledge"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1done(&mut self) -> Mb1doneW<AicackSpec> {
+    pub fn mb1done(&mut self) -> Mb1doneW<'_, AicackSpec> {
         Mb1doneW::new(self, 1)
     }
     #[doc = "Bit 2 - MailBox 2 Free Interrupt Acknowledge"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2free(&mut self) -> Mb2freeW<AicackSpec> {
+    pub fn mb2free(&mut self) -> Mb2freeW<'_, AicackSpec> {
         Mb2freeW::new(self, 2)
     }
     #[doc = "Bit 3 - Mailbox 2 Done Interrupt Acknowledge"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2done(&mut self) -> Mb2doneW<AicackSpec> {
+    pub fn mb2done(&mut self) -> Mb2doneW<'_, AicackSpec> {
         Mb2doneW::new(self, 3)
     }
     #[doc = "Bit 4 - Mailbox Linkable Interrupt Acknowledge"]
     #[inline(always)]
-    #[must_use]
-    pub fn mblnkabl(&mut self) -> MblnkablW<AicackSpec> {
+    pub fn mblnkabl(&mut self) -> MblnkablW<'_, AicackSpec> {
         MblnkablW::new(self, 4)
     }
 }
-#[doc = "AIC Acknowledge Register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`aicack::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AIC Acknowledge Register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`aicack::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AicackSpec;
 impl crate::RegisterSpec for AicackSpec {
     type Ux = u32;
@@ -160,10 +155,6 @@ impl crate::RegisterSpec for AicackSpec {
 #[doc = "`write(|w| ..)` method takes [`aicack::W`](W) writer structure"]
 impl crate::Writable for AicackSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AICACK to value 0"]
-impl crate::Resettable for AicackSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AicackSpec {}

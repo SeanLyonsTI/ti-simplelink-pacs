@@ -99,30 +99,26 @@ where
 impl W {
     #[doc = "Bit 1 - Set only - Master Host can clear mbx_out_full bit in MBSTA by writing 1b here."]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1out(&mut self) -> Mb1outW<MbrstSpec> {
+    pub fn mb1out(&mut self) -> Mb1outW<'_, MbrstSpec> {
         Mb1outW::new(self, 1)
     }
     #[doc = "Bit 3 - Set only - Master Host can unlink mbx from current Host by writing 1b here."]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1unlnk(&mut self) -> Mb1unlnkW<MbrstSpec> {
+    pub fn mb1unlnk(&mut self) -> Mb1unlnkW<'_, MbrstSpec> {
         Mb1unlnkW::new(self, 3)
     }
     #[doc = "Bit 5 - Set only - Master Host can clear mbx_out_full bit in MBSTA by writing 1b here."]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2out(&mut self) -> Mb2outW<MbrstSpec> {
+    pub fn mb2out(&mut self) -> Mb2outW<'_, MbrstSpec> {
         Mb2outW::new(self, 5)
     }
     #[doc = "Bit 7 - Set only - Master Host can unlink mbx from current Host by writing 1b here."]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2ulnk(&mut self) -> Mb2ulnkW<MbrstSpec> {
+    pub fn mb2ulnk(&mut self) -> Mb2ulnkW<'_, MbrstSpec> {
         Mb2ulnkW::new(self, 7)
     }
 }
-#[doc = "Mailbox Reset Register. Only Master Host can write into this register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mbrst::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Mailbox Reset Register. Only Master Host can write into this register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mbrst::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MbrstSpec;
 impl crate::RegisterSpec for MbrstSpec {
     type Ux = u32;
@@ -130,10 +126,6 @@ impl crate::RegisterSpec for MbrstSpec {
 #[doc = "`write(|w| ..)` method takes [`mbrst::W`](W) writer structure"]
 impl crate::Writable for MbrstSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MBRST to value 0"]
-impl crate::Resettable for MbrstSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MbrstSpec {}

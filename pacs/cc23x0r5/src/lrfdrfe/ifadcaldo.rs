@@ -594,66 +594,56 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<IfadcaldoSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, IfadcaldoSpec> {
         CtlW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clamp(&mut self) -> ClampW<IfadcaldoSpec> {
+    pub fn clamp(&mut self) -> ClampW<'_, IfadcaldoSpec> {
         ClampW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bypass(&mut self) -> BypassW<IfadcaldoSpec> {
+    pub fn bypass(&mut self) -> BypassW<'_, IfadcaldoSpec> {
         BypassW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn itest(&mut self) -> ItestW<IfadcaldoSpec> {
+    pub fn itest(&mut self) -> ItestW<'_, IfadcaldoSpec> {
         ItestW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atesterramp(&mut self) -> AtesterrampW<IfadcaldoSpec> {
+    pub fn atesterramp(&mut self) -> AtesterrampW<'_, IfadcaldoSpec> {
         AtesterrampW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atstldofb(&mut self) -> AtstldofbW<IfadcaldoSpec> {
+    pub fn atstldofb(&mut self) -> AtstldofbW<'_, IfadcaldoSpec> {
         AtstldofbW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atestout(&mut self) -> AtestoutW<IfadcaldoSpec> {
+    pub fn atestout(&mut self) -> AtestoutW<'_, IfadcaldoSpec> {
         AtestoutW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dummy(&mut self) -> DummyW<IfadcaldoSpec> {
+    pub fn dummy(&mut self) -> DummyW<'_, IfadcaldoSpec> {
         DummyW::new(self, 7)
     }
     #[doc = "Bits 8:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trimout(&mut self) -> TrimoutW<IfadcaldoSpec> {
+    pub fn trimout(&mut self) -> TrimoutW<'_, IfadcaldoSpec> {
         TrimoutW::new(self, 8)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atestvssana(&mut self) -> AtestvssanaW<IfadcaldoSpec> {
+    pub fn atestvssana(&mut self) -> AtestvssanaW<'_, IfadcaldoSpec> {
         AtestvssanaW::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadcaldo::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadcaldo::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadcaldo::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadcaldo::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfadcaldoSpec;
 impl crate::RegisterSpec for IfadcaldoSpec {
     type Ux = u32;
@@ -663,10 +653,6 @@ impl crate::Readable for IfadcaldoSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifadcaldo::W`](W) writer structure"]
 impl crate::Writable for IfadcaldoSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADCALDO to value 0"]
-impl crate::Resettable for IfadcaldoSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfadcaldoSpec {}

@@ -149,7 +149,7 @@ impl R {
         StopBfR::new(((self.bits >> 9) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tdcstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TdcstatSpec;
 impl crate::RegisterSpec for TdcstatSpec {
     type Ux = u32;

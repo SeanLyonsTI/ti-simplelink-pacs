@@ -7,12 +7,11 @@ pub type ValueW<'a, REG> = crate::FieldWriter<'a, REG, 16, u16>;
 impl W {
     #[doc = "Bits 0:15 - Sets the running WCLK counter equal to the written value."]
     #[inline(always)]
-    #[must_use]
-    pub fn value(&mut self) -> ValueW<StmpwsetSpec> {
+    pub fn value(&mut self) -> ValueW<'_, StmpwsetSpec> {
         ValueW::new(self, 0)
     }
 }
-#[doc = "This register confiures WCLK counter set operation\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stmpwset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`stmpwset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register confiures WCLK counter set operation\n\nYou can [`read`](crate::Reg::read) this register and get [`stmpwset::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`stmpwset::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StmpwsetSpec;
 impl crate::RegisterSpec for StmpwsetSpec {
     type Ux = u32;
@@ -22,10 +21,6 @@ impl crate::Readable for StmpwsetSpec {}
 #[doc = "`write(|w| ..)` method takes [`stmpwset::W`](W) writer structure"]
 impl crate::Writable for StmpwsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets STMPWSET to value 0"]
-impl crate::Resettable for StmpwsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StmpwsetSpec {}

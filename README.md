@@ -46,16 +46,11 @@ and on your PATH. Install them by running the following:
 Install `rustup` (Rust's toolchain manager) from
 [Rust's Install Webpage](https://rust-lang.org/tools/install/).
 
-Install Rust (this version is compatible with our probe-rs version)
+The Rust version and the targets are pinned in `rust-toolchain.toml`.
+`rustup` installs them the first time you run `cargo` in this repo:
 
 ```bash
-rustup install 1.86
-```
-
-Set 1.86 as default if you have multiple Rust toolchains installed:
-
-```bash
-rustup default 1.86
+cargo --version
 ```
 
 Install other Rust deps using Cargo:

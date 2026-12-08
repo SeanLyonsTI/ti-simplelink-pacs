@@ -25,18 +25,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Fractional part, standard binary fractional encoding. 0x00: .0V ... 0x20: 1/8 = .125V 0x40: 1/4 = .25V 0x80: 1/2 = .5V ... 0xA0: 1/2 + 1/8 = .625V ... 0xFF: 1/2 + 1/4 + 1/8 + ... + 1/256 = 0.99V"]
     #[inline(always)]
-    #[must_use]
-    pub fn frac(&mut self) -> FracW<BattllSpec> {
+    pub fn frac(&mut self) -> FracW<'_, BattllSpec> {
         FracW::new(self, 0)
     }
     #[doc = "Bits 8:10 - Integer part: Total battery voltage = INT + FRAC (integer and fractional part) 0x0: Battery voltage = 0V + fractional part ... 0x3: Battery voltage = 3V + fractional part 0x4: Battery voltage = 4V + fractional part"]
     #[inline(always)]
-    #[must_use]
-    pub fn int(&mut self) -> IntW<BattllSpec> {
+    pub fn int(&mut self) -> IntW<'_, BattllSpec> {
         IntW::new(self, 8)
     }
 }
-#[doc = "Battery Lower Limit Total battery voltage = INT + FRAC It is a sum of integer and fractional parts\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`battll::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`battll::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Battery Lower Limit Total battery voltage = INT + FRAC It is a sum of integer and fractional parts\n\nYou can [`read`](crate::Reg::read) this register and get [`battll::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`battll::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BattllSpec;
 impl crate::RegisterSpec for BattllSpec {
     type Ux = u32;
@@ -46,10 +44,6 @@ impl crate::Readable for BattllSpec {}
 #[doc = "`write(|w| ..)` method takes [`battll::W`](W) writer structure"]
 impl crate::Writable for BattllSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets BATTLL to value 0"]
-impl crate::Resettable for BattllSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for BattllSpec {}

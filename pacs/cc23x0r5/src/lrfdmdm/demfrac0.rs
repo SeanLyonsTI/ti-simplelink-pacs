@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn p15c0(&mut self) -> P15c0W<Demfrac0Spec> {
+    pub fn p15c0(&mut self) -> P15c0W<'_, Demfrac0Spec> {
         P15c0W::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfrac0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfrac0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfrac0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfrac0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demfrac0Spec;
 impl crate::RegisterSpec for Demfrac0Spec {
     type Ux = u32;
@@ -87,10 +86,6 @@ impl crate::Readable for Demfrac0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demfrac0::W`](W) writer structure"]
 impl crate::Writable for Demfrac0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMFRAC0 to value 0"]
-impl crate::Resettable for Demfrac0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demfrac0Spec {}

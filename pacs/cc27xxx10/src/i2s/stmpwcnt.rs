@@ -9,7 +9,7 @@ impl R {
         CurrvalueR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "This register gives the current value of WLCK counter\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stmpwcnt::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register gives the current value of WLCK counter\n\nYou can [`read`](crate::Reg::read) this register and get [`stmpwcnt::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StmpwcntSpec;
 impl crate::RegisterSpec for StmpwcntSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for StmpwcntSpec {
 #[doc = "`read()` method returns [`stmpwcnt::R`](R) reader structure"]
 impl crate::Readable for StmpwcntSpec {}
 #[doc = "`reset()` method sets STMPWCNT to value 0"]
-impl crate::Resettable for StmpwcntSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StmpwcntSpec {}

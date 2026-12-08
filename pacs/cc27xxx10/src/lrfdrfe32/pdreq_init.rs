@@ -158,36 +158,31 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn topsm(&mut self) -> TopsmW<PdreqInitSpec> {
+    pub fn topsm(&mut self) -> TopsmW<'_, PdreqInitSpec> {
         TopsmW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loctim(&mut self) -> LoctimW<PdreqInitSpec> {
+    pub fn loctim(&mut self) -> LoctimW<'_, PdreqInitSpec> {
         LoctimW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn acc0(&mut self) -> Acc0W<PdreqInitSpec> {
+    pub fn acc0(&mut self) -> Acc0W<'_, PdreqInitSpec> {
         Acc0W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn acc1(&mut self) -> Acc1W<PdreqInitSpec> {
+    pub fn acc1(&mut self) -> Acc1W<'_, PdreqInitSpec> {
         Acc1W::new(self, 3)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn topsmpdreq(&mut self) -> TopsmpdreqW<PdreqInitSpec> {
+    pub fn topsmpdreq(&mut self) -> TopsmpdreqW<'_, PdreqInitSpec> {
         TopsmpdreqW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pdreq_init::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pdreq_init::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct PdreqInitSpec;
 impl crate::RegisterSpec for PdreqInitSpec {
     type Ux = u32;
@@ -195,10 +190,6 @@ impl crate::RegisterSpec for PdreqInitSpec {
 #[doc = "`write(|w| ..)` method takes [`pdreq_init::W`](W) writer structure"]
 impl crate::Writable for PdreqInitSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PDREQ_INIT to value 0"]
-impl crate::Resettable for PdreqInitSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for PdreqInitSpec {}

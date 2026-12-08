@@ -43,7 +43,7 @@ impl R {
         DoneR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "Masked Interrupt Status Register: The MIS register is a bit-wise AND of the contents of the IMASK and RIS registers. This is kept mainly for ARM compatibility, and has limited use since the highest priority interrupt index is returned through the IIDX register. PSD compliant register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mis::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Masked Interrupt Status Register: The MIS register is a bit-wise AND of the contents of the IMASK and RIS registers. This is kept mainly for ARM compatibility, and has limited use since the highest priority interrupt index is returned through the IIDX register. PSD compliant register.\n\nYou can [`read`](crate::Reg::read) this register and get [`mis::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MisSpec;
 impl crate::RegisterSpec for MisSpec {
     type Ux = u32;
@@ -51,6 +51,4 @@ impl crate::RegisterSpec for MisSpec {
 #[doc = "`read()` method returns [`mis::R`](R) reader structure"]
 impl crate::Readable for MisSpec {}
 #[doc = "`reset()` method sets MIS to value 0"]
-impl crate::Resettable for MisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MisSpec {}

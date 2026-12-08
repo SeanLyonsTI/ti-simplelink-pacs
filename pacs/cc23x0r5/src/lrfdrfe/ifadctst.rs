@@ -246,30 +246,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel(&mut self) -> SelW<IfadctstSpec> {
+    pub fn sel(&mut self) -> SelW<'_, IfadctstSpec> {
         SelW::new(self, 0)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn qcaldbc(&mut self) -> QcaldbcW<IfadctstSpec> {
+    pub fn qcaldbc(&mut self) -> QcaldbcW<'_, IfadctstSpec> {
         QcaldbcW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn qcaldbiq(&mut self) -> QcaldbiqW<IfadctstSpec> {
+    pub fn qcaldbiq(&mut self) -> QcaldbiqW<'_, IfadctstSpec> {
         QcaldbiqW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn extcurr(&mut self) -> ExtcurrW<IfadctstSpec> {
+    pub fn extcurr(&mut self) -> ExtcurrW<'_, IfadctstSpec> {
         ExtcurrW::new(self, 7)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadctst::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadctst::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadctst::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadctst::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfadctstSpec;
 impl crate::RegisterSpec for IfadctstSpec {
     type Ux = u32;
@@ -279,10 +275,6 @@ impl crate::Readable for IfadctstSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifadctst::W`](W) writer structure"]
 impl crate::Writable for IfadctstSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADCTST to value 0"]
-impl crate::Resettable for IfadctstSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfadctstSpec {}

@@ -790,72 +790,61 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Trigger Electronic Codebook This field specifies one or more actions that indirectly trigger AES operation. It is allowed to configure this field with an OR-combination of supported enums."]
     #[inline(always)]
-    #[must_use]
-    pub fn trgaes(&mut self) -> TrgaesW<AutocfgSpec> {
+    pub fn trgaes(&mut self) -> TrgaesW<'_, AutocfgSpec> {
         TrgaesW::new(self, 0)
     }
     #[doc = "Bits 4:5 - AES Source This field specifies the data source to hardware-triggered AES operations. Non-enumerated values are not supported and ignored."]
     #[inline(always)]
-    #[must_use]
-    pub fn aessrc(&mut self) -> AessrcW<AutocfgSpec> {
+    pub fn aessrc(&mut self) -> AessrcW<'_, AutocfgSpec> {
         AessrcW::new(self, 4)
     }
     #[doc = "Bits 8:9 - Trigger for TXT This field determines if and when hardware automatically XORs BUF into TXT. Non-enumerated values are not supported and ignored. It is allowed to configure this field with an OR-combination of supported enums."]
     #[inline(always)]
-    #[must_use]
-    pub fn trgtxt(&mut self) -> TrgtxtW<AutocfgSpec> {
+    pub fn trgtxt(&mut self) -> TrgtxtW<'_, AutocfgSpec> {
         TrgtxtW::new(self, 8)
     }
     #[doc = "Bit 17 - Counter Endianness Specifies Endianness of counter"]
     #[inline(always)]
-    #[must_use]
-    pub fn ctrendn(&mut self) -> CtrendnW<AutocfgSpec> {
+    pub fn ctrendn(&mut self) -> CtrendnW<'_, AutocfgSpec> {
         CtrendnW::new(self, 17)
     }
     #[doc = "Bit 18 - Counter Alignment Specifies alignment of counter"]
     #[inline(always)]
-    #[must_use]
-    pub fn ctralign(&mut self) -> CtralignW<AutocfgSpec> {
+    pub fn ctralign(&mut self) -> CtralignW<'_, AutocfgSpec> {
         CtralignW::new(self, 18)
     }
     #[doc = "Bits 19:21 - Counter Size Configures size of counter as either 8,16,32,64 or 128 Non-enumerated values are not supported and ignored"]
     #[inline(always)]
-    #[must_use]
-    pub fn ctrsize(&mut self) -> CtrsizeW<AutocfgSpec> {
+    pub fn ctrsize(&mut self) -> CtrsizeW<'_, AutocfgSpec> {
         CtrsizeW::new(self, 19)
     }
     #[doc = "Bit 24 - Bus Halt This field decides if bus halts on access to KEY, TXT, BUF, TXTX and TXTXBUF when STA.STATE = BUSY."]
     #[inline(always)]
-    #[must_use]
-    pub fn bushalt(&mut self) -> BushaltW<AutocfgSpec> {
+    pub fn bushalt(&mut self) -> BushaltW<'_, AutocfgSpec> {
         BushaltW::new(self, 24)
     }
     #[doc = "Bit 25 - Clear AES Done This field enables auto-clear of RIS.AESDONE interrupt on read/write of TXT3/BUF3/TXTX3/TXTXBUF3 ."]
     #[inline(always)]
-    #[must_use]
-    pub fn clraesdn(&mut self) -> ClraesdnW<AutocfgSpec> {
+    pub fn clraesdn(&mut self) -> ClraesdnW<'_, AutocfgSpec> {
         ClraesdnW::new(self, 25)
     }
     #[doc = "Bit 26 - Clear AES Start This field enables auto-clear of RIS.AESSTART interrupt on read/write of TXT3/BUF3/TXTX3/TXTXBUF3 ."]
     #[inline(always)]
-    #[must_use]
-    pub fn clraesst(&mut self) -> ClraesstW<AutocfgSpec> {
+    pub fn clraesst(&mut self) -> ClraesstW<'_, AutocfgSpec> {
         ClraesstW::new(self, 26)
     }
     #[doc = "Bit 27 - This field enables auto-clear of RIS.CHADONE interrupt on read/write of TXT3/BUF3/TXTX3/TXTXBUF3 ."]
     #[inline(always)]
-    #[must_use]
-    pub fn chadnclr(&mut self) -> ChadnclrW<AutocfgSpec> {
+    pub fn chadnclr(&mut self) -> ChadnclrW<'_, AutocfgSpec> {
         ChadnclrW::new(self, 27)
     }
     #[doc = "Bit 28 - This field enable auto-clear of RIS.CHBDONE interrupt on read/write of TXT3/BUF3/TXTX3/TXTXBUF3 ."]
     #[inline(always)]
-    #[must_use]
-    pub fn chbdnclr(&mut self) -> ChbdnclrW<AutocfgSpec> {
+    pub fn chbdnclr(&mut self) -> ChbdnclrW<'_, AutocfgSpec> {
         ChbdnclrW::new(self, 28)
     }
 }
-#[doc = "Automatic Configuration This register configures automatic hardware updates to TXT and BUF. Configure this register to reduce software overhead during cipher modes.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`autocfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`autocfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Automatic Configuration This register configures automatic hardware updates to TXT and BUF. Configure this register to reduce software overhead during cipher modes.\n\nYou can [`read`](crate::Reg::read) this register and get [`autocfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`autocfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AutocfgSpec;
 impl crate::RegisterSpec for AutocfgSpec {
     type Ux = u32;
@@ -865,10 +854,6 @@ impl crate::Readable for AutocfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`autocfg::W`](W) writer structure"]
 impl crate::Writable for AutocfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AUTOCFG to value 0"]
-impl crate::Resettable for AutocfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AutocfgSpec {}

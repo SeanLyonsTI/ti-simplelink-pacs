@@ -4,8 +4,7 @@ pub type R = crate::R<StatSpec>;
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum State {
-    #[doc = "46: Current state is TDC_FORCESTOP. You wrote ABORT to \\[TDC.CTL.CMD\\]
-to abort the TDC measurement."]
+    #[doc = "46: Current state is TDC_FORCESTOP. You wrote ABORT to \\[TDC.CTL.CMD\\] to abort the TDC measurement."]
     ForceStop = 46,
     #[doc = "30: Current state is TDC_WAIT_STARTFALL. The fast-counter circuit waits for a falling edge on the start event."]
     StartFall = 30,
@@ -21,8 +20,7 @@ to abort the TDC measurement."]
     WaitStop = 8,
     #[doc = "7: Current state is TDC_STATE_CLRCNT. The fast-counter circuit is reset."]
     ClrCnt = 7,
-    #[doc = "6: Current state is TDC_STATE_IDLE. This is the default state after reset and abortion. State will change when you write \\[TDC.CTL.CMD\\]
-to either RUN_SYNC_START or RUN."]
+    #[doc = "6: Current state is TDC_STATE_IDLE. This is the default state after reset and abortion. State will change when you write \\[TDC.CTL.CMD\\] to either RUN_SYNC_START or RUN."]
     Idle = 6,
     #[doc = "4: Current state is TDC_STATE_WAIT_STARTSTOPCNTEN. The fast-counter circuit looks for the start condition. The state machine waits for the fast-counter to increment."]
     WaitStartStopCntEn = 4,
@@ -60,8 +58,7 @@ impl StateR {
             _ => None,
         }
     }
-    #[doc = "Current state is TDC_FORCESTOP. You wrote ABORT to \\[TDC.CTL.CMD\\]
-to abort the TDC measurement."]
+    #[doc = "Current state is TDC_FORCESTOP. You wrote ABORT to \\[TDC.CTL.CMD\\] to abort the TDC measurement."]
     #[inline(always)]
     pub fn is_force_stop(&self) -> bool {
         *self == State::ForceStop
@@ -101,8 +98,7 @@ to abort the TDC measurement."]
     pub fn is_clr_cnt(&self) -> bool {
         *self == State::ClrCnt
     }
-    #[doc = "Current state is TDC_STATE_IDLE. This is the default state after reset and abortion. State will change when you write \\[TDC.CTL.CMD\\]
-to either RUN_SYNC_START or RUN."]
+    #[doc = "Current state is TDC_STATE_IDLE. This is the default state after reset and abortion. State will change when you write \\[TDC.CTL.CMD\\] to either RUN_SYNC_START or RUN."]
     #[inline(always)]
     pub fn is_idle(&self) -> bool {
         *self == State::Idle
@@ -139,7 +135,7 @@ impl R {
         SatR::new(((self.bits >> 7) & 1) != 0)
     }
 }
-#[doc = "Status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Status\n\nYou can [`read`](crate::Reg::read) this register and get [`stat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StatSpec;
 impl crate::RegisterSpec for StatSpec {
     type Ux = u32;

@@ -167,108 +167,91 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Indicates whether lazy preservation of the floating-point state is active"]
     #[inline(always)]
-    #[must_use]
-    pub fn lspact(&mut self) -> LspactW<FpccrSpec> {
+    pub fn lspact(&mut self) -> LspactW<'_, FpccrSpec> {
         LspactW::new(self, 0)
     }
     #[doc = "Bit 1 - Indicates the privilege level of the software executing when the PE allocated the floating-point stack frame"]
     #[inline(always)]
-    #[must_use]
-    pub fn user(&mut self) -> UserW<FpccrSpec> {
+    pub fn user(&mut self) -> UserW<'_, FpccrSpec> {
         UserW::new(self, 1)
     }
     #[doc = "Bit 2 - Security status of the floating-point context. This bit is only present in the Secure version of the register, and behaves as RAZ/WI when accessed from the Non-secure state. This bit is updated whenever lazy state preservation is activated, or when a floating-point instruction is executed"]
     #[inline(always)]
-    #[must_use]
-    pub fn s(&mut self) -> SW<FpccrSpec> {
+    pub fn s(&mut self) -> SW<'_, FpccrSpec> {
         SW::new(self, 2)
     }
     #[doc = "Bit 3 - Indicates the PE mode when it allocated the floating-point stack frame"]
     #[inline(always)]
-    #[must_use]
-    pub fn thread(&mut self) -> ThreadW<FpccrSpec> {
+    pub fn thread(&mut self) -> ThreadW<'_, FpccrSpec> {
         ThreadW::new(self, 3)
     }
     #[doc = "Bit 4 - Indicates whether the software executing when the PE allocated the floating-point stack frame was able to set the HardFault exception to pending"]
     #[inline(always)]
-    #[must_use]
-    pub fn hfrdy(&mut self) -> HfrdyW<FpccrSpec> {
+    pub fn hfrdy(&mut self) -> HfrdyW<'_, FpccrSpec> {
         HfrdyW::new(self, 4)
     }
     #[doc = "Bit 5 - Indicates whether the software executing when the PE allocated the floating-point stack frame was able to set the MemManage exception to pending"]
     #[inline(always)]
-    #[must_use]
-    pub fn mmrdy(&mut self) -> MmrdyW<FpccrSpec> {
+    pub fn mmrdy(&mut self) -> MmrdyW<'_, FpccrSpec> {
         MmrdyW::new(self, 5)
     }
     #[doc = "Bit 6 - Indicates whether the software executing when the PE allocated the floating-point stack frame was able to set the BusFault exception to pending"]
     #[inline(always)]
-    #[must_use]
-    pub fn bfrdy(&mut self) -> BfrdyW<FpccrSpec> {
+    pub fn bfrdy(&mut self) -> BfrdyW<'_, FpccrSpec> {
         BfrdyW::new(self, 6)
     }
     #[doc = "Bit 7 - Indicates whether the software executing when the PE allocated the floating-point stack frame was able to set the SecureFault exception to pending. This bit is only present in the Secure version of the register, and behaves as RAZ/WI when accessed from the Non-secure state"]
     #[inline(always)]
-    #[must_use]
-    pub fn sfrdy(&mut self) -> SfrdyW<FpccrSpec> {
+    pub fn sfrdy(&mut self) -> SfrdyW<'_, FpccrSpec> {
         SfrdyW::new(self, 7)
     }
     #[doc = "Bit 8 - Indicates whether the software executing when the PE allocated the floating-point stack frame was able to set the DebugMonitor exception to pending"]
     #[inline(always)]
-    #[must_use]
-    pub fn monrdy(&mut self) -> MonrdyW<FpccrSpec> {
+    pub fn monrdy(&mut self) -> MonrdyW<'_, FpccrSpec> {
         MonrdyW::new(self, 8)
     }
     #[doc = "Bit 9 - This bit is banked between the Security states and indicates whether the floating-point context violates the stack pointer limit that was active when lazy state preservation was activated. SPLIMVIOL modifies the lazy floating-point state preservation behavior"]
     #[inline(always)]
-    #[must_use]
-    pub fn splimviol(&mut self) -> SplimviolW<FpccrSpec> {
+    pub fn splimviol(&mut self) -> SplimviolW<'_, FpccrSpec> {
         SplimviolW::new(self, 9)
     }
     #[doc = "Bit 10 - Indicates whether the software executing when the PE allocated the floating-point stack frame was able to set the UsageFault exception to pending"]
     #[inline(always)]
-    #[must_use]
-    pub fn ufrdy(&mut self) -> UfrdyW<FpccrSpec> {
+    pub fn ufrdy(&mut self) -> UfrdyW<'_, FpccrSpec> {
         UfrdyW::new(self, 10)
     }
     #[doc = "Bit 26 - Treat floating-point registers as Secure enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn ts(&mut self) -> TsW<FpccrSpec> {
+    pub fn ts(&mut self) -> TsW<'_, FpccrSpec> {
         TsW::new(self, 26)
     }
     #[doc = "Bit 27 - This bit controls whether the CLRONRET bit is writeable from the Non-secure state"]
     #[inline(always)]
-    #[must_use]
-    pub fn clronrets(&mut self) -> ClronretsW<FpccrSpec> {
+    pub fn clronrets(&mut self) -> ClronretsW<'_, FpccrSpec> {
         ClronretsW::new(self, 27)
     }
     #[doc = "Bit 28 - Clear floating-point caller saved registers on exception return"]
     #[inline(always)]
-    #[must_use]
-    pub fn clronret(&mut self) -> ClronretW<FpccrSpec> {
+    pub fn clronret(&mut self) -> ClronretW<'_, FpccrSpec> {
         ClronretW::new(self, 28)
     }
     #[doc = "Bit 29 - This bit controls whether the LSPEN bit is writeable from the Non-secure state"]
     #[inline(always)]
-    #[must_use]
-    pub fn lspens(&mut self) -> LspensW<FpccrSpec> {
+    pub fn lspens(&mut self) -> LspensW<'_, FpccrSpec> {
         LspensW::new(self, 29)
     }
     #[doc = "Bit 30 - Enables lazy context save of floating-point state"]
     #[inline(always)]
-    #[must_use]
-    pub fn lspen(&mut self) -> LspenW<FpccrSpec> {
+    pub fn lspen(&mut self) -> LspenW<'_, FpccrSpec> {
         LspenW::new(self, 30)
     }
     #[doc = "Bit 31 - When this bit is set to 1, execution of a floating-point instruction sets the CONTROL.FPCA bit to 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn aspen(&mut self) -> AspenW<FpccrSpec> {
+    pub fn aspen(&mut self) -> AspenW<'_, FpccrSpec> {
         AspenW::new(self, 31)
     }
 }
-#[doc = "Holds control data for the Floating-point extension\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fpccr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fpccr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Holds control data for the Floating-point extension\n\nYou can [`read`](crate::Reg::read) this register and get [`fpccr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fpccr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FpccrSpec;
 impl crate::RegisterSpec for FpccrSpec {
     type Ux = u32;
@@ -278,8 +261,6 @@ impl crate::Readable for FpccrSpec {}
 #[doc = "`write(|w| ..)` method takes [`fpccr::W`](W) writer structure"]
 impl crate::Writable for FpccrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FPCCR to value 0xc000_0000"]
 impl crate::Resettable for FpccrSpec {

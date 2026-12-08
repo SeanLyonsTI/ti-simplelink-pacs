@@ -935,102 +935,86 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enables DTB output 0"]
     #[inline(always)]
-    #[must_use]
-    pub fn en0(&mut self) -> En0W<DtboeSpec> {
+    pub fn en0(&mut self) -> En0W<'_, DtboeSpec> {
         En0W::new(self, 0)
     }
     #[doc = "Bit 1 - Enables DTB output 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn en1(&mut self) -> En1W<DtboeSpec> {
+    pub fn en1(&mut self) -> En1W<'_, DtboeSpec> {
         En1W::new(self, 1)
     }
     #[doc = "Bit 2 - Enables DTB output 2"]
     #[inline(always)]
-    #[must_use]
-    pub fn en2(&mut self) -> En2W<DtboeSpec> {
+    pub fn en2(&mut self) -> En2W<'_, DtboeSpec> {
         En2W::new(self, 2)
     }
     #[doc = "Bit 3 - Enables DTB output 3"]
     #[inline(always)]
-    #[must_use]
-    pub fn en3(&mut self) -> En3W<DtboeSpec> {
+    pub fn en3(&mut self) -> En3W<'_, DtboeSpec> {
         En3W::new(self, 3)
     }
     #[doc = "Bit 4 - Enables DTB output 4"]
     #[inline(always)]
-    #[must_use]
-    pub fn en4(&mut self) -> En4W<DtboeSpec> {
+    pub fn en4(&mut self) -> En4W<'_, DtboeSpec> {
         En4W::new(self, 4)
     }
     #[doc = "Bit 5 - Enables DTB output 5"]
     #[inline(always)]
-    #[must_use]
-    pub fn en5(&mut self) -> En5W<DtboeSpec> {
+    pub fn en5(&mut self) -> En5W<'_, DtboeSpec> {
         En5W::new(self, 5)
     }
     #[doc = "Bit 6 - Enables DTB output 6"]
     #[inline(always)]
-    #[must_use]
-    pub fn en6(&mut self) -> En6W<DtboeSpec> {
+    pub fn en6(&mut self) -> En6W<'_, DtboeSpec> {
         En6W::new(self, 6)
     }
     #[doc = "Bit 7 - Enables DTB output 7"]
     #[inline(always)]
-    #[must_use]
-    pub fn en7(&mut self) -> En7W<DtboeSpec> {
+    pub fn en7(&mut self) -> En7W<'_, DtboeSpec> {
         En7W::new(self, 7)
     }
     #[doc = "Bit 8 - Enables DTB output 8"]
     #[inline(always)]
-    #[must_use]
-    pub fn en8(&mut self) -> En8W<DtboeSpec> {
+    pub fn en8(&mut self) -> En8W<'_, DtboeSpec> {
         En8W::new(self, 8)
     }
     #[doc = "Bit 9 - Enables DTB output 9"]
     #[inline(always)]
-    #[must_use]
-    pub fn en9(&mut self) -> En9W<DtboeSpec> {
+    pub fn en9(&mut self) -> En9W<'_, DtboeSpec> {
         En9W::new(self, 9)
     }
     #[doc = "Bit 10 - Enables DTB output 10"]
     #[inline(always)]
-    #[must_use]
-    pub fn en10(&mut self) -> En10W<DtboeSpec> {
+    pub fn en10(&mut self) -> En10W<'_, DtboeSpec> {
         En10W::new(self, 10)
     }
     #[doc = "Bit 11 - Enables DTB output 11"]
     #[inline(always)]
-    #[must_use]
-    pub fn en11(&mut self) -> En11W<DtboeSpec> {
+    pub fn en11(&mut self) -> En11W<'_, DtboeSpec> {
         En11W::new(self, 11)
     }
     #[doc = "Bit 12 - Enables DTB output 12"]
     #[inline(always)]
-    #[must_use]
-    pub fn en12(&mut self) -> En12W<DtboeSpec> {
+    pub fn en12(&mut self) -> En12W<'_, DtboeSpec> {
         En12W::new(self, 12)
     }
     #[doc = "Bit 13 - Enables DTB output 13"]
     #[inline(always)]
-    #[must_use]
-    pub fn en13(&mut self) -> En13W<DtboeSpec> {
+    pub fn en13(&mut self) -> En13W<'_, DtboeSpec> {
         En13W::new(self, 13)
     }
     #[doc = "Bit 14 - Enables DTB output 14"]
     #[inline(always)]
-    #[must_use]
-    pub fn en14(&mut self) -> En14W<DtboeSpec> {
+    pub fn en14(&mut self) -> En14W<'_, DtboeSpec> {
         En14W::new(self, 14)
     }
     #[doc = "Bit 15 - Enables DTB output 15"]
     #[inline(always)]
-    #[must_use]
-    pub fn en15(&mut self) -> En15W<DtboeSpec> {
+    pub fn en15(&mut self) -> En15W<'_, DtboeSpec> {
         En15W::new(self, 15)
     }
 }
-#[doc = "DTB output enable\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtboe::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtboe::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DTB output enable\n\nYou can [`read`](crate::Reg::read) this register and get [`dtboe::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtboe::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DtboeSpec;
 impl crate::RegisterSpec for DtboeSpec {
     type Ux = u32;
@@ -1040,10 +1024,6 @@ impl crate::Readable for DtboeSpec {}
 #[doc = "`write(|w| ..)` method takes [`dtboe::W`](W) writer structure"]
 impl crate::Writable for DtboeSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DTBOE to value 0"]
-impl crate::Resettable for DtboeSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DtboeSpec {}

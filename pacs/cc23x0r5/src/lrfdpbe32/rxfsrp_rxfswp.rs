@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxfswp_ptr(&mut self) -> RxfswpPtrW<RxfsrpRxfswpSpec> {
+    pub fn rxfswp_ptr(&mut self) -> RxfswpPtrW<'_, RxfsrpRxfswpSpec> {
         RxfswpPtrW::new(self, 0)
     }
     #[doc = "Bits 16:25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxfsrp_ptr(&mut self) -> RxfsrpPtrW<RxfsrpRxfswpSpec> {
+    pub fn rxfsrp_ptr(&mut self) -> RxfsrpPtrW<'_, RxfsrpRxfswpSpec> {
         RxfsrpPtrW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxfsrp_rxfswp::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rxfsrp_rxfswp::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxfsrp_rxfswp::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rxfsrp_rxfswp::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxfsrpRxfswpSpec;
 impl crate::RegisterSpec for RxfsrpRxfswpSpec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for RxfsrpRxfswpSpec {}
 #[doc = "`write(|w| ..)` method takes [`rxfsrp_rxfswp::W`](W) writer structure"]
 impl crate::Writable for RxfsrpRxfswpSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RXFSRP_RXFSWP to value 0"]
-impl crate::Resettable for RxfsrpRxfswpSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxfsrpRxfswpSpec {}

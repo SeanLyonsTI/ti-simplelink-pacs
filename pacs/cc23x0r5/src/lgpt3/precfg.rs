@@ -107,18 +107,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Prescaler tick source. TICKSRC determines the source which decrements the prescaler."]
     #[inline(always)]
-    #[must_use]
-    pub fn ticksrc(&mut self) -> TicksrcW<PrecfgSpec> {
+    pub fn ticksrc(&mut self) -> TicksrcW<'_, PrecfgSpec> {
         TicksrcW::new(self, 0)
     }
     #[doc = "Bits 8:15 - Tick division. TICKDIV determines the timer clock frequency for the counter, and timer output updates. The timer clock frequency is the clock selected by TICKSRC divided by (TICKDIV + 1). This inverse is the timer clock period. 0x00: Divide by 1. 0x01: Divide by 2. ... 0xFF: Divide by 256."]
     #[inline(always)]
-    #[must_use]
-    pub fn tickdiv(&mut self) -> TickdivW<PrecfgSpec> {
+    pub fn tickdiv(&mut self) -> TickdivW<'_, PrecfgSpec> {
         TickdivW::new(self, 8)
     }
 }
-#[doc = "Clock Prescaler Configuration This register is used to set the timer clock period. The prescaler is a counter which counts down from the value TICKDIV. When the prescaler counter reaches zero, CNTR is updated. The field TICKDIV effectively divides the prescaler tick source. The timer clock frequency can be calculated as TICKSRC/(TICKDIV+1).\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`precfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`precfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clock Prescaler Configuration This register is used to set the timer clock period. The prescaler is a counter which counts down from the value TICKDIV. When the prescaler counter reaches zero, CNTR is updated. The field TICKDIV effectively divides the prescaler tick source. The timer clock frequency can be calculated as TICKSRC/(TICKDIV+1).\n\nYou can [`read`](crate::Reg::read) this register and get [`precfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`precfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct PrecfgSpec;
 impl crate::RegisterSpec for PrecfgSpec {
     type Ux = u32;
@@ -128,10 +126,6 @@ impl crate::Readable for PrecfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`precfg::W`](W) writer structure"]
 impl crate::Writable for PrecfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PRECFG to value 0"]
-impl crate::Resettable for PrecfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for PrecfgSpec {}

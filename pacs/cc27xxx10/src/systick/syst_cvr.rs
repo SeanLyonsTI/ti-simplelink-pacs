@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:23 - Reads the current value of the SysTick counter. A write of any value clears the field to 0, and also clears the SYST_CSR.COUNTFLAG bit to 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn current(&mut self) -> CurrentW<SystCvrSpec> {
+    pub fn current(&mut self) -> CurrentW<'_, SystCvrSpec> {
         CurrentW::new(self, 0)
     }
 }
-#[doc = "Contains the current value of the SysTick counter\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`syst_cvr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`syst_cvr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Contains the current value of the SysTick counter\n\nYou can [`read`](crate::Reg::read) this register and get [`syst_cvr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`syst_cvr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SystCvrSpec;
 impl crate::RegisterSpec for SystCvrSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for SystCvrSpec {}
 #[doc = "`write(|w| ..)` method takes [`syst_cvr::W`](W) writer structure"]
 impl crate::Writable for SystCvrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SYST_CVR to value 0"]
-impl crate::Resettable for SystCvrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SystCvrSpec {}

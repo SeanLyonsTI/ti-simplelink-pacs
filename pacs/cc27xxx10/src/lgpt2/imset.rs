@@ -313,66 +313,56 @@ where
 impl W {
     #[doc = "Bit 0 - Set the MIS.TGT mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn tgt(&mut self) -> TgtW<ImsetSpec> {
+    pub fn tgt(&mut self) -> TgtW<'_, ImsetSpec> {
         TgtW::new(self, 0)
     }
     #[doc = "Bit 1 - Set the MIS.ZERO mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn zero(&mut self) -> ZeroW<ImsetSpec> {
+    pub fn zero(&mut self) -> ZeroW<'_, ImsetSpec> {
         ZeroW::new(self, 1)
     }
     #[doc = "Bit 2 - Set the MIS.DBLTRANS mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbltrans(&mut self) -> DbltransW<ImsetSpec> {
+    pub fn dbltrans(&mut self) -> DbltransW<'_, ImsetSpec> {
         DbltransW::new(self, 2)
     }
     #[doc = "Bit 3 - Set the MIS.CNTRCHNG mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn cntrchng(&mut self) -> CntrchngW<ImsetSpec> {
+    pub fn cntrchng(&mut self) -> CntrchngW<'_, ImsetSpec> {
         CntrchngW::new(self, 3)
     }
     #[doc = "Bit 4 - Set the MIS.DIRCHNG mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn dirchng(&mut self) -> DirchngW<ImsetSpec> {
+    pub fn dirchng(&mut self) -> DirchngW<'_, ImsetSpec> {
         DirchngW::new(self, 4)
     }
     #[doc = "Bit 5 - Set the MIS.IDX mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn idx(&mut self) -> IdxW<ImsetSpec> {
+    pub fn idx(&mut self) -> IdxW<'_, ImsetSpec> {
         IdxW::new(self, 5)
     }
     #[doc = "Bit 6 - Set the MIS.FAULT mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn fault(&mut self) -> FaultW<ImsetSpec> {
+    pub fn fault(&mut self) -> FaultW<'_, ImsetSpec> {
         FaultW::new(self, 6)
     }
     #[doc = "Bit 8 - Set the MIS.C0CC mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn c0cc(&mut self) -> C0ccW<ImsetSpec> {
+    pub fn c0cc(&mut self) -> C0ccW<'_, ImsetSpec> {
         C0ccW::new(self, 8)
     }
     #[doc = "Bit 9 - Set the MIS.C1CC mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1cc(&mut self) -> C1ccW<ImsetSpec> {
+    pub fn c1cc(&mut self) -> C1ccW<'_, ImsetSpec> {
         C1ccW::new(self, 9)
     }
     #[doc = "Bit 10 - Set the MIS.C2CC mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn c2cc(&mut self) -> C2ccW<ImsetSpec> {
+    pub fn c2cc(&mut self) -> C2ccW<'_, ImsetSpec> {
         C2ccW::new(self, 10)
     }
 }
-#[doc = "Interrupt mask set register. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask set register. Writing a 1 to a bit in this register will set the corresponding IMASK bit.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImsetSpec;
 impl crate::RegisterSpec for ImsetSpec {
     type Ux = u32;
@@ -380,10 +370,6 @@ impl crate::RegisterSpec for ImsetSpec {
 #[doc = "`write(|w| ..)` method takes [`imset::W`](W) writer structure"]
 impl crate::Writable for ImsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMSET to value 0"]
-impl crate::Resettable for ImsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImsetSpec {}

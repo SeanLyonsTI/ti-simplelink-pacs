@@ -297,36 +297,31 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Arming channel 0 for either compare or capture operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn ch0(&mut self) -> Ch0W<ArmsetSpec> {
+    pub fn ch0(&mut self) -> Ch0W<'_, ArmsetSpec> {
         Ch0W::new(self, 0)
     }
     #[doc = "Bit 1 - Arming channel 1 for either compare or capture operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn ch1(&mut self) -> Ch1W<ArmsetSpec> {
+    pub fn ch1(&mut self) -> Ch1W<'_, ArmsetSpec> {
         Ch1W::new(self, 1)
     }
     #[doc = "Bit 2 - Arming channel 2 for either compare or capture operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn ch2(&mut self) -> Ch2W<ArmsetSpec> {
+    pub fn ch2(&mut self) -> Ch2W<'_, ArmsetSpec> {
         Ch2W::new(self, 2)
     }
     #[doc = "Bit 3 - Arming channel 3 for either compare or capture operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn ch3(&mut self) -> Ch3W<ArmsetSpec> {
+    pub fn ch3(&mut self) -> Ch3W<'_, ArmsetSpec> {
         Ch3W::new(self, 3)
     }
     #[doc = "Bit 4 - Arming channel 4 for either compare or capture operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn ch4(&mut self) -> Ch4W<ArmsetSpec> {
+    pub fn ch4(&mut self) -> Ch4W<'_, ArmsetSpec> {
         Ch4W::new(self, 4)
     }
 }
-#[doc = "ARMSET Reading this register gives out the status of the 5 channels. Channel state UNARMED returns 0. Channel state CAPTURE or COMPARE returns 1. A write to ARMSET has for each channel the following effect - If ARMSTA\\[x\\]==0 -$gt; no effect If ARMSTA\\[x\\]==1 and channel x is in CAPTURE state then no effect on the channel Else, set channel in COMPARE mode using existing CHxVAL value\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`armset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`armset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "ARMSET Reading this register gives out the status of the 5 channels. Channel state UNARMED returns 0. Channel state CAPTURE or COMPARE returns 1. A write to ARMSET has for each channel the following effect - If ARMSTA\\[x\\]==0 -$gt; no effect If ARMSTA\\[x\\]==1 and channel x is in CAPTURE state then no effect on the channel Else, set channel in COMPARE mode using existing CHxVAL value\n\nYou can [`read`](crate::Reg::read) this register and get [`armset::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`armset::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ArmsetSpec;
 impl crate::RegisterSpec for ArmsetSpec {
     type Ux = u32;
@@ -336,10 +331,6 @@ impl crate::Readable for ArmsetSpec {}
 #[doc = "`write(|w| ..)` method takes [`armset::W`](W) writer structure"]
 impl crate::Writable for ArmsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ARMSET to value 0"]
-impl crate::Resettable for ArmsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ArmsetSpec {}

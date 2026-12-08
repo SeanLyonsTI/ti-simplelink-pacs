@@ -995,198 +995,166 @@ where
 impl W {
     #[doc = "Bit 0 - PBE0 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe0(&mut self) -> Pbe0W<Iset2Spec> {
+    pub fn pbe0(&mut self) -> Pbe0W<'_, Iset2Spec> {
         Pbe0W::new(self, 0)
     }
     #[doc = "Bit 1 - PBE1 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe1(&mut self) -> Pbe1W<Iset2Spec> {
+    pub fn pbe1(&mut self) -> Pbe1W<'_, Iset2Spec> {
         Pbe1W::new(self, 1)
     }
     #[doc = "Bit 2 - PBE2 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe2(&mut self) -> Pbe2W<Iset2Spec> {
+    pub fn pbe2(&mut self) -> Pbe2W<'_, Iset2Spec> {
         Pbe2W::new(self, 2)
     }
     #[doc = "Bit 3 - PBE3 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe3(&mut self) -> Pbe3W<Iset2Spec> {
+    pub fn pbe3(&mut self) -> Pbe3W<'_, Iset2Spec> {
         Pbe3W::new(self, 3)
     }
     #[doc = "Bit 4 - PBE4 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe4(&mut self) -> Pbe4W<Iset2Spec> {
+    pub fn pbe4(&mut self) -> Pbe4W<'_, Iset2Spec> {
         Pbe4W::new(self, 4)
     }
     #[doc = "Bit 5 - PBE5 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe5(&mut self) -> Pbe5W<Iset2Spec> {
+    pub fn pbe5(&mut self) -> Pbe5W<'_, Iset2Spec> {
         Pbe5W::new(self, 5)
     }
     #[doc = "Bit 6 - PBE6 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe6(&mut self) -> Pbe6W<Iset2Spec> {
+    pub fn pbe6(&mut self) -> Pbe6W<'_, Iset2Spec> {
         Pbe6W::new(self, 6)
     }
     #[doc = "Bit 7 - PBE7 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe7(&mut self) -> Pbe7W<Iset2Spec> {
+    pub fn pbe7(&mut self) -> Pbe7W<'_, Iset2Spec> {
         Pbe7W::new(self, 7)
     }
     #[doc = "Bit 8 - PBE8 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe8(&mut self) -> Pbe8W<Iset2Spec> {
+    pub fn pbe8(&mut self) -> Pbe8W<'_, Iset2Spec> {
         Pbe8W::new(self, 8)
     }
     #[doc = "Bit 9 - PBE9 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe9(&mut self) -> Pbe9W<Iset2Spec> {
+    pub fn pbe9(&mut self) -> Pbe9W<'_, Iset2Spec> {
         Pbe9W::new(self, 9)
     }
     #[doc = "Bit 10 - PBE10 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe10(&mut self) -> Pbe10W<Iset2Spec> {
+    pub fn pbe10(&mut self) -> Pbe10W<'_, Iset2Spec> {
         Pbe10W::new(self, 10)
     }
     #[doc = "Bit 11 - PBE11 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe11(&mut self) -> Pbe11W<Iset2Spec> {
+    pub fn pbe11(&mut self) -> Pbe11W<'_, Iset2Spec> {
         Pbe11W::new(self, 11)
     }
     #[doc = "Bit 12 - PBE12 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe12(&mut self) -> Pbe12W<Iset2Spec> {
+    pub fn pbe12(&mut self) -> Pbe12W<'_, Iset2Spec> {
         Pbe12W::new(self, 12)
     }
     #[doc = "Bit 13 - PBE13 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe13(&mut self) -> Pbe13W<Iset2Spec> {
+    pub fn pbe13(&mut self) -> Pbe13W<'_, Iset2Spec> {
         Pbe13W::new(self, 13)
     }
     #[doc = "Bit 14 - PBE14 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe14(&mut self) -> Pbe14W<Iset2Spec> {
+    pub fn pbe14(&mut self) -> Pbe14W<'_, Iset2Spec> {
         Pbe14W::new(self, 14)
     }
     #[doc = "Bit 15 - PBE15 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe15(&mut self) -> Pbe15W<Iset2Spec> {
+    pub fn pbe15(&mut self) -> Pbe15W<'_, Iset2Spec> {
         Pbe15W::new(self, 15)
     }
     #[doc = "Bit 16 - RXFIFO event"]
     #[inline(always)]
-    #[must_use]
-    pub fn rxfifo(&mut self) -> RxfifoW<Iset2Spec> {
+    pub fn rxfifo(&mut self) -> RxfifoW<'_, Iset2Spec> {
         RxfifoW::new(self, 16)
     }
     #[doc = "Bit 17 - TXFIFO event"]
     #[inline(always)]
-    #[must_use]
-    pub fn txfifo(&mut self) -> TxfifoW<Iset2Spec> {
+    pub fn txfifo(&mut self) -> TxfifoW<'_, Iset2Spec> {
         TxfifoW::new(self, 17)
     }
     #[doc = "Bit 18 - LOSS_OF_LOCK event"]
     #[inline(always)]
-    #[must_use]
-    pub fn lol(&mut self) -> LolW<Iset2Spec> {
+    pub fn lol(&mut self) -> LolW<'_, Iset2Spec> {
         LolW::new(self, 18)
     }
     #[doc = "Bit 19 - LOCK event"]
     #[inline(always)]
-    #[must_use]
-    pub fn lock(&mut self) -> LockW<Iset2Spec> {
+    pub fn lock(&mut self) -> LockW<'_, Iset2Spec> {
         LockW::new(self, 19)
     }
     #[doc = "Bit 20 - RFESOFT0 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn rfesoft0(&mut self) -> Rfesoft0W<Iset2Spec> {
+    pub fn rfesoft0(&mut self) -> Rfesoft0W<'_, Iset2Spec> {
         Rfesoft0W::new(self, 20)
     }
     #[doc = "Bit 21 - RFESOFT1 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn rfesoft1(&mut self) -> Rfesoft1W<Iset2Spec> {
+    pub fn rfesoft1(&mut self) -> Rfesoft1W<'_, Iset2Spec> {
         Rfesoft1W::new(self, 21)
     }
     #[doc = "Bit 22 - RFEDONE event"]
     #[inline(always)]
-    #[must_use]
-    pub fn rfedone(&mut self) -> RfedoneW<Iset2Spec> {
+    pub fn rfedone(&mut self) -> RfedoneW<'_, Iset2Spec> {
         RfedoneW::new(self, 22)
     }
     #[doc = "Bit 23 - MDMSOFT event"]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmsoft0(&mut self) -> Mdmsoft0W<Iset2Spec> {
+    pub fn mdmsoft0(&mut self) -> Mdmsoft0W<'_, Iset2Spec> {
         Mdmsoft0W::new(self, 23)
     }
     #[doc = "Bit 24 - MDMSOFT1 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmsoft1(&mut self) -> Mdmsoft1W<Iset2Spec> {
+    pub fn mdmsoft1(&mut self) -> Mdmsoft1W<'_, Iset2Spec> {
         Mdmsoft1W::new(self, 24)
     }
     #[doc = "Bit 25 - MDMSOFT event"]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmsoft2(&mut self) -> Mdmsoft2W<Iset2Spec> {
+    pub fn mdmsoft2(&mut self) -> Mdmsoft2W<'_, Iset2Spec> {
         Mdmsoft2W::new(self, 25)
     }
     #[doc = "Bit 26 - MDMOUT event"]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmout(&mut self) -> MdmoutW<Iset2Spec> {
+    pub fn mdmout(&mut self) -> MdmoutW<'_, Iset2Spec> {
         MdmoutW::new(self, 26)
     }
     #[doc = "Bit 27 - MDMIN event"]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmin(&mut self) -> MdminW<Iset2Spec> {
+    pub fn mdmin(&mut self) -> MdminW<'_, Iset2Spec> {
         MdminW::new(self, 27)
     }
     #[doc = "Bit 28 - MDMDONE event"]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmdone(&mut self) -> MdmdoneW<Iset2Spec> {
+    pub fn mdmdone(&mut self) -> MdmdoneW<'_, Iset2Spec> {
         MdmdoneW::new(self, 28)
     }
     #[doc = "Bit 29 - SYSTIM0 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn systim0(&mut self) -> Systim0W<Iset2Spec> {
+    pub fn systim0(&mut self) -> Systim0W<'_, Iset2Spec> {
         Systim0W::new(self, 29)
     }
     #[doc = "Bit 30 - SYSTIM1 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn systim1(&mut self) -> Systim1W<Iset2Spec> {
+    pub fn systim1(&mut self) -> Systim1W<'_, Iset2Spec> {
         Systim1W::new(self, 30)
     }
     #[doc = "Bit 31 - SYSTIM2 event"]
     #[inline(always)]
-    #[must_use]
-    pub fn systim2(&mut self) -> Systim2W<Iset2Spec> {
+    pub fn systim2(&mut self) -> Systim2W<'_, Iset2Spec> {
         Systim2W::new(self, 31)
     }
 }
-#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset2::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset2::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Iset2Spec;
 impl crate::RegisterSpec for Iset2Spec {
     type Ux = u32;
@@ -1194,10 +1162,6 @@ impl crate::RegisterSpec for Iset2Spec {
 #[doc = "`write(|w| ..)` method takes [`iset2::W`](W) writer structure"]
 impl crate::Writable for Iset2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET2 to value 0"]
-impl crate::Resettable for Iset2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Iset2Spec {}

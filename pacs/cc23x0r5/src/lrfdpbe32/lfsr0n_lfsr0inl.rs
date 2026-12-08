@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Lfsr0nLfsr0inlSpec> {
+    pub fn val(&mut self) -> ValW<'_, Lfsr0nLfsr0inlSpec> {
         ValW::new(self, 0)
     }
     #[doc = "Bits 16:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn size(&mut self) -> SizeW<Lfsr0nLfsr0inlSpec> {
+    pub fn size(&mut self) -> SizeW<'_, Lfsr0nLfsr0inlSpec> {
         SizeW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfsr0n_lfsr0inl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfsr0n_lfsr0inl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lfsr0n_lfsr0inl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lfsr0n_lfsr0inl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lfsr0nLfsr0inlSpec;
 impl crate::RegisterSpec for Lfsr0nLfsr0inlSpec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for Lfsr0nLfsr0inlSpec {}
 #[doc = "`write(|w| ..)` method takes [`lfsr0n_lfsr0inl::W`](W) writer structure"]
 impl crate::Writable for Lfsr0nLfsr0inlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LFSR0N_LFSR0INL to value 0"]
-impl crate::Resettable for Lfsr0nLfsr0inlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Lfsr0nLfsr0inlSpec {}

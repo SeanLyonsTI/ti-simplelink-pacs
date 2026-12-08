@@ -96,24 +96,21 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft0(&mut self) -> Soft0W<IrqSpec> {
+    pub fn soft0(&mut self) -> Soft0W<'_, IrqSpec> {
         Soft0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft1(&mut self) -> Soft1W<IrqSpec> {
+    pub fn soft1(&mut self) -> Soft1W<'_, IrqSpec> {
         Soft1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft2(&mut self) -> Soft2W<IrqSpec> {
+    pub fn soft2(&mut self) -> Soft2W<'_, IrqSpec> {
         Soft2W::new(self, 2)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`irq::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`irq::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IrqSpec;
 impl crate::RegisterSpec for IrqSpec {
     type Ux = u32;
@@ -121,10 +118,6 @@ impl crate::RegisterSpec for IrqSpec {
 #[doc = "`write(|w| ..)` method takes [`irq::W`](W) writer structure"]
 impl crate::Writable for IrqSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IRQ to value 0"]
-impl crate::Resettable for IrqSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IrqSpec {}

@@ -123,18 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Channel 0 Event Interrupt Mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev0(&mut self) -> Ev0W<ImaskSpec> {
+    pub fn ev0(&mut self) -> Ev0W<'_, ImaskSpec> {
         Ev0W::new(self, 0)
     }
     #[doc = "Bit 1 - Channel 1 Event Interrupt Mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ev1(&mut self) -> Ev1W<ImaskSpec> {
+    pub fn ev1(&mut self) -> Ev1W<'_, ImaskSpec> {
         Ev1W::new(self, 1)
     }
 }
-#[doc = "Interrupt Mask. If a bit is set, then corresponding interrupt is un-masked. Un-masking the interrupt causes the raw interrupt to be visible in IIDX, as well as MIS.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Mask. If a bit is set, then corresponding interrupt is un-masked. Un-masking the interrupt causes the raw interrupt to be visible in IIDX, as well as MIS.\n\nYou can [`read`](crate::Reg::read) this register and get [`imask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImaskSpec;
 impl crate::RegisterSpec for ImaskSpec {
     type Ux = u32;
@@ -144,10 +142,6 @@ impl crate::Readable for ImaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`imask::W`](W) writer structure"]
 impl crate::Writable for ImaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK to value 0"]
-impl crate::Resettable for ImaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImaskSpec {}

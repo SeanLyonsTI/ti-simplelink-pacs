@@ -224,218 +224,182 @@ impl RegisterBlock {
         &self.imclr
     }
 }
-#[doc = "DESC (r) register accessor: Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
-module"]
+#[doc = "DESC (r) register accessor: Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`] module"]
 #[doc(alias = "DESC")]
 pub type Desc = crate::Reg<desc::DescSpec>;
 #[doc = "Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset."]
 pub mod desc;
-#[doc = "TRG (rw) register accessor: Trigger This register is used to manually trigger operations.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@trg`]
-module"]
+#[doc = "TRG (rw) register accessor: Trigger This register is used to manually trigger operations.\n\nYou can [`read`](crate::Reg::read) this register and get [`trg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`trg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@trg`] module"]
 #[doc(alias = "TRG")]
 pub type Trg = crate::Reg<trg::TrgSpec>;
 #[doc = "Trigger This register is used to manually trigger operations."]
 pub mod trg;
-#[doc = "ABORT (w) register accessor: Abort This register is used to abort current AES operation.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`abort::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@abort`]
-module"]
+#[doc = "ABORT (w) register accessor: Abort This register is used to abort current AES operation.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`abort::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@abort`] module"]
 #[doc(alias = "ABORT")]
 pub type Abort = crate::Reg<abort::AbortSpec>;
 #[doc = "Abort This register is used to abort current AES operation."]
 pub mod abort;
-#[doc = "CLR (w) register accessor: Clear This register is used to clear contents of TXT and BUF when STA.STATE = IDLE. If condition is not met, the contents remain unchanged.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clr`]
-module"]
+#[doc = "CLR (w) register accessor: Clear This register is used to clear contents of TXT and BUF when STA.STATE = IDLE. If condition is not met, the contents remain unchanged.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clr`] module"]
 #[doc(alias = "CLR")]
 pub type Clr = crate::Reg<clr::ClrSpec>;
 #[doc = "Clear This register is used to clear contents of TXT and BUF when STA.STATE = IDLE. If condition is not met, the contents remain unchanged."]
 pub mod clr;
-#[doc = "STA (r) register accessor: Status This register provides information on AES accellerator state and BUF status.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sta::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sta`]
-module"]
+#[doc = "STA (r) register accessor: Status This register provides information on AES accellerator state and BUF status.\n\nYou can [`read`](crate::Reg::read) this register and get [`sta::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sta`] module"]
 #[doc(alias = "STA")]
 pub type Sta = crate::Reg<sta::StaSpec>;
 #[doc = "Status This register provides information on AES accellerator state and BUF status."]
 pub mod sta;
-#[doc = "DMA (rw) register accessor: Direct Memory Access This register controls the conditions that will generate burst requests on each DMA channel.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dma::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dma::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dma`]
-module"]
+#[doc = "DMA (rw) register accessor: Direct Memory Access This register controls the conditions that will generate burst requests on each DMA channel.\n\nYou can [`read`](crate::Reg::read) this register and get [`dma::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dma::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dma`] module"]
 #[doc(alias = "DMA")]
 pub type Dma = crate::Reg<dma::DmaSpec>;
 #[doc = "Direct Memory Access This register controls the conditions that will generate burst requests on each DMA channel."]
 pub mod dma;
-#[doc = "DMACHA (rw) register accessor: DMA Channel A data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHA.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmacha::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmacha::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmacha`]
-module"]
+#[doc = "DMACHA (rw) register accessor: DMA Channel A data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHA.\n\nYou can [`read`](crate::Reg::read) this register and get [`dmacha::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmacha::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmacha`] module"]
 #[doc(alias = "DMACHA")]
 pub type Dmacha = crate::Reg<dmacha::DmachaSpec>;
 #[doc = "DMA Channel A data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHA."]
 pub mod dmacha;
-#[doc = "DMACHB (rw) register accessor: DMA Channel B data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHB.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmachb::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmachb::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmachb`]
-module"]
+#[doc = "DMACHB (rw) register accessor: DMA Channel B data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHB.\n\nYou can [`read`](crate::Reg::read) this register and get [`dmachb::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmachb::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dmachb`] module"]
 #[doc(alias = "DMACHB")]
 pub type Dmachb = crate::Reg<dmachb::DmachbSpec>;
 #[doc = "DMA Channel B data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHB."]
 pub mod dmachb;
-#[doc = "AUTOCFG (rw) register accessor: Automatic Configuration This register configures automatic hardware updates to TXT and BUF. Configure this register to reduce software overhead during cipher modes.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`autocfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`autocfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@autocfg`]
-module"]
+#[doc = "AUTOCFG (rw) register accessor: Automatic Configuration This register configures automatic hardware updates to TXT and BUF. Configure this register to reduce software overhead during cipher modes.\n\nYou can [`read`](crate::Reg::read) this register and get [`autocfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`autocfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@autocfg`] module"]
 #[doc(alias = "AUTOCFG")]
 pub type Autocfg = crate::Reg<autocfg::AutocfgSpec>;
 #[doc = "Automatic Configuration This register configures automatic hardware updates to TXT and BUF. Configure this register to reduce software overhead during cipher modes."]
 pub mod autocfg;
-#[doc = "KEY0 (rw) register accessor: Key Word 0 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`key0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`key0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key0`]
-module"]
+#[doc = "KEY0 (rw) register accessor: Key Word 0 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`read`](crate::Reg::read) this register and get [`key0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`key0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key0`] module"]
 #[doc(alias = "KEY0")]
 pub type Key0 = crate::Reg<key0::Key0Spec>;
 #[doc = "Key Word 0 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application."]
 pub mod key0;
-#[doc = "KEY1 (w) register accessor: Key Word 1 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`key1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key1`]
-module"]
+#[doc = "KEY1 (w) register accessor: Key Word 1 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`key1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key1`] module"]
 #[doc(alias = "KEY1")]
 pub type Key1 = crate::Reg<key1::Key1Spec>;
 #[doc = "Key Word 1 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application."]
 pub mod key1;
-#[doc = "KEY2 (w) register accessor: Key Word 2 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`key2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key2`]
-module"]
+#[doc = "KEY2 (w) register accessor: Key Word 2 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`key2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key2`] module"]
 #[doc(alias = "KEY2")]
 pub type Key2 = crate::Reg<key2::Key2Spec>;
 #[doc = "Key Word 2 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application."]
 pub mod key2;
-#[doc = "KEY3 (w) register accessor: Key Word 3 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`key3::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key3`]
-module"]
+#[doc = "KEY3 (w) register accessor: Key Word 3 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`key3::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@key3`] module"]
 #[doc(alias = "KEY3")]
 pub type Key3 = crate::Reg<key3::Key3Spec>;
 #[doc = "Key Word 3 Write KEY0 through KEY3 to populate the 128-bit key. The key is not consumed by the hardware. It is hence not required to reload the key for subsequent block encryptions/decryptions unless required by the application."]
 pub mod key3;
-#[doc = "TXT0 (rw) register accessor: Text Word 0 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txt0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txt0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt0`]
-module"]
+#[doc = "TXT0 (rw) register accessor: Text Word 0 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::Reg::read) this register and get [`txt0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txt0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt0`] module"]
 #[doc(alias = "TXT0")]
 pub type Txt0 = crate::Reg<txt0::Txt0Spec>;
 #[doc = "Text Word 0 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT."]
 pub mod txt0;
-#[doc = "TXT1 (rw) register accessor: Text Word 1 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txt1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txt1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt1`]
-module"]
+#[doc = "TXT1 (rw) register accessor: Text Word 1 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::Reg::read) this register and get [`txt1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txt1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt1`] module"]
 #[doc(alias = "TXT1")]
 pub type Txt1 = crate::Reg<txt1::Txt1Spec>;
 #[doc = "Text Word 1 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT."]
 pub mod txt1;
-#[doc = "TXT2 (rw) register accessor: Text Word 2 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txt2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txt2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt2`]
-module"]
+#[doc = "TXT2 (rw) register accessor: Text Word 2 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::Reg::read) this register and get [`txt2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txt2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt2`] module"]
 #[doc(alias = "TXT2")]
 pub type Txt2 = crate::Reg<txt2::Txt2Spec>;
 #[doc = "Text Word 2 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT."]
 pub mod txt2;
-#[doc = "TXT3 (rw) register accessor: Text Word 3 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txt3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txt3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt3`]
-module"]
+#[doc = "TXT3 (rw) register accessor: Text Word 3 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT.\n\nYou can [`read`](crate::Reg::read) this register and get [`txt3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txt3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txt3`] module"]
 #[doc(alias = "TXT3")]
 pub type Txt3 = crate::Reg<txt3::Txt3Spec>;
 #[doc = "Text Word 3 TXT is the 128-bit buffer, the AES-128 algorithm performs its operations on. AES input can be written to TXT, and ciphertext can be read from TXT."]
 pub mod txt3;
-#[doc = "TXTX0 (w) register accessor: Text Word 0 XOR Write data to this register to XOR data with contents in TXT0.VAL.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txtx0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx0`]
-module"]
+#[doc = "TXTX0 (w) register accessor: Text Word 0 XOR Write data to this register to XOR data with contents in TXT0.VAL.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txtx0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx0`] module"]
 #[doc(alias = "TXTX0")]
 pub type Txtx0 = crate::Reg<txtx0::Txtx0Spec>;
 #[doc = "Text Word 0 XOR Write data to this register to XOR data with contents in TXT0.VAL."]
 pub mod txtx0;
-#[doc = "TXTX1 (w) register accessor: Text Word 1 XOR Write data to this register to XOR data with contents in TXT1.VAL.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txtx1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx1`]
-module"]
+#[doc = "TXTX1 (w) register accessor: Text Word 1 XOR Write data to this register to XOR data with contents in TXT1.VAL.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txtx1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx1`] module"]
 #[doc(alias = "TXTX1")]
 pub type Txtx1 = crate::Reg<txtx1::Txtx1Spec>;
 #[doc = "Text Word 1 XOR Write data to this register to XOR data with contents in TXT1.VAL."]
 pub mod txtx1;
-#[doc = "TXTX2 (w) register accessor: Text Word 2 XOR Write data to this register to XOR data with contents in TXT2.VAL.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txtx2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx2`]
-module"]
+#[doc = "TXTX2 (w) register accessor: Text Word 2 XOR Write data to this register to XOR data with contents in TXT2.VAL.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txtx2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx2`] module"]
 #[doc(alias = "TXTX2")]
 pub type Txtx2 = crate::Reg<txtx2::Txtx2Spec>;
 #[doc = "Text Word 2 XOR Write data to this register to XOR data with contents in TXT2.VAL."]
 pub mod txtx2;
-#[doc = "TXTX3 (w) register accessor: Text Word 3 XOR Write data to this register to XOR data with contents in TXT3.VAL. AUTOCFG.TRGAES decides if a write to or a read of this field triggers an AES operation.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txtx3::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx3`]
-module"]
+#[doc = "TXTX3 (w) register accessor: Text Word 3 XOR Write data to this register to XOR data with contents in TXT3.VAL. AUTOCFG.TRGAES decides if a write to or a read of this field triggers an AES operation.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txtx3::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtx3`] module"]
 #[doc(alias = "TXTX3")]
 pub type Txtx3 = crate::Reg<txtx3::Txtx3Spec>;
 #[doc = "Text Word 3 XOR Write data to this register to XOR data with contents in TXT3.VAL. AUTOCFG.TRGAES decides if a write to or a read of this field triggers an AES operation."]
 pub mod txtx3;
-#[doc = "BUF0 (rw) register accessor: Buffer Word 0 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`buf0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`buf0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf0`]
-module"]
+#[doc = "BUF0 (rw) register accessor: Buffer Word 0 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes.\n\nYou can [`read`](crate::Reg::read) this register and get [`buf0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`buf0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf0`] module"]
 #[doc(alias = "BUF0")]
 pub type Buf0 = crate::Reg<buf0::Buf0Spec>;
 #[doc = "Buffer Word 0 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes."]
 pub mod buf0;
-#[doc = "BUF1 (rw) register accessor: Buffer Word 1 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`buf1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`buf1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf1`]
-module"]
+#[doc = "BUF1 (rw) register accessor: Buffer Word 1 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes.\n\nYou can [`read`](crate::Reg::read) this register and get [`buf1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`buf1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf1`] module"]
 #[doc(alias = "BUF1")]
 pub type Buf1 = crate::Reg<buf1::Buf1Spec>;
 #[doc = "Buffer Word 1 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes."]
 pub mod buf1;
-#[doc = "BUF2 (rw) register accessor: Buffer Word 2 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`buf2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`buf2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf2`]
-module"]
+#[doc = "BUF2 (rw) register accessor: Buffer Word 2 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes.\n\nYou can [`read`](crate::Reg::read) this register and get [`buf2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`buf2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf2`] module"]
 #[doc(alias = "BUF2")]
 pub type Buf2 = crate::Reg<buf2::Buf2Spec>;
 #[doc = "Buffer Word 2 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes."]
 pub mod buf2;
-#[doc = "BUF3 (rw) register accessor: Buffer Word 3 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes. AUTOCFG.TRGAES decides if a write to this field triggers an AES operation.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`buf3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`buf3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf3`]
-module"]
+#[doc = "BUF3 (rw) register accessor: Buffer Word 3 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes. AUTOCFG.TRGAES decides if a write to this field triggers an AES operation.\n\nYou can [`read`](crate::Reg::read) this register and get [`buf3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`buf3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@buf3`] module"]
 #[doc(alias = "BUF3")]
 pub type Buf3 = crate::Reg<buf3::Buf3Spec>;
 #[doc = "Buffer Word 3 BUF is a 128-bit auxiliary register that functions as a buffer, counter, or storage of operations in cipher modes. AUTOCFG.TRGAES decides if a write to this field triggers an AES operation."]
 pub mod buf3;
-#[doc = "TXTXBUF0 (r) register accessor: Text Word 0 XOR Buffer Word 0 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txtxbuf0::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf0`]
-module"]
+#[doc = "TXTXBUF0 (r) register accessor: Text Word 0 XOR Buffer Word 0 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::Reg::read) this register and get [`txtxbuf0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf0`] module"]
 #[doc(alias = "TXTXBUF0")]
 pub type Txtxbuf0 = crate::Reg<txtxbuf0::Txtxbuf0Spec>;
 #[doc = "Text Word 0 XOR Buffer Word 0 Read this register to obtain plaintext during CFB decryption."]
 pub mod txtxbuf0;
-#[doc = "TXTXBUF1 (r) register accessor: Text Word 1 XOR Buffer Word 1 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txtxbuf1::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf1`]
-module"]
+#[doc = "TXTXBUF1 (r) register accessor: Text Word 1 XOR Buffer Word 1 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::Reg::read) this register and get [`txtxbuf1::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf1`] module"]
 #[doc(alias = "TXTXBUF1")]
 pub type Txtxbuf1 = crate::Reg<txtxbuf1::Txtxbuf1Spec>;
 #[doc = "Text Word 1 XOR Buffer Word 1 Read this register to obtain plaintext during CFB decryption."]
 pub mod txtxbuf1;
-#[doc = "TXTXBUF2 (r) register accessor: Text Word 2 XOR Buffer Word 2 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txtxbuf2::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf2`]
-module"]
+#[doc = "TXTXBUF2 (r) register accessor: Text Word 2 XOR Buffer Word 2 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::Reg::read) this register and get [`txtxbuf2::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf2`] module"]
 #[doc(alias = "TXTXBUF2")]
 pub type Txtxbuf2 = crate::Reg<txtxbuf2::Txtxbuf2Spec>;
 #[doc = "Text Word 2 XOR Buffer Word 2 Read this register to obtain plaintext during CFB decryption."]
 pub mod txtxbuf2;
-#[doc = "TXTXBUF3 (r) register accessor: Text Word 3 XOR Buffer Word3 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txtxbuf3::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf3`]
-module"]
+#[doc = "TXTXBUF3 (r) register accessor: Text Word 3 XOR Buffer Word3 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::Reg::read) this register and get [`txtxbuf3::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@txtxbuf3`] module"]
 #[doc(alias = "TXTXBUF3")]
 pub type Txtxbuf3 = crate::Reg<txtxbuf3::Txtxbuf3Spec>;
 #[doc = "Text Word 3 XOR Buffer Word3 Read this register to obtain plaintext during CFB decryption."]
 pub mod txtxbuf3;
-#[doc = "IMASK (rw) register accessor: Interrupt Mask register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imask`]
-module"]
+#[doc = "IMASK (rw) register accessor: Interrupt Mask register\n\nYou can [`read`](crate::Reg::read) this register and get [`imask::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imask`] module"]
 #[doc(alias = "IMASK")]
 pub type Imask = crate::Reg<imask::ImaskSpec>;
 #[doc = "Interrupt Mask register"]
 pub mod imask;
-#[doc = "RIS (r) register accessor: Raw Interrupt Status register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ris`]
-module"]
+#[doc = "RIS (r) register accessor: Raw Interrupt Status register\n\nYou can [`read`](crate::Reg::read) this register and get [`ris::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ris`] module"]
 #[doc(alias = "RIS")]
 pub type Ris = crate::Reg<ris::RisSpec>;
 #[doc = "Raw Interrupt Status register"]
 pub mod ris;
-#[doc = "MIS (r) register accessor: Masked Interrupt Status register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mis::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mis`]
-module"]
+#[doc = "MIS (r) register accessor: Masked Interrupt Status register\n\nYou can [`read`](crate::Reg::read) this register and get [`mis::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mis`] module"]
 #[doc(alias = "MIS")]
 pub type Mis = crate::Reg<mis::MisSpec>;
 #[doc = "Masked Interrupt Status register"]
 pub mod mis;
-#[doc = "ISET (rw) register accessor: Interrupt Set register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`iset::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iset`]
-module"]
+#[doc = "ISET (rw) register accessor: Interrupt Set register\n\nYou can [`read`](crate::Reg::read) this register and get [`iset::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iset`] module"]
 #[doc(alias = "ISET")]
 pub type Iset = crate::Reg<iset::IsetSpec>;
 #[doc = "Interrupt Set register"]
 pub mod iset;
-#[doc = "ICLR (w) register accessor: Interrupt Clear register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iclr`]
-module"]
+#[doc = "ICLR (w) register accessor: Interrupt Clear register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iclr`] module"]
 #[doc(alias = "ICLR")]
 pub type Iclr = crate::Reg<iclr::IclrSpec>;
 #[doc = "Interrupt Clear register"]
 pub mod iclr;
-#[doc = "IMSET (w) register accessor: Interrupt Mask Set register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imset::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imset`]
-module"]
+#[doc = "IMSET (w) register accessor: Interrupt Mask Set register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imset::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imset`] module"]
 #[doc(alias = "IMSET")]
 pub type Imset = crate::Reg<imset::ImsetSpec>;
 #[doc = "Interrupt Mask Set register"]
 pub mod imset;
-#[doc = "IMCLR (w) register accessor: Interrupt Mask Clear register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imclr`]
-module"]
+#[doc = "IMCLR (w) register accessor: Interrupt Mask Clear register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imclr`] module"]
 #[doc(alias = "IMCLR")]
 pub type Imclr = crate::Reg<imclr::ImclrSpec>;
 #[doc = "Interrupt Mask Clear register"]

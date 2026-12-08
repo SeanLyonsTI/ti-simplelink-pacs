@@ -1191,7 +1191,7 @@ impl R {
         MdmfaemptyR::new(((self.bits >> 31) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtmsk0_evt1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtmsk0_evt1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evtmsk0Evt1Spec;
 impl crate::RegisterSpec for Evtmsk0Evt1Spec {
     type Ux = u32;
@@ -1199,6 +1199,4 @@ impl crate::RegisterSpec for Evtmsk0Evt1Spec {
 #[doc = "`read()` method returns [`evtmsk0_evt1::R`](R) reader structure"]
 impl crate::Readable for Evtmsk0Evt1Spec {}
 #[doc = "`reset()` method sets EVTMSK0_EVT1 to value 0"]
-impl crate::Resettable for Evtmsk0Evt1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evtmsk0Evt1Spec {}

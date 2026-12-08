@@ -1484,174 +1484,146 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmapi(&mut self) -> MdmapiW<Evtmsk1Evtmsk0Spec> {
+    pub fn mdmapi(&mut self) -> MdmapiW<'_, Evtmsk1Evtmsk0Spec> {
         MdmapiW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timer(&mut self) -> TimerW<Evtmsk1Evtmsk0Spec> {
+    pub fn timer(&mut self) -> TimerW<'_, Evtmsk1Evtmsk0Spec> {
         TimerW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clken4baud(&mut self) -> Clken4baudW<Evtmsk1Evtmsk0Spec> {
+    pub fn clken4baud(&mut self) -> Clken4baudW<'_, Evtmsk1Evtmsk0Spec> {
         Clken4baudW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifounfl(&mut self) -> FifounflW<Evtmsk1Evtmsk0Spec> {
+    pub fn fifounfl(&mut self) -> FifounflW<'_, Evtmsk1Evtmsk0Spec> {
         FifounflW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifoovfl(&mut self) -> FifoovflW<Evtmsk1Evtmsk0Spec> {
+    pub fn fifoovfl(&mut self) -> FifoovflW<'_, Evtmsk1Evtmsk0Spec> {
         FifoovflW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rfecmd(&mut self) -> RfecmdW<Evtmsk1Evtmsk0Spec> {
+    pub fn rfecmd(&mut self) -> RfecmdW<'_, Evtmsk1Evtmsk0Spec> {
         RfecmdW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn counter(&mut self) -> CounterW<Evtmsk1Evtmsk0Spec> {
+    pub fn counter(&mut self) -> CounterW<'_, Evtmsk1Evtmsk0Spec> {
         CounterW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifowr(&mut self) -> FifowrW<Evtmsk1Evtmsk0Spec> {
+    pub fn fifowr(&mut self) -> FifowrW<'_, Evtmsk1Evtmsk0Spec> {
         FifowrW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systimevt0(&mut self) -> Systimevt0W<Evtmsk1Evtmsk0Spec> {
+    pub fn systimevt0(&mut self) -> Systimevt0W<'_, Evtmsk1Evtmsk0Spec> {
         Systimevt0W::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systimevt1(&mut self) -> Systimevt1W<Evtmsk1Evtmsk0Spec> {
+    pub fn systimevt1(&mut self) -> Systimevt1W<'_, Evtmsk1Evtmsk0Spec> {
         Systimevt1W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systimevt2(&mut self) -> Systimevt2W<Evtmsk1Evtmsk0Spec> {
+    pub fn systimevt2(&mut self) -> Systimevt2W<'_, Evtmsk1Evtmsk0Spec> {
         Systimevt2W::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frac(&mut self) -> FracW<Evtmsk1Evtmsk0Spec> {
+    pub fn frac(&mut self) -> FracW<'_, Evtmsk1Evtmsk0Spec> {
         FracW::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bdec(&mut self) -> BdecW<Evtmsk1Evtmsk0Spec> {
+    pub fn bdec(&mut self) -> BdecW<'_, Evtmsk1Evtmsk0Spec> {
         BdecW::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rfedat(&mut self) -> RfedatW<Evtmsk1Evtmsk0Spec> {
+    pub fn rfedat(&mut self) -> RfedatW<'_, Evtmsk1Evtmsk0Spec> {
         RfedatW::new(self, 13)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbecmd(&mut self) -> PbecmdW<Evtmsk1Evtmsk0Spec> {
+    pub fn pbecmd(&mut self) -> PbecmdW<'_, Evtmsk1Evtmsk0Spec> {
         PbecmdW::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbedat(&mut self) -> PbedatW<Evtmsk1Evtmsk0Spec> {
+    pub fn pbedat(&mut self) -> PbedatW<'_, Evtmsk1Evtmsk0Spec> {
         PbedatW::new(self, 15)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn preambledone(&mut self) -> PreambledoneW<Evtmsk1Evtmsk0Spec> {
+    pub fn preambledone(&mut self) -> PreambledoneW<'_, Evtmsk1Evtmsk0Spec> {
         PreambledoneW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkenbaud(&mut self) -> ClkenbaudW<Evtmsk1Evtmsk0Spec> {
+    pub fn clkenbaud(&mut self) -> ClkenbaudW<'_, Evtmsk1Evtmsk0Spec> {
         ClkenbaudW::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifowready(&mut self) -> FifowreadyW<Evtmsk1Evtmsk0Spec> {
+    pub fn fifowready(&mut self) -> FifowreadyW<'_, Evtmsk1Evtmsk0Spec> {
         FifowreadyW::new(self, 18)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fiforvalid(&mut self) -> FiforvalidW<Evtmsk1Evtmsk0Spec> {
+    pub fn fiforvalid(&mut self) -> FiforvalidW<'_, Evtmsk1Evtmsk0Spec> {
         FiforvalidW::new(self, 19)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkenbaudf(&mut self) -> ClkenbaudfW<Evtmsk1Evtmsk0Spec> {
+    pub fn clkenbaudf(&mut self) -> ClkenbaudfW<'_, Evtmsk1Evtmsk0Spec> {
         ClkenbaudfW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swqusynced(&mut self) -> SwqusyncedW<Evtmsk1Evtmsk0Spec> {
+    pub fn swqusynced(&mut self) -> SwqusyncedW<'_, Evtmsk1Evtmsk0Spec> {
         SwqusyncedW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swqufalsesync(&mut self) -> SwqufalsesyncW<Evtmsk1Evtmsk0Spec> {
+    pub fn swqufalsesync(&mut self) -> SwqufalsesyncW<'_, Evtmsk1Evtmsk0Spec> {
         SwqufalsesyncW::new(self, 22)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rstop(&mut self) -> S2rstopW<Evtmsk1Evtmsk0Spec> {
+    pub fn s2rstop(&mut self) -> S2rstopW<'_, Evtmsk1Evtmsk0Spec> {
         S2rstopW::new(self, 23)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn refclk(&mut self) -> RefclkW<Evtmsk1Evtmsk0Spec> {
+    pub fn refclk(&mut self) -> RefclkW<'_, Evtmsk1Evtmsk0Spec> {
         RefclkW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cohrupd(&mut self) -> CohrupdW<Evtmsk1Evtmsk0Spec> {
+    pub fn cohrupd(&mut self) -> CohrupdW<'_, Evtmsk1Evtmsk0Spec> {
         CohrupdW::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cohrbuf(&mut self) -> CohrbufW<Evtmsk1Evtmsk0Spec> {
+    pub fn cohrbuf(&mut self) -> CohrbufW<'_, Evtmsk1Evtmsk0Spec> {
         CohrbufW::new(self, 26)
     }
     #[doc = "Bit 27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cohrfsm(&mut self) -> CohrfsmW<Evtmsk1Evtmsk0Spec> {
+    pub fn cohrfsm(&mut self) -> CohrfsmW<'_, Evtmsk1Evtmsk0Spec> {
         CohrfsmW::new(self, 27)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtmsk1_evtmsk0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtmsk1_evtmsk0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtmsk1_evtmsk0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtmsk1_evtmsk0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evtmsk1Evtmsk0Spec;
 impl crate::RegisterSpec for Evtmsk1Evtmsk0Spec {
     type Ux = u32;
@@ -1661,10 +1633,6 @@ impl crate::Readable for Evtmsk1Evtmsk0Spec {}
 #[doc = "`write(|w| ..)` method takes [`evtmsk1_evtmsk0::W`](W) writer structure"]
 impl crate::Writable for Evtmsk1Evtmsk0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTMSK1_EVTMSK0 to value 0"]
-impl crate::Resettable for Evtmsk1Evtmsk0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evtmsk1Evtmsk0Spec {}

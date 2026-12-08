@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - DMA read write value. The value that is read/written from/to the registers."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<DmarwSpec> {
+    pub fn val(&mut self) -> ValW<'_, DmarwSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Direct Memory Access This register is used by the DMA to access (read/write) register inside this LGPT module. Each access to this register will increment the internal DMA address counter. See DMA for description.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmarw::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmarw::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Direct Memory Access This register is used by the DMA to access (read/write) register inside this LGPT module. Each access to this register will increment the internal DMA address counter. See DMA for description.\n\nYou can [`read`](crate::Reg::read) this register and get [`dmarw::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmarw::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DmarwSpec;
 impl crate::RegisterSpec for DmarwSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for DmarwSpec {}
 #[doc = "`write(|w| ..)` method takes [`dmarw::W`](W) writer structure"]
 impl crate::Writable for DmarwSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DMARW to value 0"]
-impl crate::Resettable for DmarwSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DmarwSpec {}

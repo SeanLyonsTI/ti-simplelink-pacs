@@ -43,7 +43,7 @@ impl R {
         MisR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "Controller masked interrupt status This register shows which interrupt is active (based on result from CRIS and CIMR registers).\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmis::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Controller masked interrupt status This register shows which interrupt is active (based on result from CRIS and CIMR registers).\n\nYou can [`read`](crate::Reg::read) this register and get [`cmis::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CmisSpec;
 impl crate::RegisterSpec for CmisSpec {
     type Ux = u32;
@@ -51,6 +51,4 @@ impl crate::RegisterSpec for CmisSpec {
 #[doc = "`read()` method returns [`cmis::R`](R) reader structure"]
 impl crate::Readable for CmisSpec {}
 #[doc = "`reset()` method sets CMIS to value 0"]
-impl crate::Resettable for CmisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CmisSpec {}

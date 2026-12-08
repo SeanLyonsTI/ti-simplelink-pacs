@@ -1341,144 +1341,121 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cmix(&mut self) -> CmixW<Demenable1Demenable0Spec> {
+    pub fn cmix(&mut self) -> CmixW<'_, Demenable1Demenable0Spec> {
         CmixW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn codc(&mut self) -> CodcW<Demenable1Demenable0Spec> {
+    pub fn codc(&mut self) -> CodcW<'_, Demenable1Demenable0Spec> {
         CodcW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mge0(&mut self) -> Mge0W<Demenable1Demenable0Spec> {
+    pub fn mge0(&mut self) -> Mge0W<'_, Demenable1Demenable0Spec> {
         Mge0W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mge1(&mut self) -> Mge1W<Demenable1Demenable0Spec> {
+    pub fn mge1(&mut self) -> Mge1W<'_, Demenable1Demenable0Spec> {
         Mge1W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iqmc(&mut self) -> IqmcW<Demenable1Demenable0Spec> {
+    pub fn iqmc(&mut self) -> IqmcW<'_, Demenable1Demenable0Spec> {
         IqmcW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bdec(&mut self) -> BdecW<Demenable1Demenable0Spec> {
+    pub fn bdec(&mut self) -> BdecW<'_, Demenable1Demenable0Spec> {
         BdecW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn chfi(&mut self) -> ChfiW<Demenable1Demenable0Spec> {
+    pub fn chfi(&mut self) -> ChfiW<'_, Demenable1Demenable0Spec> {
         ChfiW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fidc(&mut self) -> FidcW<Demenable1Demenable0Spec> {
+    pub fn fidc(&mut self) -> FidcW<'_, Demenable1Demenable0Spec> {
         FidcW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frac(&mut self) -> FracW<Demenable1Demenable0Spec> {
+    pub fn frac(&mut self) -> FracW<'_, Demenable1Demenable0Spec> {
         FracW::new(self, 8)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsbu(&mut self) -> DsbuW<Demenable1Demenable0Spec> {
+    pub fn dsbu(&mut self) -> DsbuW<'_, Demenable1Demenable0Spec> {
         DsbuW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stim(&mut self) -> StimW<Demenable1Demenable0Spec> {
+    pub fn stim(&mut self) -> StimW<'_, Demenable1Demenable0Spec> {
         StimW::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn f4ba(&mut self) -> F4baW<Demenable1Demenable0Spec> {
+    pub fn f4ba(&mut self) -> F4baW<'_, Demenable1Demenable0Spec> {
         F4baW::new(self, 18)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lqie(&mut self) -> LqieW<Demenable1Demenable0Spec> {
+    pub fn lqie(&mut self) -> LqieW<'_, Demenable1Demenable0Spec> {
         LqieW::new(self, 19)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1be(&mut self) -> C1beW<Demenable1Demenable0Spec> {
+    pub fn c1be(&mut self) -> C1beW<'_, Demenable1Demenable0Spec> {
         C1beW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ca2p(&mut self) -> Ca2pW<Demenable1Demenable0Spec> {
+    pub fn ca2p(&mut self) -> Ca2pW<'_, Demenable1Demenable0Spec> {
         Ca2pW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdif(&mut self) -> PdifW<Demenable1Demenable0Spec> {
+    pub fn pdif(&mut self) -> PdifW<'_, Demenable1Demenable0Spec> {
         PdifW::new(self, 22)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fife(&mut self) -> FifeW<Demenable1Demenable0Spec> {
+    pub fn fife(&mut self) -> FifeW<'_, Demenable1Demenable0Spec> {
         FifeW::new(self, 23)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mafi(&mut self) -> MafiW<Demenable1Demenable0Spec> {
+    pub fn mafi(&mut self) -> MafiW<'_, Demenable1Demenable0Spec> {
         MafiW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mafc(&mut self) -> MafcW<Demenable1Demenable0Spec> {
+    pub fn mafc(&mut self) -> MafcW<'_, Demenable1Demenable0Spec> {
         MafcW::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swqu(&mut self) -> SwquW<Demenable1Demenable0Spec> {
+    pub fn swqu(&mut self) -> SwquW<'_, Demenable1Demenable0Spec> {
         SwquW::new(self, 26)
     }
     #[doc = "Bit 27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sofd(&mut self) -> SofdW<Demenable1Demenable0Spec> {
+    pub fn sofd(&mut self) -> SofdW<'_, Demenable1Demenable0Spec> {
         SofdW::new(self, 27)
     }
     #[doc = "Bit 28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mlse(&mut self) -> MlseW<Demenable1Demenable0Spec> {
+    pub fn mlse(&mut self) -> MlseW<'_, Demenable1Demenable0Spec> {
         MlseW::new(self, 28)
     }
     #[doc = "Bit 29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vite(&mut self) -> ViteW<Demenable1Demenable0Spec> {
+    pub fn vite(&mut self) -> ViteW<'_, Demenable1Demenable0Spec> {
         ViteW::new(self, 29)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demenable1_demenable0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demenable1_demenable0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demenable1_demenable0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demenable1_demenable0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demenable1Demenable0Spec;
 impl crate::RegisterSpec for Demenable1Demenable0Spec {
     type Ux = u32;
@@ -1488,10 +1465,6 @@ impl crate::Readable for Demenable1Demenable0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demenable1_demenable0::W`](W) writer structure"]
 impl crate::Writable for Demenable1Demenable0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMENABLE1_DEMENABLE0 to value 0"]
-impl crate::Resettable for Demenable1Demenable0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demenable1Demenable0Spec {}

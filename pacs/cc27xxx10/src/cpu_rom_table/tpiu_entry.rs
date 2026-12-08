@@ -10,13 +10,11 @@ pub type FormatR = crate::BitReader;
 pub type PowerDomainIdValidR = crate::BitReader;
 #[doc = "Field `RES0_0` reader - Reserved, RES0"]
 pub type Res0_0R = crate::BitReader;
-#[doc = "Field `POWER_DOMAIN_ID` reader - Indicates the power domain ID of the component. This field is only valid when bit\\[2\\]
-of this register is 0b1. Otherwise this field is 0b1."]
+#[doc = "Field `POWER_DOMAIN_ID` reader - Indicates the power domain ID of the component. This field is only valid when bit\\[2\\] of this register is 0b1. Otherwise this field is 0b1."]
 pub type PowerDomainIdR = crate::FieldReader;
 #[doc = "Field `RES0_1` reader - Reserved, RES0"]
 pub type Res0_1R = crate::FieldReader;
-#[doc = "Field `BASE_ADDR` reader - Base address for master interface 0. Bit\\[31\\]
-is always 0."]
+#[doc = "Field `BASE_ADDR` reader - Base address for master interface 0. Bit\\[31\\] is always 0."]
 pub type BaseAddrR = crate::FieldReader<u32>;
 impl R {
     #[doc = "Bit 0 - Indicates whether there is a valid ROM entry at this location."]
@@ -39,8 +37,7 @@ impl R {
     pub fn res0_0(&self) -> Res0_0R {
         Res0_0R::new(((self.bits >> 3) & 1) != 0)
     }
-    #[doc = "Bits 4:8 - Indicates the power domain ID of the component. This field is only valid when bit\\[2\\]
-of this register is 0b1. Otherwise this field is 0b1."]
+    #[doc = "Bits 4:8 - Indicates the power domain ID of the component. This field is only valid when bit\\[2\\] of this register is 0b1. Otherwise this field is 0b1."]
     #[inline(always)]
     pub fn power_domain_id(&self) -> PowerDomainIdR {
         PowerDomainIdR::new(((self.bits >> 4) & 0x1f) as u8)
@@ -50,15 +47,14 @@ of this register is 0b1. Otherwise this field is 0b1."]
     pub fn res0_1(&self) -> Res0_1R {
         Res0_1R::new(((self.bits >> 9) & 7) as u8)
     }
-    #[doc = "Bits 12:31 - Base address for master interface 0. Bit\\[31\\]
-is always 0."]
+    #[doc = "Bits 12:31 - Base address for master interface 0. Bit\\[31\\] is always 0."]
     #[inline(always)]
     pub fn base_addr(&self) -> BaseAddrR {
         BaseAddrR::new((self.bits >> 12) & 0x000f_ffff)
     }
 }
 impl W {}
-#[doc = "Trace Port Interface unit\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tpiu_entry::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tpiu_entry::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Trace Port Interface unit\n\nYou can [`read`](crate::Reg::read) this register and get [`tpiu_entry::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tpiu_entry::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TpiuEntrySpec;
 impl crate::RegisterSpec for TpiuEntrySpec {
     type Ux = u32;
@@ -68,8 +64,6 @@ impl crate::Readable for TpiuEntrySpec {}
 #[doc = "`write(|w| ..)` method takes [`tpiu_entry::W`](W) writer structure"]
 impl crate::Writable for TpiuEntrySpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TPIU_ENTRY to value 0xfff4_1002"]
 impl crate::Resettable for TpiuEntrySpec {

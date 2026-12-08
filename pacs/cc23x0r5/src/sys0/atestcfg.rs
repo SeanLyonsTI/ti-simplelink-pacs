@@ -531,66 +531,56 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Shorts VR_ATEST_A0 to ground."]
     #[inline(always)]
-    #[must_use]
-    pub fn shtvr0(&mut self) -> Shtvr0W<AtestcfgSpec> {
+    pub fn shtvr0(&mut self) -> Shtvr0W<'_, AtestcfgSpec> {
         Shtvr0W::new(self, 0)
     }
     #[doc = "Bit 1 - Shorts VR_ATEST_A1 to ground."]
     #[inline(always)]
-    #[must_use]
-    pub fn shtvr1(&mut self) -> Shtvr1W<AtestcfgSpec> {
+    pub fn shtvr1(&mut self) -> Shtvr1W<'_, AtestcfgSpec> {
         Shtvr1W::new(self, 1)
     }
     #[doc = "Bit 2 - Shorts VA_ATEST_A0 to ground."]
     #[inline(always)]
-    #[must_use]
-    pub fn shtva0(&mut self) -> Shtva0W<AtestcfgSpec> {
+    pub fn shtva0(&mut self) -> Shtva0W<'_, AtestcfgSpec> {
         Shtva0W::new(self, 2)
     }
     #[doc = "Bit 3 - Shorts VA_ATEST_A1 to ground."]
     #[inline(always)]
-    #[must_use]
-    pub fn shtva1(&mut self) -> Shtva1W<AtestcfgSpec> {
+    pub fn shtva1(&mut self) -> Shtva1W<'_, AtestcfgSpec> {
         Shtva1W::new(self, 3)
     }
     #[doc = "Bit 4 - Enables isolation switch between VR_ATEST_A0 and VA_ATEST_A0."]
     #[inline(always)]
-    #[must_use]
-    pub fn vr2va0(&mut self) -> Vr2va0W<AtestcfgSpec> {
+    pub fn vr2va0(&mut self) -> Vr2va0W<'_, AtestcfgSpec> {
         Vr2va0W::new(self, 4)
     }
     #[doc = "Bit 5 - Enables isolation switch between VR_ATEST_A1 and VA_ATEST_A1."]
     #[inline(always)]
-    #[must_use]
-    pub fn vr2va1(&mut self) -> Vr2va1W<AtestcfgSpec> {
+    pub fn vr2va1(&mut self) -> Vr2va1W<'_, AtestcfgSpec> {
         Vr2va1W::new(self, 5)
     }
     #[doc = "Bit 6 - Enables isolation switch between VA_ATEST_A0 and VA_PAD_A0."]
     #[inline(always)]
-    #[must_use]
-    pub fn va2va0(&mut self) -> Va2va0W<AtestcfgSpec> {
+    pub fn va2va0(&mut self) -> Va2va0W<'_, AtestcfgSpec> {
         Va2va0W::new(self, 6)
     }
     #[doc = "Bit 7 - Enables isolation switch between VA_ATEST_A1 and VA_PAD_A1."]
     #[inline(always)]
-    #[must_use]
-    pub fn va2va1(&mut self) -> Va2va1W<AtestcfgSpec> {
+    pub fn va2va1(&mut self) -> Va2va1W<'_, AtestcfgSpec> {
         Va2va1W::new(self, 7)
     }
     #[doc = "Bit 8 - Selects supply for ATEST switches."]
     #[inline(always)]
-    #[must_use]
-    pub fn vsel(&mut self) -> VselW<AtestcfgSpec> {
+    pub fn vsel(&mut self) -> VselW<'_, AtestcfgSpec> {
         VselW::new(self, 8)
     }
     #[doc = "Bits 24:31 - Key must be written with value 0x5A for successful write to ATESTCFG and to unlock register state. Write with any value other than 0x5A to KEY will be ignored and register content is not updated. It is recommended to write this register with incorrect KEY to lock back register state after necessary ATESTCFG updates are done. Read value of KEY is 0x0."]
     #[inline(always)]
-    #[must_use]
-    pub fn key(&mut self) -> KeyW<AtestcfgSpec> {
+    pub fn key(&mut self) -> KeyW<'_, AtestcfgSpec> {
         KeyW::new(self, 24)
     }
 }
-#[doc = "ATEST Configuration This register is used to configure analog switches in ATEST module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`atestcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`atestcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "ATEST Configuration This register is used to configure analog switches in ATEST module.\n\nYou can [`read`](crate::Reg::read) this register and get [`atestcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`atestcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AtestcfgSpec;
 impl crate::RegisterSpec for AtestcfgSpec {
     type Ux = u32;
@@ -600,8 +590,6 @@ impl crate::Readable for AtestcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`atestcfg::W`](W) writer structure"]
 impl crate::Writable for AtestcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ATESTCFG to value 0x0f"]
 impl crate::Resettable for AtestcfgSpec {

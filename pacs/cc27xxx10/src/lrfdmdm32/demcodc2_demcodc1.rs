@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn compival(&mut self) -> CompivalW<Demcodc2Demcodc1Spec> {
+    pub fn compival(&mut self) -> CompivalW<'_, Demcodc2Demcodc1Spec> {
         CompivalW::new(self, 0)
     }
     #[doc = "Bits 16:28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn compqval(&mut self) -> CompqvalW<Demcodc2Demcodc1Spec> {
+    pub fn compqval(&mut self) -> CompqvalW<'_, Demcodc2Demcodc1Spec> {
         CompqvalW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcodc2_demcodc1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcodc2_demcodc1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcodc2_demcodc1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcodc2_demcodc1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demcodc2Demcodc1Spec;
 impl crate::RegisterSpec for Demcodc2Demcodc1Spec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for Demcodc2Demcodc1Spec {}
 #[doc = "`write(|w| ..)` method takes [`demcodc2_demcodc1::W`](W) writer structure"]
 impl crate::Writable for Demcodc2Demcodc1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMCODC2_DEMCODC1 to value 0"]
-impl crate::Resettable for Demcodc2Demcodc1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demcodc2Demcodc1Spec {}

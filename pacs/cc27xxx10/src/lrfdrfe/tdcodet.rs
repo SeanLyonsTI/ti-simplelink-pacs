@@ -49,7 +49,7 @@ impl R {
         FlagsR::new((self.bits & 7) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tdcodet::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tdcodet::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TdcodetSpec;
 impl crate::RegisterSpec for TdcodetSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for TdcodetSpec {
 #[doc = "`read()` method returns [`tdcodet::R`](R) reader structure"]
 impl crate::Readable for TdcodetSpec {}
 #[doc = "`reset()` method sets TDCODET to value 0"]
-impl crate::Resettable for TdcodetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TdcodetSpec {}

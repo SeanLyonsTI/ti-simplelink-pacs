@@ -172,7 +172,7 @@ impl R {
         KeyintidR::new(((self.bits >> 3) & 3) as u8)
     }
 }
-#[doc = "Status This register provides information on AES accellerator state and BUF status.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Status This register provides information on AES accellerator state and BUF status.\n\nYou can [`read`](crate::Reg::read) this register and get [`sta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StaSpec;
 impl crate::RegisterSpec for StaSpec {
     type Ux = u32;
@@ -180,6 +180,4 @@ impl crate::RegisterSpec for StaSpec {
 #[doc = "`read()` method returns [`sta::R`](R) reader structure"]
 impl crate::Readable for StaSpec {}
 #[doc = "`reset()` method sets STA to value 0"]
-impl crate::Resettable for StaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StaSpec {}

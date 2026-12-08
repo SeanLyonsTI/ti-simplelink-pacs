@@ -556,78 +556,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn preambledone(&mut self) -> PreambledoneW<Evtmsk1Spec> {
+    pub fn preambledone(&mut self) -> PreambledoneW<'_, Evtmsk1Spec> {
         PreambledoneW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkenbaud(&mut self) -> ClkenbaudW<Evtmsk1Spec> {
+    pub fn clkenbaud(&mut self) -> ClkenbaudW<'_, Evtmsk1Spec> {
         ClkenbaudW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifowready(&mut self) -> FifowreadyW<Evtmsk1Spec> {
+    pub fn fifowready(&mut self) -> FifowreadyW<'_, Evtmsk1Spec> {
         FifowreadyW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fiforvalid(&mut self) -> FiforvalidW<Evtmsk1Spec> {
+    pub fn fiforvalid(&mut self) -> FiforvalidW<'_, Evtmsk1Spec> {
         FiforvalidW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkenbaudf(&mut self) -> ClkenbaudfW<Evtmsk1Spec> {
+    pub fn clkenbaudf(&mut self) -> ClkenbaudfW<'_, Evtmsk1Spec> {
         ClkenbaudfW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swqusynced(&mut self) -> SwqusyncedW<Evtmsk1Spec> {
+    pub fn swqusynced(&mut self) -> SwqusyncedW<'_, Evtmsk1Spec> {
         SwqusyncedW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swqufalsesync(&mut self) -> SwqufalsesyncW<Evtmsk1Spec> {
+    pub fn swqufalsesync(&mut self) -> SwqufalsesyncW<'_, Evtmsk1Spec> {
         SwqufalsesyncW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rstop(&mut self) -> S2rstopW<Evtmsk1Spec> {
+    pub fn s2rstop(&mut self) -> S2rstopW<'_, Evtmsk1Spec> {
         S2rstopW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn refclk(&mut self) -> RefclkW<Evtmsk1Spec> {
+    pub fn refclk(&mut self) -> RefclkW<'_, Evtmsk1Spec> {
         RefclkW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cohrupd(&mut self) -> CohrupdW<Evtmsk1Spec> {
+    pub fn cohrupd(&mut self) -> CohrupdW<'_, Evtmsk1Spec> {
         CohrupdW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cohrbuf(&mut self) -> CohrbufW<Evtmsk1Spec> {
+    pub fn cohrbuf(&mut self) -> CohrbufW<'_, Evtmsk1Spec> {
         CohrbufW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cohrfsm(&mut self) -> CohrfsmW<Evtmsk1Spec> {
+    pub fn cohrfsm(&mut self) -> CohrfsmW<'_, Evtmsk1Spec> {
         CohrfsmW::new(self, 11)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtmsk1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtmsk1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtmsk1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtmsk1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evtmsk1Spec;
 impl crate::RegisterSpec for Evtmsk1Spec {
     type Ux = u32;
@@ -637,10 +625,6 @@ impl crate::Readable for Evtmsk1Spec {}
 #[doc = "`write(|w| ..)` method takes [`evtmsk1::W`](W) writer structure"]
 impl crate::Writable for Evtmsk1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTMSK1 to value 0"]
-impl crate::Resettable for Evtmsk1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evtmsk1Spec {}

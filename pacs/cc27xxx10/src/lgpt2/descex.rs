@@ -120,7 +120,7 @@ impl R {
         HirR::new(((self.bits >> 19) & 1) != 0)
     }
 }
-#[doc = "Description Extended This register describes the parameters of the LGPT.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Description Extended This register describes the parameters of the LGPT.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescexSpec;
 impl crate::RegisterSpec for DescexSpec {
     type Ux = u32;

@@ -143,7 +143,7 @@ impl R {
         ProtocolidR::new(((self.bits >> 20) & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mdmapi_mcecmdin::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mdmapi_mcecmdin::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MdmapiMcecmdinSpec;
 impl crate::RegisterSpec for MdmapiMcecmdinSpec {
     type Ux = u32;
@@ -151,6 +151,4 @@ impl crate::RegisterSpec for MdmapiMcecmdinSpec {
 #[doc = "`read()` method returns [`mdmapi_mcecmdin::R`](R) reader structure"]
 impl crate::Readable for MdmapiMcecmdinSpec {}
 #[doc = "`reset()` method sets MDMAPI_MCECMDIN to value 0"]
-impl crate::Resettable for MdmapiMcecmdinSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MdmapiMcecmdinSpec {}

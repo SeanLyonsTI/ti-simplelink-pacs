@@ -84,7 +84,7 @@ impl R {
         DbltransR::new(((self.bits >> 1) & 1) != 0)
     }
 }
-#[doc = "Quadrature Decoder Status This register can be used during QDEC mode to check the status of the quadrature decoder.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`qdecstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Quadrature Decoder Status This register can be used during QDEC mode to check the status of the quadrature decoder.\n\nYou can [`read`](crate::Reg::read) this register and get [`qdecstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct QdecstatSpec;
 impl crate::RegisterSpec for QdecstatSpec {
     type Ux = u32;
@@ -92,6 +92,4 @@ impl crate::RegisterSpec for QdecstatSpec {
 #[doc = "`read()` method returns [`qdecstat::R`](R) reader structure"]
 impl crate::Readable for QdecstatSpec {}
 #[doc = "`reset()` method sets QDECSTAT to value 0"]
-impl crate::Resettable for QdecstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for QdecstatSpec {}

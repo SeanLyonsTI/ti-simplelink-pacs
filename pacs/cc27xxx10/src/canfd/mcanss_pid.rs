@@ -51,7 +51,7 @@ impl R {
         SchemeR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-#[doc = "MCAN Subsystem Revision Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_pid::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Subsystem Revision Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_pid::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssPidSpec;
 impl crate::RegisterSpec for McanssPidSpec {
     type Ux = u32;

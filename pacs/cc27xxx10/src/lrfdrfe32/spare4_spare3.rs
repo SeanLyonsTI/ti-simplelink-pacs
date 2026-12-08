@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare3_val(&mut self) -> Spare3ValW<Spare4Spare3Spec> {
+    pub fn spare3_val(&mut self) -> Spare3ValW<'_, Spare4Spare3Spec> {
         Spare3ValW::new(self, 0)
     }
     #[doc = "Bits 16:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare4_val(&mut self) -> Spare4ValW<Spare4Spare3Spec> {
+    pub fn spare4_val(&mut self) -> Spare4ValW<'_, Spare4Spare3Spec> {
         Spare4ValW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`spare4_spare3::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`spare4_spare3::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`spare4_spare3::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`spare4_spare3::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Spare4Spare3Spec;
 impl crate::RegisterSpec for Spare4Spare3Spec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for Spare4Spare3Spec {}
 #[doc = "`write(|w| ..)` method takes [`spare4_spare3::W`](W) writer structure"]
 impl crate::Writable for Spare4Spare3Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SPARE4_SPARE3 to value 0"]
-impl crate::Resettable for Spare4Spare3Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Spare4Spare3Spec {}

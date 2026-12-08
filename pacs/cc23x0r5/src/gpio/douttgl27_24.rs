@@ -65,19 +65,16 @@ where
 impl W {
     #[doc = "Bit 0 - Toggles bit DOUT31_0.DIO24"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<Douttgl27_24Spec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, Douttgl27_24Spec> {
         Dio24W::new(self, 0)
     }
     #[doc = "Bit 8 - Toggles bit DOUT31_0.DIO25"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<Douttgl27_24Spec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, Douttgl27_24Spec> {
         Dio25W::new(self, 8)
     }
 }
-#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[27:24\\]
-register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`douttgl27_24::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[27:24\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl27_24::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Douttgl27_24Spec;
 impl crate::RegisterSpec for Douttgl27_24Spec {
     type Ux = u32;
@@ -85,10 +82,6 @@ impl crate::RegisterSpec for Douttgl27_24Spec {
 #[doc = "`write(|w| ..)` method takes [`douttgl27_24::W`](W) writer structure"]
 impl crate::Writable for Douttgl27_24Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOUTTGL27_24 to value 0"]
-impl crate::Resettable for Douttgl27_24Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Douttgl27_24Spec {}

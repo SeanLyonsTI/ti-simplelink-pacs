@@ -536,60 +536,51 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<IfadcdldoSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, IfadcdldoSpec> {
         CtlW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clamp(&mut self) -> ClampW<IfadcdldoSpec> {
+    pub fn clamp(&mut self) -> ClampW<'_, IfadcdldoSpec> {
         ClampW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bypass(&mut self) -> BypassW<IfadcdldoSpec> {
+    pub fn bypass(&mut self) -> BypassW<'_, IfadcdldoSpec> {
         BypassW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn itest(&mut self) -> ItestW<IfadcdldoSpec> {
+    pub fn itest(&mut self) -> ItestW<'_, IfadcdldoSpec> {
         ItestW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atestout(&mut self) -> AtestoutW<IfadcdldoSpec> {
+    pub fn atestout(&mut self) -> AtestoutW<'_, IfadcdldoSpec> {
         AtestoutW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atestfb(&mut self) -> AtestfbW<IfadcdldoSpec> {
+    pub fn atestfb(&mut self) -> AtestfbW<'_, IfadcdldoSpec> {
         AtestfbW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn atesterramp(&mut self) -> AtesterrampW<IfadcdldoSpec> {
+    pub fn atesterramp(&mut self) -> AtesterrampW<'_, IfadcdldoSpec> {
         AtesterrampW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare7(&mut self) -> Spare7W<IfadcdldoSpec> {
+    pub fn spare7(&mut self) -> Spare7W<'_, IfadcdldoSpec> {
         Spare7W::new(self, 7)
     }
     #[doc = "Bits 8:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trimout(&mut self) -> TrimoutW<IfadcdldoSpec> {
+    pub fn trimout(&mut self) -> TrimoutW<'_, IfadcdldoSpec> {
         TrimoutW::new(self, 8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadcdldo::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadcdldo::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadcdldo::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadcdldo::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IfadcdldoSpec;
 impl crate::RegisterSpec for IfadcdldoSpec {
     type Ux = u32;
@@ -599,10 +590,6 @@ impl crate::Readable for IfadcdldoSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifadcdldo::W`](W) writer structure"]
 impl crate::Writable for IfadcdldoSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADCDLDO to value 0"]
-impl crate::Resettable for IfadcdldoSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IfadcdldoSpec {}

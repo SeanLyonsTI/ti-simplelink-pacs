@@ -195,24 +195,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ki(&mut self) -> KiW<Lf1Lf0Spec> {
+    pub fn ki(&mut self) -> KiW<'_, Lf1Lf0Spec> {
         KiW::new(self, 0)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn kiprec(&mut self) -> KiprecW<Lf1Lf0Spec> {
+    pub fn kiprec(&mut self) -> KiprecW<'_, Lf1Lf0Spec> {
         KiprecW::new(self, 12)
     }
     #[doc = "Bits 16:29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn kp(&mut self) -> KpW<Lf1Lf0Spec> {
+    pub fn kp(&mut self) -> KpW<'_, Lf1Lf0Spec> {
         KpW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lf1_lf0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lf1_lf0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lf1_lf0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lf1_lf0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lf1Lf0Spec;
 impl crate::RegisterSpec for Lf1Lf0Spec {
     type Ux = u32;
@@ -222,10 +219,6 @@ impl crate::Readable for Lf1Lf0Spec {}
 #[doc = "`write(|w| ..)` method takes [`lf1_lf0::W`](W) writer structure"]
 impl crate::Writable for Lf1Lf0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LF1_LF0 to value 0"]
-impl crate::Resettable for Lf1Lf0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Lf1Lf0Spec {}

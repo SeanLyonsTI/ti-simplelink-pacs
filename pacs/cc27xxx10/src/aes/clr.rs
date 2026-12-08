@@ -65,18 +65,16 @@ where
 impl W {
     #[doc = "Bit 0 - Clear BUF"]
     #[inline(always)]
-    #[must_use]
-    pub fn buf(&mut self) -> BufW<ClrSpec> {
+    pub fn buf(&mut self) -> BufW<'_, ClrSpec> {
         BufW::new(self, 0)
     }
     #[doc = "Bit 1 - Clear TXT"]
     #[inline(always)]
-    #[must_use]
-    pub fn txt(&mut self) -> TxtW<ClrSpec> {
+    pub fn txt(&mut self) -> TxtW<'_, ClrSpec> {
         TxtW::new(self, 1)
     }
 }
-#[doc = "Clear This register is used to clear contents of TXT and BUF when STA.STATE = IDLE. If condition is not met, the contents remain unchanged.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clear This register is used to clear contents of TXT and BUF when STA.STATE = IDLE. If condition is not met, the contents remain unchanged.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ClrSpec;
 impl crate::RegisterSpec for ClrSpec {
     type Ux = u32;
@@ -84,10 +82,6 @@ impl crate::RegisterSpec for ClrSpec {
 #[doc = "`write(|w| ..)` method takes [`clr::W`](W) writer structure"]
 impl crate::Writable for ClrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CLR to value 0"]
-impl crate::Resettable for ClrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ClrSpec {}

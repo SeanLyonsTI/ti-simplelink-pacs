@@ -41,24 +41,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:10 - ECC RAM ID. Each error detection and correction (EDC) controller has a bank of error registers (offsets 0x10 - 0x3B) associated with it. These registers are accessed via an internal serial bus (SVBUS). To access them through the ECC aggregator the controller ID desired must be written to the ECC_VECTOR field, together with the RD_SVBUS trigger and RD_SVBUS_ADDRESS bit field. This initiates the serial read which consummates by setting the RD_SVBUS_DONE bit. At this point the addressed register may be read by a normal CPU read of the appropriate offset address. 0x000 Message RAM ECC controller is selected Others Reserved (do not use) Subsequent writes through the SVBUS (offsets 0x10 - 0x3B) have a delayed completion. To avoid conflicts, perform a read back of a register within this range after writing."]
     #[inline(always)]
-    #[must_use]
-    pub fn ecc_vector(&mut self) -> EccVectorW<McanerrVectorSpec> {
+    pub fn ecc_vector(&mut self) -> EccVectorW<'_, McanerrVectorSpec> {
         EccVectorW::new(self, 0)
     }
     #[doc = "Bit 15 - Read Trigger"]
     #[inline(always)]
-    #[must_use]
-    pub fn rd_svbus(&mut self) -> RdSvbusW<McanerrVectorSpec> {
+    pub fn rd_svbus(&mut self) -> RdSvbusW<'_, McanerrVectorSpec> {
         RdSvbusW::new(self, 15)
     }
     #[doc = "Bits 16:23 - Read Address Offset"]
     #[inline(always)]
-    #[must_use]
-    pub fn rd_svbus_address(&mut self) -> RdSvbusAddressW<McanerrVectorSpec> {
+    pub fn rd_svbus_address(&mut self) -> RdSvbusAddressW<'_, McanerrVectorSpec> {
         RdSvbusAddressW::new(self, 16)
     }
 }
-#[doc = "Each error detection and correction (EDC) controller has a bank of error registers (offsets 0x10 - 0x3B) associated with it. These registers are accessed via an internal serial bus (SVBUS). To access them through the ECC aggregator the controller ID desired must be written to the ECC_VECTOR field, together with the RD_SVBUS trigger and RD_SVBUS_ADDRESS bit field. This initiates the serial read which consummates by setting the RD_SVBUS_DONE bit. At this point the addressed register may be read by a normal CPU read of the appropriate offset address.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanerr_vector::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcanerr_vector::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Each error detection and correction (EDC) controller has a bank of error registers (offsets 0x10 - 0x3B) associated with it. These registers are accessed via an internal serial bus (SVBUS). To access them through the ECC aggregator the controller ID desired must be written to the ECC_VECTOR field, together with the RD_SVBUS trigger and RD_SVBUS_ADDRESS bit field. This initiates the serial read which consummates by setting the RD_SVBUS_DONE bit. At this point the addressed register may be read by a normal CPU read of the appropriate offset address.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanerr_vector::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcanerr_vector::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanerrVectorSpec;
 impl crate::RegisterSpec for McanerrVectorSpec {
     type Ux = u32;
@@ -68,10 +65,6 @@ impl crate::Readable for McanerrVectorSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcanerr_vector::W`](W) writer structure"]
 impl crate::Writable for McanerrVectorSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCANERR_VECTOR to value 0"]
-impl crate::Resettable for McanerrVectorSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanerrVectorSpec {}

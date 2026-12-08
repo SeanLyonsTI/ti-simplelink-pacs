@@ -281,36 +281,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Number of bits per word (8-24): In single-phase format, this is the exact number of bits per word. In dual-phase format, this is the maximum number of bits per word. Values below 8 and above 24 give undefined behavior. Data written to memory is always aligned to 16 or 24 bits as defined by MEMLEN32. Bit widths that differ from this alignment will either be truncated or zero padded."]
     #[inline(always)]
-    #[must_use]
-    pub fn wordlen(&mut self) -> WordlenW<FmtcfgSpec> {
+    pub fn wordlen(&mut self) -> WordlenW<'_, FmtcfgSpec> {
         WordlenW::new(self, 0)
     }
     #[doc = "Bit 5 - This field selects between dual-phase or single-phase format"]
     #[inline(always)]
-    #[must_use]
-    pub fn dualphase(&mut self) -> DualphaseW<FmtcfgSpec> {
+    pub fn dualphase(&mut self) -> DualphaseW<'_, FmtcfgSpec> {
         DualphaseW::new(self, 5)
     }
     #[doc = "Bit 6 - This field configures the sample edge/ transfer edge of data (and WCLK) on BCLK"]
     #[inline(always)]
-    #[must_use]
-    pub fn smpledge(&mut self) -> SmpledgeW<FmtcfgSpec> {
+    pub fn smpledge(&mut self) -> SmpledgeW<'_, FmtcfgSpec> {
         SmpledgeW::new(self, 6)
     }
     #[doc = "Bit 7 - This register configures the size of each word stored to or loaded from memory"]
     #[inline(always)]
-    #[must_use]
-    pub fn memlen32(&mut self) -> Memlen32W<FmtcfgSpec> {
+    pub fn memlen32(&mut self) -> Memlen32W<'_, FmtcfgSpec> {
         Memlen32W::new(self, 7)
     }
     #[doc = "Bits 8:15 - This field configures the number of BCLK periods between a WCLK edge and MSB of the first word in a phase Note: When 0, MSB of the next word will be output in the idle period between LSB of the previous word and the start of the next word. Otherwise logical 0 will be output until the data delay has expired."]
     #[inline(always)]
-    #[must_use]
-    pub fn datadly(&mut self) -> DatadlyW<FmtcfgSpec> {
+    pub fn datadly(&mut self) -> DatadlyW<'_, FmtcfgSpec> {
         DatadlyW::new(self, 8)
     }
 }
-#[doc = "This register configures the serial interface format\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fmtcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fmtcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register configures the serial interface format\n\nYou can [`read`](crate::Reg::read) this register and get [`fmtcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fmtcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FmtcfgSpec;
 impl crate::RegisterSpec for FmtcfgSpec {
     type Ux = u32;
@@ -320,8 +315,6 @@ impl crate::Readable for FmtcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`fmtcfg::W`](W) writer structure"]
 impl crate::Writable for FmtcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FMTCFG to value 0x0170"]
 impl crate::Resettable for FmtcfgSpec {

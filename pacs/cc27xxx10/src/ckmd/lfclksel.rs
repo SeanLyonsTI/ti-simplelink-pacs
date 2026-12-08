@@ -189,18 +189,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Select the main low frequency clock source. If running, this clock will be used to generate LFTICK and as CLKULL during STANDBY. If not running, LFTICK will be generated from HFOSC and STANDBY entry will be prevented."]
     #[inline(always)]
-    #[must_use]
-    pub fn main(&mut self) -> MainW<LfclkselSpec> {
+    pub fn main(&mut self) -> MainW<'_, LfclkselSpec> {
         MainW::new(self, 0)
     }
     #[doc = "Bits 2:3 - Select low frequency clock source for the PRELFCLK interrupt. Can be used by Software to confirm that the clock is running and it's frequency is good, before selecting it in MAIN."]
     #[inline(always)]
-    #[must_use]
-    pub fn pre(&mut self) -> PreW<LfclkselSpec> {
+    pub fn pre(&mut self) -> PreW<'_, LfclkselSpec> {
         PreW::new(self, 2)
     }
 }
-#[doc = "Low frequency clock selection\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfclksel::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfclksel::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Low frequency clock selection\n\nYou can [`read`](crate::Reg::read) this register and get [`lfclksel::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lfclksel::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LfclkselSpec;
 impl crate::RegisterSpec for LfclkselSpec {
     type Ux = u32;
@@ -210,10 +208,6 @@ impl crate::Readable for LfclkselSpec {}
 #[doc = "`write(|w| ..)` method takes [`lfclksel::W`](W) writer structure"]
 impl crate::Writable for LfclkselSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LFCLKSEL to value 0"]
-impl crate::Resettable for LfclkselSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LfclkselSpec {}

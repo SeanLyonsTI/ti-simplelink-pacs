@@ -295,198 +295,166 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Add Request 0. Each Tx Buffer has its own Add Request bit. Writing a '1' will set the corresponding Add Request bit; writing a '0' has no impact. This enables the Host to set transmission requests for multiple Tx Buffers with one write to TXBAR. TXBAR bits are set only for those Tx Buffers configured via TXBC. When no Tx scan is running, the bits are reset immediately, else the bits remain set until the Tx scan process has completed. 0 No transmission request added 1 Transmission requested added Note: If an add request is applied for a Tx Buffer with pending transmission request (corresponding TXBRP bit already set), this add request is ignored. Qualified Write is possible only with CCCR.CCE='0'"]
     #[inline(always)]
-    #[must_use]
-    pub fn ar0(&mut self) -> Ar0W<McanTxbarSpec> {
+    pub fn ar0(&mut self) -> Ar0W<'_, McanTxbarSpec> {
         Ar0W::new(self, 0)
     }
     #[doc = "Bit 1 - Add Request 1. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar1(&mut self) -> Ar1W<McanTxbarSpec> {
+    pub fn ar1(&mut self) -> Ar1W<'_, McanTxbarSpec> {
         Ar1W::new(self, 1)
     }
     #[doc = "Bit 2 - Add Request 2. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar2(&mut self) -> Ar2W<McanTxbarSpec> {
+    pub fn ar2(&mut self) -> Ar2W<'_, McanTxbarSpec> {
         Ar2W::new(self, 2)
     }
     #[doc = "Bit 3 - Add Request 3. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar3(&mut self) -> Ar3W<McanTxbarSpec> {
+    pub fn ar3(&mut self) -> Ar3W<'_, McanTxbarSpec> {
         Ar3W::new(self, 3)
     }
     #[doc = "Bit 4 - Add Request 4. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar4(&mut self) -> Ar4W<McanTxbarSpec> {
+    pub fn ar4(&mut self) -> Ar4W<'_, McanTxbarSpec> {
         Ar4W::new(self, 4)
     }
     #[doc = "Bit 5 - Add Request 5. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar5(&mut self) -> Ar5W<McanTxbarSpec> {
+    pub fn ar5(&mut self) -> Ar5W<'_, McanTxbarSpec> {
         Ar5W::new(self, 5)
     }
     #[doc = "Bit 6 - Add Request 6. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar6(&mut self) -> Ar6W<McanTxbarSpec> {
+    pub fn ar6(&mut self) -> Ar6W<'_, McanTxbarSpec> {
         Ar6W::new(self, 6)
     }
     #[doc = "Bit 7 - Add Request 7. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar7(&mut self) -> Ar7W<McanTxbarSpec> {
+    pub fn ar7(&mut self) -> Ar7W<'_, McanTxbarSpec> {
         Ar7W::new(self, 7)
     }
     #[doc = "Bit 8 - Add Request 8. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar8(&mut self) -> Ar8W<McanTxbarSpec> {
+    pub fn ar8(&mut self) -> Ar8W<'_, McanTxbarSpec> {
         Ar8W::new(self, 8)
     }
     #[doc = "Bit 9 - Add Request 9. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar9(&mut self) -> Ar9W<McanTxbarSpec> {
+    pub fn ar9(&mut self) -> Ar9W<'_, McanTxbarSpec> {
         Ar9W::new(self, 9)
     }
     #[doc = "Bit 10 - Add Request 10. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar10(&mut self) -> Ar10W<McanTxbarSpec> {
+    pub fn ar10(&mut self) -> Ar10W<'_, McanTxbarSpec> {
         Ar10W::new(self, 10)
     }
     #[doc = "Bit 11 - Add Request 11. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar11(&mut self) -> Ar11W<McanTxbarSpec> {
+    pub fn ar11(&mut self) -> Ar11W<'_, McanTxbarSpec> {
         Ar11W::new(self, 11)
     }
     #[doc = "Bit 12 - Add Request 12. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar12(&mut self) -> Ar12W<McanTxbarSpec> {
+    pub fn ar12(&mut self) -> Ar12W<'_, McanTxbarSpec> {
         Ar12W::new(self, 12)
     }
     #[doc = "Bit 13 - Add Request 13. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar13(&mut self) -> Ar13W<McanTxbarSpec> {
+    pub fn ar13(&mut self) -> Ar13W<'_, McanTxbarSpec> {
         Ar13W::new(self, 13)
     }
     #[doc = "Bit 14 - Add Request 14. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar14(&mut self) -> Ar14W<McanTxbarSpec> {
+    pub fn ar14(&mut self) -> Ar14W<'_, McanTxbarSpec> {
         Ar14W::new(self, 14)
     }
     #[doc = "Bit 15 - Add Request 15. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar15(&mut self) -> Ar15W<McanTxbarSpec> {
+    pub fn ar15(&mut self) -> Ar15W<'_, McanTxbarSpec> {
         Ar15W::new(self, 15)
     }
     #[doc = "Bit 16 - Add Request 16. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar16(&mut self) -> Ar16W<McanTxbarSpec> {
+    pub fn ar16(&mut self) -> Ar16W<'_, McanTxbarSpec> {
         Ar16W::new(self, 16)
     }
     #[doc = "Bit 17 - Add Request 17. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar17(&mut self) -> Ar17W<McanTxbarSpec> {
+    pub fn ar17(&mut self) -> Ar17W<'_, McanTxbarSpec> {
         Ar17W::new(self, 17)
     }
     #[doc = "Bit 18 - Add Request 18. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar18(&mut self) -> Ar18W<McanTxbarSpec> {
+    pub fn ar18(&mut self) -> Ar18W<'_, McanTxbarSpec> {
         Ar18W::new(self, 18)
     }
     #[doc = "Bit 19 - Add Request 19. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar19(&mut self) -> Ar19W<McanTxbarSpec> {
+    pub fn ar19(&mut self) -> Ar19W<'_, McanTxbarSpec> {
         Ar19W::new(self, 19)
     }
     #[doc = "Bit 20 - Add Request 20. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar20(&mut self) -> Ar20W<McanTxbarSpec> {
+    pub fn ar20(&mut self) -> Ar20W<'_, McanTxbarSpec> {
         Ar20W::new(self, 20)
     }
     #[doc = "Bit 21 - Add Request 21. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar21(&mut self) -> Ar21W<McanTxbarSpec> {
+    pub fn ar21(&mut self) -> Ar21W<'_, McanTxbarSpec> {
         Ar21W::new(self, 21)
     }
     #[doc = "Bit 22 - Add Request 22. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar22(&mut self) -> Ar22W<McanTxbarSpec> {
+    pub fn ar22(&mut self) -> Ar22W<'_, McanTxbarSpec> {
         Ar22W::new(self, 22)
     }
     #[doc = "Bit 23 - Add Request 23. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar23(&mut self) -> Ar23W<McanTxbarSpec> {
+    pub fn ar23(&mut self) -> Ar23W<'_, McanTxbarSpec> {
         Ar23W::new(self, 23)
     }
     #[doc = "Bit 24 - Add Request 24. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar24(&mut self) -> Ar24W<McanTxbarSpec> {
+    pub fn ar24(&mut self) -> Ar24W<'_, McanTxbarSpec> {
         Ar24W::new(self, 24)
     }
     #[doc = "Bit 25 - Add Request 25. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar25(&mut self) -> Ar25W<McanTxbarSpec> {
+    pub fn ar25(&mut self) -> Ar25W<'_, McanTxbarSpec> {
         Ar25W::new(self, 25)
     }
     #[doc = "Bit 26 - Add Request 26. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar26(&mut self) -> Ar26W<McanTxbarSpec> {
+    pub fn ar26(&mut self) -> Ar26W<'_, McanTxbarSpec> {
         Ar26W::new(self, 26)
     }
     #[doc = "Bit 27 - Add Request 27. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar27(&mut self) -> Ar27W<McanTxbarSpec> {
+    pub fn ar27(&mut self) -> Ar27W<'_, McanTxbarSpec> {
         Ar27W::new(self, 27)
     }
     #[doc = "Bit 28 - Add Request 28. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar28(&mut self) -> Ar28W<McanTxbarSpec> {
+    pub fn ar28(&mut self) -> Ar28W<'_, McanTxbarSpec> {
         Ar28W::new(self, 28)
     }
     #[doc = "Bit 29 - Add Request 29. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar29(&mut self) -> Ar29W<McanTxbarSpec> {
+    pub fn ar29(&mut self) -> Ar29W<'_, McanTxbarSpec> {
         Ar29W::new(self, 29)
     }
     #[doc = "Bit 30 - Add Request 30. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar30(&mut self) -> Ar30W<McanTxbarSpec> {
+    pub fn ar30(&mut self) -> Ar30W<'_, McanTxbarSpec> {
         Ar30W::new(self, 30)
     }
     #[doc = "Bit 31 - Add Request 31. See description for bit 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ar31(&mut self) -> Ar31W<McanTxbarSpec> {
+    pub fn ar31(&mut self) -> Ar31W<'_, McanTxbarSpec> {
         Ar31W::new(self, 31)
     }
 }
-#[doc = "MCAN Tx Buffer Add Request\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txbar::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_txbar::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Tx Buffer Add Request\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txbar::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_txbar::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxbarSpec;
 impl crate::RegisterSpec for McanTxbarSpec {
     type Ux = u32;
@@ -496,10 +464,6 @@ impl crate::Readable for McanTxbarSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_txbar::W`](W) writer structure"]
 impl crate::Writable for McanTxbarSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_TXBAR to value 0"]
-impl crate::Resettable for McanTxbarSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxbarSpec {}

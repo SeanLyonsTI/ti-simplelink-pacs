@@ -499,102 +499,86 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft0(&mut self) -> Soft0W<IrqSpec> {
+    pub fn soft0(&mut self) -> Soft0W<'_, IrqSpec> {
         Soft0W::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft1(&mut self) -> Soft1W<IrqSpec> {
+    pub fn soft1(&mut self) -> Soft1W<'_, IrqSpec> {
         Soft1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft2(&mut self) -> Soft2W<IrqSpec> {
+    pub fn soft2(&mut self) -> Soft2W<'_, IrqSpec> {
         Soft2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft3(&mut self) -> Soft3W<IrqSpec> {
+    pub fn soft3(&mut self) -> Soft3W<'_, IrqSpec> {
         Soft3W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft4(&mut self) -> Soft4W<IrqSpec> {
+    pub fn soft4(&mut self) -> Soft4W<'_, IrqSpec> {
         Soft4W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft5(&mut self) -> Soft5W<IrqSpec> {
+    pub fn soft5(&mut self) -> Soft5W<'_, IrqSpec> {
         Soft5W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft6(&mut self) -> Soft6W<IrqSpec> {
+    pub fn soft6(&mut self) -> Soft6W<'_, IrqSpec> {
         Soft6W::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft7(&mut self) -> Soft7W<IrqSpec> {
+    pub fn soft7(&mut self) -> Soft7W<'_, IrqSpec> {
         Soft7W::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft8(&mut self) -> Soft8W<IrqSpec> {
+    pub fn soft8(&mut self) -> Soft8W<'_, IrqSpec> {
         Soft8W::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft9(&mut self) -> Soft9W<IrqSpec> {
+    pub fn soft9(&mut self) -> Soft9W<'_, IrqSpec> {
         Soft9W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft10(&mut self) -> Soft10W<IrqSpec> {
+    pub fn soft10(&mut self) -> Soft10W<'_, IrqSpec> {
         Soft10W::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft11(&mut self) -> Soft11W<IrqSpec> {
+    pub fn soft11(&mut self) -> Soft11W<'_, IrqSpec> {
         Soft11W::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft12(&mut self) -> Soft12W<IrqSpec> {
+    pub fn soft12(&mut self) -> Soft12W<'_, IrqSpec> {
         Soft12W::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft13(&mut self) -> Soft13W<IrqSpec> {
+    pub fn soft13(&mut self) -> Soft13W<'_, IrqSpec> {
         Soft13W::new(self, 13)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft14(&mut self) -> Soft14W<IrqSpec> {
+    pub fn soft14(&mut self) -> Soft14W<'_, IrqSpec> {
         Soft14W::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn soft15(&mut self) -> Soft15W<IrqSpec> {
+    pub fn soft15(&mut self) -> Soft15W<'_, IrqSpec> {
         Soft15W::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`irq::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`irq::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IrqSpec;
 impl crate::RegisterSpec for IrqSpec {
     type Ux = u32;
@@ -602,10 +586,6 @@ impl crate::RegisterSpec for IrqSpec {
 #[doc = "`write(|w| ..)` method takes [`irq::W`](W) writer structure"]
 impl crate::Writable for IrqSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IRQ to value 0"]
-impl crate::Resettable for IrqSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IrqSpec {}

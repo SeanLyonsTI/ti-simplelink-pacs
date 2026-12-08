@@ -72,7 +72,7 @@ impl R {
         SlwpR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-#[doc = "Delta Time Register. This register contains the measured delta time during wakeup from STANDBY mode.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`delta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Delta Time Register. This register contains the measured delta time during wakeup from STANDBY mode.\n\nYou can [`read`](crate::Reg::read) this register and get [`delta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DeltaSpec;
 impl crate::RegisterSpec for DeltaSpec {
     type Ux = u32;
@@ -80,6 +80,4 @@ impl crate::RegisterSpec for DeltaSpec {
 #[doc = "`read()` method returns [`delta::R`](R) reader structure"]
 impl crate::Readable for DeltaSpec {}
 #[doc = "`reset()` method sets DELTA to value 0"]
-impl crate::Resettable for DeltaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DeltaSpec {}

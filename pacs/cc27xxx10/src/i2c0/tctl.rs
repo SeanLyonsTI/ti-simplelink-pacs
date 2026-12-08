@@ -34,12 +34,11 @@ where
 impl W {
     #[doc = "Bit 0 - This field sets the device active control"]
     #[inline(always)]
-    #[must_use]
-    pub fn da(&mut self) -> DaW<TctlSpec> {
+    pub fn da(&mut self) -> DaW<'_, TctlSpec> {
         DaW::new(self, 0)
     }
 }
-#[doc = "Target control This registers functions as a target control register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tctl::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Target control This registers functions as a target control register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tctl::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TctlSpec;
 impl crate::RegisterSpec for TctlSpec {
     type Ux = u32;
@@ -47,10 +46,6 @@ impl crate::RegisterSpec for TctlSpec {
 #[doc = "`write(|w| ..)` method takes [`tctl::W`](W) writer structure"]
 impl crate::Writable for TctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TCTL to value 0"]
-impl crate::Resettable for TctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TctlSpec {}

@@ -127,30 +127,26 @@ where
 impl W {
     #[doc = "Bit 2 - Set Interrupt for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn highifg(&mut self) -> HighifgW<Iset1Spec> {
+    pub fn highifg(&mut self) -> HighifgW<'_, Iset1Spec> {
         HighifgW::new(self, 2)
     }
     #[doc = "Bit 3 - Set interrupt for MEMRESx result register being below than the WCLOWx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn lowifg(&mut self) -> LowifgW<Iset1Spec> {
+    pub fn lowifg(&mut self) -> LowifgW<'_, Iset1Spec> {
         LowifgW::new(self, 3)
     }
     #[doc = "Bit 4 - Set INIFG interrupt register."]
     #[inline(always)]
-    #[must_use]
-    pub fn inifg(&mut self) -> InifgW<Iset1Spec> {
+    pub fn inifg(&mut self) -> InifgW<'_, Iset1Spec> {
         InifgW::new(self, 4)
     }
     #[doc = "Bit 8 - Set Interrupt status for MEMRES0."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg0(&mut self) -> Memresifg0W<Iset1Spec> {
+    pub fn memresifg0(&mut self) -> Memresifg0W<'_, Iset1Spec> {
         Memresifg0W::new(self, 8)
     }
 }
-#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Iset1Spec;
 impl crate::RegisterSpec for Iset1Spec {
     type Ux = u32;
@@ -158,10 +154,6 @@ impl crate::RegisterSpec for Iset1Spec {
 #[doc = "`write(|w| ..)` method takes [`iset1::W`](W) writer structure"]
 impl crate::Writable for Iset1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET1 to value 0"]
-impl crate::Resettable for Iset1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Iset1Spec {}

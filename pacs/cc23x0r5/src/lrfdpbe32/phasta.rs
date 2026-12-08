@@ -49,7 +49,7 @@ impl R {
         BusyR::new(((self.bits >> 16) & 3) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`phasta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`phasta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct PhastaSpec;
 impl crate::RegisterSpec for PhastaSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for PhastaSpec {
 #[doc = "`read()` method returns [`phasta::R`](R) reader structure"]
 impl crate::Readable for PhastaSpec {}
 #[doc = "`reset()` method sets PHASTA to value 0"]
-impl crate::Resettable for PhastaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for PhastaSpec {}

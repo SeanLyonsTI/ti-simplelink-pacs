@@ -23,7 +23,7 @@ impl R {
         LooperrvldR::new(((self.bits >> 31) & 1) != 0)
     }
 }
-#[doc = "AF tracking loop status information\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trackstataf::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AF tracking loop status information\n\nYou can [`read`](crate::Reg::read) this register and get [`trackstataf::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TrackstatafSpec;
 impl crate::RegisterSpec for TrackstatafSpec {
     type Ux = u32;

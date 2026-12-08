@@ -9,7 +9,7 @@ impl R {
         BaseptrR::new(self.bits)
     }
 }
-#[doc = "Channel Alternate Control Data Base Pointer Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`altctrl::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Channel Alternate Control Data Base Pointer Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`altctrl::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AltctrlSpec;
 impl crate::RegisterSpec for AltctrlSpec {
     type Ux = u32;

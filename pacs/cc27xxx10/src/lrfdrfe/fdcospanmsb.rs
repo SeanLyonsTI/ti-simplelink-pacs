@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 7) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fdcospanmsb::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fdcospanmsb::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FdcospanmsbSpec;
 impl crate::RegisterSpec for FdcospanmsbSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for FdcospanmsbSpec {
 #[doc = "`read()` method returns [`fdcospanmsb::R`](R) reader structure"]
 impl crate::Readable for FdcospanmsbSpec {}
 #[doc = "`reset()` method sets FDCOSPANMSB to value 0"]
-impl crate::Resettable for FdcospanmsbSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FdcospanmsbSpec {}

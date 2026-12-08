@@ -703,78 +703,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mtdcrstn(&mut self) -> MtdcrstnW<Dloctl1Spec> {
+    pub fn mtdcrstn(&mut self) -> MtdcrstnW<'_, Dloctl1Spec> {
         MtdcrstnW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn modinit(&mut self) -> ModinitW<Dloctl1Spec> {
+    pub fn modinit(&mut self) -> ModinitW<'_, Dloctl1Spec> {
         ModinitW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mod_(&mut self) -> ModW<Dloctl1Spec> {
+    pub fn mod_(&mut self) -> ModW<'_, Dloctl1Spec> {
         ModW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iir(&mut self) -> IirW<Dloctl1Spec> {
+    pub fn iir(&mut self) -> IirW<'_, Dloctl1Spec> {
         IirW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pllmon(&mut self) -> PllmonW<Dloctl1Spec> {
+    pub fn pllmon(&mut self) -> PllmonW<'_, Dloctl1Spec> {
         PllmonW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phedisc(&mut self) -> PhediscW<Dloctl1Spec> {
+    pub fn phedisc(&mut self) -> PhediscW<'_, Dloctl1Spec> {
         PhediscW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dtstckvd(&mut self) -> DtstckvdW<Dloctl1Spec> {
+    pub fn dtstckvd(&mut self) -> DtstckvdW<'_, Dloctl1Spec> {
         DtstckvdW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcdem(&mut self) -> FcdemW<Dloctl1Spec> {
+    pub fn fcdem(&mut self) -> FcdemW<'_, Dloctl1Spec> {
         FcdemW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pheadj(&mut self) -> PheadjW<Dloctl1Spec> {
+    pub fn pheadj(&mut self) -> PheadjW<'_, Dloctl1Spec> {
         PheadjW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfsyncatpeak(&mut self) -> LfsyncatpeakW<Dloctl1Spec> {
+    pub fn lfsyncatpeak(&mut self) -> LfsyncatpeakW<'_, Dloctl1Spec> {
         LfsyncatpeakW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lfsyncatgrshft(&mut self) -> LfsyncatgrshftW<Dloctl1Spec> {
+    pub fn lfsyncatgrshft(&mut self) -> LfsyncatgrshftW<'_, Dloctl1Spec> {
         LfsyncatgrshftW::new(self, 10)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dco(&mut self) -> DcoW<Dloctl1Spec> {
+    pub fn dco(&mut self) -> DcoW<'_, Dloctl1Spec> {
         DcoW::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dloctl1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dloctl1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dloctl1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dloctl1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dloctl1Spec;
 impl crate::RegisterSpec for Dloctl1Spec {
     type Ux = u32;
@@ -784,10 +772,6 @@ impl crate::Readable for Dloctl1Spec {}
 #[doc = "`write(|w| ..)` method takes [`dloctl1::W`](W) writer structure"]
 impl crate::Writable for Dloctl1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DLOCTL1 to value 0"]
-impl crate::Resettable for Dloctl1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dloctl1Spec {}

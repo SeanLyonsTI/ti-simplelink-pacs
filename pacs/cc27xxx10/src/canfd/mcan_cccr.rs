@@ -131,84 +131,71 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Initialization 0 Normal Operation 1 Initialization is started Note: Due to the synchronization mechanism between the two clock domains, there may be a delay until the value written to INIT can be read back. Therefore the programmer has to assure that the previous value written to INIT has been accepted by reading INIT before setting INIT to a new value."]
     #[inline(always)]
-    #[must_use]
-    pub fn init(&mut self) -> InitW<McanCccrSpec> {
+    pub fn init(&mut self) -> InitW<'_, McanCccrSpec> {
         InitW::new(self, 0)
     }
     #[doc = "Bit 1 - Configuration Change Enable 0 The CPU has no write access to the protected configuration registers 1 The CPU has write access to the protected configuration registers (while CCCR.INIT = '1') Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn cce(&mut self) -> CceW<McanCccrSpec> {
+    pub fn cce(&mut self) -> CceW<'_, McanCccrSpec> {
         CceW::new(self, 1)
     }
     #[doc = "Bit 2 - Restricted Operation Mode. Bit ASM can only be set by SW when both CCE and INIT are set to '1'. The bit can be reset by SW at any time. 0 Normal CAN operation 1 Restricted Operation Mode active Qualified Write 1 to Set is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn asm(&mut self) -> AsmW<McanCccrSpec> {
+    pub fn asm(&mut self) -> AsmW<'_, McanCccrSpec> {
         AsmW::new(self, 2)
     }
     #[doc = "Bit 4 - Clock Stop Request 0 No clock stop is requested 1 Clock stop requested. When clock stop is requested, first INIT and then CSA will be set after all pending transfer requests have been completed and the CAN bus reached idle."]
     #[inline(always)]
-    #[must_use]
-    pub fn csr(&mut self) -> CsrW<McanCccrSpec> {
+    pub fn csr(&mut self) -> CsrW<'_, McanCccrSpec> {
         CsrW::new(self, 4)
     }
     #[doc = "Bit 5 - Bus Monitoring Mode. Bit MON can only be set by SW when both CCE and INIT are set to '1'. The bit can be reset by SW at any time. 0 Bus Monitoring Mode is disabled 1 Bus Monitoring Mode is enabled Qualified Write 1 to Set is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn mon(&mut self) -> MonW<McanCccrSpec> {
+    pub fn mon(&mut self) -> MonW<'_, McanCccrSpec> {
         MonW::new(self, 5)
     }
     #[doc = "Bit 6 - Disable Automatic Retransmission 0 Automatic retransmission of messages not transmitted successfully enabled 1 Automatic retransmission disabled Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn dar(&mut self) -> DarW<McanCccrSpec> {
+    pub fn dar(&mut self) -> DarW<'_, McanCccrSpec> {
         DarW::new(self, 6)
     }
     #[doc = "Bit 7 - Test Mode Enable 0 Normal operation, register TEST holds reset values 1 Test Mode, write access to register TEST enabled Qualified Write 1 to Set is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn test(&mut self) -> TestW<McanCccrSpec> {
+    pub fn test(&mut self) -> TestW<'_, McanCccrSpec> {
         TestW::new(self, 7)
     }
     #[doc = "Bit 8 - Flexible Datarate Operation Enable 0 FD operation disabled 1 FD operation enabled Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn fdoe(&mut self) -> FdoeW<McanCccrSpec> {
+    pub fn fdoe(&mut self) -> FdoeW<'_, McanCccrSpec> {
         FdoeW::new(self, 8)
     }
     #[doc = "Bit 9 - Bit Rate Switch Enable 0 Bit rate switching for transmissions disabled 1 Bit rate switching for transmissions enabled Note: When CAN FD operation is disabled FDOE = '0', BRSE is not evaluated. Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn brse(&mut self) -> BrseW<McanCccrSpec> {
+    pub fn brse(&mut self) -> BrseW<'_, McanCccrSpec> {
         BrseW::new(self, 9)
     }
     #[doc = "Bit 12 - Protocol Exception Handling Disable 0 Protocol exception handling enabled 1 Protocol exception handling disabled Note: When protocol exception handling is disabled, the MCAN will transmit an error frame when it detects a protocol exception condition. Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn pxhd(&mut self) -> PxhdW<McanCccrSpec> {
+    pub fn pxhd(&mut self) -> PxhdW<'_, McanCccrSpec> {
         PxhdW::new(self, 12)
     }
     #[doc = "Bit 13 - Edge Filtering during Bus Integration 0 Edge filtering disabled 1 Two consecutive dominant tq required to detect an edge for hard synchronization Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn efbi(&mut self) -> EfbiW<McanCccrSpec> {
+    pub fn efbi(&mut self) -> EfbiW<'_, McanCccrSpec> {
         EfbiW::new(self, 13)
     }
     #[doc = "Bit 14 - Transmit Pause. If this bit is set, the MCAN pauses for two CAN bit times before starting the next transmission after itself has successfully transmitted a frame. 0 Transmit pause disabled 1 Transmit pause enabled Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn txp(&mut self) -> TxpW<McanCccrSpec> {
+    pub fn txp(&mut self) -> TxpW<'_, McanCccrSpec> {
         TxpW::new(self, 14)
     }
     #[doc = "Bit 15 - Non ISO Operation. If this bit is set, the MCAN uses the CAN FD frame format as specified by the Bosch CAN FD Specification V1.0. 0 CAN FD frame format according to ISO 11898-1:2015 1 CAN FD frame format according to Bosch CAN FD Specification V1.0"]
     #[inline(always)]
-    #[must_use]
-    pub fn niso(&mut self) -> NisoW<McanCccrSpec> {
+    pub fn niso(&mut self) -> NisoW<'_, McanCccrSpec> {
         NisoW::new(self, 15)
     }
 }
-#[doc = "MCAN CC Control Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_cccr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_cccr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN CC Control Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_cccr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_cccr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanCccrSpec;
 impl crate::RegisterSpec for McanCccrSpec {
     type Ux = u32;
@@ -218,8 +205,6 @@ impl crate::Readable for McanCccrSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_cccr::W`](W) writer structure"]
 impl crate::Writable for McanCccrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_CCCR to value 0x01"]
 impl crate::Resettable for McanCccrSpec {

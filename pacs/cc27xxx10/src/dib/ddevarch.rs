@@ -10,9 +10,7 @@ pub type ArchverR = crate::FieldReader;
 pub type RevisionR = crate::FieldReader;
 #[doc = "Field `PRESENT` reader - Defines that the DEVARCH register is present"]
 pub type PresentR = crate::BitReader;
-#[doc = "Field `ARCHITECT` reader - Defines the architect of the component. Bits \\[31:28\\]
-are the JEP106 continuation code (JEP106 bank ID, minus 1) and bits \\[27:21\\]
-are the JEP106 ID code."]
+#[doc = "Field `ARCHITECT` reader - Defines the architect of the component. Bits \\[31:28\\] are the JEP106 continuation code (JEP106 bank ID, minus 1) and bits \\[27:21\\] are the JEP106 ID code."]
 pub type ArchitectR = crate::FieldReader<u16>;
 impl R {
     #[doc = "Bits 0:11 - Defines the architecture of the component"]
@@ -35,16 +33,14 @@ impl R {
     pub fn present(&self) -> PresentR {
         PresentR::new(((self.bits >> 20) & 1) != 0)
     }
-    #[doc = "Bits 21:31 - Defines the architect of the component. Bits \\[31:28\\]
-are the JEP106 continuation code (JEP106 bank ID, minus 1) and bits \\[27:21\\]
-are the JEP106 ID code."]
+    #[doc = "Bits 21:31 - Defines the architect of the component. Bits \\[31:28\\] are the JEP106 continuation code (JEP106 bank ID, minus 1) and bits \\[27:21\\] are the JEP106 ID code."]
     #[inline(always)]
     pub fn architect(&self) -> ArchitectR {
         ArchitectR::new(((self.bits >> 21) & 0x07ff) as u16)
     }
 }
 impl W {}
-#[doc = "Provides CoreSight discovery information for the SCS\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ddevarch::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ddevarch::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Provides CoreSight discovery information for the SCS\n\nYou can [`read`](crate::Reg::read) this register and get [`ddevarch::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ddevarch::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DdevarchSpec;
 impl crate::RegisterSpec for DdevarchSpec {
     type Ux = u32;
@@ -54,8 +50,6 @@ impl crate::Readable for DdevarchSpec {}
 #[doc = "`write(|w| ..)` method takes [`ddevarch::W`](W) writer structure"]
 impl crate::Writable for DdevarchSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DDEVARCH to value 0x4770_2a04"]
 impl crate::Resettable for DdevarchSpec {

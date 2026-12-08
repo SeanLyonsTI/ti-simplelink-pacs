@@ -330,7 +330,7 @@ impl R {
         Gpi7R::new(((self.bits >> 7) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gpi::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`gpi::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct GpiSpec;
 impl crate::RegisterSpec for GpiSpec {
     type Ux = u32;
@@ -338,6 +338,4 @@ impl crate::RegisterSpec for GpiSpec {
 #[doc = "`read()` method returns [`gpi::R`](R) reader structure"]
 impl crate::Readable for GpiSpec {}
 #[doc = "`reset()` method sets GPI to value 0"]
-impl crate::Resettable for GpiSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for GpiSpec {}

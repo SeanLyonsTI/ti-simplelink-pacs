@@ -121,115 +121,97 @@ impl RegisterBlock {
         &self.donemask
     }
 }
-#[doc = "STATUS (r) register accessor: Status Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`status::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@status`]
-module"]
+#[doc = "STATUS (r) register accessor: Status Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`status::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@status`] module"]
 #[doc(alias = "STATUS")]
 pub type Status = crate::Reg<status::StatusSpec>;
 #[doc = "Status Register."]
 pub mod status;
-#[doc = "CFG (rw) register accessor: Configuration Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "CFG (rw) register accessor: Configuration Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`cfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cfg`] module"]
 #[doc(alias = "CFG")]
 pub type Cfg = crate::Reg<cfg::CfgSpec>;
 #[doc = "Configuration Register."]
 pub mod cfg;
-#[doc = "CTRL (rw) register accessor: Channel Control Data Base Pointer Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctrl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctrl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ctrl`]
-module"]
+#[doc = "CTRL (rw) register accessor: Channel Control Data Base Pointer Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`ctrl::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctrl::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ctrl`] module"]
 #[doc(alias = "CTRL")]
 pub type Ctrl = crate::Reg<ctrl::CtrlSpec>;
 #[doc = "Channel Control Data Base Pointer Register."]
 pub mod ctrl;
-#[doc = "ALTCTRL (r) register accessor: Channel Alternate Control Data Base Pointer Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`altctrl::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@altctrl`]
-module"]
+#[doc = "ALTCTRL (r) register accessor: Channel Alternate Control Data Base Pointer Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`altctrl::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@altctrl`] module"]
 #[doc(alias = "ALTCTRL")]
 pub type Altctrl = crate::Reg<altctrl::AltctrlSpec>;
 #[doc = "Channel Alternate Control Data Base Pointer Register."]
 pub mod altctrl;
-#[doc = "WAITONREQ (r) register accessor: Channel Wait On Request Status Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`waitonreq::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@waitonreq`]
-module"]
+#[doc = "WAITONREQ (r) register accessor: Channel Wait On Request Status Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`waitonreq::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@waitonreq`] module"]
 #[doc(alias = "WAITONREQ")]
 pub type Waitonreq = crate::Reg<waitonreq::WaitonreqSpec>;
 #[doc = "Channel Wait On Request Status Register."]
 pub mod waitonreq;
-#[doc = "SOFTREQ (rw) register accessor: Channel Software Request Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`softreq::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`softreq::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@softreq`]
-module"]
+#[doc = "SOFTREQ (rw) register accessor: Channel Software Request Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`softreq::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`softreq::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@softreq`] module"]
 #[doc(alias = "SOFTREQ")]
 pub type Softreq = crate::Reg<softreq::SoftreqSpec>;
 #[doc = "Channel Software Request Register."]
 pub mod softreq;
-#[doc = "SETBURST (rw) register accessor: Channel Set UseBurst Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`setburst::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`setburst::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setburst`]
-module"]
+#[doc = "SETBURST (rw) register accessor: Channel Set UseBurst Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`setburst::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`setburst::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setburst`] module"]
 #[doc(alias = "SETBURST")]
 pub type Setburst = crate::Reg<setburst::SetburstSpec>;
 #[doc = "Channel Set UseBurst Register."]
 pub mod setburst;
-#[doc = "CLEARBURST (w) register accessor: Channel Clear UseBurst Register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clearburst::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearburst`]
-module"]
+#[doc = "CLEARBURST (w) register accessor: Channel Clear UseBurst Register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clearburst::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearburst`] module"]
 #[doc(alias = "CLEARBURST")]
 pub type Clearburst = crate::Reg<clearburst::ClearburstSpec>;
 #[doc = "Channel Clear UseBurst Register."]
 pub mod clearburst;
-#[doc = "SETREQMASK (rw) register accessor: Channel Set Request Mask Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`setreqmask::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`setreqmask::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setreqmask`]
-module"]
+#[doc = "SETREQMASK (rw) register accessor: Channel Set Request Mask Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`setreqmask::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`setreqmask::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setreqmask`] module"]
 #[doc(alias = "SETREQMASK")]
 pub type Setreqmask = crate::Reg<setreqmask::SetreqmaskSpec>;
 #[doc = "Channel Set Request Mask Register."]
 pub mod setreqmask;
-#[doc = "CLEARREQMASK (w) register accessor: Clear Channel Request Mask Register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clearreqmask::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearreqmask`]
-module"]
+#[doc = "CLEARREQMASK (w) register accessor: Clear Channel Request Mask Register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clearreqmask::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearreqmask`] module"]
 #[doc(alias = "CLEARREQMASK")]
 pub type Clearreqmask = crate::Reg<clearreqmask::ClearreqmaskSpec>;
 #[doc = "Clear Channel Request Mask Register."]
 pub mod clearreqmask;
-#[doc = "SETCHANNELEN (rw) register accessor: Set Channel Enable Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`setchannelen::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`setchannelen::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setchannelen`]
-module"]
+#[doc = "SETCHANNELEN (rw) register accessor: Set Channel Enable Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`setchannelen::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`setchannelen::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setchannelen`] module"]
 #[doc(alias = "SETCHANNELEN")]
 pub type Setchannelen = crate::Reg<setchannelen::SetchannelenSpec>;
 #[doc = "Set Channel Enable Register."]
 pub mod setchannelen;
-#[doc = "CLEARCHANNELEN (w) register accessor: Clear Channel Enable Register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clearchannelen::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearchannelen`]
-module"]
+#[doc = "CLEARCHANNELEN (w) register accessor: Clear Channel Enable Register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clearchannelen::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearchannelen`] module"]
 #[doc(alias = "CLEARCHANNELEN")]
 pub type Clearchannelen = crate::Reg<clearchannelen::ClearchannelenSpec>;
 #[doc = "Clear Channel Enable Register."]
 pub mod clearchannelen;
-#[doc = "SETCHNLPRIALT (rw) register accessor: Channel Set Primary-Alternate Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`setchnlprialt::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`setchnlprialt::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setchnlprialt`]
-module"]
+#[doc = "SETCHNLPRIALT (rw) register accessor: Channel Set Primary-Alternate Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`setchnlprialt::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`setchnlprialt::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setchnlprialt`] module"]
 #[doc(alias = "SETCHNLPRIALT")]
 pub type Setchnlprialt = crate::Reg<setchnlprialt::SetchnlprialtSpec>;
 #[doc = "Channel Set Primary-Alternate Register."]
 pub mod setchnlprialt;
-#[doc = "CLEARCHNLPRIALT (w) register accessor: Channel Clear Primary-Alternate Register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clearchnlprialt::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearchnlprialt`]
-module"]
+#[doc = "CLEARCHNLPRIALT (w) register accessor: Channel Clear Primary-Alternate Register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clearchnlprialt::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearchnlprialt`] module"]
 #[doc(alias = "CLEARCHNLPRIALT")]
 pub type Clearchnlprialt = crate::Reg<clearchnlprialt::ClearchnlprialtSpec>;
 #[doc = "Channel Clear Primary-Alternate Register."]
 pub mod clearchnlprialt;
-#[doc = "SETCHNLPRIORITY (rw) register accessor: Set Channel Priority Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`setchnlpriority::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`setchnlpriority::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setchnlpriority`]
-module"]
+#[doc = "SETCHNLPRIORITY (rw) register accessor: Set Channel Priority Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`setchnlpriority::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`setchnlpriority::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@setchnlpriority`] module"]
 #[doc(alias = "SETCHNLPRIORITY")]
 pub type Setchnlpriority = crate::Reg<setchnlpriority::SetchnlprioritySpec>;
 #[doc = "Set Channel Priority Register."]
 pub mod setchnlpriority;
-#[doc = "CLEARCHNLPRIORITY (w) register accessor: Clear Channel Priority Register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clearchnlpriority::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearchnlpriority`]
-module"]
+#[doc = "CLEARCHNLPRIORITY (w) register accessor: Clear Channel Priority Register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clearchnlpriority::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@clearchnlpriority`] module"]
 #[doc(alias = "CLEARCHNLPRIORITY")]
 pub type Clearchnlpriority = crate::Reg<clearchnlpriority::ClearchnlprioritySpec>;
 #[doc = "Clear Channel Priority Register."]
 pub mod clearchnlpriority;
-#[doc = "ERROR (rw) register accessor: Error Status and Clear Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`error::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`error::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@error`]
-module"]
+#[doc = "ERROR (rw) register accessor: Error Status and Clear Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`error::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`error::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@error`] module"]
 #[doc(alias = "ERROR")]
 pub type Error = crate::Reg<error::ErrorSpec>;
 #[doc = "Error Status and Clear Register."]
 pub mod error;
-#[doc = "REQDONE (rw) register accessor: Channel Request Done Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`reqdone::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`reqdone::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@reqdone`]
-module"]
+#[doc = "REQDONE (rw) register accessor: Channel Request Done Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`reqdone::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`reqdone::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@reqdone`] module"]
 #[doc(alias = "REQDONE")]
 pub type Reqdone = crate::Reg<reqdone::ReqdoneSpec>;
 #[doc = "Channel Request Done Register."]
 pub mod reqdone;
-#[doc = "DONEMASK (rw) register accessor: Channel Request Done Mask Register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`donemask::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`donemask::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@donemask`]
-module"]
+#[doc = "DONEMASK (rw) register accessor: Channel Request Done Mask Register.\n\nYou can [`read`](crate::Reg::read) this register and get [`donemask::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`donemask::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@donemask`] module"]
 #[doc(alias = "DONEMASK")]
 pub type Donemask = crate::Reg<donemask::DonemaskSpec>;
 #[doc = "Channel Request Done Mask Register."]

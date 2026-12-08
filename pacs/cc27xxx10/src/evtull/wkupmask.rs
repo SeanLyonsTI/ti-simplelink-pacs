@@ -61,42 +61,36 @@ impl R {
 impl W {
     #[doc = "Bit 2 - Wake-up mask for AON_PMU_COMB. 0 - Wakeup Disabled 1 - Wakeup Enabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn aon_pmu_comb(&mut self) -> AonPmuCombW<WkupmaskSpec> {
+    pub fn aon_pmu_comb(&mut self) -> AonPmuCombW<'_, WkupmaskSpec> {
         AonPmuCombW::new(self, 2)
     }
     #[doc = "Bit 3 - Wake-up mask for AON_CKM_COMB. 0 - Wakeup Disabled 1 - Wakeup Enabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn aon_ckm_comb(&mut self) -> AonCkmCombW<WkupmaskSpec> {
+    pub fn aon_ckm_comb(&mut self) -> AonCkmCombW<'_, WkupmaskSpec> {
         AonCkmCombW::new(self, 3)
     }
     #[doc = "Bit 4 - Wake-up mask for AON_RTC_COMB. 0 - Wakeup Disabled 1 - Wakeup Enabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn aon_rtc_comb(&mut self) -> AonRtcCombW<WkupmaskSpec> {
+    pub fn aon_rtc_comb(&mut self) -> AonRtcCombW<'_, WkupmaskSpec> {
         AonRtcCombW::new(self, 4)
     }
     #[doc = "Bit 5 - Wake-up mask for AON_DBG_COMB. 0 - Wakeup Disabled 1 - Wakeup Enabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn aon_dbg_comb(&mut self) -> AonDbgCombW<WkupmaskSpec> {
+    pub fn aon_dbg_comb(&mut self) -> AonDbgCombW<'_, WkupmaskSpec> {
         AonDbgCombW::new(self, 5)
     }
     #[doc = "Bit 6 - Wake-up mask for AON_LPCMP_IRQ. 0 - Wakeup Disabled 1 - Wakeup Enabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn aon_lpmcmp_irq(&mut self) -> AonLpmcmpIrqW<WkupmaskSpec> {
+    pub fn aon_lpmcmp_irq(&mut self) -> AonLpmcmpIrqW<'_, WkupmaskSpec> {
         AonLpmcmpIrqW::new(self, 6)
     }
     #[doc = "Bit 7 - Wake-up mask for AON_IOC_COMB. 0 - Wakeup Disabled 1 - Wakeup Enabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn aon_ioc_comb(&mut self) -> AonIocCombW<WkupmaskSpec> {
+    pub fn aon_ioc_comb(&mut self) -> AonIocCombW<'_, WkupmaskSpec> {
         AonIocCombW::new(self, 7)
     }
 }
-#[doc = "WAKEUP Mask\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wkupmask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`wkupmask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "WAKEUP Mask\n\nYou can [`read`](crate::Reg::read) this register and get [`wkupmask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`wkupmask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct WkupmaskSpec;
 impl crate::RegisterSpec for WkupmaskSpec {
     type Ux = u32;
@@ -106,10 +100,6 @@ impl crate::Readable for WkupmaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`wkupmask::W`](W) writer structure"]
 impl crate::Writable for WkupmaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets WKUPMASK to value 0"]
-impl crate::Resettable for WkupmaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for WkupmaskSpec {}

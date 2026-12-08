@@ -226,7 +226,7 @@ impl R {
         To31R::new(((self.bits >> 31) & 1) != 0)
     }
 }
-#[doc = "MCAN Tx Buffer Transmission Occurred\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txbto::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Tx Buffer Transmission Occurred\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txbto::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxbtoSpec;
 impl crate::RegisterSpec for McanTxbtoSpec {
     type Ux = u32;
@@ -234,6 +234,4 @@ impl crate::RegisterSpec for McanTxbtoSpec {
 #[doc = "`read()` method returns [`mcan_txbto::R`](R) reader structure"]
 impl crate::Readable for McanTxbtoSpec {}
 #[doc = "`reset()` method sets MCAN_TXBTO to value 0"]
-impl crate::Resettable for McanTxbtoSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxbtoSpec {}

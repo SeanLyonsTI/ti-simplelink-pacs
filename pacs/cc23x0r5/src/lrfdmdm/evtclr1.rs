@@ -282,60 +282,51 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn preambledone(&mut self) -> PreambledoneW<Evtclr1Spec> {
+    pub fn preambledone(&mut self) -> PreambledoneW<'_, Evtclr1Spec> {
         PreambledoneW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkenbaud(&mut self) -> ClkenbaudW<Evtclr1Spec> {
+    pub fn clkenbaud(&mut self) -> ClkenbaudW<'_, Evtclr1Spec> {
         ClkenbaudW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifowready(&mut self) -> FifowreadyW<Evtclr1Spec> {
+    pub fn fifowready(&mut self) -> FifowreadyW<'_, Evtclr1Spec> {
         FifowreadyW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fiforvalid(&mut self) -> FiforvalidW<Evtclr1Spec> {
+    pub fn fiforvalid(&mut self) -> FiforvalidW<'_, Evtclr1Spec> {
         FiforvalidW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn clkenbaudf(&mut self) -> ClkenbaudfW<Evtclr1Spec> {
+    pub fn clkenbaudf(&mut self) -> ClkenbaudfW<'_, Evtclr1Spec> {
         ClkenbaudfW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swqusynced(&mut self) -> SwqusyncedW<Evtclr1Spec> {
+    pub fn swqusynced(&mut self) -> SwqusyncedW<'_, Evtclr1Spec> {
         SwqusyncedW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swqufalsesync(&mut self) -> SwqufalsesyncW<Evtclr1Spec> {
+    pub fn swqufalsesync(&mut self) -> SwqufalsesyncW<'_, Evtclr1Spec> {
         SwqufalsesyncW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rstop(&mut self) -> S2rstopW<Evtclr1Spec> {
+    pub fn s2rstop(&mut self) -> S2rstopW<'_, Evtclr1Spec> {
         S2rstopW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn refclk(&mut self) -> RefclkW<Evtclr1Spec> {
+    pub fn refclk(&mut self) -> RefclkW<'_, Evtclr1Spec> {
         RefclkW::new(self, 8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evtclr1Spec;
 impl crate::RegisterSpec for Evtclr1Spec {
     type Ux = u32;
@@ -343,10 +334,6 @@ impl crate::RegisterSpec for Evtclr1Spec {
 #[doc = "`write(|w| ..)` method takes [`evtclr1::W`](W) writer structure"]
 impl crate::Writable for Evtclr1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTCLR1 to value 0"]
-impl crate::Resettable for Evtclr1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evtclr1Spec {}

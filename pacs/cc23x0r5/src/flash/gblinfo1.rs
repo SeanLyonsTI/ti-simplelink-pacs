@@ -159,7 +159,7 @@ impl R {
         RedwidthR::new(((self.bits >> 16) & 7) as u8)
     }
 }
-#[doc = "Global Info 1 Register Read only register detailing information about data, ecc and redundant data widths in bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gblinfo1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Global Info 1 Register Read only register detailing information about data, ecc and redundant data widths in bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`gblinfo1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Gblinfo1Spec;
 impl crate::RegisterSpec for Gblinfo1Spec {
     type Ux = u32;

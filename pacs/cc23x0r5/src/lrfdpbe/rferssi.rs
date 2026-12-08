@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rferssi::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rferssi::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RferssiSpec;
 impl crate::RegisterSpec for RferssiSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RferssiSpec {
 #[doc = "`read()` method returns [`rferssi::R`](R) reader structure"]
 impl crate::Readable for RferssiSpec {}
 #[doc = "`reset()` method sets RFERSSI to value 0"]
-impl crate::Resettable for RferssiSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RferssiSpec {}

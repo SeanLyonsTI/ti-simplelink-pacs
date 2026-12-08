@@ -18,18 +18,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Read value indicates the current state of NMI flops. Writing a value of 1'b1 clears the NMI status when set."]
     #[inline(always)]
-    #[must_use]
-    pub fn sram_evt_sta(&mut self) -> SramEvtStaW<NmiSpec> {
+    pub fn sram_evt_sta(&mut self) -> SramEvtStaW<'_, NmiSpec> {
         SramEvtStaW::new(self, 0)
     }
     #[doc = "Bit 16 - Writing a value of 1'b1 sets the corresponding NMI status flag"]
     #[inline(always)]
-    #[must_use]
-    pub fn sram_evt_set(&mut self) -> SramEvtSetW<NmiSpec> {
+    pub fn sram_evt_set(&mut self) -> SramEvtSetW<'_, NmiSpec> {
         SramEvtSetW::new(self, 16)
     }
 }
-#[doc = "CPU NMI Interrupt Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`nmi::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`nmi::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "CPU NMI Interrupt Register\n\nYou can [`read`](crate::Reg::read) this register and get [`nmi::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`nmi::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct NmiSpec;
 impl crate::RegisterSpec for NmiSpec {
     type Ux = u32;
@@ -39,10 +37,6 @@ impl crate::Readable for NmiSpec {}
 #[doc = "`write(|w| ..)` method takes [`nmi::W`](W) writer structure"]
 impl crate::Writable for NmiSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets NMI to value 0"]
-impl crate::Resettable for NmiSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for NmiSpec {}

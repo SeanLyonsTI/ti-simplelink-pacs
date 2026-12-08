@@ -65,12 +65,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - SW ready. Set by SW to indicate when SW is ready. Used to measure DELTA.TIME and DELTA.SLWP. This bit is auto-cleared by HW."]
     #[inline(always)]
-    #[must_use]
-    pub fn swrdy(&mut self) -> SwrdyW<SwstmpSpec> {
+    pub fn swrdy(&mut self) -> SwrdyW<'_, SwstmpSpec> {
         SwrdyW::new(self, 0)
     }
 }
-#[doc = "SW Time Stamp Register. This register is used to set the SW time stamp for the delta time measurement.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`swstmp::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`swstmp::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "SW Time Stamp Register. This register is used to set the SW time stamp for the delta time measurement.\n\nYou can [`read`](crate::Reg::read) this register and get [`swstmp::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`swstmp::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SwstmpSpec;
 impl crate::RegisterSpec for SwstmpSpec {
     type Ux = u32;
@@ -80,10 +79,6 @@ impl crate::Readable for SwstmpSpec {}
 #[doc = "`write(|w| ..)` method takes [`swstmp::W`](W) writer structure"]
 impl crate::Writable for SwstmpSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SWSTMP to value 0"]
-impl crate::Resettable for SwstmpSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SwstmpSpec {}

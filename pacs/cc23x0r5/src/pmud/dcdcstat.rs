@@ -16,7 +16,7 @@ impl R {
         IpeakR::new(((self.bits >> 8) & 7) as u8)
     }
 }
-#[doc = "DCDC status register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dcdcstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DCDC status register\n\nYou can [`read`](crate::Reg::read) this register and get [`dcdcstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DcdcstatSpec;
 impl crate::RegisterSpec for DcdcstatSpec {
     type Ux = u32;
@@ -24,6 +24,4 @@ impl crate::RegisterSpec for DcdcstatSpec {
 #[doc = "`read()` method returns [`dcdcstat::R`](R) reader structure"]
 impl crate::Readable for DcdcstatSpec {}
 #[doc = "`reset()` method sets DCDCSTAT to value 0"]
-impl crate::Resettable for DcdcstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DcdcstatSpec {}

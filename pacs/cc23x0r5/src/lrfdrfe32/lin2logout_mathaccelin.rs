@@ -119,12 +119,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Lin2logoutMathaccelinSpec> {
+    pub fn val(&mut self) -> ValW<'_, Lin2logoutMathaccelinSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lin2logout_mathaccelin::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lin2logout_mathaccelin::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lin2logout_mathaccelin::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lin2logout_mathaccelin::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Lin2logoutMathaccelinSpec;
 impl crate::RegisterSpec for Lin2logoutMathaccelinSpec {
     type Ux = u32;
@@ -134,10 +133,6 @@ impl crate::Readable for Lin2logoutMathaccelinSpec {}
 #[doc = "`write(|w| ..)` method takes [`lin2logout_mathaccelin::W`](W) writer structure"]
 impl crate::Writable for Lin2logoutMathaccelinSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LIN2LOGOUT_MATHACCELIN to value 0"]
-impl crate::Resettable for Lin2logoutMathaccelinSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Lin2logoutMathaccelinSpec {}

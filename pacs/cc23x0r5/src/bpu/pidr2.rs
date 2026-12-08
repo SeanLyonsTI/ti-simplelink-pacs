@@ -2,16 +2,14 @@
 pub type R = crate::R<Pidr2Spec>;
 #[doc = "Register `PIDR2` writer"]
 pub type W = crate::W<Pidr2Spec>;
-#[doc = "Field `DES_1` reader - Bits \\[6:4\\]
-of the JEDEC identity code indicating the designer of the component (along with the continuation code)"]
+#[doc = "Field `DES_1` reader - Bits \\[6:4\\] of the JEDEC identity code indicating the designer of the component (along with the continuation code)"]
 pub type Des1R = crate::FieldReader;
 #[doc = "Field `JEDEC` reader - Always set. Indicates that a JEDEC assigned value is used"]
 pub type JedecR = crate::BitReader;
 #[doc = "Field `REVISION` reader - The Revision field is an incremental value starting at 0x0 for the first design of this component. This only increases by 1 for both major and minor revisions and is simply used as a look-up to establish the exact major/minor revision."]
 pub type RevisionR = crate::FieldReader;
 impl R {
-    #[doc = "Bits 0:2 - Bits \\[6:4\\]
-of the JEDEC identity code indicating the designer of the component (along with the continuation code)"]
+    #[doc = "Bits 0:2 - Bits \\[6:4\\] of the JEDEC identity code indicating the designer of the component (along with the continuation code)"]
     #[inline(always)]
     pub fn des_1(&self) -> Des1R {
         Des1R::new((self.bits & 7) as u8)
@@ -28,7 +26,7 @@ of the JEDEC identity code indicating the designer of the component (along with 
     }
 }
 impl W {}
-#[doc = "Peripheral ID Register 2 Part of the set of Peripheral Identification registers. Contains part of the designer identity and the product revision.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pidr2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pidr2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Peripheral ID Register 2 Part of the set of Peripheral Identification registers. Contains part of the designer identity and the product revision.\n\nYou can [`read`](crate::Reg::read) this register and get [`pidr2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pidr2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pidr2Spec;
 impl crate::RegisterSpec for Pidr2Spec {
     type Ux = u32;
@@ -38,8 +36,6 @@ impl crate::Readable for Pidr2Spec {}
 #[doc = "`write(|w| ..)` method takes [`pidr2::W`](W) writer structure"]
 impl crate::Writable for Pidr2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PIDR2 to value 0x0b"]
 impl crate::Resettable for Pidr2Spec {

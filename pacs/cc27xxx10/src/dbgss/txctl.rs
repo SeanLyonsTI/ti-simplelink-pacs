@@ -50,7 +50,7 @@ impl R {
         FlagsR::new(((self.bits >> 1) & 0x7f) as u8)
     }
 }
-#[doc = "Transmit control register. This register contains status of the TXD register (full/empty), and also software defined flags that are used by the SACI protocol. The host (SWD interface) can write the FLAGS field of the TXCTL register. The host (SWD interface) can read the TXCTL register. The device (boot code) can only read the TXCTL register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txctl::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Transmit control register. This register contains status of the TXD register (full/empty), and also software defined flags that are used by the SACI protocol. The host (SWD interface) can write the FLAGS field of the TXCTL register. The host (SWD interface) can read the TXCTL register. The device (boot code) can only read the TXCTL register.\n\nYou can [`read`](crate::Reg::read) this register and get [`txctl::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TxctlSpec;
 impl crate::RegisterSpec for TxctlSpec {
     type Ux = u32;
@@ -58,6 +58,4 @@ impl crate::RegisterSpec for TxctlSpec {
 #[doc = "`read()` method returns [`txctl::R`](R) reader structure"]
 impl crate::Readable for TxctlSpec {}
 #[doc = "`reset()` method sets TXCTL to value 0"]
-impl crate::Resettable for TxctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TxctlSpec {}

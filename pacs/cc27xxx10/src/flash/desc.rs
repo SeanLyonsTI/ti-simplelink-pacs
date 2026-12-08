@@ -237,7 +237,7 @@ impl R {
         ModuleidR::new(((self.bits >> 16) & 0xffff) as u16)
     }
 }
-#[doc = "Hardware Version Description Register: This register identifies the flash wrapper hardware version and feature set used.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Hardware Version Description Register: This register identifies the flash wrapper hardware version and feature set used.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescSpec;
 impl crate::RegisterSpec for DescSpec {
     type Ux = u32;

@@ -127,30 +127,26 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn topsm(&mut self) -> TopsmW<InitSpec> {
+    pub fn topsm(&mut self) -> TopsmW<'_, InitSpec> {
         TopsmW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loctim(&mut self) -> LoctimW<InitSpec> {
+    pub fn loctim(&mut self) -> LoctimW<'_, InitSpec> {
         LoctimW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn acc0(&mut self) -> Acc0W<InitSpec> {
+    pub fn acc0(&mut self) -> Acc0W<'_, InitSpec> {
         Acc0W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn acc1(&mut self) -> Acc1W<InitSpec> {
+    pub fn acc1(&mut self) -> Acc1W<'_, InitSpec> {
         Acc1W::new(self, 3)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`init::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`init::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct InitSpec;
 impl crate::RegisterSpec for InitSpec {
     type Ux = u32;
@@ -158,10 +154,6 @@ impl crate::RegisterSpec for InitSpec {
 #[doc = "`write(|w| ..)` method takes [`init::W`](W) writer structure"]
 impl crate::Writable for InitSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets INIT to value 0"]
-impl crate::Resettable for InitSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for InitSpec {}

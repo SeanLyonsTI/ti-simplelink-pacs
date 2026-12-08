@@ -295,198 +295,166 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Transmission Interrupt Enable 0. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie0(&mut self) -> Tie0W<McanTxbtieSpec> {
+    pub fn tie0(&mut self) -> Tie0W<'_, McanTxbtieSpec> {
         Tie0W::new(self, 0)
     }
     #[doc = "Bit 1 - Transmission Interrupt Enable 1. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie1(&mut self) -> Tie1W<McanTxbtieSpec> {
+    pub fn tie1(&mut self) -> Tie1W<'_, McanTxbtieSpec> {
         Tie1W::new(self, 1)
     }
     #[doc = "Bit 2 - Transmission Interrupt Enable 2. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie2(&mut self) -> Tie2W<McanTxbtieSpec> {
+    pub fn tie2(&mut self) -> Tie2W<'_, McanTxbtieSpec> {
         Tie2W::new(self, 2)
     }
     #[doc = "Bit 3 - Transmission Interrupt Enable 3. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie3(&mut self) -> Tie3W<McanTxbtieSpec> {
+    pub fn tie3(&mut self) -> Tie3W<'_, McanTxbtieSpec> {
         Tie3W::new(self, 3)
     }
     #[doc = "Bit 4 - Transmission Interrupt Enable 4. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie4(&mut self) -> Tie4W<McanTxbtieSpec> {
+    pub fn tie4(&mut self) -> Tie4W<'_, McanTxbtieSpec> {
         Tie4W::new(self, 4)
     }
     #[doc = "Bit 5 - Transmission Interrupt Enable 5. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie5(&mut self) -> Tie5W<McanTxbtieSpec> {
+    pub fn tie5(&mut self) -> Tie5W<'_, McanTxbtieSpec> {
         Tie5W::new(self, 5)
     }
     #[doc = "Bit 6 - Transmission Interrupt Enable 6. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie6(&mut self) -> Tie6W<McanTxbtieSpec> {
+    pub fn tie6(&mut self) -> Tie6W<'_, McanTxbtieSpec> {
         Tie6W::new(self, 6)
     }
     #[doc = "Bit 7 - Transmission Interrupt Enable 7. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie7(&mut self) -> Tie7W<McanTxbtieSpec> {
+    pub fn tie7(&mut self) -> Tie7W<'_, McanTxbtieSpec> {
         Tie7W::new(self, 7)
     }
     #[doc = "Bit 8 - Transmission Interrupt Enable 8. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie8(&mut self) -> Tie8W<McanTxbtieSpec> {
+    pub fn tie8(&mut self) -> Tie8W<'_, McanTxbtieSpec> {
         Tie8W::new(self, 8)
     }
     #[doc = "Bit 9 - Transmission Interrupt Enable 9. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie9(&mut self) -> Tie9W<McanTxbtieSpec> {
+    pub fn tie9(&mut self) -> Tie9W<'_, McanTxbtieSpec> {
         Tie9W::new(self, 9)
     }
     #[doc = "Bit 10 - Transmission Interrupt Enable 10. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie10(&mut self) -> Tie10W<McanTxbtieSpec> {
+    pub fn tie10(&mut self) -> Tie10W<'_, McanTxbtieSpec> {
         Tie10W::new(self, 10)
     }
     #[doc = "Bit 11 - Transmission Interrupt Enable 11. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie11(&mut self) -> Tie11W<McanTxbtieSpec> {
+    pub fn tie11(&mut self) -> Tie11W<'_, McanTxbtieSpec> {
         Tie11W::new(self, 11)
     }
     #[doc = "Bit 12 - Transmission Interrupt Enable 12. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie12(&mut self) -> Tie12W<McanTxbtieSpec> {
+    pub fn tie12(&mut self) -> Tie12W<'_, McanTxbtieSpec> {
         Tie12W::new(self, 12)
     }
     #[doc = "Bit 13 - Transmission Interrupt Enable 13. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie13(&mut self) -> Tie13W<McanTxbtieSpec> {
+    pub fn tie13(&mut self) -> Tie13W<'_, McanTxbtieSpec> {
         Tie13W::new(self, 13)
     }
     #[doc = "Bit 14 - Transmission Interrupt Enable 14. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie14(&mut self) -> Tie14W<McanTxbtieSpec> {
+    pub fn tie14(&mut self) -> Tie14W<'_, McanTxbtieSpec> {
         Tie14W::new(self, 14)
     }
     #[doc = "Bit 15 - Transmission Interrupt Enable 15. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie15(&mut self) -> Tie15W<McanTxbtieSpec> {
+    pub fn tie15(&mut self) -> Tie15W<'_, McanTxbtieSpec> {
         Tie15W::new(self, 15)
     }
     #[doc = "Bit 16 - Transmission Interrupt Enable 16. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie16(&mut self) -> Tie16W<McanTxbtieSpec> {
+    pub fn tie16(&mut self) -> Tie16W<'_, McanTxbtieSpec> {
         Tie16W::new(self, 16)
     }
     #[doc = "Bit 17 - Transmission Interrupt Enable 17. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie17(&mut self) -> Tie17W<McanTxbtieSpec> {
+    pub fn tie17(&mut self) -> Tie17W<'_, McanTxbtieSpec> {
         Tie17W::new(self, 17)
     }
     #[doc = "Bit 18 - Transmission Interrupt Enable 18. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie18(&mut self) -> Tie18W<McanTxbtieSpec> {
+    pub fn tie18(&mut self) -> Tie18W<'_, McanTxbtieSpec> {
         Tie18W::new(self, 18)
     }
     #[doc = "Bit 19 - Transmission Interrupt Enable 19. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie19(&mut self) -> Tie19W<McanTxbtieSpec> {
+    pub fn tie19(&mut self) -> Tie19W<'_, McanTxbtieSpec> {
         Tie19W::new(self, 19)
     }
     #[doc = "Bit 20 - Transmission Interrupt Enable 20. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie20(&mut self) -> Tie20W<McanTxbtieSpec> {
+    pub fn tie20(&mut self) -> Tie20W<'_, McanTxbtieSpec> {
         Tie20W::new(self, 20)
     }
     #[doc = "Bit 21 - Transmission Interrupt Enable 21. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie21(&mut self) -> Tie21W<McanTxbtieSpec> {
+    pub fn tie21(&mut self) -> Tie21W<'_, McanTxbtieSpec> {
         Tie21W::new(self, 21)
     }
     #[doc = "Bit 22 - Transmission Interrupt Enable 22. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie22(&mut self) -> Tie22W<McanTxbtieSpec> {
+    pub fn tie22(&mut self) -> Tie22W<'_, McanTxbtieSpec> {
         Tie22W::new(self, 22)
     }
     #[doc = "Bit 23 - Transmission Interrupt Enable 23. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie23(&mut self) -> Tie23W<McanTxbtieSpec> {
+    pub fn tie23(&mut self) -> Tie23W<'_, McanTxbtieSpec> {
         Tie23W::new(self, 23)
     }
     #[doc = "Bit 24 - Transmission Interrupt Enable 24. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie24(&mut self) -> Tie24W<McanTxbtieSpec> {
+    pub fn tie24(&mut self) -> Tie24W<'_, McanTxbtieSpec> {
         Tie24W::new(self, 24)
     }
     #[doc = "Bit 25 - Transmission Interrupt Enable 25. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie25(&mut self) -> Tie25W<McanTxbtieSpec> {
+    pub fn tie25(&mut self) -> Tie25W<'_, McanTxbtieSpec> {
         Tie25W::new(self, 25)
     }
     #[doc = "Bit 26 - Transmission Interrupt Enable 26. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie26(&mut self) -> Tie26W<McanTxbtieSpec> {
+    pub fn tie26(&mut self) -> Tie26W<'_, McanTxbtieSpec> {
         Tie26W::new(self, 26)
     }
     #[doc = "Bit 27 - Transmission Interrupt Enable 27. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie27(&mut self) -> Tie27W<McanTxbtieSpec> {
+    pub fn tie27(&mut self) -> Tie27W<'_, McanTxbtieSpec> {
         Tie27W::new(self, 27)
     }
     #[doc = "Bit 28 - Transmission Interrupt Enable 28. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie28(&mut self) -> Tie28W<McanTxbtieSpec> {
+    pub fn tie28(&mut self) -> Tie28W<'_, McanTxbtieSpec> {
         Tie28W::new(self, 28)
     }
     #[doc = "Bit 29 - Transmission Interrupt Enable 29. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie29(&mut self) -> Tie29W<McanTxbtieSpec> {
+    pub fn tie29(&mut self) -> Tie29W<'_, McanTxbtieSpec> {
         Tie29W::new(self, 29)
     }
     #[doc = "Bit 30 - Transmission Interrupt Enable 30. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie30(&mut self) -> Tie30W<McanTxbtieSpec> {
+    pub fn tie30(&mut self) -> Tie30W<'_, McanTxbtieSpec> {
         Tie30W::new(self, 30)
     }
     #[doc = "Bit 31 - Transmission Interrupt Enable 31. Each Tx Buffer has its own Transmission Interrupt Enable bit. 0 Transmission interrupt disabled 1 Transmission interrupt enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tie31(&mut self) -> Tie31W<McanTxbtieSpec> {
+    pub fn tie31(&mut self) -> Tie31W<'_, McanTxbtieSpec> {
         Tie31W::new(self, 31)
     }
 }
-#[doc = "MCAN Tx Buffer Transmission Interrupt Enable\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txbtie::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_txbtie::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Tx Buffer Transmission Interrupt Enable\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txbtie::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_txbtie::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxbtieSpec;
 impl crate::RegisterSpec for McanTxbtieSpec {
     type Ux = u32;
@@ -496,10 +464,6 @@ impl crate::Readable for McanTxbtieSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_txbtie::W`](W) writer structure"]
 impl crate::Writable for McanTxbtieSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_TXBTIE to value 0"]
-impl crate::Resettable for McanTxbtieSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxbtieSpec {}

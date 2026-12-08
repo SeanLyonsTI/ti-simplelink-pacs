@@ -96,7 +96,7 @@ impl R {
         Metric01R::new(((self.bits >> 8) & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`brmacc1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`brmacc1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Brmacc1Spec;
 impl crate::RegisterSpec for Brmacc1Spec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for Brmacc1Spec {
 #[doc = "`read()` method returns [`brmacc1::R`](R) reader structure"]
 impl crate::Readable for Brmacc1Spec {}
 #[doc = "`reset()` method sets BRMACC1 to value 0"]
-impl crate::Resettable for Brmacc1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Brmacc1Spec {}

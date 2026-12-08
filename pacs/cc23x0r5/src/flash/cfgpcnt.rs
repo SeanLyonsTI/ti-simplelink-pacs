@@ -130,18 +130,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Override hard-wired maximum pulse count. If MAXERSPCNTOVR is not set, then setting this value alone will override the max pulse count for both program and erase. If MAXERSPCNTOVR is set, then this bit will only control the max pulse count setting for program. By default, this bit is 0, and a hard-wired max pulse count is used."]
     #[inline(always)]
-    #[must_use]
-    pub fn maxpcntovr(&mut self) -> MaxpcntovrW<CfgpcntSpec> {
+    pub fn maxpcntovr(&mut self) -> MaxpcntovrW<'_, CfgpcntSpec> {
         MaxpcntovrW::new(self, 0)
     }
     #[doc = "Bits 4:11 - Override maximum pulse counter with this value. If MAXPCNTOVR = 0, then this field is ignored. If MAXPCNTOVR = 1 and MAXERSPCNTOVR = 0, then this value will be used to override the max pulse count for both program and erase. Full max value will be {4'h0, MAXPCNTVAL} . If MAXPCNTOVR = 1 and MAXERSPCNTOVR = 1, then this value will be used to override the max pulse count for program only. Full max value will be {4'h0, MAXPCNTVAL}."]
     #[inline(always)]
-    #[must_use]
-    pub fn maxpcntval(&mut self) -> MaxpcntvalW<CfgpcntSpec> {
+    pub fn maxpcntval(&mut self) -> MaxpcntvalW<'_, CfgpcntSpec> {
         MaxpcntvalW::new(self, 4)
     }
 }
-#[doc = "Pulse Counter Configuration Register This register allows further configuration of maximum pulse counts for program and erase operations. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to STATCMD.DONE being set by the flash wrapper hardware.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cfgpcnt::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfgpcnt::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Pulse Counter Configuration Register This register allows further configuration of maximum pulse counts for program and erase operations. This register is blocked for writes after a 1 is written to the CMDEXEC register and prior to STATCMD.DONE being set by the flash wrapper hardware.\n\nYou can [`read`](crate::Reg::read) this register and get [`cfgpcnt::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cfgpcnt::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CfgpcntSpec;
 impl crate::RegisterSpec for CfgpcntSpec {
     type Ux = u32;
@@ -151,10 +149,6 @@ impl crate::Readable for CfgpcntSpec {}
 #[doc = "`write(|w| ..)` method takes [`cfgpcnt::W`](W) writer structure"]
 impl crate::Writable for CfgpcntSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CFGPCNT to value 0"]
-impl crate::Resettable for CfgpcntSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CfgpcntSpec {}

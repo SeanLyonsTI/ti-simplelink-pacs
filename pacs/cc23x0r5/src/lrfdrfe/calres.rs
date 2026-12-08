@@ -96,7 +96,7 @@ impl R {
         MidcodeR::new(((self.bits >> 4) & 0x3f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`calres::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`calres::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CalresSpec;
 impl crate::RegisterSpec for CalresSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for CalresSpec {
 #[doc = "`read()` method returns [`calres::R`](R) reader structure"]
 impl crate::Readable for CalresSpec {}
 #[doc = "`reset()` method sets CALRES to value 0"]
-impl crate::Resettable for CalresSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CalresSpec {}

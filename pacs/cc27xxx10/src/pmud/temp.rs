@@ -16,7 +16,7 @@ impl R {
         IntR::new(((self.bits >> 8) & 0x01ff) as u16)
     }
 }
-#[doc = "Last measured Temperature in Degree Celsius This register should be read when TEMPUPD.STA = 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`temp::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Last measured Temperature in Degree Celsius This register should be read when TEMPUPD.STA = 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`temp::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TempSpec;
 impl crate::RegisterSpec for TempSpec {
     type Ux = u32;
@@ -24,6 +24,4 @@ impl crate::RegisterSpec for TempSpec {
 #[doc = "`read()` method returns [`temp::R`](R) reader structure"]
 impl crate::Readable for TempSpec {}
 #[doc = "`reset()` method sets TEMP to value 0"]
-impl crate::Resettable for TempSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TempSpec {}

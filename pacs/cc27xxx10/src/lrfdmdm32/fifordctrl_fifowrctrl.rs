@@ -657,30 +657,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn wordszwr(&mut self) -> WordszwrW<FifordctrlFifowrctrlSpec> {
+    pub fn wordszwr(&mut self) -> WordszwrW<'_, FifordctrlFifowrctrlSpec> {
         WordszwrW::new(self, 0)
     }
     #[doc = "Bits 4:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifowrport(&mut self) -> FifowrportW<FifordctrlFifowrctrlSpec> {
+    pub fn fifowrport(&mut self) -> FifowrportW<'_, FifordctrlFifowrctrlSpec> {
         FifowrportW::new(self, 4)
     }
     #[doc = "Bits 16:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn wordszrd(&mut self) -> WordszrdW<FifordctrlFifowrctrlSpec> {
+    pub fn wordszrd(&mut self) -> WordszrdW<'_, FifordctrlFifowrctrlSpec> {
         WordszrdW::new(self, 16)
     }
     #[doc = "Bits 20:21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fifordport(&mut self) -> FifordportW<FifordctrlFifowrctrlSpec> {
+    pub fn fifordport(&mut self) -> FifordportW<'_, FifordctrlFifowrctrlSpec> {
         FifordportW::new(self, 20)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fifordctrl_fifowrctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fifordctrl_fifowrctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fifordctrl_fifowrctrl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fifordctrl_fifowrctrl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FifordctrlFifowrctrlSpec;
 impl crate::RegisterSpec for FifordctrlFifowrctrlSpec {
     type Ux = u32;
@@ -690,10 +686,6 @@ impl crate::Readable for FifordctrlFifowrctrlSpec {}
 #[doc = "`write(|w| ..)` method takes [`fifordctrl_fifowrctrl::W`](W) writer structure"]
 impl crate::Writable for FifordctrlFifowrctrlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets FIFORDCTRL_FIFOWRCTRL to value 0"]
-impl crate::Resettable for FifordctrlFifowrctrlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FifordctrlFifowrctrlSpec {}

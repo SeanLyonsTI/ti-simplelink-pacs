@@ -40,12 +40,11 @@ where
 impl W {
     #[doc = "Bits 0:31 - Write the unlock key 0xC5AF6927 to temporarily unlock registers in mutable section. The lock is set automatically if no write accesses, to the mutable section, are detected for consecutive 32 CLKULL (24MHz) clock cycles. Writing any value other than that, the unlock key will immediately lock the mutable register space for write access."]
     #[inline(always)]
-    #[must_use]
-    pub fn key(&mut self) -> KeyW<MunlockSpec> {
+    pub fn key(&mut self) -> KeyW<'_, MunlockSpec> {
         KeyW::new(self, 0)
     }
 }
-#[doc = "Mutable section Unlock This register unlocks registers in mutable section\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`munlock::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Mutable section Unlock This register unlocks registers in mutable section\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`munlock::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MunlockSpec;
 impl crate::RegisterSpec for MunlockSpec {
     type Ux = u32;
@@ -53,10 +52,6 @@ impl crate::RegisterSpec for MunlockSpec {
 #[doc = "`write(|w| ..)` method takes [`munlock::W`](W) writer structure"]
 impl crate::Writable for MunlockSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MUNLOCK to value 0"]
-impl crate::Resettable for MunlockSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MunlockSpec {}

@@ -123,18 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - No effect on arming the channel. Read will give the status of the Channel 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ch0(&mut self) -> Ch0W<ArmsetSpec> {
+    pub fn ch0(&mut self) -> Ch0W<'_, ArmsetSpec> {
         Ch0W::new(self, 0)
     }
     #[doc = "Bit 1 - Arming Channel 1 for capture operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn ch1(&mut self) -> Ch1W<ArmsetSpec> {
+    pub fn ch1(&mut self) -> Ch1W<'_, ArmsetSpec> {
         Ch1W::new(self, 1)
     }
 }
-#[doc = "RTC channel mode set register. Read to each bit field of this register provides the current channel mode. - Read of 1'b0 indicates the channel is unarmed. - Read of 1'b1 indicates the channel is either in capture or compare mode. A write to each bitfield of this register the following effect: - Write of 1'b0 has no effect on channel mode. - Write of 1'b1 has no effect on the compare channel. While write of 1'b1 for capture channel will arm it in capture mode if it is disabled.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`armset::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`armset::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "RTC channel mode set register. Read to each bit field of this register provides the current channel mode. - Read of 1'b0 indicates the channel is unarmed. - Read of 1'b1 indicates the channel is either in capture or compare mode. A write to each bitfield of this register the following effect: - Write of 1'b0 has no effect on channel mode. - Write of 1'b1 has no effect on the compare channel. While write of 1'b1 for capture channel will arm it in capture mode if it is disabled.\n\nYou can [`read`](crate::Reg::read) this register and get [`armset::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`armset::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ArmsetSpec;
 impl crate::RegisterSpec for ArmsetSpec {
     type Ux = u32;
@@ -144,10 +142,6 @@ impl crate::Readable for ArmsetSpec {}
 #[doc = "`write(|w| ..)` method takes [`armset::W`](W) writer structure"]
 impl crate::Writable for ArmsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ARMSET to value 0"]
-impl crate::Resettable for ArmsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ArmsetSpec {}

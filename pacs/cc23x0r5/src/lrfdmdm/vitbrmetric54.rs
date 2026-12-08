@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn met4(&mut self) -> Met4W<Vitbrmetric54Spec> {
+    pub fn met4(&mut self) -> Met4W<'_, Vitbrmetric54Spec> {
         Met4W::new(self, 0)
     }
     #[doc = "Bits 8:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn met5(&mut self) -> Met5W<Vitbrmetric54Spec> {
+    pub fn met5(&mut self) -> Met5W<'_, Vitbrmetric54Spec> {
         Met5W::new(self, 8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitbrmetric54::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vitbrmetric54::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitbrmetric54::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vitbrmetric54::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Vitbrmetric54Spec;
 impl crate::RegisterSpec for Vitbrmetric54Spec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for Vitbrmetric54Spec {}
 #[doc = "`write(|w| ..)` method takes [`vitbrmetric54::W`](W) writer structure"]
 impl crate::Writable for Vitbrmetric54Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets VITBRMETRIC54 to value 0"]
-impl crate::Resettable for Vitbrmetric54Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Vitbrmetric54Spec {}

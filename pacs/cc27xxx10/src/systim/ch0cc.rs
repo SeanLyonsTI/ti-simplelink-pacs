@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - Capture/compare value"]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Ch0ccSpec> {
+    pub fn val(&mut self) -> ValW<'_, Ch0ccSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "System Timer channel 0 Capture/Compare register. This register when written with any compare value will arm the channel to work in compare mode. Reads to this register will clear the Corresponding RIS.EV0 bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ch0cc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ch0cc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "System Timer channel 0 Capture/Compare register. This register when written with any compare value will arm the channel to work in compare mode. Reads to this register will clear the Corresponding RIS.EV0 bit.\n\nYou can [`read`](crate::Reg::read) this register and get [`ch0cc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ch0cc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ch0ccSpec;
 impl crate::RegisterSpec for Ch0ccSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for Ch0ccSpec {}
 #[doc = "`write(|w| ..)` method takes [`ch0cc::W`](W) writer structure"]
 impl crate::Writable for Ch0ccSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CH0CC to value 0"]
-impl crate::Resettable for Ch0ccSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ch0ccSpec {}

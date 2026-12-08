@@ -267,30 +267,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn phasefactor(&mut self) -> PhasefactorW<DemdsbuDemiqmc0Spec> {
+    pub fn phasefactor(&mut self) -> PhasefactorW<'_, DemdsbuDemiqmc0Spec> {
         PhasefactorW::new(self, 0)
     }
     #[doc = "Bits 8:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gainfactor(&mut self) -> GainfactorW<DemdsbuDemiqmc0Spec> {
+    pub fn gainfactor(&mut self) -> GainfactorW<'_, DemdsbuDemiqmc0Spec> {
         GainfactorW::new(self, 8)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsbudelay(&mut self) -> DsbudelayW<DemdsbuDemiqmc0Spec> {
+    pub fn dsbudelay(&mut self) -> DsbudelayW<'_, DemdsbuDemiqmc0Spec> {
         DsbudelayW::new(self, 16)
     }
     #[doc = "Bits 24:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsbuavglength(&mut self) -> DsbuavglengthW<DemdsbuDemiqmc0Spec> {
+    pub fn dsbuavglength(&mut self) -> DsbuavglengthW<'_, DemdsbuDemiqmc0Spec> {
         DsbuavglengthW::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdsbu_demiqmc0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdsbu_demiqmc0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdsbu_demiqmc0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdsbu_demiqmc0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DemdsbuDemiqmc0Spec;
 impl crate::RegisterSpec for DemdsbuDemiqmc0Spec {
     type Ux = u32;
@@ -300,10 +296,6 @@ impl crate::Readable for DemdsbuDemiqmc0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demdsbu_demiqmc0::W`](W) writer structure"]
 impl crate::Writable for DemdsbuDemiqmc0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMDSBU_DEMIQMC0 to value 0"]
-impl crate::Resettable for DemdsbuDemiqmc0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DemdsbuDemiqmc0Spec {}

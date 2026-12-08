@@ -410,42 +410,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn copyconf(&mut self) -> CopyconfW<Demc1be1Demc1be0Spec> {
+    pub fn copyconf(&mut self) -> CopyconfW<'_, Demc1be1Demc1be0Spec> {
         CopyconfW::new(self, 0)
     }
     #[doc = "Bits 4:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cascconf(&mut self) -> CascconfW<Demc1be1Demc1be0Spec> {
+    pub fn cascconf(&mut self) -> CascconfW<'_, Demc1be1Demc1be0Spec> {
         CascconfW::new(self, 4)
     }
     #[doc = "Bits 6:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn maska(&mut self) -> MaskaW<Demc1be1Demc1be0Spec> {
+    pub fn maska(&mut self) -> MaskaW<'_, Demc1be1Demc1be0Spec> {
         MaskaW::new(self, 6)
     }
     #[doc = "Bits 11:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn maskb(&mut self) -> MaskbW<Demc1be1Demc1be0Spec> {
+    pub fn maskb(&mut self) -> MaskbW<'_, Demc1be1Demc1be0Spec> {
         MaskbW::new(self, 11)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn thresholda(&mut self) -> ThresholdaW<Demc1be1Demc1be0Spec> {
+    pub fn thresholda(&mut self) -> ThresholdaW<'_, Demc1be1Demc1be0Spec> {
         ThresholdaW::new(self, 16)
     }
     #[doc = "Bits 24:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn thresholdb(&mut self) -> ThresholdbW<Demc1be1Demc1be0Spec> {
+    pub fn thresholdb(&mut self) -> ThresholdbW<'_, Demc1be1Demc1be0Spec> {
         ThresholdbW::new(self, 24)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be1_demc1be0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be1_demc1be0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be1_demc1be0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be1_demc1be0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demc1be1Demc1be0Spec;
 impl crate::RegisterSpec for Demc1be1Demc1be0Spec {
     type Ux = u32;
@@ -455,10 +449,6 @@ impl crate::Readable for Demc1be1Demc1be0Spec {}
 #[doc = "`write(|w| ..)` method takes [`demc1be1_demc1be0::W`](W) writer structure"]
 impl crate::Writable for Demc1be1Demc1be0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMC1BE1_DEMC1BE0 to value 0"]
-impl crate::Resettable for Demc1be1Demc1be0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demc1be1Demc1be0Spec {}

@@ -251,54 +251,46 @@ where
 impl W {
     #[doc = "Bit 0 - Clears MCAN Interrupt Line 0 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn intl0(&mut self) -> Intl0W<Iclr1Spec> {
+    pub fn intl0(&mut self) -> Intl0W<'_, Iclr1Spec> {
         Intl0W::new(self, 0)
     }
     #[doc = "Bit 1 - Clears MCAN Interrupt Line 0 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn intl1(&mut self) -> Intl1W<Iclr1Spec> {
+    pub fn intl1(&mut self) -> Intl1W<'_, Iclr1Spec> {
         Intl1W::new(self, 1)
     }
     #[doc = "Bit 2 - Clears Message RAM SEC interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn sec(&mut self) -> SecW<Iclr1Spec> {
+    pub fn sec(&mut self) -> SecW<'_, Iclr1Spec> {
         SecW::new(self, 2)
     }
     #[doc = "Bit 3 - Clears Message RAM DED interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn ded(&mut self) -> DedW<Iclr1Spec> {
+    pub fn ded(&mut self) -> DedW<'_, Iclr1Spec> {
         DedW::new(self, 3)
     }
     #[doc = "Bit 4 - Clears External Time stamp counter Overflow in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn ext_ts_or_wake(&mut self) -> ExtTsOrWakeW<Iclr1Spec> {
+    pub fn ext_ts_or_wake(&mut self) -> ExtTsOrWakeW<'_, Iclr1Spec> {
         ExtTsOrWakeW::new(self, 4)
     }
     #[doc = "Bit 5 - Clears Filter Event 2 interrupt in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn fe2(&mut self) -> Fe2W<Iclr1Spec> {
+    pub fn fe2(&mut self) -> Fe2W<'_, Iclr1Spec> {
         Fe2W::new(self, 5)
     }
     #[doc = "Bit 6 - Clears DMA DONE interrupt for DMA channel 0 in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_done0(&mut self) -> DmaDone0W<Iclr1Spec> {
+    pub fn dma_done0(&mut self) -> DmaDone0W<'_, Iclr1Spec> {
         DmaDone0W::new(self, 6)
     }
     #[doc = "Bit 7 - Clears DMA DONE interrupt for DMA channel 1 in RIS1."]
     #[inline(always)]
-    #[must_use]
-    pub fn dma_done1(&mut self) -> DmaDone1W<Iclr1Spec> {
+    pub fn dma_done1(&mut self) -> DmaDone1W<'_, Iclr1Spec> {
         DmaDone1W::new(self, 7)
     }
 }
-#[doc = "Interrupt clear. Write a 1 to clear corresponding Interrupt.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt clear. Write a 1 to clear corresponding Interrupt.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Iclr1Spec;
 impl crate::RegisterSpec for Iclr1Spec {
     type Ux = u32;
@@ -306,10 +298,6 @@ impl crate::RegisterSpec for Iclr1Spec {
 #[doc = "`write(|w| ..)` method takes [`iclr1::W`](W) writer structure"]
 impl crate::Writable for Iclr1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ICLR1 to value 0"]
-impl crate::Resettable for Iclr1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Iclr1Spec {}

@@ -519,42 +519,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Mode This field is only used for the Mode Change command type. Otherwise, bank and pump modes are set automaticlly through the NW hardware."]
     #[inline(always)]
-    #[must_use]
-    pub fn modesel(&mut self) -> ModeselW<CmdctlSpec> {
+    pub fn modesel(&mut self) -> ModeselW<'_, CmdctlSpec> {
         ModeselW::new(self, 0)
     }
     #[doc = "Bits 4:5 - Bank Select A specific Bank ID can be written to this field to indicate to which bank an operation is to be applied if CMDCTL.ADDRXLATEOVR is set."]
     #[inline(always)]
-    #[must_use]
-    pub fn banksel(&mut self) -> BankselW<CmdctlSpec> {
+    pub fn banksel(&mut self) -> BankselW<'_, CmdctlSpec> {
         BankselW::new(self, 4)
     }
     #[doc = "Bits 9:12 - Bank Region A specific region ID can be written to this field to indicate to which region an operation is to be applied if CMDCTL.ADDRXLATEOVR is set."]
     #[inline(always)]
-    #[must_use]
-    pub fn regionsel(&mut self) -> RegionselW<CmdctlSpec> {
+    pub fn regionsel(&mut self) -> RegionselW<'_, CmdctlSpec> {
         RegionselW::new(self, 9)
     }
     #[doc = "Bit 16 - Override hardware address translation of address in CMDADDR from a system address to a bank address and bank ID. Use data written to CMDADDR directly as the bank address. Use the value written to CMDCTL.BANKSEL directly as the bank ID. Use the value written to CMDCTL.REGIONSEL directly as the region ID."]
     #[inline(always)]
-    #[must_use]
-    pub fn addrxlateovr(&mut self) -> AddrxlateovrW<CmdctlSpec> {
+    pub fn addrxlateovr(&mut self) -> AddrxlateovrW<'_, CmdctlSpec> {
         AddrxlateovrW::new(self, 16)
     }
     #[doc = "Bit 20 - Disable Stair-Step Erase. If set, the default VHV trim voltage setting will be used for all erase pulses. By default, this bit is reset, meaning that the VHV voltage will be stepped during successive erase pulses. The step count, step voltage, begin and end voltages are all hard-wired."]
     #[inline(always)]
-    #[must_use]
-    pub fn sserasedis(&mut self) -> SserasedisW<CmdctlSpec> {
+    pub fn sserasedis(&mut self) -> SserasedisW<'_, CmdctlSpec> {
         SserasedisW::new(self, 20)
     }
     #[doc = "Bit 21 - Enable invalid data verify. This checks for 0-$gt;1 transitions in the memory when a program operation is initiated. If such a transition is found, the program will fail with an error without executing the program."]
     #[inline(always)]
-    #[must_use]
-    pub fn dataveren(&mut self) -> DataverenW<CmdctlSpec> {
+    pub fn dataveren(&mut self) -> DataverenW<'_, CmdctlSpec> {
         DataverenW::new(self, 21)
     }
 }
-#[doc = "Command Control Register This register configures specific capabilities of the state machine for related to the execution of a command. This register is blocked for writes after CMDEXEC is written to a 1 and prior to STATCMD.DONE being set by the hardware to indicate that command execution has completed.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cmdctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Control Register This register configures specific capabilities of the state machine for related to the execution of a command. This register is blocked for writes after CMDEXEC is written to a 1 and prior to STATCMD.DONE being set by the hardware to indicate that command execution has completed.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmdctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cmdctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CmdctlSpec;
 impl crate::RegisterSpec for CmdctlSpec {
     type Ux = u32;
@@ -564,10 +558,6 @@ impl crate::Readable for CmdctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`cmdctl::W`](W) writer structure"]
 impl crate::Writable for CmdctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CMDCTL to value 0"]
-impl crate::Resettable for CmdctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CmdctlSpec {}

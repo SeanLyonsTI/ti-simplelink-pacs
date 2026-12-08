@@ -84,7 +84,7 @@ impl R {
         NidenR::new(((self.bits >> 1) & 1) != 0)
     }
 }
-#[doc = "This register indicates the debug privileges of ARM Cortex CPU.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`app_auth::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register indicates the debug privileges of ARM Cortex CPU.\n\nYou can [`read`](crate::Reg::read) this register and get [`app_auth::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AppAuthSpec;
 impl crate::RegisterSpec for AppAuthSpec {
     type Ux = u32;
@@ -92,6 +92,4 @@ impl crate::RegisterSpec for AppAuthSpec {
 #[doc = "`read()` method returns [`app_auth::R`](R) reader structure"]
 impl crate::Readable for AppAuthSpec {}
 #[doc = "`reset()` method sets APP_AUTH to value 0"]
-impl crate::Resettable for AppAuthSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AppAuthSpec {}

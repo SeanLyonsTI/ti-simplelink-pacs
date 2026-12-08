@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn par0(&mut self) -> Par0W<Ch3par01Spec> {
+    pub fn par0(&mut self) -> Par0W<'_, Ch3par01Spec> {
         Par0W::new(self, 0)
     }
     #[doc = "Bits 16:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn par1(&mut self) -> Par1W<Ch3par01Spec> {
+    pub fn par1(&mut self) -> Par1W<'_, Ch3par01Spec> {
         Par1W::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ch3par01::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ch3par01::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ch3par01::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ch3par01::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ch3par01Spec;
 impl crate::RegisterSpec for Ch3par01Spec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for Ch3par01Spec {}
 #[doc = "`write(|w| ..)` method takes [`ch3par01::W`](W) writer structure"]
 impl crate::Writable for Ch3par01Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CH3PAR01 to value 0"]
-impl crate::Resettable for Ch3par01Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ch3par01Spec {}

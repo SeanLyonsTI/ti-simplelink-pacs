@@ -49,7 +49,7 @@ impl R {
         PayloadoutR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fiford::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fiford::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct FifordSpec;
 impl crate::RegisterSpec for FifordSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for FifordSpec {
 #[doc = "`read()` method returns [`fiford::R`](R) reader structure"]
 impl crate::Readable for FifordSpec {}
 #[doc = "`reset()` method sets FIFORD to value 0"]
-impl crate::Resettable for FifordSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for FifordSpec {}

@@ -730,78 +730,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn preambleinsert(&mut self) -> PreambleinsertW<ModpreambleModctrlSpec> {
+    pub fn preambleinsert(&mut self) -> PreambleinsertW<'_, ModpreambleModctrlSpec> {
         PreambleinsertW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn toneinsert(&mut self) -> ToneinsertW<ModpreambleModctrlSpec> {
+    pub fn toneinsert(&mut self) -> ToneinsertW<'_, ModpreambleModctrlSpec> {
         ToneinsertW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fec5terminate(&mut self) -> Fec5terminateW<ModpreambleModctrlSpec> {
+    pub fn fec5terminate(&mut self) -> Fec5terminateW<'_, ModpreambleModctrlSpec> {
         Fec5terminateW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fecenable(&mut self) -> FecenableW<ModpreambleModctrlSpec> {
+    pub fn fecenable(&mut self) -> FecenableW<'_, ModpreambleModctrlSpec> {
         FecenableW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn softtxenable(&mut self) -> SofttxenableW<ModpreambleModctrlSpec> {
+    pub fn softtxenable(&mut self) -> SofttxenableW<'_, ModpreambleModctrlSpec> {
         SofttxenableW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn softpdiffmode(&mut self) -> SoftpdiffmodeW<ModpreambleModctrlSpec> {
+    pub fn softpdiffmode(&mut self) -> SoftpdiffmodeW<'_, ModpreambleModctrlSpec> {
         SoftpdiffmodeW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bemode(&mut self) -> C1bemodeW<ModpreambleModctrlSpec> {
+    pub fn c1bemode(&mut self) -> C1bemodeW<'_, ModpreambleModctrlSpec> {
         C1bemodeW::new(self, 6)
     }
     #[doc = "Bits 7:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn stimmode(&mut self) -> StimmodeW<ModpreambleModctrlSpec> {
+    pub fn stimmode(&mut self) -> StimmodeW<'_, ModpreambleModctrlSpec> {
         StimmodeW::new(self, 7)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn parbitqualen(&mut self) -> ParbitqualenW<ModpreambleModctrlSpec> {
+    pub fn parbitqualen(&mut self) -> ParbitqualenW<'_, ModpreambleModctrlSpec> {
         ParbitqualenW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hdismode(&mut self) -> HdismodeW<ModpreambleModctrlSpec> {
+    pub fn hdismode(&mut self) -> HdismodeW<'_, ModpreambleModctrlSpec> {
         HdismodeW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsbusel(&mut self) -> DsbuselW<ModpreambleModctrlSpec> {
+    pub fn dsbusel(&mut self) -> DsbuselW<'_, ModpreambleModctrlSpec> {
         DsbuselW::new(self, 11)
     }
     #[doc = "Bits 16:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn word(&mut self) -> WordW<ModpreambleModctrlSpec> {
+    pub fn word(&mut self) -> WordW<'_, ModpreambleModctrlSpec> {
         WordW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modpreamble_modctrl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modpreamble_modctrl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modpreamble_modctrl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modpreamble_modctrl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ModpreambleModctrlSpec;
 impl crate::RegisterSpec for ModpreambleModctrlSpec {
     type Ux = u32;
@@ -811,10 +799,6 @@ impl crate::Readable for ModpreambleModctrlSpec {}
 #[doc = "`write(|w| ..)` method takes [`modpreamble_modctrl::W`](W) writer structure"]
 impl crate::Writable for ModpreambleModctrlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MODPREAMBLE_MODCTRL to value 0"]
-impl crate::Resettable for ModpreambleModctrlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ModpreambleModctrlSpec {}

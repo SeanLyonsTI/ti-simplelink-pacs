@@ -123,36 +123,31 @@ where
 impl W {
     #[doc = "Bit 0 - Mailbox 1 Free Interrupt Enable Clear"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1free(&mut self) -> Mb1freeW<AicenclrSpec> {
+    pub fn mb1free(&mut self) -> Mb1freeW<'_, AicenclrSpec> {
         Mb1freeW::new(self, 0)
     }
     #[doc = "Bit 1 - MailBox 1 Token Done Interrupt Enable Clear"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb1done(&mut self) -> Mb1doneW<AicenclrSpec> {
+    pub fn mb1done(&mut self) -> Mb1doneW<'_, AicenclrSpec> {
         Mb1doneW::new(self, 1)
     }
     #[doc = "Bit 2 - MailBox 2 Free Interrupt Enable Clear"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2free(&mut self) -> Mb2freeW<AicenclrSpec> {
+    pub fn mb2free(&mut self) -> Mb2freeW<'_, AicenclrSpec> {
         Mb2freeW::new(self, 2)
     }
     #[doc = "Bit 3 - Mailbox 2 Done Interrupt Enable Clear"]
     #[inline(always)]
-    #[must_use]
-    pub fn mb2done(&mut self) -> Mb2doneW<AicenclrSpec> {
+    pub fn mb2done(&mut self) -> Mb2doneW<'_, AicenclrSpec> {
         Mb2doneW::new(self, 3)
     }
     #[doc = "Bit 4 - Mailbox Linkable Interrupt Enable Clear"]
     #[inline(always)]
-    #[must_use]
-    pub fn mblnkabl(&mut self) -> MblnkablW<AicenclrSpec> {
+    pub fn mblnkabl(&mut self) -> MblnkablW<'_, AicenclrSpec> {
         MblnkablW::new(self, 4)
     }
 }
-#[doc = "AIC Enable Clear Register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`aicenclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AIC Enable Clear Register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`aicenclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AicenclrSpec;
 impl crate::RegisterSpec for AicenclrSpec {
     type Ux = u32;
@@ -160,10 +155,6 @@ impl crate::RegisterSpec for AicenclrSpec {
 #[doc = "`write(|w| ..)` method takes [`aicenclr::W`](W) writer structure"]
 impl crate::Writable for AicenclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets AICENCLR to value 0"]
-impl crate::Resettable for AicenclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AicenclrSpec {}

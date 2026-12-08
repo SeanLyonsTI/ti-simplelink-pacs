@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0x1f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`count1res::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`count1res::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Count1resSpec;
 impl crate::RegisterSpec for Count1resSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for Count1resSpec {
 #[doc = "`read()` method returns [`count1res::R`](R) reader structure"]
 impl crate::Readable for Count1resSpec {}
 #[doc = "`reset()` method sets COUNT1RES to value 0"]
-impl crate::Resettable for Count1resSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Count1resSpec {}

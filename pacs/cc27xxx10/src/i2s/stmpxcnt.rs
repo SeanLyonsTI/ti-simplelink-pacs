@@ -9,7 +9,7 @@ impl R {
         CurrvalueR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "This register gives the current value XOSC counter\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stmpxcnt::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register gives the current value XOSC counter\n\nYou can [`read`](crate::Reg::read) this register and get [`stmpxcnt::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StmpxcntSpec;
 impl crate::RegisterSpec for StmpxcntSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for StmpxcntSpec {
 #[doc = "`read()` method returns [`stmpxcnt::R`](R) reader structure"]
 impl crate::Readable for StmpxcntSpec {}
 #[doc = "`reset()` method sets STMPXCNT to value 0"]
-impl crate::Resettable for StmpxcntSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StmpxcntSpec {}

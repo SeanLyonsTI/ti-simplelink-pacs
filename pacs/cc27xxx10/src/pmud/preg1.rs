@@ -700,78 +700,66 @@ impl R {
 impl W {
     #[doc = "Bits 1:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gldo_atbsel(&mut self) -> GldoAtbselW<Preg1Spec> {
+    pub fn gldo_atbsel(&mut self) -> GldoAtbselW<'_, Preg1Spec> {
         GldoAtbselW::new(self, 1)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gldo_ea_bias_dis(&mut self) -> GldoEaBiasDisW<Preg1Spec> {
+    pub fn gldo_ea_bias_dis(&mut self) -> GldoEaBiasDisW<'_, Preg1Spec> {
         GldoEaBiasDisW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn vddr_atbsel(&mut self) -> VddrAtbselW<Preg1Spec> {
+    pub fn vddr_atbsel(&mut self) -> VddrAtbselW<'_, Preg1Spec> {
         VddrAtbselW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<Preg1Spec> {
+    pub fn spare(&mut self) -> SpareW<'_, Preg1Spec> {
         SpareW::new(self, 7)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rchg_comp_clk_dis(&mut self) -> RchgCompClkDisW<Preg1Spec> {
+    pub fn rchg_comp_clk_dis(&mut self) -> RchgCompClkDisW<'_, Preg1Spec> {
         RchgCompClkDisW::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rchg_force_samp_vref(&mut self) -> RchgForceSampVrefW<Preg1Spec> {
+    pub fn rchg_force_samp_vref(&mut self) -> RchgForceSampVrefW<'_, Preg1Spec> {
         RchgForceSampVrefW::new(self, 13)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rchg_blk_atest_en(&mut self) -> RchgBlkAtestEnW<Preg1Spec> {
+    pub fn rchg_blk_atest_en(&mut self) -> RchgBlkAtestEnW<'_, Preg1Spec> {
         RchgBlkAtestEnW::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rchg_blk_vtrig_en(&mut self) -> RchgBlkVtrigEnW<Preg1Spec> {
+    pub fn rchg_blk_vtrig_en(&mut self) -> RchgBlkVtrigEnW<'_, Preg1Spec> {
         RchgBlkVtrigEnW::new(self, 15)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gldo_aon(&mut self) -> GldoAonW<Preg1Spec> {
+    pub fn gldo_aon(&mut self) -> GldoAonW<'_, Preg1Spec> {
         GldoAonW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dither_en(&mut self) -> DitherEnW<Preg1Spec> {
+    pub fn dither_en(&mut self) -> DitherEnW<'_, Preg1Spec> {
         DitherEnW::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test_dcdc_pmos(&mut self) -> TestDcdcPmosW<Preg1Spec> {
+    pub fn test_dcdc_pmos(&mut self) -> TestDcdcPmosW<'_, Preg1Spec> {
         TestDcdcPmosW::new(self, 18)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn test_dcdc_nmos(&mut self) -> TestDcdcNmosW<Preg1Spec> {
+    pub fn test_dcdc_nmos(&mut self) -> TestDcdcNmosW<'_, Preg1Spec> {
         TestDcdcNmosW::new(self, 19)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`preg1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`preg1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`preg1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`preg1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Preg1Spec;
 impl crate::RegisterSpec for Preg1Spec {
     type Ux = u32;
@@ -781,10 +769,6 @@ impl crate::Readable for Preg1Spec {}
 #[doc = "`write(|w| ..)` method takes [`preg1::W`](W) writer structure"]
 impl crate::Writable for Preg1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PREG1 to value 0"]
-impl crate::Resettable for Preg1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Preg1Spec {}

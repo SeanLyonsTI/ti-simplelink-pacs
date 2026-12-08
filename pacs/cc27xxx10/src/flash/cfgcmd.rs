@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Wait State setting for verify reads"]
     #[inline(always)]
-    #[must_use]
-    pub fn waitstate(&mut self) -> WaitstateW<CfgcmdSpec> {
+    pub fn waitstate(&mut self) -> WaitstateW<'_, CfgcmdSpec> {
         WaitstateW::new(self, 0)
     }
 }
-#[doc = "Command Configuration Register This register configures specific capabilities of the state machine for related to the execution of a command. This register is blocked for writes after CMDEXEC is written to a 1 and prior to STATCMD.DONE being set by the hardware to indicate that command execution has completed.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cfgcmd::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfgcmd::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Command Configuration Register This register configures specific capabilities of the state machine for related to the execution of a command. This register is blocked for writes after CMDEXEC is written to a 1 and prior to STATCMD.DONE being set by the hardware to indicate that command execution has completed.\n\nYou can [`read`](crate::Reg::read) this register and get [`cfgcmd::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cfgcmd::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CfgcmdSpec;
 impl crate::RegisterSpec for CfgcmdSpec {
     type Ux = u32;
@@ -87,8 +86,6 @@ impl crate::Readable for CfgcmdSpec {}
 #[doc = "`write(|w| ..)` method takes [`cfgcmd::W`](W) writer structure"]
 impl crate::Writable for CfgcmdSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CFGCMD to value 0x02"]
 impl crate::Resettable for CfgcmdSpec {

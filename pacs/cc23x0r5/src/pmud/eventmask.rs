@@ -61,42 +61,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - 1: EVENT.BATT_OVER_UL contributes to combined event from BATMON 0: EVENT.BATT_OVER_UL does not contribute to combined event from BATMON"]
     #[inline(always)]
-    #[must_use]
-    pub fn batt_over_ul_mask(&mut self) -> BattOverUlMaskW<EventmaskSpec> {
+    pub fn batt_over_ul_mask(&mut self) -> BattOverUlMaskW<'_, EventmaskSpec> {
         BattOverUlMaskW::new(self, 0)
     }
     #[doc = "Bit 1 - 1: EVENT.BATT_BELOW_LL contributes to combined event from BATMON 0: EVENT.BATT_BELOW_LL does not contribute to combined event from BATMON"]
     #[inline(always)]
-    #[must_use]
-    pub fn batt_below_ll_mask(&mut self) -> BattBelowLlMaskW<EventmaskSpec> {
+    pub fn batt_below_ll_mask(&mut self) -> BattBelowLlMaskW<'_, EventmaskSpec> {
         BattBelowLlMaskW::new(self, 1)
     }
     #[doc = "Bit 2 - 1: EVENT.TEMP_OVER_UL contributes to combined event from BATMON 0: EVENT.TEMP_OVER_UL does not contribute to combined event from BATMON"]
     #[inline(always)]
-    #[must_use]
-    pub fn temp_over_ul_mask(&mut self) -> TempOverUlMaskW<EventmaskSpec> {
+    pub fn temp_over_ul_mask(&mut self) -> TempOverUlMaskW<'_, EventmaskSpec> {
         TempOverUlMaskW::new(self, 2)
     }
     #[doc = "Bit 3 - 1: EVENT.TEMP_BELOW_LL contributes to combined event from BATMON 0: EVENT.TEMP_BELOW_LL does not contribute to combined event from BATMON"]
     #[inline(always)]
-    #[must_use]
-    pub fn temp_below_ll_mask(&mut self) -> TempBelowLlMaskW<EventmaskSpec> {
+    pub fn temp_below_ll_mask(&mut self) -> TempBelowLlMaskW<'_, EventmaskSpec> {
         TempBelowLlMaskW::new(self, 3)
     }
     #[doc = "Bit 4 - 1: EVENT.BATT_UPDATE contributes to combined event from BATMON 0: EVENT.BATT_UPDATE does not contribute to combined event from BATMON"]
     #[inline(always)]
-    #[must_use]
-    pub fn batt_update_mask(&mut self) -> BattUpdateMaskW<EventmaskSpec> {
+    pub fn batt_update_mask(&mut self) -> BattUpdateMaskW<'_, EventmaskSpec> {
         BattUpdateMaskW::new(self, 4)
     }
     #[doc = "Bit 5 - 1: EVENT.TEMP_UPDATE contributes to combined event from BATMON 0: EVENT.TEMP_UPDATE does not contribute to combined event from BATMON"]
     #[inline(always)]
-    #[must_use]
-    pub fn temp_update_mask(&mut self) -> TempUpdateMaskW<EventmaskSpec> {
+    pub fn temp_update_mask(&mut self) -> TempUpdateMaskW<'_, EventmaskSpec> {
         TempUpdateMaskW::new(self, 5)
     }
 }
-#[doc = "Event Mask\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`eventmask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`eventmask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Event Mask\n\nYou can [`read`](crate::Reg::read) this register and get [`eventmask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`eventmask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EventmaskSpec;
 impl crate::RegisterSpec for EventmaskSpec {
     type Ux = u32;
@@ -106,10 +100,6 @@ impl crate::Readable for EventmaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`eventmask::W`](W) writer structure"]
 impl crate::Writable for EventmaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVENTMASK to value 0"]
-impl crate::Resettable for EventmaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EventmaskSpec {}

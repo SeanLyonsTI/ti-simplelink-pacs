@@ -37,7 +37,7 @@ impl R {
         MblnkablR::new(((self.bits >> 4) & 1) != 0)
     }
 }
-#[doc = "AIC Enabled Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`aicensta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AIC Enabled Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`aicensta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AicenstaSpec;
 impl crate::RegisterSpec for AicenstaSpec {
     type Ux = u32;
@@ -45,6 +45,4 @@ impl crate::RegisterSpec for AicenstaSpec {
 #[doc = "`read()` method returns [`aicensta::R`](R) reader structure"]
 impl crate::Readable for AicenstaSpec {}
 #[doc = "`reset()` method sets AICENSTA to value 0"]
-impl crate::Resettable for AicenstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AicenstaSpec {}

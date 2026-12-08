@@ -49,7 +49,7 @@ impl R {
         SrcR::new((self.bits & 3) as u8)
     }
 }
-#[doc = "Wakeup Status Register This register shows the device wakeup source. Used to distinguish between wakeup from STANDBY, SHUTDOWN and reset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`wusta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Wakeup Status Register This register shows the device wakeup source. Used to distinguish between wakeup from STANDBY, SHUTDOWN and reset.\n\nYou can [`read`](crate::Reg::read) this register and get [`wusta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct WustaSpec;
 impl crate::RegisterSpec for WustaSpec {
     type Ux = u32;

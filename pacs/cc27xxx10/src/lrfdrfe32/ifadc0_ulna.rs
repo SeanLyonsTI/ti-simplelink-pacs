@@ -558,54 +558,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<Ifadc0UlnaSpec> {
+    pub fn spare(&mut self) -> SpareW<'_, Ifadc0UlnaSpec> {
         SpareW::new(self, 0)
     }
     #[doc = "Bits 18:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn aafcap(&mut self) -> AafcapW<Ifadc0UlnaSpec> {
+    pub fn aafcap(&mut self) -> AafcapW<'_, Ifadc0UlnaSpec> {
         AafcapW::new(self, 18)
     }
     #[doc = "Bits 20:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn int2adj(&mut self) -> Int2adjW<Ifadc0UlnaSpec> {
+    pub fn int2adj(&mut self) -> Int2adjW<'_, Ifadc0UlnaSpec> {
         Int2adjW::new(self, 20)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcqen(&mut self) -> AdcqenW<Ifadc0UlnaSpec> {
+    pub fn adcqen(&mut self) -> AdcqenW<'_, Ifadc0UlnaSpec> {
         AdcqenW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcien(&mut self) -> AdcienW<Ifadc0UlnaSpec> {
+    pub fn adcien(&mut self) -> AdcienW<'_, Ifadc0UlnaSpec> {
         AdcienW::new(self, 25)
     }
     #[doc = "Bits 26:27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ditheren(&mut self) -> DitherenW<Ifadc0UlnaSpec> {
+    pub fn ditheren(&mut self) -> DitherenW<'_, Ifadc0UlnaSpec> {
         DitherenW::new(self, 26)
     }
     #[doc = "Bits 28:30 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dithertrim(&mut self) -> DithertrimW<Ifadc0UlnaSpec> {
+    pub fn dithertrim(&mut self) -> DithertrimW<'_, Ifadc0UlnaSpec> {
         DithertrimW::new(self, 28)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn extclk(&mut self) -> ExtclkW<Ifadc0UlnaSpec> {
+    pub fn extclk(&mut self) -> ExtclkW<'_, Ifadc0UlnaSpec> {
         ExtclkW::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ifadc0_ulna::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ifadc0_ulna::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ifadc0_ulna::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ifadc0_ulna::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ifadc0UlnaSpec;
 impl crate::RegisterSpec for Ifadc0UlnaSpec {
     type Ux = u32;
@@ -615,10 +607,6 @@ impl crate::Readable for Ifadc0UlnaSpec {}
 #[doc = "`write(|w| ..)` method takes [`ifadc0_ulna::W`](W) writer structure"]
 impl crate::Writable for Ifadc0UlnaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IFADC0_ULNA to value 0"]
-impl crate::Resettable for Ifadc0UlnaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ifadc0UlnaSpec {}

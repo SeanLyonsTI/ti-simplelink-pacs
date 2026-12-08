@@ -65,12 +65,11 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Control"]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<IrgenSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, IrgenSpec> {
         CtlW::new(self, 0)
     }
 }
-#[doc = "IR Generation Use this register to generate IR codes. When CTL = 1, an AND gate is enabled between IO output 0 in LGPT0 and IC output 0 in LGPT1. The output of the gate overrides IO output 0 in LGPT0. See OUTCTL for explanation of outputs. To generate IR codes let LGPT0 generate the carrier wave on output 0. Set this output as tick input of LGPT1, with PRECFG.TICKSRC = FALL_TICK. Generate wanted IR codes by adjusting LGPT1 PTGT and PC0CC.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`irgen::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`irgen::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "IR Generation Use this register to generate IR codes. When CTL = 1, an AND gate is enabled between IO output 0 in LGPT0 and IC output 0 in LGPT1. The output of the gate overrides IO output 0 in LGPT0. See OUTCTL for explanation of outputs. To generate IR codes let LGPT0 generate the carrier wave on output 0. Set this output as tick input of LGPT1, with PRECFG.TICKSRC = FALL_TICK. Generate wanted IR codes by adjusting LGPT1 PTGT and PC0CC.\n\nYou can [`read`](crate::Reg::read) this register and get [`irgen::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`irgen::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IrgenSpec;
 impl crate::RegisterSpec for IrgenSpec {
     type Ux = u32;
@@ -80,10 +79,6 @@ impl crate::Readable for IrgenSpec {}
 #[doc = "`write(|w| ..)` method takes [`irgen::W`](W) writer structure"]
 impl crate::Writable for IrgenSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IRGEN to value 0"]
-impl crate::Resettable for IrgenSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IrgenSpec {}

@@ -98,12 +98,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - The field controls the select of DTB"]
     #[inline(always)]
-    #[must_use]
-    pub fn sel(&mut self) -> SelW<DtbSpec> {
+    pub fn sel(&mut self) -> SelW<'_, DtbSpec> {
         SelW::new(self, 0)
     }
 }
-#[doc = "Digital test bus control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtb::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtb::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Digital test bus control\n\nYou can [`read`](crate::Reg::read) this register and get [`dtb::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtb::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DtbSpec;
 impl crate::RegisterSpec for DtbSpec {
     type Ux = u32;
@@ -113,10 +112,6 @@ impl crate::Readable for DtbSpec {}
 #[doc = "`write(|w| ..)` method takes [`dtb::W`](W) writer structure"]
 impl crate::Writable for DtbSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DTB to value 0"]
-impl crate::Resettable for DtbSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DtbSpec {}

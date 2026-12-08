@@ -23,7 +23,7 @@ impl R {
         StartuptimeR::new(((self.bits >> 16) & 0x7fff) as u16)
     }
 }
-#[doc = "HFXT status information\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "HFXT status information\n\nYou can [`read`](crate::Reg::read) this register and get [`hfxtstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct HfxtstatSpec;
 impl crate::RegisterSpec for HfxtstatSpec {
     type Ux = u32;
@@ -31,6 +31,4 @@ impl crate::RegisterSpec for HfxtstatSpec {
 #[doc = "`read()` method returns [`hfxtstat::R`](R) reader structure"]
 impl crate::Readable for HfxtstatSpec {}
 #[doc = "`reset()` method sets HFXTSTAT to value 0"]
-impl crate::Resettable for HfxtstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for HfxtstatSpec {}

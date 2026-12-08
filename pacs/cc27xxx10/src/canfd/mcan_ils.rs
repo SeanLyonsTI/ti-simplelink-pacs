@@ -268,180 +268,151 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Rx FIFO 0 New Message Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0nl(&mut self) -> Rf0nlW<McanIlsSpec> {
+    pub fn rf0nl(&mut self) -> Rf0nlW<'_, McanIlsSpec> {
         Rf0nlW::new(self, 0)
     }
     #[doc = "Bit 1 - Rx FIFO 0 Watermark Reached Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0wl(&mut self) -> Rf0wlW<McanIlsSpec> {
+    pub fn rf0wl(&mut self) -> Rf0wlW<'_, McanIlsSpec> {
         Rf0wlW::new(self, 1)
     }
     #[doc = "Bit 2 - Rx FIFO 0 Full Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0fl(&mut self) -> Rf0flW<McanIlsSpec> {
+    pub fn rf0fl(&mut self) -> Rf0flW<'_, McanIlsSpec> {
         Rf0flW::new(self, 2)
     }
     #[doc = "Bit 3 - Rx FIFO 0 Message Lost Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf0ll(&mut self) -> Rf0llW<McanIlsSpec> {
+    pub fn rf0ll(&mut self) -> Rf0llW<'_, McanIlsSpec> {
         Rf0llW::new(self, 3)
     }
     #[doc = "Bit 4 - Rx FIFO 1 New Message Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1nl(&mut self) -> Rf1nlW<McanIlsSpec> {
+    pub fn rf1nl(&mut self) -> Rf1nlW<'_, McanIlsSpec> {
         Rf1nlW::new(self, 4)
     }
     #[doc = "Bit 5 - Rx FIFO 1 Watermark Reached Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1wl(&mut self) -> Rf1wlW<McanIlsSpec> {
+    pub fn rf1wl(&mut self) -> Rf1wlW<'_, McanIlsSpec> {
         Rf1wlW::new(self, 5)
     }
     #[doc = "Bit 6 - Rx FIFO 1 Full Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1fl(&mut self) -> Rf1flW<McanIlsSpec> {
+    pub fn rf1fl(&mut self) -> Rf1flW<'_, McanIlsSpec> {
         Rf1flW::new(self, 6)
     }
     #[doc = "Bit 7 - Rx FIFO 1 Message Lost Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn rf1ll(&mut self) -> Rf1llW<McanIlsSpec> {
+    pub fn rf1ll(&mut self) -> Rf1llW<'_, McanIlsSpec> {
         Rf1llW::new(self, 7)
     }
     #[doc = "Bit 8 - High Priority Message Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn hpml(&mut self) -> HpmlW<McanIlsSpec> {
+    pub fn hpml(&mut self) -> HpmlW<'_, McanIlsSpec> {
         HpmlW::new(self, 8)
     }
     #[doc = "Bit 9 - Transmission Completed Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tcl(&mut self) -> TclW<McanIlsSpec> {
+    pub fn tcl(&mut self) -> TclW<'_, McanIlsSpec> {
         TclW::new(self, 9)
     }
     #[doc = "Bit 10 - Transmission Cancellation Finished Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tcfl(&mut self) -> TcflW<McanIlsSpec> {
+    pub fn tcfl(&mut self) -> TcflW<'_, McanIlsSpec> {
         TcflW::new(self, 10)
     }
     #[doc = "Bit 11 - Tx FIFO Empty Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tfel(&mut self) -> TfelW<McanIlsSpec> {
+    pub fn tfel(&mut self) -> TfelW<'_, McanIlsSpec> {
         TfelW::new(self, 11)
     }
     #[doc = "Bit 12 - Tx Event FIFO New Entry Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefnl(&mut self) -> TefnlW<McanIlsSpec> {
+    pub fn tefnl(&mut self) -> TefnlW<'_, McanIlsSpec> {
         TefnlW::new(self, 12)
     }
     #[doc = "Bit 13 - Tx Event FIFO Watermark Reached Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefwl(&mut self) -> TefwlW<McanIlsSpec> {
+    pub fn tefwl(&mut self) -> TefwlW<'_, McanIlsSpec> {
         TefwlW::new(self, 13)
     }
     #[doc = "Bit 14 - Tx Event FIFO Full Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn teffl(&mut self) -> TefflW<McanIlsSpec> {
+    pub fn teffl(&mut self) -> TefflW<'_, McanIlsSpec> {
         TefflW::new(self, 14)
     }
     #[doc = "Bit 15 - Tx Event FIFO Element Lost Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tefll(&mut self) -> TefllW<McanIlsSpec> {
+    pub fn tefll(&mut self) -> TefllW<'_, McanIlsSpec> {
         TefllW::new(self, 15)
     }
     #[doc = "Bit 16 - Timestamp Wraparound Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tswl(&mut self) -> TswlW<McanIlsSpec> {
+    pub fn tswl(&mut self) -> TswlW<'_, McanIlsSpec> {
         TswlW::new(self, 16)
     }
     #[doc = "Bit 17 - Message RAM Access Failure Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn mrafl(&mut self) -> MraflW<McanIlsSpec> {
+    pub fn mrafl(&mut self) -> MraflW<'_, McanIlsSpec> {
         MraflW::new(self, 17)
     }
     #[doc = "Bit 18 - Timeout Occurred Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn tool(&mut self) -> ToolW<McanIlsSpec> {
+    pub fn tool(&mut self) -> ToolW<'_, McanIlsSpec> {
         ToolW::new(self, 18)
     }
     #[doc = "Bit 19 - Message Stored to Dedicated Rx Buffer Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn drxl(&mut self) -> DrxlW<McanIlsSpec> {
+    pub fn drxl(&mut self) -> DrxlW<'_, McanIlsSpec> {
         DrxlW::new(self, 19)
     }
     #[doc = "Bit 21 - Bit Error Uncorrected Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn beul(&mut self) -> BeulW<McanIlsSpec> {
+    pub fn beul(&mut self) -> BeulW<'_, McanIlsSpec> {
         BeulW::new(self, 21)
     }
     #[doc = "Bit 22 - Error Logging Overflow Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn elol(&mut self) -> ElolW<McanIlsSpec> {
+    pub fn elol(&mut self) -> ElolW<'_, McanIlsSpec> {
         ElolW::new(self, 22)
     }
     #[doc = "Bit 23 - Error Passive Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn epl(&mut self) -> EplW<McanIlsSpec> {
+    pub fn epl(&mut self) -> EplW<'_, McanIlsSpec> {
         EplW::new(self, 23)
     }
     #[doc = "Bit 24 - Warning Status Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn ewl(&mut self) -> EwlW<McanIlsSpec> {
+    pub fn ewl(&mut self) -> EwlW<'_, McanIlsSpec> {
         EwlW::new(self, 24)
     }
     #[doc = "Bit 25 - Bus_Off Status Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn bol(&mut self) -> BolW<McanIlsSpec> {
+    pub fn bol(&mut self) -> BolW<'_, McanIlsSpec> {
         BolW::new(self, 25)
     }
     #[doc = "Bit 26 - Watchdog Interrupt Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn wdil(&mut self) -> WdilW<McanIlsSpec> {
+    pub fn wdil(&mut self) -> WdilW<'_, McanIlsSpec> {
         WdilW::new(self, 26)
     }
     #[doc = "Bit 27 - Protocol Error in Arbitration Phase Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn peal(&mut self) -> PealW<McanIlsSpec> {
+    pub fn peal(&mut self) -> PealW<'_, McanIlsSpec> {
         PealW::new(self, 27)
     }
     #[doc = "Bit 28 - Protocol Error in Data Phase Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn pedl(&mut self) -> PedlW<McanIlsSpec> {
+    pub fn pedl(&mut self) -> PedlW<'_, McanIlsSpec> {
         PedlW::new(self, 28)
     }
     #[doc = "Bit 29 - Access to Reserved Address Line 0 Interrupt source is assigned to Interrupt Line 0 1 Interrupt source is assigned to Interrupt Line 1"]
     #[inline(always)]
-    #[must_use]
-    pub fn aral(&mut self) -> AralW<McanIlsSpec> {
+    pub fn aral(&mut self) -> AralW<'_, McanIlsSpec> {
         AralW::new(self, 29)
     }
 }
-#[doc = "The Interrupt Line Select register assigns an interrupt generated by a specific interrupt flag from the Interrupt Register to one of the two module interrupt lines. For interrupt generation the respective interrupt line has to be enabled via ILE.EINT0 and ILE.EINT1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_ils::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_ils::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "The Interrupt Line Select register assigns an interrupt generated by a specific interrupt flag from the Interrupt Register to one of the two module interrupt lines. For interrupt generation the respective interrupt line has to be enabled via ILE.EINT0 and ILE.EINT1.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_ils::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_ils::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanIlsSpec;
 impl crate::RegisterSpec for McanIlsSpec {
     type Ux = u32;
@@ -451,10 +422,6 @@ impl crate::Readable for McanIlsSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_ils::W`](W) writer structure"]
 impl crate::Writable for McanIlsSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_ILS to value 0"]
-impl crate::Resettable for McanIlsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanIlsSpec {}

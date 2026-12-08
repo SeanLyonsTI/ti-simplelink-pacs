@@ -51,7 +51,7 @@ impl R {
         SchemeR::new(((self.bits >> 30) & 3) as u8)
     }
 }
-#[doc = "MCAN Error Aggregator Revision Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanerr_rev::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Error Aggregator Revision Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanerr_rev::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanerrRevSpec;
 impl crate::RegisterSpec for McanerrRevSpec {
     type Ux = u32;

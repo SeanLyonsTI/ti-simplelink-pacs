@@ -131,7 +131,7 @@ impl R {
         StatR::new(((self.bits >> 16) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`divsta_ifadcstat::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`divsta_ifadcstat::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DivstaIfadcstatSpec;
 impl crate::RegisterSpec for DivstaIfadcstatSpec {
     type Ux = u32;
@@ -139,6 +139,4 @@ impl crate::RegisterSpec for DivstaIfadcstatSpec {
 #[doc = "`read()` method returns [`divsta_ifadcstat::R`](R) reader structure"]
 impl crate::Readable for DivstaIfadcstatSpec {}
 #[doc = "`reset()` method sets DIVSTA_IFADCSTAT to value 0"]
-impl crate::Resettable for DivstaIfadcstatSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DivstaIfadcstatSpec {}

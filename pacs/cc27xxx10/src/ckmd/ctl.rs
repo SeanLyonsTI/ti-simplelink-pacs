@@ -6,8 +6,7 @@ pub type W = crate::W<CtlSpec>;
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Cmd {
-    #[doc = "3: Force TDC state machine back to IDLE state. Never write this command while \\[TDC.STAT.STATE\\]
-equals CLR_CNT or WAIT_CLR_CNT_DONE."]
+    #[doc = "3: Force TDC state machine back to IDLE state. Never write this command while \\[TDC.STAT.STATE\\] equals CLR_CNT or WAIT_CLR_CNT_DONE."]
     Abort = 3,
     #[doc = "2: Asynchronous counter start. The counter starts to count when the start event is high. To achieve precise edge-to-edge measurements you must ensure that the start event is low for at least 420 ns after you write this command."]
     Run = 2,
@@ -33,8 +32,7 @@ where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "Force TDC state machine back to IDLE state. Never write this command while \\[TDC.STAT.STATE\\]
-equals CLR_CNT or WAIT_CLR_CNT_DONE."]
+    #[doc = "Force TDC state machine back to IDLE state. Never write this command while \\[TDC.STAT.STATE\\] equals CLR_CNT or WAIT_CLR_CNT_DONE."]
     #[inline(always)]
     pub fn abort(self) -> &'a mut crate::W<REG> {
         self.variant(Cmd::Abort)
@@ -58,12 +56,11 @@ equals CLR_CNT or WAIT_CLR_CNT_DONE."]
 impl W {
     #[doc = "Bits 0:1 - TDC commands."]
     #[inline(always)]
-    #[must_use]
-    pub fn cmd(&mut self) -> CmdW<CtlSpec> {
+    pub fn cmd(&mut self) -> CmdW<'_, CtlSpec> {
         CmdW::new(self, 0)
     }
 }
-#[doc = "Control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CtlSpec;
 impl crate::RegisterSpec for CtlSpec {
     type Ux = u32;
@@ -73,10 +70,6 @@ impl crate::Readable for CtlSpec {}
 #[doc = "`write(|w| ..)` method takes [`ctl::W`](W) writer structure"]
 impl crate::Writable for CtlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL to value 0"]
-impl crate::Resettable for CtlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CtlSpec {}

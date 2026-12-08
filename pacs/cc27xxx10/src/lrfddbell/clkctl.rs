@@ -877,96 +877,81 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Clock enable to AHB bridge. The bridge will request it's own clock, this bit it to override that feature to have a free running clock."]
     #[inline(always)]
-    #[must_use]
-    pub fn bridge(&mut self) -> BridgeW<ClkctlSpec> {
+    pub fn bridge(&mut self) -> BridgeW<'_, ClkctlSpec> {
         BridgeW::new(self, 0)
     }
     #[doc = "Bit 1 - Enable the clock to the PBE"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbe(&mut self) -> PbeW<ClkctlSpec> {
+    pub fn pbe(&mut self) -> PbeW<'_, ClkctlSpec> {
         PbeW::new(self, 1)
     }
     #[doc = "Bit 2 - Enable the clock to the Modem"]
     #[inline(always)]
-    #[must_use]
-    pub fn mdm(&mut self) -> MdmW<ClkctlSpec> {
+    pub fn mdm(&mut self) -> MdmW<'_, ClkctlSpec> {
         MdmW::new(self, 2)
     }
     #[doc = "Bit 3 - Enable the clock to the RFE"]
     #[inline(always)]
-    #[must_use]
-    pub fn rfe(&mut self) -> RfeW<ClkctlSpec> {
+    pub fn rfe(&mut self) -> RfeW<'_, ClkctlSpec> {
         RfeW::new(self, 3)
     }
     #[doc = "Bit 4 - Enable the clock to Samples2RAM"]
     #[inline(always)]
-    #[must_use]
-    pub fn s2r(&mut self) -> S2rW<ClkctlSpec> {
+    pub fn s2r(&mut self) -> S2rW<'_, ClkctlSpec> {
         S2rW::new(self, 4)
     }
     #[doc = "Bit 5 - Enable the clock to the Tracer"]
     #[inline(always)]
-    #[must_use]
-    pub fn trc(&mut self) -> TrcW<ClkctlSpec> {
+    pub fn trc(&mut self) -> TrcW<'_, ClkctlSpec> {
         TrcW::new(self, 5)
     }
     #[doc = "Bit 6 - Enable the clock to the PBE RAM"]
     #[inline(always)]
-    #[must_use]
-    pub fn pberam(&mut self) -> PberamW<ClkctlSpec> {
+    pub fn pberam(&mut self) -> PberamW<'_, ClkctlSpec> {
         PberamW::new(self, 6)
     }
     #[doc = "Bit 7 - Enable the clock to the MCE RAM"]
     #[inline(always)]
-    #[must_use]
-    pub fn mceram(&mut self) -> MceramW<ClkctlSpec> {
+    pub fn mceram(&mut self) -> MceramW<'_, ClkctlSpec> {
         MceramW::new(self, 7)
     }
     #[doc = "Bit 8 - Enable the clock to the RFE RAM"]
     #[inline(always)]
-    #[must_use]
-    pub fn rferam(&mut self) -> RferamW<ClkctlSpec> {
+    pub fn rferam(&mut self) -> RferamW<'_, ClkctlSpec> {
         RferamW::new(self, 8)
     }
     #[doc = "Bit 9 - Enable the clock to the DSB RAM"]
     #[inline(always)]
-    #[must_use]
-    pub fn dsbram(&mut self) -> DsbramW<ClkctlSpec> {
+    pub fn dsbram(&mut self) -> DsbramW<'_, ClkctlSpec> {
         DsbramW::new(self, 9)
     }
     #[doc = "Bit 10 - Enable the clock to the BUFRAM"]
     #[inline(always)]
-    #[must_use]
-    pub fn bufram(&mut self) -> BuframW<ClkctlSpec> {
+    pub fn bufram(&mut self) -> BuframW<'_, ClkctlSpec> {
         BuframW::new(self, 10)
     }
     #[doc = "Bit 11 - Enable the clock to the S2R RAM"]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rram(&mut self) -> S2rramW<ClkctlSpec> {
+    pub fn s2rram(&mut self) -> S2rramW<'_, ClkctlSpec> {
         S2rramW::new(self, 11)
     }
     #[doc = "Bit 12 - Enable the clock to the modulator. Modem will request this clock automatically, this bit is to force the modulator clock to be free running."]
     #[inline(always)]
-    #[must_use]
-    pub fn mod_(&mut self) -> ModW<ClkctlSpec> {
+    pub fn mod_(&mut self) -> ModW<'_, ClkctlSpec> {
         ModW::new(self, 12)
     }
     #[doc = "Bit 13 - Enable the clock to the demodulator. The modem will request this clock automatically. This bit is to force the clock to be free running"]
     #[inline(always)]
-    #[must_use]
-    pub fn dem(&mut self) -> DemW<ClkctlSpec> {
+    pub fn dem(&mut self) -> DemW<'_, ClkctlSpec> {
         DemW::new(self, 13)
     }
     #[doc = "Bit 14 - Enable the clock to the demodulator"]
     #[inline(always)]
-    #[must_use]
-    pub fn iqram(&mut self) -> IqramW<ClkctlSpec> {
+    pub fn iqram(&mut self) -> IqramW<'_, ClkctlSpec> {
         IqramW::new(self, 14)
     }
 }
-#[doc = "Systimer Output Event Control Register. Controls the functional clock gates for the individual sub-modules.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`clkctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`clkctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Systimer Output Event Control Register. Controls the functional clock gates for the individual sub-modules.\n\nYou can [`read`](crate::Reg::read) this register and get [`clkctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`clkctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ClkctlSpec;
 impl crate::RegisterSpec for ClkctlSpec {
     type Ux = u32;
@@ -976,8 +961,6 @@ impl crate::Readable for ClkctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`clkctl::W`](W) writer structure"]
 impl crate::Writable for ClkctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CLKCTL to value 0x01"]
 impl crate::Resettable for ClkctlSpec {

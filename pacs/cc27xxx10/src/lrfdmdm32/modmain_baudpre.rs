@@ -358,36 +358,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn prescaler(&mut self) -> PrescalerW<ModmainBaudpreSpec> {
+    pub fn prescaler(&mut self) -> PrescalerW<'_, ModmainBaudpreSpec> {
         PrescalerW::new(self, 0)
     }
     #[doc = "Bits 8:12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn extrateword(&mut self) -> ExtratewordW<ModmainBaudpreSpec> {
+    pub fn extrateword(&mut self) -> ExtratewordW<'_, ModmainBaudpreSpec> {
         ExtratewordW::new(self, 8)
     }
     #[doc = "Bits 13:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn alignvalue(&mut self) -> AlignvalueW<ModmainBaudpreSpec> {
+    pub fn alignvalue(&mut self) -> AlignvalueW<'_, ModmainBaudpreSpec> {
         AlignvalueW::new(self, 13)
     }
     #[doc = "Bits 16:17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn modlevels(&mut self) -> ModlevelsW<ModmainBaudpreSpec> {
+    pub fn modlevels(&mut self) -> ModlevelsW<'_, ModmainBaudpreSpec> {
         ModlevelsW::new(self, 16)
     }
     #[doc = "Bits 18:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fecselect(&mut self) -> FecselectW<ModmainBaudpreSpec> {
+    pub fn fecselect(&mut self) -> FecselectW<'_, ModmainBaudpreSpec> {
         FecselectW::new(self, 18)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modmain_baudpre::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modmain_baudpre::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modmain_baudpre::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modmain_baudpre::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ModmainBaudpreSpec;
 impl crate::RegisterSpec for ModmainBaudpreSpec {
     type Ux = u32;
@@ -397,10 +392,6 @@ impl crate::Readable for ModmainBaudpreSpec {}
 #[doc = "`write(|w| ..)` method takes [`modmain_baudpre::W`](W) writer structure"]
 impl crate::Writable for ModmainBaudpreSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MODMAIN_BAUDPRE to value 0"]
-impl crate::Resettable for ModmainBaudpreSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ModmainBaudpreSpec {}

@@ -202,24 +202,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c2c6(&mut self) -> C2c6W<Demmafi2Demmafi1Spec> {
+    pub fn c2c6(&mut self) -> C2c6W<'_, Demmafi2Demmafi1Spec> {
         C2c6W::new(self, 0)
     }
     #[doc = "Bits 8:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c3c5(&mut self) -> C3c5W<Demmafi2Demmafi1Spec> {
+    pub fn c3c5(&mut self) -> C3c5W<'_, Demmafi2Demmafi1Spec> {
         C3c5W::new(self, 8)
     }
     #[doc = "Bits 16:24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c4(&mut self) -> C4W<Demmafi2Demmafi1Spec> {
+    pub fn c4(&mut self) -> C4W<'_, Demmafi2Demmafi1Spec> {
         C4W::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmafi2_demmafi1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmafi2_demmafi1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmafi2_demmafi1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmafi2_demmafi1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demmafi2Demmafi1Spec;
 impl crate::RegisterSpec for Demmafi2Demmafi1Spec {
     type Ux = u32;
@@ -229,10 +226,6 @@ impl crate::Readable for Demmafi2Demmafi1Spec {}
 #[doc = "`write(|w| ..)` method takes [`demmafi2_demmafi1::W`](W) writer structure"]
 impl crate::Writable for Demmafi2Demmafi1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMMAFI2_DEMMAFI1 to value 0"]
-impl crate::Resettable for Demmafi2Demmafi1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demmafi2Demmafi1Spec {}

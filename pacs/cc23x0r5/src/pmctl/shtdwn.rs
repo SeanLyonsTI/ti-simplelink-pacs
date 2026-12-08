@@ -33,12 +33,11 @@ where
 impl W {
     #[doc = "Bits 0:15 - Setting a valid key will trigger the device to enter SHUTDOWN mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn key(&mut self) -> KeyW<ShtdwnSpec> {
+    pub fn key(&mut self) -> KeyW<'_, ShtdwnSpec> {
         KeyW::new(self, 0)
     }
 }
-#[doc = "Shutdown Register. This register controls SHUTDOWN mode entry.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`shtdwn::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Shutdown Register. This register controls SHUTDOWN mode entry.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`shtdwn::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ShtdwnSpec;
 impl crate::RegisterSpec for ShtdwnSpec {
     type Ux = u32;
@@ -46,10 +45,6 @@ impl crate::RegisterSpec for ShtdwnSpec {
 #[doc = "`write(|w| ..)` method takes [`shtdwn::W`](W) writer structure"]
 impl crate::Writable for ShtdwnSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets SHTDWN to value 0"]
-impl crate::Resettable for ShtdwnSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ShtdwnSpec {}

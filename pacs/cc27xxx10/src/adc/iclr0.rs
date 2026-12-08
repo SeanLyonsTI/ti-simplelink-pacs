@@ -375,78 +375,66 @@ where
 impl W {
     #[doc = "Bit 0 - Clear interrupt flag for MEMRESx overflow."]
     #[inline(always)]
-    #[must_use]
-    pub fn ovifg(&mut self) -> OvifgW<Iclr0Spec> {
+    pub fn ovifg(&mut self) -> OvifgW<'_, Iclr0Spec> {
         OvifgW::new(self, 0)
     }
     #[doc = "Bit 1 - Clear interrupt flag for sequence conversion timeout overflow."]
     #[inline(always)]
-    #[must_use]
-    pub fn tovifg(&mut self) -> TovifgW<Iclr0Spec> {
+    pub fn tovifg(&mut self) -> TovifgW<'_, Iclr0Spec> {
         TovifgW::new(self, 1)
     }
     #[doc = "Bit 2 - Clear interrupt flag for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn highifg(&mut self) -> HighifgW<Iclr0Spec> {
+    pub fn highifg(&mut self) -> HighifgW<'_, Iclr0Spec> {
         HighifgW::new(self, 2)
     }
     #[doc = "Bit 3 - Clear interrupt flag for the MEMRESx result register being below than the WCLOWx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn lowifg(&mut self) -> LowifgW<Iclr0Spec> {
+    pub fn lowifg(&mut self) -> LowifgW<'_, Iclr0Spec> {
         LowifgW::new(self, 3)
     }
     #[doc = "Bit 4 - Clear INIFG in MIS0 register."]
     #[inline(always)]
-    #[must_use]
-    pub fn inifg(&mut self) -> InifgW<Iclr0Spec> {
+    pub fn inifg(&mut self) -> InifgW<'_, Iclr0Spec> {
         InifgW::new(self, 4)
     }
     #[doc = "Bit 5 - Clear interrupt flag for DMADONE."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmadone(&mut self) -> DmadoneW<Iclr0Spec> {
+    pub fn dmadone(&mut self) -> DmadoneW<'_, Iclr0Spec> {
         DmadoneW::new(self, 5)
     }
     #[doc = "Bit 6 - Clear interrupt flag for MEMRESx underflow."]
     #[inline(always)]
-    #[must_use]
-    pub fn uvifg(&mut self) -> UvifgW<Iclr0Spec> {
+    pub fn uvifg(&mut self) -> UvifgW<'_, Iclr0Spec> {
         UvifgW::new(self, 6)
     }
     #[doc = "Bit 7 - Clear ASC done flag in RIS."]
     #[inline(always)]
-    #[must_use]
-    pub fn ascdone(&mut self) -> AscdoneW<Iclr0Spec> {
+    pub fn ascdone(&mut self) -> AscdoneW<'_, Iclr0Spec> {
         AscdoneW::new(self, 7)
     }
     #[doc = "Bit 8 - Clear interrupt status for MEMRES0."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg0(&mut self) -> Memresifg0W<Iclr0Spec> {
+    pub fn memresifg0(&mut self) -> Memresifg0W<'_, Iclr0Spec> {
         Memresifg0W::new(self, 8)
     }
     #[doc = "Bit 9 - Clear interrupt status for MEMRES1."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg1(&mut self) -> Memresifg1W<Iclr0Spec> {
+    pub fn memresifg1(&mut self) -> Memresifg1W<'_, Iclr0Spec> {
         Memresifg1W::new(self, 9)
     }
     #[doc = "Bit 10 - Clear interrupt status for MEMRES2."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg2(&mut self) -> Memresifg2W<Iclr0Spec> {
+    pub fn memresifg2(&mut self) -> Memresifg2W<'_, Iclr0Spec> {
         Memresifg2W::new(self, 10)
     }
     #[doc = "Bit 11 - Clear interrupt status for MEMRES3."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg3(&mut self) -> Memresifg3W<Iclr0Spec> {
+    pub fn memresifg3(&mut self) -> Memresifg3W<'_, Iclr0Spec> {
         Memresifg3W::new(self, 11)
     }
 }
-#[doc = "Interrupt clear register. This register allows software to clear interrupts. Writing a 1 to a bit in this register will clear the event and the corresponding RIS bit also gets cleared. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets cleared.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iclr0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt clear register. This register allows software to clear interrupts. Writing a 1 to a bit in this register will clear the event and the corresponding RIS bit also gets cleared. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets cleared.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iclr0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Iclr0Spec;
 impl crate::RegisterSpec for Iclr0Spec {
     type Ux = u32;
@@ -454,10 +442,6 @@ impl crate::RegisterSpec for Iclr0Spec {
 #[doc = "`write(|w| ..)` method takes [`iclr0::W`](W) writer structure"]
 impl crate::Writable for Iclr0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ICLR0 to value 0"]
-impl crate::Resettable for Iclr0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Iclr0Spec {}

@@ -88,80 +88,67 @@ impl RegisterBlock {
         &self.tmute5
     }
 }
-#[doc = "DESC (r) register accessor: Description Register This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`desc::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`]
-module"]
+#[doc = "DESC (r) register accessor: Description Register This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`] module"]
 #[doc(alias = "DESC")]
 pub type Desc = crate::Reg<desc::DescSpec>;
 #[doc = "Description Register This register provides IP module ID, revision information, instance index and standard MMR registers offset."]
 pub mod desc;
-#[doc = "MUNLOCK (rw) register accessor: Mutable section Unlock This register unlocks registers in mutable section\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`munlock::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`munlock::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@munlock`]
-module"]
+#[doc = "MUNLOCK (rw) register accessor: Mutable section Unlock This register unlocks registers in mutable section\n\nYou can [`read`](crate::Reg::read) this register and get [`munlock::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`munlock::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@munlock`] module"]
 #[doc(alias = "MUNLOCK")]
 pub type Munlock = crate::Reg<munlock::MunlockSpec>;
 #[doc = "Mutable section Unlock This register unlocks registers in mutable section"]
 pub mod munlock;
-#[doc = "ATESTCFG (rw) register accessor: ATEST Configuration This register is used to configure analog switches in ATEST module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`atestcfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`atestcfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@atestcfg`]
-module"]
+#[doc = "ATESTCFG (rw) register accessor: ATEST Configuration This register is used to configure analog switches in ATEST module.\n\nYou can [`read`](crate::Reg::read) this register and get [`atestcfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`atestcfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@atestcfg`] module"]
 #[doc(alias = "ATESTCFG")]
 pub type Atestcfg = crate::Reg<atestcfg::AtestcfgSpec>;
 #[doc = "ATEST Configuration This register is used to configure analog switches in ATEST module."]
 pub mod atestcfg;
-#[doc = "TSENSCFG (rw) register accessor: TSENSE Configuration This register is used to configure temperature sensor module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tsenscfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tsenscfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tsenscfg`]
-module"]
+#[doc = "TSENSCFG (rw) register accessor: TSENSE Configuration This register is used to configure temperature sensor module.\n\nYou can [`read`](crate::Reg::read) this register and get [`tsenscfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tsenscfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tsenscfg`] module"]
 #[doc(alias = "TSENSCFG")]
 pub type Tsenscfg = crate::Reg<tsenscfg::TsenscfgSpec>;
 #[doc = "TSENSE Configuration This register is used to configure temperature sensor module."]
 pub mod tsenscfg;
-#[doc = "LPCMPCFG (rw) register accessor: LPCMP configuration This register is used to configure and check the status of low-power comparator (LPCOMP) module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lpcmpcfg::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lpcmpcfg::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lpcmpcfg`]
-module"]
+#[doc = "LPCMPCFG (rw) register accessor: LPCMP configuration This register is used to configure and check the status of low-power comparator (LPCOMP) module.\n\nYou can [`read`](crate::Reg::read) this register and get [`lpcmpcfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lpcmpcfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lpcmpcfg`] module"]
 #[doc(alias = "LPCMPCFG")]
 pub type Lpcmpcfg = crate::Reg<lpcmpcfg::LpcmpcfgSpec>;
 #[doc = "LPCMP configuration This register is used to configure and check the status of low-power comparator (LPCOMP) module."]
 pub mod lpcmpcfg;
-#[doc = "DEVICEID (r) register accessor: Device ID This register provides Device ID information. Note: This 32-bit register value is provided as output to DEBUGSS.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`deviceid::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@deviceid`]
-module"]
+#[doc = "DEVICEID (r) register accessor: Device ID This register provides Device ID information. Note: This 32-bit register value is provided as output to DEBUGSS.\n\nYou can [`read`](crate::Reg::read) this register and get [`deviceid::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@deviceid`] module"]
 #[doc(alias = "DEVICEID")]
 pub type Deviceid = crate::Reg<deviceid::DeviceidSpec>;
 #[doc = "Device ID This register provides Device ID information. Note: This 32-bit register value is provided as output to DEBUGSS."]
 pub mod deviceid;
-#[doc = "PARTID (rw) register accessor: Part ID This register is programmed by boot code with Part ID information. Note: This 32-bit register value is provided as output to DEBUGSS\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`partid::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`partid::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@partid`]
-module"]
+#[doc = "PARTID (rw) register accessor: Part ID This register is programmed by boot code with Part ID information. Note: This 32-bit register value is provided as output to DEBUGSS\n\nYou can [`read`](crate::Reg::read) this register and get [`partid::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`partid::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@partid`] module"]
 #[doc(alias = "PARTID")]
 pub type Partid = crate::Reg<partid::PartidSpec>;
 #[doc = "Part ID This register is programmed by boot code with Part ID information. Note: This 32-bit register value is provided as output to DEBUGSS"]
 pub mod partid;
-#[doc = "TMUTE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute0`]
-module"]
+#[doc = "TMUTE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tmute0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tmute0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute0`] module"]
 #[doc(alias = "TMUTE0")]
 pub type Tmute0 = crate::Reg<tmute0::Tmute0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod tmute0;
-#[doc = "TMUTE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute1`]
-module"]
+#[doc = "TMUTE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tmute1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tmute1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute1`] module"]
 #[doc(alias = "TMUTE1")]
 pub type Tmute1 = crate::Reg<tmute1::Tmute1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod tmute1;
-#[doc = "TMUTE2 (rw) register accessor: TMUTE2 trim Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute2`]
-module"]
+#[doc = "TMUTE2 (rw) register accessor: TMUTE2 trim Register\n\nYou can [`read`](crate::Reg::read) this register and get [`tmute2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tmute2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute2`] module"]
 #[doc(alias = "TMUTE2")]
 pub type Tmute2 = crate::Reg<tmute2::Tmute2Spec>;
 #[doc = "TMUTE2 trim Register"]
 pub mod tmute2;
-#[doc = "TMUTE3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute3`]
-module"]
+#[doc = "TMUTE3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tmute3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tmute3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute3`] module"]
 #[doc(alias = "TMUTE3")]
 pub type Tmute3 = crate::Reg<tmute3::Tmute3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod tmute3;
-#[doc = "TMUTE4 (rw) register accessor: TMUTE4 trim Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute4::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute4::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute4`]
-module"]
+#[doc = "TMUTE4 (rw) register accessor: TMUTE4 trim Register\n\nYou can [`read`](crate::Reg::read) this register and get [`tmute4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tmute4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute4`] module"]
 #[doc(alias = "TMUTE4")]
 pub type Tmute4 = crate::Reg<tmute4::Tmute4Spec>;
 #[doc = "TMUTE4 trim Register"]
 pub mod tmute4;
-#[doc = "TMUTE5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`tmute5::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`tmute5::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute5`]
-module"]
+#[doc = "TMUTE5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`tmute5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tmute5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@tmute5`] module"]
 #[doc(alias = "TMUTE5")]
 pub type Tmute5 = crate::Reg<tmute5::Tmute5Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]

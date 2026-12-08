@@ -17,14 +17,12 @@ impl RegisterBlock {
         &self.actlr
     }
 }
-#[doc = "ICTR (rw) register accessor: Provides information about the interrupt controller\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ictr::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ictr::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ictr`]
-module"]
+#[doc = "ICTR (rw) register accessor: Provides information about the interrupt controller\n\nYou can [`read`](crate::Reg::read) this register and get [`ictr::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ictr::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ictr`] module"]
 #[doc(alias = "ICTR")]
 pub type Ictr = crate::Reg<ictr::IctrSpec>;
 #[doc = "Provides information about the interrupt controller"]
 pub mod ictr;
-#[doc = "ACTLR (rw) register accessor: Provides IMPLEMENTATION DEFINED configuration and control options\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`actlr::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`actlr::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@actlr`]
-module"]
+#[doc = "ACTLR (rw) register accessor: Provides IMPLEMENTATION DEFINED configuration and control options\n\nYou can [`read`](crate::Reg::read) this register and get [`actlr::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`actlr::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@actlr`] module"]
 #[doc(alias = "ACTLR")]
 pub type Actlr = crate::Reg<actlr::ActlrSpec>;
 #[doc = "Provides IMPLEMENTATION DEFINED configuration and control options"]

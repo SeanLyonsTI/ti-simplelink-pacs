@@ -61,42 +61,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<LdoctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, LdoctlSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bypass(&mut self) -> BypassW<LdoctlSpec> {
+    pub fn bypass(&mut self) -> BypassW<'_, LdoctlSpec> {
         BypassW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn start(&mut self) -> StartW<LdoctlSpec> {
+    pub fn start(&mut self) -> StartW<'_, LdoctlSpec> {
         StartW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn startctl(&mut self) -> StartctlW<LdoctlSpec> {
+    pub fn startctl(&mut self) -> StartctlW<'_, LdoctlSpec> {
         StartctlW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hfxtlvlen(&mut self) -> HfxtlvlenW<LdoctlSpec> {
+    pub fn hfxtlvlen(&mut self) -> HfxtlvlenW<'_, LdoctlSpec> {
         HfxtlvlenW::new(self, 4)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn swovr(&mut self) -> SwovrW<LdoctlSpec> {
+    pub fn swovr(&mut self) -> SwovrW<'_, LdoctlSpec> {
         SwovrW::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ldoctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ldoctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`ldoctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ldoctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LdoctlSpec;
 impl crate::RegisterSpec for LdoctlSpec {
     type Ux = u32;
@@ -106,10 +100,6 @@ impl crate::Readable for LdoctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`ldoctl::W`](W) writer structure"]
 impl crate::Writable for LdoctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LDOCTL to value 0"]
-impl crate::Resettable for LdoctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LdoctlSpec {}

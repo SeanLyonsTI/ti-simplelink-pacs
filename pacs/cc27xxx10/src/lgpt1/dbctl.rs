@@ -181,24 +181,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enable dead band on IO and IO complementary output 0."]
     #[inline(always)]
-    #[must_use]
-    pub fn io0(&mut self) -> Io0W<DbctlSpec> {
+    pub fn io0(&mut self) -> Io0W<'_, DbctlSpec> {
         Io0W::new(self, 0)
     }
     #[doc = "Bit 1 - Enable dead band on IO and IO complementary output 1."]
     #[inline(always)]
-    #[must_use]
-    pub fn io1(&mut self) -> Io1W<DbctlSpec> {
+    pub fn io1(&mut self) -> Io1W<'_, DbctlSpec> {
         Io1W::new(self, 1)
     }
     #[doc = "Bit 2 - Enable dead band on IO and IO complementary output 2."]
     #[inline(always)]
-    #[must_use]
-    pub fn io2(&mut self) -> Io2W<DbctlSpec> {
+    pub fn io2(&mut self) -> Io2W<'_, DbctlSpec> {
         Io2W::new(self, 2)
     }
 }
-#[doc = "Dead Band Control This register is used to enable dead band for IOC outputs.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dbctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dbctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Dead Band Control This register is used to enable dead band for IOC outputs.\n\nYou can [`read`](crate::Reg::read) this register and get [`dbctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dbctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DbctlSpec;
 impl crate::RegisterSpec for DbctlSpec {
     type Ux = u32;
@@ -208,10 +205,6 @@ impl crate::Readable for DbctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`dbctl::W`](W) writer structure"]
 impl crate::Writable for DbctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DBCTL to value 0"]
-impl crate::Resettable for DbctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DbctlSpec {}

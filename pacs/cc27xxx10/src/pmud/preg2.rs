@@ -214,24 +214,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pmureg_atbsel(&mut self) -> PmuregAtbselW<Preg2Spec> {
+    pub fn pmureg_atbsel(&mut self) -> PmuregAtbselW<'_, Preg2Spec> {
         PmuregAtbselW::new(self, 0)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dcdc_rchg_atbsel(&mut self) -> DcdcRchgAtbselW<Preg2Spec> {
+    pub fn dcdc_rchg_atbsel(&mut self) -> DcdcRchgAtbselW<'_, Preg2Spec> {
         DcdcRchgAtbselW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rstnmask(&mut self) -> RstnmaskW<Preg2Spec> {
+    pub fn rstnmask(&mut self) -> RstnmaskW<'_, Preg2Spec> {
         RstnmaskW::new(self, 5)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`preg2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`preg2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`preg2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`preg2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Preg2Spec;
 impl crate::RegisterSpec for Preg2Spec {
     type Ux = u32;
@@ -241,10 +238,6 @@ impl crate::Readable for Preg2Spec {}
 #[doc = "`write(|w| ..)` method takes [`preg2::W`](W) writer structure"]
 impl crate::Writable for Preg2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PREG2 to value 0"]
-impl crate::Resettable for Preg2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Preg2Spec {}

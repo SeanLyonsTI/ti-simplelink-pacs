@@ -96,7 +96,7 @@ impl R {
         ProtocolidR::new(((self.bits >> 4) & 0x0f) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`api::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`api::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ApiSpec;
 impl crate::RegisterSpec for ApiSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for ApiSpec {
 #[doc = "`read()` method returns [`api::R`](R) reader structure"]
 impl crate::Readable for ApiSpec {}
 #[doc = "`reset()` method sets API to value 0"]
-impl crate::Resettable for ApiSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ApiSpec {}

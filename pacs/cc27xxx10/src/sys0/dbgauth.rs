@@ -56,18 +56,16 @@ pub type ClrW<'a, REG> = crate::FieldWriter<'a, REG, 2>;
 impl W {
     #[doc = "Bits 0:1 - Sets Authentication Status"]
     #[inline(always)]
-    #[must_use]
-    pub fn set_(&mut self) -> SetW<DbgauthSpec> {
+    pub fn set_(&mut self) -> SetW<'_, DbgauthSpec> {
         SetW::new(self, 0)
     }
     #[doc = "Bits 16:17 - Clears Authentication Status"]
     #[inline(always)]
-    #[must_use]
-    pub fn clr(&mut self) -> ClrW<DbgauthSpec> {
+    pub fn clr(&mut self) -> ClrW<'_, DbgauthSpec> {
         ClrW::new(self, 16)
     }
 }
-#[doc = "Debug Authentication. This register is used by ROM to store Debug Authnetication Status\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dbgauth::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Debug Authentication. This register is used by ROM to store Debug Authnetication Status\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dbgauth::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DbgauthSpec;
 impl crate::RegisterSpec for DbgauthSpec {
     type Ux = u32;
@@ -75,10 +73,6 @@ impl crate::RegisterSpec for DbgauthSpec {
 #[doc = "`write(|w| ..)` method takes [`dbgauth::W`](W) writer structure"]
 impl crate::Writable for DbgauthSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DBGAUTH to value 0"]
-impl crate::Resettable for DbgauthSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DbgauthSpec {}

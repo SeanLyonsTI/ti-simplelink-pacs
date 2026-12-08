@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - Capture/compare value"]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Ch3ccsrSpec> {
+    pub fn val(&mut self) -> ValW<'_, Ch3ccsrSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Save/restore alias registers channel 3. A read to CH3CCSR behaves exactly as a read to CH3CC Write to CH3CCSR sets CH3CC.VAL value of register without affecting channel state or configuration.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ch3ccsr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ch3ccsr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Save/restore alias registers channel 3. A read to CH3CCSR behaves exactly as a read to CH3CC Write to CH3CCSR sets CH3CC.VAL value of register without affecting channel state or configuration.\n\nYou can [`read`](crate::Reg::read) this register and get [`ch3ccsr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ch3ccsr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ch3ccsrSpec;
 impl crate::RegisterSpec for Ch3ccsrSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for Ch3ccsrSpec {}
 #[doc = "`write(|w| ..)` method takes [`ch3ccsr::W`](W) writer structure"]
 impl crate::Writable for Ch3ccsrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CH3CCSR to value 0"]
-impl crate::Resettable for Ch3ccsrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ch3ccsrSpec {}

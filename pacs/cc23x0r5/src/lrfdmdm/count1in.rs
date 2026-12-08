@@ -72,12 +72,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Count1inSpec> {
+    pub fn val(&mut self) -> ValW<'_, Count1inSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`count1in::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`count1in::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`count1in::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`count1in::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Count1inSpec;
 impl crate::RegisterSpec for Count1inSpec {
     type Ux = u32;
@@ -87,10 +86,6 @@ impl crate::Readable for Count1inSpec {}
 #[doc = "`write(|w| ..)` method takes [`count1in::W`](W) writer structure"]
 impl crate::Writable for Count1inSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets COUNT1IN to value 0"]
-impl crate::Resettable for Count1inSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Count1inSpec {}

@@ -1,6 +1,6 @@
 [package]
 authors = ["Sean Lyons"]
-edition = "2018"
+edition = "2021"
 readme = "README.md"
 name = "cc23x0r5"
 version = "0.1.0"

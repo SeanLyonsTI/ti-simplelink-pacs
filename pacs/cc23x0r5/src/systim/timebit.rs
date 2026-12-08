@@ -267,12 +267,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - The corresponding bit will have value '1' rest should be '0'. If more than one bit is asserted, output is \"or\" of all the bits."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<TimebitSpec> {
+    pub fn val(&mut self) -> ValW<'_, TimebitSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "Systimer's Time bit. This Register will be used to specify which TIME bit is required by LGPT to be forwarded from SYSTIMER.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timebit::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`timebit::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Systimer's Time bit. This Register will be used to specify which TIME bit is required by LGPT to be forwarded from SYSTIMER.\n\nYou can [`read`](crate::Reg::read) this register and get [`timebit::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`timebit::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TimebitSpec;
 impl crate::RegisterSpec for TimebitSpec {
     type Ux = u32;
@@ -282,10 +281,6 @@ impl crate::Readable for TimebitSpec {}
 #[doc = "`write(|w| ..)` method takes [`timebit::W`](W) writer structure"]
 impl crate::Writable for TimebitSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TIMEBIT to value 0"]
-impl crate::Resettable for TimebitSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TimebitSpec {}

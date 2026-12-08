@@ -155,72 +155,61 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<HfxtctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, HfxtctlSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bit 1 - High performance clock buffer enable. This bit controls the clock output for the RF PLL. It is required for radio operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn hpbufen(&mut self) -> HpbufenW<HfxtctlSpec> {
+    pub fn hpbufen(&mut self) -> HpbufenW<'_, HfxtctlSpec> {
         HpbufenW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn autoen(&mut self) -> AutoenW<HfxtctlSpec> {
+    pub fn autoen(&mut self) -> AutoenW<'_, HfxtctlSpec> {
         AutoenW::new(self, 2)
     }
     #[doc = "Bit 6 - Type of temperature compensated crystal used. Only has effect if TCXOMODE is set."]
     #[inline(always)]
-    #[must_use]
-    pub fn tcxotype(&mut self) -> TcxotypeW<HfxtctlSpec> {
+    pub fn tcxotype(&mut self) -> TcxotypeW<'_, HfxtctlSpec> {
         TcxotypeW::new(self, 6)
     }
     #[doc = "Bit 7 - Temperature compensated crystal oscillator mode. Set this bit if a TXCO is connected."]
     #[inline(always)]
-    #[must_use]
-    pub fn tcxomode(&mut self) -> TcxomodeW<HfxtctlSpec> {
+    pub fn tcxomode(&mut self) -> TcxomodeW<'_, HfxtctlSpec> {
         TcxomodeW::new(self, 7)
     }
     #[doc = "Bits 8:19 - Skip potentially unstable clock cycles after enabling HFXT. Number of cycles skipped is 8*QUALDLY."]
     #[inline(always)]
-    #[must_use]
-    pub fn qualdly(&mut self) -> QualdlyW<HfxtctlSpec> {
+    pub fn qualdly(&mut self) -> QualdlyW<'_, HfxtctlSpec> {
         QualdlyW::new(self, 8)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn qualbyp(&mut self) -> QualbypW<HfxtctlSpec> {
+    pub fn qualbyp(&mut self) -> QualbypW<'_, HfxtctlSpec> {
         QualbypW::new(self, 23)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn inject(&mut self) -> InjectW<HfxtctlSpec> {
+    pub fn inject(&mut self) -> InjectW<'_, HfxtctlSpec> {
         InjectW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn lpbufen(&mut self) -> LpbufenW<HfxtctlSpec> {
+    pub fn lpbufen(&mut self) -> LpbufenW<'_, HfxtctlSpec> {
         LpbufenW::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn biasen(&mut self) -> BiasenW<HfxtctlSpec> {
+    pub fn biasen(&mut self) -> BiasenW<'_, HfxtctlSpec> {
         BiasenW::new(self, 26)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ampovr(&mut self) -> AmpovrW<HfxtctlSpec> {
+    pub fn ampovr(&mut self) -> AmpovrW<'_, HfxtctlSpec> {
         AmpovrW::new(self, 31)
     }
 }
-#[doc = "High frequency crystal control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxtctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "High frequency crystal control\n\nYou can [`read`](crate::Reg::read) this register and get [`hfxtctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`hfxtctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct HfxtctlSpec;
 impl crate::RegisterSpec for HfxtctlSpec {
     type Ux = u32;
@@ -230,10 +219,6 @@ impl crate::Readable for HfxtctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`hfxtctl::W`](W) writer structure"]
 impl crate::Writable for HfxtctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets HFXTCTL to value 0"]
-impl crate::Resettable for HfxtctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for HfxtctlSpec {}

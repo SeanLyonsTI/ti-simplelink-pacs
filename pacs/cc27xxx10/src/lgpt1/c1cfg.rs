@@ -577,42 +577,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Capture-Compare action. Capture-Compare action defines 15 different channel functions that utilize capture, compare, and zero events. In every compare event the timer looks at the current value of CNTR. The corresponding output event will be set 1 timer period after CNTR = C1CC."]
     #[inline(always)]
-    #[must_use]
-    pub fn ccact(&mut self) -> CcactW<C1cfgSpec> {
+    pub fn ccact(&mut self) -> CcactW<'_, C1cfgSpec> {
         CcactW::new(self, 0)
     }
     #[doc = "Bits 4:5 - Determines the edge that triggers the channel input event. This happens post filter."]
     #[inline(always)]
-    #[must_use]
-    pub fn edge(&mut self) -> EdgeW<C1cfgSpec> {
+    pub fn edge(&mut self) -> EdgeW<'_, C1cfgSpec> {
         EdgeW::new(self, 4)
     }
     #[doc = "Bit 6 - Select channel input."]
     #[inline(always)]
-    #[must_use]
-    pub fn input(&mut self) -> InputW<C1cfgSpec> {
+    pub fn input(&mut self) -> InputW<'_, C1cfgSpec> {
         InputW::new(self, 6)
     }
     #[doc = "Bit 8 - Output 0 enable. When 0 $lt; CCACT $lt; 8, OUT0 becomes zero after a capture or compare event."]
     #[inline(always)]
-    #[must_use]
-    pub fn out0(&mut self) -> Out0W<C1cfgSpec> {
+    pub fn out0(&mut self) -> Out0W<'_, C1cfgSpec> {
         Out0W::new(self, 8)
     }
     #[doc = "Bit 9 - Output 1 enable. When 0 $lt; CCACT $lt; 8, OUT1 becomes zero after a capture or compare event."]
     #[inline(always)]
-    #[must_use]
-    pub fn out1(&mut self) -> Out1W<C1cfgSpec> {
+    pub fn out1(&mut self) -> Out1W<'_, C1cfgSpec> {
         Out1W::new(self, 9)
     }
     #[doc = "Bit 10 - Output 2 enable. When 0 $lt; CCACT $lt; 8, OUT2 becomes zero after a capture or compare event."]
     #[inline(always)]
-    #[must_use]
-    pub fn out2(&mut self) -> Out2W<C1cfgSpec> {
+    pub fn out2(&mut self) -> Out2W<'_, C1cfgSpec> {
         Out2W::new(self, 10)
     }
 }
-#[doc = "Channel 1 Configuration This register configures channel function and enables outputs. Each channel has an edge-detection circuit. The the edge-detection circuit is: - enabled while CCACT selects a capture function and CTL.MODE is different from DIS. - flushed while CCACT selects a capture function and CTL.MODE is changed from DIS to another mode. The flush action uses two system clock periods. It prevents capture events caused by expired signal values stored in the edge-detection circuit. The channel input signal enters the edge-detection circuit. False capture events can occur when: - the edge-detection circuit contains expired signal samples and the circuit is enabled without flush as described above. - the CCACT field is reconfigured while CTL.MODE is different from DIS. Primary use scenario is to select CCACT before starting the timer. Follow these steps to configure CCACT to a capture action while CTL.MODE is different from DIS: - Set EDGE to NONE. - Configure CCACT. - Wait for three system clock periods before setting EDGE different from NONE. These steps prevent capture events caused by expired signal values in edge-detection circuit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`c1cfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`c1cfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Channel 1 Configuration This register configures channel function and enables outputs. Each channel has an edge-detection circuit. The the edge-detection circuit is: - enabled while CCACT selects a capture function and CTL.MODE is different from DIS. - flushed while CCACT selects a capture function and CTL.MODE is changed from DIS to another mode. The flush action uses two system clock periods. It prevents capture events caused by expired signal values stored in the edge-detection circuit. The channel input signal enters the edge-detection circuit. False capture events can occur when: - the edge-detection circuit contains expired signal samples and the circuit is enabled without flush as described above. - the CCACT field is reconfigured while CTL.MODE is different from DIS. Primary use scenario is to select CCACT before starting the timer. Follow these steps to configure CCACT to a capture action while CTL.MODE is different from DIS: - Set EDGE to NONE. - Configure CCACT. - Wait for three system clock periods before setting EDGE different from NONE. These steps prevent capture events caused by expired signal values in edge-detection circuit.\n\nYou can [`read`](crate::Reg::read) this register and get [`c1cfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`c1cfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct C1cfgSpec;
 impl crate::RegisterSpec for C1cfgSpec {
     type Ux = u32;
@@ -622,10 +616,6 @@ impl crate::Readable for C1cfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`c1cfg::W`](W) writer structure"]
 impl crate::Writable for C1cfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets C1CFG to value 0"]
-impl crate::Resettable for C1cfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for C1cfgSpec {}

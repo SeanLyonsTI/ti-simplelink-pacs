@@ -137,18 +137,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pbecmd(&mut self) -> PbecmdW<Mcedatout0ApiSpec> {
+    pub fn pbecmd(&mut self) -> PbecmdW<'_, Mcedatout0ApiSpec> {
         PbecmdW::new(self, 0)
     }
     #[doc = "Bits 16:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Mcedatout0ApiSpec> {
+    pub fn val(&mut self) -> ValW<'_, Mcedatout0ApiSpec> {
         ValW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcedatout0_api::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcedatout0_api::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcedatout0_api::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcedatout0_api::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Mcedatout0ApiSpec;
 impl crate::RegisterSpec for Mcedatout0ApiSpec {
     type Ux = u32;
@@ -158,10 +156,6 @@ impl crate::Readable for Mcedatout0ApiSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcedatout0_api::W`](W) writer structure"]
 impl crate::Writable for Mcedatout0ApiSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCEDATOUT0_API to value 0"]
-impl crate::Resettable for Mcedatout0ApiSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Mcedatout0ApiSpec {}

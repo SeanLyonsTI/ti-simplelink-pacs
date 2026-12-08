@@ -96,7 +96,7 @@ impl R {
         Swa15c0R::new(((self.bits >> 16) & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sync0_rfedbgain::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`sync0_rfedbgain::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Sync0RfedbgainSpec;
 impl crate::RegisterSpec for Sync0RfedbgainSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for Sync0RfedbgainSpec {
 #[doc = "`read()` method returns [`sync0_rfedbgain::R`](R) reader structure"]
 impl crate::Readable for Sync0RfedbgainSpec {}
 #[doc = "`reset()` method sets SYNC0_RFEDBGAIN to value 0"]
-impl crate::Resettable for Sync0RfedbgainSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Sync0RfedbgainSpec {}

@@ -468,96 +468,81 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1beapos(&mut self) -> C1beaposW<Evtclr2Spec> {
+    pub fn c1beapos(&mut self) -> C1beaposW<'_, Evtclr2Spec> {
         C1beaposW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1beaneg(&mut self) -> C1beanegW<Evtclr2Spec> {
+    pub fn c1beaneg(&mut self) -> C1beanegW<'_, Evtclr2Spec> {
         C1beanegW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1beaany(&mut self) -> C1beaanyW<Evtclr2Spec> {
+    pub fn c1beaany(&mut self) -> C1beaanyW<'_, Evtclr2Spec> {
         C1beaanyW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bebpos(&mut self) -> C1bebposW<Evtclr2Spec> {
+    pub fn c1bebpos(&mut self) -> C1bebposW<'_, Evtclr2Spec> {
         C1bebposW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bebneg(&mut self) -> C1bebnegW<Evtclr2Spec> {
+    pub fn c1bebneg(&mut self) -> C1bebnegW<'_, Evtclr2Spec> {
         C1bebnegW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bebany(&mut self) -> C1bebanyW<Evtclr2Spec> {
+    pub fn c1bebany(&mut self) -> C1bebanyW<'_, Evtclr2Spec> {
         C1bebanyW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becpos(&mut self) -> C1becposW<Evtclr2Spec> {
+    pub fn c1becpos(&mut self) -> C1becposW<'_, Evtclr2Spec> {
         C1becposW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becneg(&mut self) -> C1becnegW<Evtclr2Spec> {
+    pub fn c1becneg(&mut self) -> C1becnegW<'_, Evtclr2Spec> {
         C1becnegW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becany(&mut self) -> C1becanyW<Evtclr2Spec> {
+    pub fn c1becany(&mut self) -> C1becanyW<'_, Evtclr2Spec> {
         C1becanyW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becmbpos(&mut self) -> C1becmbposW<Evtclr2Spec> {
+    pub fn c1becmbpos(&mut self) -> C1becmbposW<'_, Evtclr2Spec> {
         C1becmbposW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becmbneg(&mut self) -> C1becmbnegW<Evtclr2Spec> {
+    pub fn c1becmbneg(&mut self) -> C1becmbnegW<'_, Evtclr2Spec> {
         C1becmbnegW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becmbany(&mut self) -> C1becmbanyW<Evtclr2Spec> {
+    pub fn c1becmbany(&mut self) -> C1becmbanyW<'_, Evtclr2Spec> {
         C1becmbanyW::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bebloaded(&mut self) -> C1bebloadedW<Evtclr2Spec> {
+    pub fn c1bebloaded(&mut self) -> C1bebloadedW<'_, Evtclr2Spec> {
         C1bebloadedW::new(self, 12)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpi0(&mut self) -> Gpi0W<Evtclr2Spec> {
+    pub fn gpi0(&mut self) -> Gpi0W<'_, Evtclr2Spec> {
         Gpi0W::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpi1(&mut self) -> Gpi1W<Evtclr2Spec> {
+    pub fn gpi1(&mut self) -> Gpi1W<'_, Evtclr2Spec> {
         Gpi1W::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr2::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr2::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Evtclr2Spec;
 impl crate::RegisterSpec for Evtclr2Spec {
     type Ux = u32;
@@ -565,10 +550,6 @@ impl crate::RegisterSpec for Evtclr2Spec {
 #[doc = "`write(|w| ..)` method takes [`evtclr2::W`](W) writer structure"]
 impl crate::Writable for Evtclr2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTCLR2 to value 0"]
-impl crate::Resettable for Evtclr2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Evtclr2Spec {}

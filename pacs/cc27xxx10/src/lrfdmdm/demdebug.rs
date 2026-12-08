@@ -610,42 +610,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loopbackmode(&mut self) -> LoopbackmodeW<DemdebugSpec> {
+    pub fn loopbackmode(&mut self) -> LoopbackmodeW<'_, DemdebugSpec> {
         LoopbackmodeW::new(self, 0)
     }
     #[doc = "Bits 1:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frontenddebug(&mut self) -> FrontenddebugW<DemdebugSpec> {
+    pub fn frontenddebug(&mut self) -> FrontenddebugW<'_, DemdebugSpec> {
         FrontenddebugW::new(self, 1)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn frontendtrigger(&mut self) -> FrontendtriggerW<DemdebugSpec> {
+    pub fn frontendtrigger(&mut self) -> FrontendtriggerW<'_, DemdebugSpec> {
         FrontendtriggerW::new(self, 4)
     }
     #[doc = "Bits 5:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn decstagedebug(&mut self) -> DecstagedebugW<DemdebugSpec> {
+    pub fn decstagedebug(&mut self) -> DecstagedebugW<'_, DemdebugSpec> {
         DecstagedebugW::new(self, 5)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn decstagetrigger(&mut self) -> DecstagetriggerW<DemdebugSpec> {
+    pub fn decstagetrigger(&mut self) -> DecstagetriggerW<'_, DemdebugSpec> {
         DecstagetriggerW::new(self, 8)
     }
     #[doc = "Bits 9:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loopbackpin(&mut self) -> LoopbackpinW<DemdebugSpec> {
+    pub fn loopbackpin(&mut self) -> LoopbackpinW<'_, DemdebugSpec> {
         LoopbackpinW::new(self, 9)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdebug::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdebug::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdebug::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdebug::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DemdebugSpec;
 impl crate::RegisterSpec for DemdebugSpec {
     type Ux = u32;
@@ -655,10 +649,6 @@ impl crate::Readable for DemdebugSpec {}
 #[doc = "`write(|w| ..)` method takes [`demdebug::W`](W) writer structure"]
 impl crate::Writable for DemdebugSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMDEBUG to value 0"]
-impl crate::Resettable for DemdebugSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DemdebugSpec {}

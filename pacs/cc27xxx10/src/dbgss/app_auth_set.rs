@@ -95,24 +95,21 @@ where
 impl W {
     #[doc = "Bit 0 - Sets DBGEN bit in APP_AUTH register."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbgen(&mut self) -> DbgenW<AppAuthSetSpec> {
+    pub fn dbgen(&mut self) -> DbgenW<'_, AppAuthSetSpec> {
         DbgenW::new(self, 0)
     }
     #[doc = "Bit 1 - Sets NIDEN bit in \\[APP_AUTH \\]register."]
     #[inline(always)]
-    #[must_use]
-    pub fn niden(&mut self) -> NidenW<AppAuthSetSpec> {
+    pub fn niden(&mut self) -> NidenW<'_, AppAuthSetSpec> {
         NidenW::new(self, 1)
     }
     #[doc = "Bits 24:31 - This field must be configured with 0x39 in order to access this register."]
     #[inline(always)]
-    #[must_use]
-    pub fn key(&mut self) -> KeyW<AppAuthSetSpec> {
+    pub fn key(&mut self) -> KeyW<'_, AppAuthSetSpec> {
         KeyW::new(self, 24)
     }
 }
-#[doc = "This register is used for setting bits in APP_AUTH register. This register is configured and locked during device boot.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`app_auth_set::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is used for setting bits in APP_AUTH register. This register is configured and locked during device boot.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`app_auth_set::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct AppAuthSetSpec;
 impl crate::RegisterSpec for AppAuthSetSpec {
     type Ux = u32;
@@ -120,10 +117,6 @@ impl crate::RegisterSpec for AppAuthSetSpec {
 #[doc = "`write(|w| ..)` method takes [`app_auth_set::W`](W) writer structure"]
 impl crate::Writable for AppAuthSetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets APP_AUTH_SET to value 0"]
-impl crate::Resettable for AppAuthSetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for AppAuthSetSpec {}

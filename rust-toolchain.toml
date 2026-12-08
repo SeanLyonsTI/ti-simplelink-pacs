@@ -1,0 +1,6 @@
+# Toolchain used to generate and test the PACs in this repo.
+# rustup installs it, with the targets below, the first time cargo runs here.
+[toolchain]
+channel = "1.100.1"
+components = ["rustfmt", "clippy"]
+targets = ["thumbv6m-none-eabi", "thumbv8m.main-none-eabihf"]

@@ -1138,1124 +1138,937 @@ impl RegisterBlock {
         &self.evtclr3
     }
 }
-#[doc = "ENABLE (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`enable::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`enable::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@enable`]
-module"]
+#[doc = "ENABLE (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`enable::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`enable::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@enable`] module"]
 #[doc(alias = "ENABLE")]
 pub type Enable = crate::Reg<enable::EnableSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod enable;
-#[doc = "FWSRC (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fwsrc::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fwsrc::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fwsrc`]
-module"]
+#[doc = "FWSRC (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fwsrc::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fwsrc::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fwsrc`] module"]
 #[doc(alias = "FWSRC")]
 pub type Fwsrc = crate::Reg<fwsrc::FwsrcSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fwsrc;
-#[doc = "INIT (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`init::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@init`]
-module"]
+#[doc = "INIT (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`init::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@init`] module"]
 #[doc(alias = "INIT")]
 pub type Init = crate::Reg<init::InitSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod init;
-#[doc = "DEMENABLE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demenable0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demenable0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demenable0`]
-module"]
+#[doc = "DEMENABLE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demenable0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demenable0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demenable0`] module"]
 #[doc(alias = "DEMENABLE0")]
 pub type Demenable0 = crate::Reg<demenable0::Demenable0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demenable0;
-#[doc = "DEMENABLE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demenable1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demenable1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demenable1`]
-module"]
+#[doc = "DEMENABLE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demenable1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demenable1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demenable1`] module"]
 #[doc(alias = "DEMENABLE1")]
 pub type Demenable1 = crate::Reg<demenable1::Demenable1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demenable1;
-#[doc = "DEMINIT0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`deminit0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@deminit0`]
-module"]
+#[doc = "DEMINIT0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`deminit0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@deminit0`] module"]
 #[doc(alias = "DEMINIT0")]
 pub type Deminit0 = crate::Reg<deminit0::Deminit0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod deminit0;
-#[doc = "DEMINIT1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`deminit1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@deminit1`]
-module"]
+#[doc = "DEMINIT1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`deminit1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@deminit1`] module"]
 #[doc(alias = "DEMINIT1")]
 pub type Deminit1 = crate::Reg<deminit1::Deminit1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod deminit1;
-#[doc = "STRB0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`strb0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@strb0`]
-module"]
+#[doc = "STRB0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`strb0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@strb0`] module"]
 #[doc(alias = "STRB0")]
 pub type Strb0 = crate::Reg<strb0::Strb0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod strb0;
-#[doc = "STRB1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`strb1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@strb1`]
-module"]
+#[doc = "STRB1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`strb1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@strb1`] module"]
 #[doc(alias = "STRB1")]
 pub type Strb1 = crate::Reg<strb1::Strb1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod strb1;
-#[doc = "EVT0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evt0::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt0`]
-module"]
+#[doc = "EVT0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evt0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt0`] module"]
 #[doc(alias = "EVT0")]
 pub type Evt0 = crate::Reg<evt0::Evt0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evt0;
-#[doc = "EVT1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evt1::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt1`]
-module"]
+#[doc = "EVT1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evt1::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt1`] module"]
 #[doc(alias = "EVT1")]
 pub type Evt1 = crate::Reg<evt1::Evt1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evt1;
-#[doc = "EVT2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evt2::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt2`]
-module"]
+#[doc = "EVT2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evt2::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt2`] module"]
 #[doc(alias = "EVT2")]
 pub type Evt2 = crate::Reg<evt2::Evt2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evt2;
-#[doc = "EVTMSK0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtmsk0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtmsk0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk0`]
-module"]
+#[doc = "EVTMSK0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtmsk0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtmsk0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk0`] module"]
 #[doc(alias = "EVTMSK0")]
 pub type Evtmsk0 = crate::Reg<evtmsk0::Evtmsk0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evtmsk0;
-#[doc = "EVTMSK1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtmsk1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtmsk1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk1`]
-module"]
+#[doc = "EVTMSK1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtmsk1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtmsk1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk1`] module"]
 #[doc(alias = "EVTMSK1")]
 pub type Evtmsk1 = crate::Reg<evtmsk1::Evtmsk1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evtmsk1;
-#[doc = "EVTMSK2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtmsk2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtmsk2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk2`]
-module"]
+#[doc = "EVTMSK2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtmsk2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtmsk2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk2`] module"]
 #[doc(alias = "EVTMSK2")]
 pub type Evtmsk2 = crate::Reg<evtmsk2::Evtmsk2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evtmsk2;
-#[doc = "EVTCLR0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr0`]
-module"]
+#[doc = "EVTCLR0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr0`] module"]
 #[doc(alias = "EVTCLR0")]
 pub type Evtclr0 = crate::Reg<evtclr0::Evtclr0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evtclr0;
-#[doc = "EVTCLR1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr1`]
-module"]
+#[doc = "EVTCLR1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr1`] module"]
 #[doc(alias = "EVTCLR1")]
 pub type Evtclr1 = crate::Reg<evtclr1::Evtclr1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evtclr1;
-#[doc = "EVTCLR2 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr2`]
-module"]
+#[doc = "EVTCLR2 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr2`] module"]
 #[doc(alias = "EVTCLR2")]
 pub type Evtclr2 = crate::Reg<evtclr2::Evtclr2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evtclr2;
-#[doc = "PDREQ (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pdreq::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pdreq::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pdreq`]
-module"]
+#[doc = "PDREQ (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pdreq::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pdreq::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pdreq`] module"]
 #[doc(alias = "PDREQ")]
 pub type Pdreq = crate::Reg<pdreq::PdreqSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod pdreq;
-#[doc = "API (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`api::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@api`]
-module"]
+#[doc = "API (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`api::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@api`] module"]
 #[doc(alias = "API")]
 pub type Api = crate::Reg<api::ApiSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod api;
-#[doc = "CMDPAR0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdpar0::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cmdpar0`]
-module"]
+#[doc = "CMDPAR0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmdpar0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cmdpar0`] module"]
 #[doc(alias = "CMDPAR0")]
 pub type Cmdpar0 = crate::Reg<cmdpar0::Cmdpar0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod cmdpar0;
-#[doc = "CMDPAR1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdpar1::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cmdpar1`]
-module"]
+#[doc = "CMDPAR1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmdpar1::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cmdpar1`] module"]
 #[doc(alias = "CMDPAR1")]
 pub type Cmdpar1 = crate::Reg<cmdpar1::Cmdpar1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod cmdpar1;
-#[doc = "CMDPAR2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cmdpar2::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cmdpar2`]
-module"]
+#[doc = "CMDPAR2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`cmdpar2::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@cmdpar2`] module"]
 #[doc(alias = "CMDPAR2")]
 pub type Cmdpar2 = crate::Reg<cmdpar2::Cmdpar2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod cmdpar2;
-#[doc = "MSGBOX (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`msgbox::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`msgbox::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@msgbox`]
-module"]
+#[doc = "MSGBOX (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`msgbox::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`msgbox::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@msgbox`] module"]
 #[doc(alias = "MSGBOX")]
 pub type Msgbox = crate::Reg<msgbox::MsgboxSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod msgbox;
-#[doc = "FREQ (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`freq::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`freq::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@freq`]
-module"]
+#[doc = "FREQ (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`freq::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`freq::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@freq`] module"]
 #[doc(alias = "FREQ")]
 pub type Freq = crate::Reg<freq::FreqSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod freq;
-#[doc = "FIFOWR (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fifowr::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fifowr::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifowr`]
-module"]
+#[doc = "FIFOWR (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fifowr::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fifowr::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifowr`] module"]
 #[doc(alias = "FIFOWR")]
 pub type Fifowr = crate::Reg<fifowr::FifowrSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fifowr;
-#[doc = "FIFORD (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fiford::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fiford`]
-module"]
+#[doc = "FIFORD (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fiford::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fiford`] module"]
 #[doc(alias = "FIFORD")]
 pub type Fiford = crate::Reg<fiford::FifordSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fiford;
-#[doc = "FIFOWRCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fifowrctrl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fifowrctrl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifowrctrl`]
-module"]
+#[doc = "FIFOWRCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fifowrctrl::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fifowrctrl::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifowrctrl`] module"]
 #[doc(alias = "FIFOWRCTRL")]
 pub type Fifowrctrl = crate::Reg<fifowrctrl::FifowrctrlSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fifowrctrl;
-#[doc = "FIFORDCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fifordctrl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fifordctrl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifordctrl`]
-module"]
+#[doc = "FIFORDCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fifordctrl::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fifordctrl::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifordctrl`] module"]
 #[doc(alias = "FIFORDCTRL")]
 pub type Fifordctrl = crate::Reg<fifordctrl::FifordctrlSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fifordctrl;
-#[doc = "PBEDATOUT1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pbedatout1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pbedatout1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbedatout1`]
-module"]
+#[doc = "PBEDATOUT1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pbedatout1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pbedatout1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbedatout1`] module"]
 #[doc(alias = "PBEDATOUT1")]
 pub type Pbedatout1 = crate::Reg<pbedatout1::Pbedatout1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod pbedatout1;
-#[doc = "FIFOSTA (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fifosta::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifosta`]
-module"]
+#[doc = "FIFOSTA (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fifosta::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fifosta`] module"]
 #[doc(alias = "FIFOSTA")]
 pub type Fifosta = crate::Reg<fifosta::FifostaSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fifosta;
-#[doc = "RFEDATOUT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfedatout0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rfedatout0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfedatout0`]
-module"]
+#[doc = "RFEDATOUT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfedatout0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rfedatout0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfedatout0`] module"]
 #[doc(alias = "RFEDATOUT0")]
 pub type Rfedatout0 = crate::Reg<rfedatout0::Rfedatout0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rfedatout0;
-#[doc = "RFEDATIN0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfedatin0::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfedatin0`]
-module"]
+#[doc = "RFEDATIN0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfedatin0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfedatin0`] module"]
 #[doc(alias = "RFEDATIN0")]
 pub type Rfedatin0 = crate::Reg<rfedatin0::Rfedatin0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rfedatin0;
-#[doc = "RFECMDOUT (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfecmdout::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rfecmdout::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfecmdout`]
-module"]
+#[doc = "RFECMDOUT (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfecmdout::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rfecmdout::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfecmdout`] module"]
 #[doc(alias = "RFECMDOUT")]
 pub type Rfecmdout = crate::Reg<rfecmdout::RfecmdoutSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rfecmdout;
-#[doc = "RFECMDIN (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfecmdin::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfecmdin`]
-module"]
+#[doc = "RFECMDIN (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfecmdin::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfecmdin`] module"]
 #[doc(alias = "RFECMDIN")]
 pub type Rfecmdin = crate::Reg<rfecmdin::RfecmdinSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rfecmdin;
-#[doc = "PBEDATOUT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pbedatout0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pbedatout0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbedatout0`]
-module"]
+#[doc = "PBEDATOUT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pbedatout0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pbedatout0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbedatout0`] module"]
 #[doc(alias = "PBEDATOUT0")]
 pub type Pbedatout0 = crate::Reg<pbedatout0::Pbedatout0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod pbedatout0;
-#[doc = "PBEDATIN0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pbedatin0::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbedatin0`]
-module"]
+#[doc = "PBEDATIN0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pbedatin0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbedatin0`] module"]
 #[doc(alias = "PBEDATIN0")]
 pub type Pbedatin0 = crate::Reg<pbedatin0::Pbedatin0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod pbedatin0;
-#[doc = "PBECMDOUT (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pbecmdout::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pbecmdout::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbecmdout`]
-module"]
+#[doc = "PBECMDOUT (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pbecmdout::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pbecmdout::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbecmdout`] module"]
 #[doc(alias = "PBECMDOUT")]
 pub type Pbecmdout = crate::Reg<pbecmdout::PbecmdoutSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod pbecmdout;
-#[doc = "PBECMDIN (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pbecmdin::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbecmdin`]
-module"]
+#[doc = "PBECMDIN (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pbecmdin::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbecmdin`] module"]
 #[doc(alias = "PBECMDIN")]
 pub type Pbecmdin = crate::Reg<pbecmdin::PbecmdinSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod pbecmdin;
-#[doc = "LQIEST (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lqiest::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lqiest::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lqiest`]
-module"]
+#[doc = "LQIEST (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lqiest::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lqiest::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@lqiest`] module"]
 #[doc(alias = "LQIEST")]
 pub type Lqiest = crate::Reg<lqiest::LqiestSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod lqiest;
-#[doc = "PBEEVTMUX (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pbeevtmux::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pbeevtmux::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbeevtmux`]
-module"]
+#[doc = "PBEEVTMUX (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pbeevtmux::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pbeevtmux::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@pbeevtmux`] module"]
 #[doc(alias = "PBEEVTMUX")]
 pub type Pbeevtmux = crate::Reg<pbeevtmux::PbeevtmuxSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod pbeevtmux;
-#[doc = "SYSTIMEVTMUX0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimevtmux0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`systimevtmux0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimevtmux0`]
-module"]
+#[doc = "SYSTIMEVTMUX0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`systimevtmux0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`systimevtmux0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimevtmux0`] module"]
 #[doc(alias = "SYSTIMEVTMUX0")]
 pub type Systimevtmux0 = crate::Reg<systimevtmux0::Systimevtmux0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod systimevtmux0;
-#[doc = "SYSTIMEVTMUX1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`systimevtmux1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`systimevtmux1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimevtmux1`]
-module"]
+#[doc = "SYSTIMEVTMUX1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`systimevtmux1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`systimevtmux1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@systimevtmux1`] module"]
 #[doc(alias = "SYSTIMEVTMUX1")]
 pub type Systimevtmux1 = crate::Reg<systimevtmux1::Systimevtmux1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod systimevtmux1;
-#[doc = "ADCDIGCONF (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`adcdigconf::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`adcdigconf::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@adcdigconf`]
-module"]
+#[doc = "ADCDIGCONF (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`adcdigconf::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`adcdigconf::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@adcdigconf`] module"]
 #[doc(alias = "ADCDIGCONF")]
 pub type Adcdigconf = crate::Reg<adcdigconf::AdcdigconfSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod adcdigconf;
-#[doc = "MODPRECTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modprectrl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modprectrl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modprectrl`]
-module"]
+#[doc = "MODPRECTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modprectrl::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modprectrl::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modprectrl`] module"]
 #[doc(alias = "MODPRECTRL")]
 pub type Modprectrl = crate::Reg<modprectrl::ModprectrlSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod modprectrl;
-#[doc = "MODSYMMAP0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modsymmap0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modsymmap0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modsymmap0`]
-module"]
+#[doc = "MODSYMMAP0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modsymmap0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modsymmap0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modsymmap0`] module"]
 #[doc(alias = "MODSYMMAP0")]
 pub type Modsymmap0 = crate::Reg<modsymmap0::Modsymmap0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod modsymmap0;
-#[doc = "MODSYMMAP1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modsymmap1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modsymmap1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modsymmap1`]
-module"]
+#[doc = "MODSYMMAP1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modsymmap1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modsymmap1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modsymmap1`] module"]
 #[doc(alias = "MODSYMMAP1")]
 pub type Modsymmap1 = crate::Reg<modsymmap1::Modsymmap1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod modsymmap1;
-#[doc = "MODSOFTTX (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modsofttx::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modsofttx::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modsofttx`]
-module"]
+#[doc = "MODSOFTTX (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modsofttx::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modsofttx::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modsofttx`] module"]
 #[doc(alias = "MODSOFTTX")]
 pub type Modsofttx = crate::Reg<modsofttx::ModsofttxSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod modsofttx;
-#[doc = "BAUD (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`baud::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`baud::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@baud`]
-module"]
+#[doc = "BAUD (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`baud::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`baud::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@baud`] module"]
 #[doc(alias = "BAUD")]
 pub type Baud = crate::Reg<baud::BaudSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod baud;
-#[doc = "BAUDPRE (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`baudpre::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`baudpre::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@baudpre`]
-module"]
+#[doc = "BAUDPRE (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`baudpre::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`baudpre::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@baudpre`] module"]
 #[doc(alias = "BAUDPRE")]
 pub type Baudpre = crate::Reg<baudpre::BaudpreSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod baudpre;
-#[doc = "MODMAIN (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modmain::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modmain::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modmain`]
-module"]
+#[doc = "MODMAIN (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modmain::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modmain::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modmain`] module"]
 #[doc(alias = "MODMAIN")]
 pub type Modmain = crate::Reg<modmain::ModmainSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod modmain;
-#[doc = "DEMMISC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmisc0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmisc0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc0`]
-module"]
+#[doc = "DEMMISC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmisc0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmisc0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc0`] module"]
 #[doc(alias = "DEMMISC0")]
 pub type Demmisc0 = crate::Reg<demmisc0::Demmisc0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmisc0;
-#[doc = "DEMMISC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmisc1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmisc1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc1`]
-module"]
+#[doc = "DEMMISC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmisc1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmisc1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc1`] module"]
 #[doc(alias = "DEMMISC1")]
 pub type Demmisc1 = crate::Reg<demmisc1::Demmisc1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmisc1;
-#[doc = "DEMMISC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmisc2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmisc2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc2`]
-module"]
+#[doc = "DEMMISC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmisc2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmisc2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc2`] module"]
 #[doc(alias = "DEMMISC2")]
 pub type Demmisc2 = crate::Reg<demmisc2::Demmisc2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmisc2;
-#[doc = "DEMMISC3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmisc3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmisc3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc3`]
-module"]
+#[doc = "DEMMISC3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmisc3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmisc3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmisc3`] module"]
 #[doc(alias = "DEMMISC3")]
 pub type Demmisc3 = crate::Reg<demmisc3::Demmisc3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmisc3;
-#[doc = "DEMIQMC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demiqmc0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demiqmc0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demiqmc0`]
-module"]
+#[doc = "DEMIQMC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demiqmc0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demiqmc0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demiqmc0`] module"]
 #[doc(alias = "DEMIQMC0")]
 pub type Demiqmc0 = crate::Reg<demiqmc0::Demiqmc0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demiqmc0;
-#[doc = "DEMDSBU (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdsbu::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdsbu::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu`]
-module"]
+#[doc = "DEMDSBU (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdsbu::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdsbu::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu`] module"]
 #[doc(alias = "DEMDSBU")]
 pub type Demdsbu = crate::Reg<demdsbu::DemdsbuSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demdsbu;
-#[doc = "DEMCODC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcodc0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcodc0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcodc0`]
-module"]
+#[doc = "DEMCODC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcodc0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcodc0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcodc0`] module"]
 #[doc(alias = "DEMCODC0")]
 pub type Demcodc0 = crate::Reg<demcodc0::Demcodc0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcodc0;
-#[doc = "DEMFIDC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfidc0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfidc0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfidc0`]
-module"]
+#[doc = "DEMFIDC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfidc0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfidc0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfidc0`] module"]
 #[doc(alias = "DEMFIDC0")]
 pub type Demfidc0 = crate::Reg<demfidc0::Demfidc0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfidc0;
-#[doc = "DEMFEXB0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfexb0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfexb0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfexb0`]
-module"]
+#[doc = "DEMFEXB0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfexb0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfexb0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfexb0`] module"]
 #[doc(alias = "DEMFEXB0")]
 pub type Demfexb0 = crate::Reg<demfexb0::Demfexb0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfexb0;
-#[doc = "DEMFIFE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfife0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfife0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfife0`]
-module"]
+#[doc = "DEMFIFE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfife0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfife0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfife0`] module"]
 #[doc(alias = "DEMFIFE0")]
 pub type Demfife0 = crate::Reg<demfife0::Demfife0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfife0;
-#[doc = "DEMMAFI0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmafi0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmafi0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi0`]
-module"]
+#[doc = "DEMMAFI0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmafi0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmafi0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi0`] module"]
 #[doc(alias = "DEMMAFI0")]
 pub type Demmafi0 = crate::Reg<demmafi0::Demmafi0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmafi0;
-#[doc = "DEMMAFI1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmafi1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmafi1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi1`]
-module"]
+#[doc = "DEMMAFI1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmafi1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmafi1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi1`] module"]
 #[doc(alias = "DEMMAFI1")]
 pub type Demmafi1 = crate::Reg<demmafi1::Demmafi1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmafi1;
-#[doc = "DEMMAFI2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmafi2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmafi2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi2`]
-module"]
+#[doc = "DEMMAFI2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmafi2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmafi2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi2`] module"]
 #[doc(alias = "DEMMAFI2")]
 pub type Demmafi2 = crate::Reg<demmafi2::Demmafi2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmafi2;
-#[doc = "DEMC1BE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be0`]
-module"]
+#[doc = "DEMC1BE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be0`] module"]
 #[doc(alias = "DEMC1BE0")]
 pub type Demc1be0 = crate::Reg<demc1be0::Demc1be0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be0;
-#[doc = "DEMC1BE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be1`]
-module"]
+#[doc = "DEMC1BE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be1`] module"]
 #[doc(alias = "DEMC1BE1")]
 pub type Demc1be1 = crate::Reg<demc1be1::Demc1be1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be1;
-#[doc = "DEMC1BE2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be2`]
-module"]
+#[doc = "DEMC1BE2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be2`] module"]
 #[doc(alias = "DEMC1BE2")]
 pub type Demc1be2 = crate::Reg<demc1be2::Demc1be2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be2;
-#[doc = "SPARE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`spare0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`spare0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare0`]
-module"]
+#[doc = "SPARE0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`spare0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`spare0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare0`] module"]
 #[doc(alias = "SPARE0")]
 pub type Spare0 = crate::Reg<spare0::Spare0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod spare0;
-#[doc = "SPARE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`spare1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`spare1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare1`]
-module"]
+#[doc = "SPARE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`spare1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`spare1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare1`] module"]
 #[doc(alias = "SPARE1")]
 pub type Spare1 = crate::Reg<spare1::Spare1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod spare1;
-#[doc = "SPARE2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`spare2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`spare2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare2`]
-module"]
+#[doc = "SPARE2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`spare2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`spare2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare2`] module"]
 #[doc(alias = "SPARE2")]
 pub type Spare2 = crate::Reg<spare2::Spare2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod spare2;
-#[doc = "SPARE3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`spare3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`spare3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare3`]
-module"]
+#[doc = "SPARE3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`spare3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`spare3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@spare3`] module"]
 #[doc(alias = "SPARE3")]
 pub type Spare3 = crate::Reg<spare3::Spare3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod spare3;
-#[doc = "DEMSWQU0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demswqu0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demswqu0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demswqu0`]
-module"]
+#[doc = "DEMSWQU0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demswqu0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demswqu0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demswqu0`] module"]
 #[doc(alias = "DEMSWQU0")]
 pub type Demswqu0 = crate::Reg<demswqu0::Demswqu0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demswqu0;
-#[doc = "DEMC1BEREF0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref0`]
-module"]
+#[doc = "DEMC1BEREF0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref0`] module"]
 #[doc(alias = "DEMC1BEREF0")]
 pub type Demc1beref0 = crate::Reg<demc1beref0::Demc1beref0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref0;
-#[doc = "DEMC1BEREF1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref1`]
-module"]
+#[doc = "DEMC1BEREF1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref1`] module"]
 #[doc(alias = "DEMC1BEREF1")]
 pub type Demc1beref1 = crate::Reg<demc1beref1::Demc1beref1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref1;
-#[doc = "DEMC1BEREF2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref2`]
-module"]
+#[doc = "DEMC1BEREF2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref2`] module"]
 #[doc(alias = "DEMC1BEREF2")]
 pub type Demc1beref2 = crate::Reg<demc1beref2::Demc1beref2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref2;
-#[doc = "DEMC1BEREF3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref3`]
-module"]
+#[doc = "DEMC1BEREF3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref3`] module"]
 #[doc(alias = "DEMC1BEREF3")]
 pub type Demc1beref3 = crate::Reg<demc1beref3::Demc1beref3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref3;
-#[doc = "MODCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modctrl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modctrl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modctrl`]
-module"]
+#[doc = "MODCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modctrl::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modctrl::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modctrl`] module"]
 #[doc(alias = "MODCTRL")]
 pub type Modctrl = crate::Reg<modctrl::ModctrlSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod modctrl;
-#[doc = "MODPREAMBLE (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modpreamble::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modpreamble::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modpreamble`]
-module"]
+#[doc = "MODPREAMBLE (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modpreamble::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modpreamble::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@modpreamble`] module"]
 #[doc(alias = "MODPREAMBLE")]
 pub type Modpreamble = crate::Reg<modpreamble::ModpreambleSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod modpreamble;
-#[doc = "DEMFRAC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfrac0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfrac0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac0`]
-module"]
+#[doc = "DEMFRAC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfrac0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfrac0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac0`] module"]
 #[doc(alias = "DEMFRAC0")]
 pub type Demfrac0 = crate::Reg<demfrac0::Demfrac0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfrac0;
-#[doc = "DEMFRAC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfrac1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfrac1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac1`]
-module"]
+#[doc = "DEMFRAC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfrac1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfrac1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac1`] module"]
 #[doc(alias = "DEMFRAC1")]
 pub type Demfrac1 = crate::Reg<demfrac1::Demfrac1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfrac1;
-#[doc = "DEMFRAC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfrac2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfrac2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac2`]
-module"]
+#[doc = "DEMFRAC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfrac2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfrac2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac2`] module"]
 #[doc(alias = "DEMFRAC2")]
 pub type Demfrac2 = crate::Reg<demfrac2::Demfrac2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfrac2;
-#[doc = "DEMFRAC3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfrac3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfrac3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac3`]
-module"]
+#[doc = "DEMFRAC3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfrac3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfrac3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfrac3`] module"]
 #[doc(alias = "DEMFRAC3")]
 pub type Demfrac3 = crate::Reg<demfrac3::Demfrac3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfrac3;
-#[doc = "DEMCODC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcodc1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcodc1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcodc1`]
-module"]
+#[doc = "DEMCODC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcodc1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcodc1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcodc1`] module"]
 #[doc(alias = "DEMCODC1")]
 pub type Demcodc1 = crate::Reg<demcodc1::Demcodc1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcodc1;
-#[doc = "DEMCODC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcodc2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcodc2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcodc2`]
-module"]
+#[doc = "DEMCODC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcodc2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcodc2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcodc2`] module"]
 #[doc(alias = "DEMCODC2")]
 pub type Demcodc2 = crate::Reg<demcodc2::Demcodc2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcodc2;
-#[doc = "DEMFIDC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfidc1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfidc1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfidc1`]
-module"]
+#[doc = "DEMFIDC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfidc1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfidc1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfidc1`] module"]
 #[doc(alias = "DEMFIDC1")]
 pub type Demfidc1 = crate::Reg<demfidc1::Demfidc1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfidc1;
-#[doc = "DEMFIDC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfidc2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfidc2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfidc2`]
-module"]
+#[doc = "DEMFIDC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfidc2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfidc2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfidc2`] module"]
 #[doc(alias = "DEMFIDC2")]
 pub type Demfidc2 = crate::Reg<demfidc2::Demfidc2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfidc2;
-#[doc = "DEMFIFE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfife1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfife1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfife1`]
-module"]
+#[doc = "DEMFIFE1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfife1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfife1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfife1`] module"]
 #[doc(alias = "DEMFIFE1")]
 pub type Demfife1 = crate::Reg<demfife1::Demfife1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfife1;
-#[doc = "DEMMAFC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmafc0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmafc0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafc0`]
-module"]
+#[doc = "DEMMAFC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmafc0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmafc0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafc0`] module"]
 #[doc(alias = "DEMMAFC0")]
 pub type Demmafc0 = crate::Reg<demmafc0::Demmafc0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmafc0;
-#[doc = "DEMMAFI4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demmafi4::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demmafi4::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi4`]
-module"]
+#[doc = "DEMMAFI4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demmafi4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demmafi4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demmafi4`] module"]
 #[doc(alias = "DEMMAFI4")]
 pub type Demmafi4 = crate::Reg<demmafi4::Demmafi4Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demmafi4;
-#[doc = "DEMSWIMBAL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demswimbal::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demswimbal::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demswimbal`]
-module"]
+#[doc = "DEMSWIMBAL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demswimbal::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demswimbal::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demswimbal`] module"]
 #[doc(alias = "DEMSWIMBAL")]
 pub type Demswimbal = crate::Reg<demswimbal::DemswimbalSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demswimbal;
-#[doc = "DEMSOFTPDIFF (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demsoftpdiff::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demsoftpdiff::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demsoftpdiff`]
-module"]
+#[doc = "DEMSOFTPDIFF (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demsoftpdiff::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demsoftpdiff::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demsoftpdiff`] module"]
 #[doc(alias = "DEMSOFTPDIFF")]
 pub type Demsoftpdiff = crate::Reg<demsoftpdiff::DemsoftpdiffSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demsoftpdiff;
-#[doc = "DEMDEBUG (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdebug::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdebug::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdebug`]
-module"]
+#[doc = "DEMDEBUG (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdebug::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdebug::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdebug`] module"]
 #[doc(alias = "DEMDEBUG")]
 pub type Demdebug = crate::Reg<demdebug::DemdebugSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demdebug;
-#[doc = "VITCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitctrl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vitctrl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitctrl`]
-module"]
+#[doc = "VITCTRL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitctrl::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vitctrl::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitctrl`] module"]
 #[doc(alias = "VITCTRL")]
 pub type Vitctrl = crate::Reg<vitctrl::VitctrlSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitctrl;
-#[doc = "VITCOMPUTE (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vitcompute::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitcompute`]
-module"]
+#[doc = "VITCOMPUTE (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vitcompute::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitcompute`] module"]
 #[doc(alias = "VITCOMPUTE")]
 pub type Vitcompute = crate::Reg<vitcompute::VitcomputeSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitcompute;
-#[doc = "VITAPMRDBACK (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitapmrdback::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitapmrdback`]
-module"]
+#[doc = "VITAPMRDBACK (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitapmrdback::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitapmrdback`] module"]
 #[doc(alias = "VITAPMRDBACK")]
 pub type Vitapmrdback = crate::Reg<vitapmrdback::VitapmrdbackSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitapmrdback;
-#[doc = "VITSTATE (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitstate::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitstate`]
-module"]
+#[doc = "VITSTATE (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitstate::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitstate`] module"]
 #[doc(alias = "VITSTATE")]
 pub type Vitstate = crate::Reg<vitstate::VitstateSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitstate;
-#[doc = "VITBRMETRIC10 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitbrmetric10::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vitbrmetric10::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric10`]
-module"]
+#[doc = "VITBRMETRIC10 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitbrmetric10::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vitbrmetric10::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric10`] module"]
 #[doc(alias = "VITBRMETRIC10")]
 pub type Vitbrmetric10 = crate::Reg<vitbrmetric10::Vitbrmetric10Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitbrmetric10;
-#[doc = "VITBRMETRIC32 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitbrmetric32::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vitbrmetric32::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric32`]
-module"]
+#[doc = "VITBRMETRIC32 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitbrmetric32::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vitbrmetric32::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric32`] module"]
 #[doc(alias = "VITBRMETRIC32")]
 pub type Vitbrmetric32 = crate::Reg<vitbrmetric32::Vitbrmetric32Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitbrmetric32;
-#[doc = "VITBRMETRIC54 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitbrmetric54::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vitbrmetric54::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric54`]
-module"]
+#[doc = "VITBRMETRIC54 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitbrmetric54::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vitbrmetric54::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric54`] module"]
 #[doc(alias = "VITBRMETRIC54")]
 pub type Vitbrmetric54 = crate::Reg<vitbrmetric54::Vitbrmetric54Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitbrmetric54;
-#[doc = "VITBRMETRIC76 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vitbrmetric76::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vitbrmetric76::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric76`]
-module"]
+#[doc = "VITBRMETRIC76 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`vitbrmetric76::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vitbrmetric76::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@vitbrmetric76`] module"]
 #[doc(alias = "VITBRMETRIC76")]
 pub type Vitbrmetric76 = crate::Reg<vitbrmetric76::Vitbrmetric76Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod vitbrmetric76;
-#[doc = "DEMDSXB0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdsxb0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdsxb0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsxb0`]
-module"]
+#[doc = "DEMDSXB0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdsxb0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdsxb0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsxb0`] module"]
 #[doc(alias = "DEMDSXB0")]
 pub type Demdsxb0 = crate::Reg<demdsxb0::Demdsxb0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demdsxb0;
-#[doc = "TIMCTL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timctl::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`timctl::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timctl`]
-module"]
+#[doc = "TIMCTL (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timctl::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`timctl::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timctl`] module"]
 #[doc(alias = "TIMCTL")]
 pub type Timctl = crate::Reg<timctl::TimctlSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod timctl;
-#[doc = "TIMINC (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timinc::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`timinc::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timinc`]
-module"]
+#[doc = "TIMINC (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timinc::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`timinc::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timinc`] module"]
 #[doc(alias = "TIMINC")]
 pub type Timinc = crate::Reg<timinc::TimincSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod timinc;
-#[doc = "TIMPER (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timper::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`timper::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timper`]
-module"]
+#[doc = "TIMPER (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timper::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`timper::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timper`] module"]
 #[doc(alias = "TIMPER")]
 pub type Timper = crate::Reg<timper::TimperSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod timper;
-#[doc = "TIMCNT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timcnt::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timcnt`]
-module"]
+#[doc = "TIMCNT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timcnt::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timcnt`] module"]
 #[doc(alias = "TIMCNT")]
 pub type Timcnt = crate::Reg<timcnt::TimcntSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod timcnt;
-#[doc = "TIMCAPT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`timcapt::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timcapt`]
-module"]
+#[doc = "TIMCAPT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`timcapt::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timcapt`] module"]
 #[doc(alias = "TIMCAPT")]
 pub type Timcapt = crate::Reg<timcapt::TimcaptSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod timcapt;
-#[doc = "TIMEBASE (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`timebase::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timebase`]
-module"]
+#[doc = "TIMEBASE (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`timebase::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@timebase`] module"]
 #[doc(alias = "TIMEBASE")]
 pub type Timebase = crate::Reg<timebase::TimebaseSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod timebase;
-#[doc = "COUNT1IN (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`count1in::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`count1in::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@count1in`]
-module"]
+#[doc = "COUNT1IN (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`count1in::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`count1in::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@count1in`] module"]
 #[doc(alias = "COUNT1IN")]
 pub type Count1in = crate::Reg<count1in::Count1inSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod count1in;
-#[doc = "COUNT1RES (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`count1res::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@count1res`]
-module"]
+#[doc = "COUNT1RES (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`count1res::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@count1res`] module"]
 #[doc(alias = "COUNT1RES")]
 pub type Count1res = crate::Reg<count1res::Count1resSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod count1res;
-#[doc = "BRMACC1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`brmacc1::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@brmacc1`]
-module"]
+#[doc = "BRMACC1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`brmacc1::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@brmacc1`] module"]
 #[doc(alias = "BRMACC1")]
 pub type Brmacc1 = crate::Reg<brmacc1::Brmacc1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod brmacc1;
-#[doc = "BRMACC2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`brmacc2::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@brmacc2`]
-module"]
+#[doc = "BRMACC2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`brmacc2::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@brmacc2`] module"]
 #[doc(alias = "BRMACC2")]
 pub type Brmacc2 = crate::Reg<brmacc2::Brmacc2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod brmacc2;
-#[doc = "MCETRCCTRL (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcetrcctrl::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcctrl`]
-module"]
+#[doc = "MCETRCCTRL (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcetrcctrl::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcctrl`] module"]
 #[doc(alias = "MCETRCCTRL")]
 pub type Mcetrcctrl = crate::Reg<mcetrcctrl::McetrcctrlSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod mcetrcctrl;
-#[doc = "MCETRCSTAT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcetrcstat::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcstat`]
-module"]
+#[doc = "MCETRCSTAT (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcetrcstat::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcstat`] module"]
 #[doc(alias = "MCETRCSTAT")]
 pub type Mcetrcstat = crate::Reg<mcetrcstat::McetrcstatSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod mcetrcstat;
-#[doc = "MCETRCCMD (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcetrccmd::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcetrccmd::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrccmd`]
-module"]
+#[doc = "MCETRCCMD (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcetrccmd::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcetrccmd::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrccmd`] module"]
 #[doc(alias = "MCETRCCMD")]
 pub type Mcetrccmd = crate::Reg<mcetrccmd::McetrccmdSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod mcetrccmd;
-#[doc = "MCETRCPAR0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcetrcpar0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcetrcpar0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcpar0`]
-module"]
+#[doc = "MCETRCPAR0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcetrcpar0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcetrcpar0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcpar0`] module"]
 #[doc(alias = "MCETRCPAR0")]
 pub type Mcetrcpar0 = crate::Reg<mcetrcpar0::Mcetrcpar0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod mcetrcpar0;
-#[doc = "MCETRCPAR1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcetrcpar1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcetrcpar1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcpar1`]
-module"]
+#[doc = "MCETRCPAR1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcetrcpar1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcetrcpar1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mcetrcpar1`] module"]
 #[doc(alias = "MCETRCPAR1")]
 pub type Mcetrcpar1 = crate::Reg<mcetrcpar1::Mcetrcpar1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod mcetrcpar1;
-#[doc = "RDCAPT0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rdcapt0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rdcapt0`]
-module"]
+#[doc = "RDCAPT0 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rdcapt0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rdcapt0`] module"]
 #[doc(alias = "RDCAPT0")]
 pub type Rdcapt0 = crate::Reg<rdcapt0::Rdcapt0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rdcapt0;
-#[doc = "RDCAPT1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rdcapt1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rdcapt1`]
-module"]
+#[doc = "RDCAPT1 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rdcapt1::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rdcapt1`] module"]
 #[doc(alias = "RDCAPT1")]
 pub type Rdcapt1 = crate::Reg<rdcapt1::Rdcapt1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rdcapt1;
-#[doc = "FECAPT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fecapt0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fecapt0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fecapt0`]
-module"]
+#[doc = "FECAPT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fecapt0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fecapt0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fecapt0`] module"]
 #[doc(alias = "FECAPT0")]
 pub type Fecapt0 = crate::Reg<fecapt0::Fecapt0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fecapt0;
-#[doc = "FECAPT1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`fecapt1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`fecapt1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fecapt1`]
-module"]
+#[doc = "FECAPT1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`fecapt1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`fecapt1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@fecapt1`] module"]
 #[doc(alias = "FECAPT1")]
 pub type Fecapt1 = crate::Reg<fecapt1::Fecapt1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod fecapt1;
-#[doc = "DSCAPT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dscapt0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dscapt0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt0`]
-module"]
+#[doc = "DSCAPT0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dscapt0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dscapt0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt0`] module"]
 #[doc(alias = "DSCAPT0")]
 pub type Dscapt0 = crate::Reg<dscapt0::Dscapt0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod dscapt0;
-#[doc = "DSCAPT1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dscapt1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dscapt1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt1`]
-module"]
+#[doc = "DSCAPT1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dscapt1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dscapt1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt1`] module"]
 #[doc(alias = "DSCAPT1")]
 pub type Dscapt1 = crate::Reg<dscapt1::Dscapt1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod dscapt1;
-#[doc = "DSCAPT2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dscapt2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dscapt2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt2`]
-module"]
+#[doc = "DSCAPT2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dscapt2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dscapt2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt2`] module"]
 #[doc(alias = "DSCAPT2")]
 pub type Dscapt2 = crate::Reg<dscapt2::Dscapt2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod dscapt2;
-#[doc = "DSCAPT3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dscapt3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dscapt3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt3`]
-module"]
+#[doc = "DSCAPT3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dscapt3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dscapt3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dscapt3`] module"]
 #[doc(alias = "DSCAPT3")]
 pub type Dscapt3 = crate::Reg<dscapt3::Dscapt3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod dscapt3;
-#[doc = "DEMSWQU1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demswqu1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demswqu1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demswqu1`]
-module"]
+#[doc = "DEMSWQU1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demswqu1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demswqu1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demswqu1`] module"]
 #[doc(alias = "DEMSWQU1")]
 pub type Demswqu1 = crate::Reg<demswqu1::Demswqu1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demswqu1;
-#[doc = "GPOCTRL0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gpoctrl0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gpoctrl0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@gpoctrl0`]
-module"]
+#[doc = "GPOCTRL0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`gpoctrl0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`gpoctrl0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@gpoctrl0`] module"]
 #[doc(alias = "GPOCTRL0")]
 pub type Gpoctrl0 = crate::Reg<gpoctrl0::Gpoctrl0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod gpoctrl0;
-#[doc = "GPOCTRL1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gpoctrl1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gpoctrl1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@gpoctrl1`]
-module"]
+#[doc = "GPOCTRL1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`gpoctrl1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`gpoctrl1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@gpoctrl1`] module"]
 #[doc(alias = "GPOCTRL1")]
 pub type Gpoctrl1 = crate::Reg<gpoctrl1::Gpoctrl1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod gpoctrl1;
-#[doc = "RFERSSI (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rferssi::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rferssi`]
-module"]
+#[doc = "RFERSSI (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rferssi::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rferssi`] module"]
 #[doc(alias = "RFERSSI")]
 pub type Rferssi = crate::Reg<rferssi::RferssiSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rferssi;
-#[doc = "RFEMAXRSSI (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfemaxrssi::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfemaxrssi`]
-module"]
+#[doc = "RFEMAXRSSI (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfemaxrssi::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfemaxrssi`] module"]
 #[doc(alias = "RFEMAXRSSI")]
 pub type Rfemaxrssi = crate::Reg<rfemaxrssi::RfemaxrssiSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rfemaxrssi;
-#[doc = "RFEDBGAIN (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfedbgain::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfedbgain`]
-module"]
+#[doc = "RFEDBGAIN (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfedbgain::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@rfedbgain`] module"]
 #[doc(alias = "RFEDBGAIN")]
 pub type Rfedbgain = crate::Reg<rfedbgain::RfedbgainSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod rfedbgain;
-#[doc = "SYNC0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sync0::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync0`]
-module"]
+#[doc = "SYNC0 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`sync0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync0`] module"]
 #[doc(alias = "SYNC0")]
 pub type Sync0 = crate::Reg<sync0::Sync0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod sync0;
-#[doc = "SYNC1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sync1::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync1`]
-module"]
+#[doc = "SYNC1 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`sync1::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync1`] module"]
 #[doc(alias = "SYNC1")]
 pub type Sync1 = crate::Reg<sync1::Sync1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod sync1;
-#[doc = "SYNC2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sync2::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync2`]
-module"]
+#[doc = "SYNC2 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`sync2::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync2`] module"]
 #[doc(alias = "SYNC2")]
 pub type Sync2 = crate::Reg<sync2::Sync2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod sync2;
-#[doc = "SYNC3 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sync3::R`].  See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync3`]
-module"]
+#[doc = "SYNC3 (r) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`sync3::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@sync3`] module"]
 #[doc(alias = "SYNC3")]
 pub type Sync3 = crate::Reg<sync3::Sync3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod sync3;
-#[doc = "STRB2 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`strb2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@strb2`]
-module"]
+#[doc = "STRB2 (w) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`strb2::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@strb2`] module"]
 #[doc(alias = "STRB2")]
 pub type Strb2 = crate::Reg<strb2::Strb2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod strb2;
-#[doc = "DEMDSBU2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdsbu2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdsbu2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu2`]
-module"]
+#[doc = "DEMDSBU2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdsbu2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdsbu2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu2`] module"]
 #[doc(alias = "DEMDSBU2")]
 pub type Demdsbu2 = crate::Reg<demdsbu2::Demdsbu2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demdsbu2;
-#[doc = "DEMD2XB0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demd2xb0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demd2xb0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demd2xb0`]
-module"]
+#[doc = "DEMD2XB0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demd2xb0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demd2xb0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demd2xb0`] module"]
 #[doc(alias = "DEMD2XB0")]
 pub type Demd2xb0 = crate::Reg<demd2xb0::Demd2xb0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demd2xb0;
-#[doc = "DEMHDIS0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demhdis0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demhdis0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demhdis0`]
-module"]
+#[doc = "DEMHDIS0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demhdis0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demhdis0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demhdis0`] module"]
 #[doc(alias = "DEMHDIS0")]
 pub type Demhdis0 = crate::Reg<demhdis0::Demhdis0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demhdis0;
-#[doc = "DEMCOHR0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr0`]
-module"]
+#[doc = "DEMCOHR0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr0`] module"]
 #[doc(alias = "DEMCOHR0")]
 pub type Demcohr0 = crate::Reg<demcohr0::Demcohr0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr0;
-#[doc = "DEMCOHR1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr1`]
-module"]
+#[doc = "DEMCOHR1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr1`] module"]
 #[doc(alias = "DEMCOHR1")]
 pub type Demcohr1 = crate::Reg<demcohr1::Demcohr1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr1;
-#[doc = "DEMCOHR2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr2`]
-module"]
+#[doc = "DEMCOHR2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr2`] module"]
 #[doc(alias = "DEMCOHR2")]
 pub type Demcohr2 = crate::Reg<demcohr2::Demcohr2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr2;
-#[doc = "DEMCOHR3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr3`]
-module"]
+#[doc = "DEMCOHR3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr3`] module"]
 #[doc(alias = "DEMCOHR3")]
 pub type Demcohr3 = crate::Reg<demcohr3::Demcohr3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr3;
-#[doc = "DEMCOHR4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr4::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr4::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr4`]
-module"]
+#[doc = "DEMCOHR4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr4`] module"]
 #[doc(alias = "DEMCOHR4")]
 pub type Demcohr4 = crate::Reg<demcohr4::Demcohr4Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr4;
-#[doc = "DEMCOHR5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr5::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr5::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr5`]
-module"]
+#[doc = "DEMCOHR5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr5`] module"]
 #[doc(alias = "DEMCOHR5")]
 pub type Demcohr5 = crate::Reg<demcohr5::Demcohr5Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr5;
-#[doc = "DEMCOHR6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr6::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr6::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr6`]
-module"]
+#[doc = "DEMCOHR6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr6`] module"]
 #[doc(alias = "DEMCOHR6")]
 pub type Demcohr6 = crate::Reg<demcohr6::Demcohr6Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr6;
-#[doc = "DEMCOHR7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr7::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr7::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr7`]
-module"]
+#[doc = "DEMCOHR7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr7`] module"]
 #[doc(alias = "DEMCOHR7")]
 pub type Demcohr7 = crate::Reg<demcohr7::Demcohr7Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr7;
-#[doc = "DEMCOHR8 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr8::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr8::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr8`]
-module"]
+#[doc = "DEMCOHR8 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr8`] module"]
 #[doc(alias = "DEMCOHR8")]
 pub type Demcohr8 = crate::Reg<demcohr8::Demcohr8Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr8;
-#[doc = "DEMCOHR9 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcohr9::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcohr9::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr9`]
-module"]
+#[doc = "DEMCOHR9 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcohr9::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcohr9::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcohr9`] module"]
 #[doc(alias = "DEMCOHR9")]
 pub type Demcohr9 = crate::Reg<demcohr9::Demcohr9Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcohr9;
-#[doc = "BAUDCOMP (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`baudcomp::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`baudcomp::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@baudcomp`]
-module"]
+#[doc = "BAUDCOMP (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`baudcomp::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`baudcomp::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@baudcomp`] module"]
 #[doc(alias = "BAUDCOMP")]
 pub type Baudcomp = crate::Reg<baudcomp::BaudcompSpec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod baudcomp;
-#[doc = "DEMCMIX2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demcmix2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demcmix2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcmix2`]
-module"]
+#[doc = "DEMCMIX2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demcmix2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demcmix2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demcmix2`] module"]
 #[doc(alias = "DEMCMIX2")]
 pub type Demcmix2 = crate::Reg<demcmix2::Demcmix2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demcmix2;
-#[doc = "DEMFB2P0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfb2p0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfb2p0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfb2p0`]
-module"]
+#[doc = "DEMFB2P0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfb2p0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfb2p0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfb2p0`] module"]
 #[doc(alias = "DEMFB2P0")]
 pub type Demfb2p0 = crate::Reg<demfb2p0::Demfb2p0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfb2p0;
-#[doc = "DEMFB2P1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfb2p1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfb2p1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfb2p1`]
-module"]
+#[doc = "DEMFB2P1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfb2p1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfb2p1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfb2p1`] module"]
 #[doc(alias = "DEMFB2P1")]
 pub type Demfb2p1 = crate::Reg<demfb2p1::Demfb2p1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfb2p1;
-#[doc = "DEMFB2P2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demfb2p2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demfb2p2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfb2p2`]
-module"]
+#[doc = "DEMFB2P2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demfb2p2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demfb2p2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demfb2p2`] module"]
 #[doc(alias = "DEMFB2P2")]
 pub type Demfb2p2 = crate::Reg<demfb2p2::Demfb2p2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demfb2p2;
-#[doc = "DEMDSBU0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdsbu0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdsbu0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu0`]
-module"]
+#[doc = "DEMDSBU0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdsbu0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdsbu0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu0`] module"]
 #[doc(alias = "DEMDSBU0")]
 pub type Demdsbu0 = crate::Reg<demdsbu0::Demdsbu0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demdsbu0;
-#[doc = "DEMDSBU1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdsbu1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdsbu1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu1`]
-module"]
+#[doc = "DEMDSBU1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdsbu1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdsbu1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu1`] module"]
 #[doc(alias = "DEMDSBU1")]
 pub type Demdsbu1 = crate::Reg<demdsbu1::Demdsbu1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demdsbu1;
-#[doc = "DEMDSBU3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demdsbu3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demdsbu3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu3`]
-module"]
+#[doc = "DEMDSBU3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demdsbu3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demdsbu3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demdsbu3`] module"]
 #[doc(alias = "DEMDSBU3")]
 pub type Demdsbu3 = crate::Reg<demdsbu3::Demdsbu3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demdsbu3;
-#[doc = "DEMPHAC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac0::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac0::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac0`]
-module"]
+#[doc = "DEMPHAC0 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac0`] module"]
 #[doc(alias = "DEMPHAC0")]
 pub type Demphac0 = crate::Reg<demphac0::Demphac0Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac0;
-#[doc = "DEMPHAC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac1::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac1::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac1`]
-module"]
+#[doc = "DEMPHAC1 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac1`] module"]
 #[doc(alias = "DEMPHAC1")]
 pub type Demphac1 = crate::Reg<demphac1::Demphac1Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac1;
-#[doc = "DEMPHAC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac2::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac2::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac2`]
-module"]
+#[doc = "DEMPHAC2 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac2`] module"]
 #[doc(alias = "DEMPHAC2")]
 pub type Demphac2 = crate::Reg<demphac2::Demphac2Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac2;
-#[doc = "DEMPHAC3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac3`]
-module"]
+#[doc = "DEMPHAC3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac3`] module"]
 #[doc(alias = "DEMPHAC3")]
 pub type Demphac3 = crate::Reg<demphac3::Demphac3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac3;
-#[doc = "DEMPHAC4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac4::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac4::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac4`]
-module"]
+#[doc = "DEMPHAC4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac4`] module"]
 #[doc(alias = "DEMPHAC4")]
 pub type Demphac4 = crate::Reg<demphac4::Demphac4Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac4;
-#[doc = "DEMPHAC5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac5::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac5::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac5`]
-module"]
+#[doc = "DEMPHAC5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac5`] module"]
 #[doc(alias = "DEMPHAC5")]
 pub type Demphac5 = crate::Reg<demphac5::Demphac5Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac5;
-#[doc = "DEMPHAC6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac6::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac6::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac6`]
-module"]
+#[doc = "DEMPHAC6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac6`] module"]
 #[doc(alias = "DEMPHAC6")]
 pub type Demphac6 = crate::Reg<demphac6::Demphac6Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac6;
-#[doc = "DEMPHAC7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac7::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac7::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac7`]
-module"]
+#[doc = "DEMPHAC7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac7`] module"]
 #[doc(alias = "DEMPHAC7")]
 pub type Demphac7 = crate::Reg<demphac7::Demphac7Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac7;
-#[doc = "DEMPHAC8 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac8::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac8::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac8`]
-module"]
+#[doc = "DEMPHAC8 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac8`] module"]
 #[doc(alias = "DEMPHAC8")]
 pub type Demphac8 = crate::Reg<demphac8::Demphac8Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac8;
-#[doc = "DEMPHAC9 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demphac9::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demphac9::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac9`]
-module"]
+#[doc = "DEMPHAC9 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demphac9::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demphac9::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demphac9`] module"]
 #[doc(alias = "DEMPHAC9")]
 pub type Demphac9 = crate::Reg<demphac9::Demphac9Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demphac9;
-#[doc = "DEMC1BEREF4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref4::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref4::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref4`]
-module"]
+#[doc = "DEMC1BEREF4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref4`] module"]
 #[doc(alias = "DEMC1BEREF4")]
 pub type Demc1beref4 = crate::Reg<demc1beref4::Demc1beref4Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref4;
-#[doc = "DEMC1BEREF5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref5::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref5::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref5`]
-module"]
+#[doc = "DEMC1BEREF5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref5`] module"]
 #[doc(alias = "DEMC1BEREF5")]
 pub type Demc1beref5 = crate::Reg<demc1beref5::Demc1beref5Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref5;
-#[doc = "DEMC1BEREF6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref6::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref6::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref6`]
-module"]
+#[doc = "DEMC1BEREF6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref6`] module"]
 #[doc(alias = "DEMC1BEREF6")]
 pub type Demc1beref6 = crate::Reg<demc1beref6::Demc1beref6Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref6;
-#[doc = "DEMC1BEREF7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1beref7::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1beref7::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref7`]
-module"]
+#[doc = "DEMC1BEREF7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1beref7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1beref7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1beref7`] module"]
 #[doc(alias = "DEMC1BEREF7")]
 pub type Demc1beref7 = crate::Reg<demc1beref7::Demc1beref7Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1beref7;
-#[doc = "DEMC1BE3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be3`]
-module"]
+#[doc = "DEMC1BE3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be3`] module"]
 #[doc(alias = "DEMC1BE3")]
 pub type Demc1be3 = crate::Reg<demc1be3::Demc1be3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be3;
-#[doc = "DEMC1BE4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be4::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be4::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be4`]
-module"]
+#[doc = "DEMC1BE4 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be4`] module"]
 #[doc(alias = "DEMC1BE4")]
 pub type Demc1be4 = crate::Reg<demc1be4::Demc1be4Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be4;
-#[doc = "DEMC1BE5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be5::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be5::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be5`]
-module"]
+#[doc = "DEMC1BE5 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be5`] module"]
 #[doc(alias = "DEMC1BE5")]
 pub type Demc1be5 = crate::Reg<demc1be5::Demc1be5Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be5;
-#[doc = "DEMC1BE6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be6::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be6::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be6`]
-module"]
+#[doc = "DEMC1BE6 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be6`] module"]
 #[doc(alias = "DEMC1BE6")]
 pub type Demc1be6 = crate::Reg<demc1be6::Demc1be6Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be6;
-#[doc = "DEMC1BE7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be7::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be7::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be7`]
-module"]
+#[doc = "DEMC1BE7 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be7`] module"]
 #[doc(alias = "DEMC1BE7")]
 pub type Demc1be7 = crate::Reg<demc1be7::Demc1be7Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be7;
-#[doc = "DEMC1BE8 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be8::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be8::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be8`]
-module"]
+#[doc = "DEMC1BE8 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be8`] module"]
 #[doc(alias = "DEMC1BE8")]
 pub type Demc1be8 = crate::Reg<demc1be8::Demc1be8Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be8;
-#[doc = "DEMC1BE9 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be9::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be9::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be9`]
-module"]
+#[doc = "DEMC1BE9 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be9::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be9::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be9`] module"]
 #[doc(alias = "DEMC1BE9")]
 pub type Demc1be9 = crate::Reg<demc1be9::Demc1be9Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be9;
-#[doc = "DEMC1BE10 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be10::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be10::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be10`]
-module"]
+#[doc = "DEMC1BE10 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be10::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be10::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be10`] module"]
 #[doc(alias = "DEMC1BE10")]
 pub type Demc1be10 = crate::Reg<demc1be10::Demc1be10Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be10;
-#[doc = "DEMC1BE11 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be11::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be11::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be11`]
-module"]
+#[doc = "DEMC1BE11 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be11::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be11::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be11`] module"]
 #[doc(alias = "DEMC1BE11")]
 pub type Demc1be11 = crate::Reg<demc1be11::Demc1be11Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be11;
-#[doc = "DEMC1BE12 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be12::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be12::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be12`]
-module"]
+#[doc = "DEMC1BE12 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be12::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be12::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be12`] module"]
 #[doc(alias = "DEMC1BE12")]
 pub type Demc1be12 = crate::Reg<demc1be12::Demc1be12Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be12;
-#[doc = "DEMC1BE13 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be13::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be13::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be13`]
-module"]
+#[doc = "DEMC1BE13 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be13::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be13::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be13`] module"]
 #[doc(alias = "DEMC1BE13")]
 pub type Demc1be13 = crate::Reg<demc1be13::Demc1be13Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be13;
-#[doc = "DEMC1BE14 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be14::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be14::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be14`]
-module"]
+#[doc = "DEMC1BE14 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be14::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be14::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be14`] module"]
 #[doc(alias = "DEMC1BE14")]
 pub type Demc1be14 = crate::Reg<demc1be14::Demc1be14Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be14;
-#[doc = "DEMC1BE15 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be15::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be15::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be15`]
-module"]
+#[doc = "DEMC1BE15 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be15::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be15::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be15`] module"]
 #[doc(alias = "DEMC1BE15")]
 pub type Demc1be15 = crate::Reg<demc1be15::Demc1be15Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be15;
-#[doc = "DEMC1BE20 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demc1be20::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demc1be20::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be20`]
-module"]
+#[doc = "DEMC1BE20 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demc1be20::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demc1be20::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@demc1be20`] module"]
 #[doc(alias = "DEMC1BE20")]
 pub type Demc1be20 = crate::Reg<demc1be20::Demc1be20Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod demc1be20;
-#[doc = "EVT3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evt3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evt3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt3`]
-module"]
+#[doc = "EVT3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evt3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evt3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evt3`] module"]
 #[doc(alias = "EVT3")]
 pub type Evt3 = crate::Reg<evt3::Evt3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evt3;
-#[doc = "EVTMSK3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtmsk3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtmsk3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk3`]
-module"]
+#[doc = "EVTMSK3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtmsk3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtmsk3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtmsk3`] module"]
 #[doc(alias = "EVTMSK3")]
 pub type Evtmsk3 = crate::Reg<evtmsk3::Evtmsk3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]
 pub mod evtmsk3;
-#[doc = "EVTCLR3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtclr3::R`].  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtclr3::W`]. You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr3`]
-module"]
+#[doc = "EVTCLR3 (rw) register accessor: Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtclr3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtclr3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtclr3`] module"]
 #[doc(alias = "EVTCLR3")]
 pub type Evtclr3 = crate::Reg<evtclr3::Evtclr3Spec>;
 #[doc = "Internal. Only to be used through TI provided API."]

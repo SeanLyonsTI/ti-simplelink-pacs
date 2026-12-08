@@ -59,12 +59,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - LGPT start"]
     #[inline(always)]
-    #[must_use]
-    pub fn lgpt0(&mut self) -> Lgpt0W<StartcfgSpec> {
+    pub fn lgpt0(&mut self) -> Lgpt0W<'_, StartcfgSpec> {
         Lgpt0W::new(self, 0)
     }
 }
-#[doc = "Start Configuration This register is only for when CTL.MODE is configured to one of the SYNC modes. This register defines when this LGPT starts.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`startcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`startcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Start Configuration This register is only for when CTL.MODE is configured to one of the SYNC modes. This register defines when this LGPT starts.\n\nYou can [`read`](crate::Reg::read) this register and get [`startcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`startcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StartcfgSpec;
 impl crate::RegisterSpec for StartcfgSpec {
     type Ux = u32;
@@ -74,10 +73,6 @@ impl crate::Readable for StartcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`startcfg::W`](W) writer structure"]
 impl crate::Writable for StartcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets STARTCFG to value 0"]
-impl crate::Resettable for StartcfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StartcfgSpec {}

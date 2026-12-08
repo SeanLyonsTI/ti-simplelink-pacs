@@ -313,66 +313,56 @@ where
 impl W {
     #[doc = "Bit 0 - Set the RIS.TGT interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn tgt(&mut self) -> TgtW<IsetSpec> {
+    pub fn tgt(&mut self) -> TgtW<'_, IsetSpec> {
         TgtW::new(self, 0)
     }
     #[doc = "Bit 1 - Set the RIS.ZERO interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn zero(&mut self) -> ZeroW<IsetSpec> {
+    pub fn zero(&mut self) -> ZeroW<'_, IsetSpec> {
         ZeroW::new(self, 1)
     }
     #[doc = "Bit 2 - Set the RIS.DBLTRANS interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn dbltrans(&mut self) -> DbltransW<IsetSpec> {
+    pub fn dbltrans(&mut self) -> DbltransW<'_, IsetSpec> {
         DbltransW::new(self, 2)
     }
     #[doc = "Bit 3 - Set the RIS.CNTRCHNG interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn cntrchng(&mut self) -> CntrchngW<IsetSpec> {
+    pub fn cntrchng(&mut self) -> CntrchngW<'_, IsetSpec> {
         CntrchngW::new(self, 3)
     }
     #[doc = "Bit 4 - Set the RIS.DIRCHNG interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn dirchng(&mut self) -> DirchngW<IsetSpec> {
+    pub fn dirchng(&mut self) -> DirchngW<'_, IsetSpec> {
         DirchngW::new(self, 4)
     }
     #[doc = "Bit 5 - Set the RIS.IDX interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn idx(&mut self) -> IdxW<IsetSpec> {
+    pub fn idx(&mut self) -> IdxW<'_, IsetSpec> {
         IdxW::new(self, 5)
     }
     #[doc = "Bit 6 - Set the RIS.FAULT interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn fault(&mut self) -> FaultW<IsetSpec> {
+    pub fn fault(&mut self) -> FaultW<'_, IsetSpec> {
         FaultW::new(self, 6)
     }
     #[doc = "Bit 8 - Set the RIS.C0CC interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn c0cc(&mut self) -> C0ccW<IsetSpec> {
+    pub fn c0cc(&mut self) -> C0ccW<'_, IsetSpec> {
         C0ccW::new(self, 8)
     }
     #[doc = "Bit 9 - Set the RIS.C1CC interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1cc(&mut self) -> C1ccW<IsetSpec> {
+    pub fn c1cc(&mut self) -> C1ccW<'_, IsetSpec> {
         C1ccW::new(self, 9)
     }
     #[doc = "Bit 10 - Set the RIS.C2CC interrupt."]
     #[inline(always)]
-    #[must_use]
-    pub fn c2cc(&mut self) -> C2ccW<IsetSpec> {
+    pub fn c2cc(&mut self) -> C2ccW<'_, IsetSpec> {
         C2ccW::new(self, 10)
     }
 }
-#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt set register. This register can used by software for diagnostics and safety checking purposes. Writing a 1 to a bit in this register will set the event and the corresponding RIS bit also gets set. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets set.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IsetSpec;
 impl crate::RegisterSpec for IsetSpec {
     type Ux = u32;
@@ -380,10 +370,6 @@ impl crate::RegisterSpec for IsetSpec {
 #[doc = "`write(|w| ..)` method takes [`iset::W`](W) writer structure"]
 impl crate::Writable for IsetSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ISET to value 0"]
-impl crate::Resettable for IsetSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IsetSpec {}

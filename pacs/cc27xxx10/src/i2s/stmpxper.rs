@@ -9,7 +9,7 @@ impl R {
         ValueR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "The register gives the XOSC period value\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`stmpxper::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "The register gives the XOSC period value\n\nYou can [`read`](crate::Reg::read) this register and get [`stmpxper::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StmpxperSpec;
 impl crate::RegisterSpec for StmpxperSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for StmpxperSpec {
 #[doc = "`read()` method returns [`stmpxper::R`](R) reader structure"]
 impl crate::Readable for StmpxperSpec {}
 #[doc = "`reset()` method sets STMPXPER to value 0"]
-impl crate::Resettable for StmpxperSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StmpxperSpec {}

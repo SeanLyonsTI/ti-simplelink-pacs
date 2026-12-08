@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - A write with value 0x1ACCE551 unlocks the watchdog registers for write access. A write with any other value locks the watchdog registers for write access. Writing the CNT register will also lock the watchdog registers. A read of this field returns the state of the lock (0=unlocked, 1=locked)."]
     #[inline(always)]
-    #[must_use]
-    pub fn stat(&mut self) -> StatW<LockSpec> {
+    pub fn stat(&mut self) -> StatW<'_, LockSpec> {
         StatW::new(self, 0)
     }
 }
-#[doc = "WDT lock register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lock::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lock::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "WDT lock register\n\nYou can [`read`](crate::Reg::read) this register and get [`lock::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lock::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LockSpec;
 impl crate::RegisterSpec for LockSpec {
     type Ux = u32;
@@ -31,8 +30,6 @@ impl crate::Readable for LockSpec {}
 #[doc = "`write(|w| ..)` method takes [`lock::W`](W) writer structure"]
 impl crate::Writable for LockSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LOCK to value 0x01"]
 impl crate::Resettable for LockSpec {

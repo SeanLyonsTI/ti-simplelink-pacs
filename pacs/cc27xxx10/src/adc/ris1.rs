@@ -166,7 +166,7 @@ impl R {
         Memresifg0R::new(((self.bits >> 8) & 1) != 0)
     }
 }
-#[doc = "Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR0 register bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Raw interrupt status. This register reflects the state of all pending interrupts, regardless of masking. This register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing 1 to the corresponding ICLR0 register bit.\n\nYou can [`read`](crate::Reg::read) this register and get [`ris1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ris1Spec;
 impl crate::RegisterSpec for Ris1Spec {
     type Ux = u32;
@@ -174,6 +174,4 @@ impl crate::RegisterSpec for Ris1Spec {
 #[doc = "`read()` method returns [`ris1::R`](R) reader structure"]
 impl crate::Readable for Ris1Spec {}
 #[doc = "`reset()` method sets RIS1 to value 0"]
-impl crate::Resettable for Ris1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ris1Spec {}

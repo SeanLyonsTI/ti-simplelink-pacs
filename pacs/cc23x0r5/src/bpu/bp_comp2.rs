@@ -165,24 +165,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Compare enable for Breakpoint Comparator Register 2. The ENABLE bit of BP_CTRL must also be set to enable comparisons. DBGRESETn clears the ENABLE bit."]
     #[inline(always)]
-    #[must_use]
-    pub fn enable(&mut self) -> EnableW<BpComp2Spec> {
+    pub fn enable(&mut self) -> EnableW<'_, BpComp2Spec> {
         EnableW::new(self, 0)
     }
     #[doc = "Bits 2:28 - Comparison address, UNKNOWN on reset."]
     #[inline(always)]
-    #[must_use]
-    pub fn comp(&mut self) -> CompW<BpComp2Spec> {
+    pub fn comp(&mut self) -> CompW<'_, BpComp2Spec> {
         CompW::new(self, 2)
     }
     #[doc = "Bits 30:31 - This selects what happens when the COMP address is matched"]
     #[inline(always)]
-    #[must_use]
-    pub fn bp_match(&mut self) -> BpMatchW<BpComp2Spec> {
+    pub fn bp_match(&mut self) -> BpMatchW<'_, BpComp2Spec> {
         BpMatchW::new(self, 30)
     }
 }
-#[doc = "Breakpoint Comparator Register 2 Use the Breakpoint Comparator Registers to store the values to compare with the PC address.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bp_comp2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bp_comp2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Breakpoint Comparator Register 2 Use the Breakpoint Comparator Registers to store the values to compare with the PC address.\n\nYou can [`read`](crate::Reg::read) this register and get [`bp_comp2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`bp_comp2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BpComp2Spec;
 impl crate::RegisterSpec for BpComp2Spec {
     type Ux = u32;
@@ -192,10 +189,6 @@ impl crate::Readable for BpComp2Spec {}
 #[doc = "`write(|w| ..)` method takes [`bp_comp2::W`](W) writer structure"]
 impl crate::Writable for BpComp2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets BP_COMP2 to value 0"]
-impl crate::Resettable for BpComp2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for BpComp2Spec {}

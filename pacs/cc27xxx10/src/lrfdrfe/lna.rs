@@ -608,66 +608,56 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<LnaSpec> {
+    pub fn en(&mut self) -> EnW<'_, LnaSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ib(&mut self) -> IbW<LnaSpec> {
+    pub fn ib(&mut self) -> IbW<'_, LnaSpec> {
         IbW::new(self, 1)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mixcap(&mut self) -> MixcapW<LnaSpec> {
+    pub fn mixcap(&mut self) -> MixcapW<'_, LnaSpec> {
         MixcapW::new(self, 3)
     }
     #[doc = "Bits 4:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trim(&mut self) -> TrimW<LnaSpec> {
+    pub fn trim(&mut self) -> TrimW<'_, LnaSpec> {
         TrimW::new(self, 4)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldoatst(&mut self) -> LdoatstW<LnaSpec> {
+    pub fn ldoatst(&mut self) -> LdoatstW<'_, LnaSpec> {
         LdoatstW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldoitst(&mut self) -> LdoitstW<LnaSpec> {
+    pub fn ldoitst(&mut self) -> LdoitstW<'_, LnaSpec> {
         LdoitstW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mixatst(&mut self) -> MixatstW<LnaSpec> {
+    pub fn mixatst(&mut self) -> MixatstW<'_, LnaSpec> {
         MixatstW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa20dbmatst(&mut self) -> Pa20dbmatstW<LnaSpec> {
+    pub fn pa20dbmatst(&mut self) -> Pa20dbmatstW<'_, LnaSpec> {
         Pa20dbmatstW::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pa20dbmatstsel(&mut self) -> Pa20dbmatstselW<LnaSpec> {
+    pub fn pa20dbmatstsel(&mut self) -> Pa20dbmatstselW<'_, LnaSpec> {
         Pa20dbmatstselW::new(self, 12)
     }
     #[doc = "Bits 13:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<LnaSpec> {
+    pub fn spare(&mut self) -> SpareW<'_, LnaSpec> {
         SpareW::new(self, 13)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lna::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lna::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`lna::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lna::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LnaSpec;
 impl crate::RegisterSpec for LnaSpec {
     type Ux = u32;
@@ -677,10 +667,6 @@ impl crate::Readable for LnaSpec {}
 #[doc = "`write(|w| ..)` method takes [`lna::W`](W) writer structure"]
 impl crate::Writable for LnaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LNA to value 0"]
-impl crate::Resettable for LnaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LnaSpec {}

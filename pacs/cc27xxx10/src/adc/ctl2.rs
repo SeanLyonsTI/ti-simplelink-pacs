@@ -441,42 +441,36 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Data read-back format. Data is always stored in binary unsigned format."]
     #[inline(always)]
-    #[must_use]
-    pub fn df(&mut self) -> DfW<Ctl2Spec> {
+    pub fn df(&mut self) -> DfW<'_, Ctl2Spec> {
         DfW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Resolution. These bits define the resolutoin of ADC conversion result. Note : A value of 3 defaults to 12-bits resolution."]
     #[inline(always)]
-    #[must_use]
-    pub fn res(&mut self) -> ResW<Ctl2Spec> {
+    pub fn res(&mut self) -> ResW<'_, Ctl2Spec> {
         ResW::new(self, 1)
     }
     #[doc = "Bit 8 - Enable DMA trigger for data transfer. Note: DMAEN bit is cleared by hardware based on DMA done signal at the end of data transfer. Software has to re-enable DMAEN bit for ADC to generate DMA triggers."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmaen(&mut self) -> DmaenW<Ctl2Spec> {
+    pub fn dmaen(&mut self) -> DmaenW<'_, Ctl2Spec> {
         DmaenW::new(self, 8)
     }
     #[doc = "Bit 10 - Enable FIFO based operation"]
     #[inline(always)]
-    #[must_use]
-    pub fn fifoen(&mut self) -> FifoenW<Ctl2Spec> {
+    pub fn fifoen(&mut self) -> FifoenW<'_, Ctl2Spec> {
         FifoenW::new(self, 10)
     }
     #[doc = "Bits 16:20 - Sequencer start address. These bits select which MEMCTLx is used for single conversion or as first MEMCTL for sequence mode. The value of STARTADD is 0x00 to 0x17, corresponding to MEMRES0 to MEMRES23."]
     #[inline(always)]
-    #[must_use]
-    pub fn startadd(&mut self) -> StartaddW<Ctl2Spec> {
+    pub fn startadd(&mut self) -> StartaddW<'_, Ctl2Spec> {
         StartaddW::new(self, 16)
     }
     #[doc = "Bits 24:28 - Sequence end address. These bits select which MEMCTLx is the last one for the sequence mode. The value of ENDADD is 0x00 to 0x03 corresponding to MEMRES0 to MEMRES3."]
     #[inline(always)]
-    #[must_use]
-    pub fn endadd(&mut self) -> EndaddW<Ctl2Spec> {
+    pub fn endadd(&mut self) -> EndaddW<'_, Ctl2Spec> {
         EndaddW::new(self, 24)
     }
 }
-#[doc = "Control Register 2\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control Register 2\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ctl2Spec;
 impl crate::RegisterSpec for Ctl2Spec {
     type Ux = u32;
@@ -486,10 +480,6 @@ impl crate::Readable for Ctl2Spec {}
 #[doc = "`write(|w| ..)` method takes [`ctl2::W`](W) writer structure"]
 impl crate::Writable for Ctl2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL2 to value 0"]
-impl crate::Resettable for Ctl2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ctl2Spec {}

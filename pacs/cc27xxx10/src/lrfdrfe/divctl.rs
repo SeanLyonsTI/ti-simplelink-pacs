@@ -935,102 +935,86 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<DivctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, DivctlSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare1(&mut self) -> Spare1W<DivctlSpec> {
+    pub fn spare1(&mut self) -> Spare1W<'_, DivctlSpec> {
         Spare1W::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxph0div(&mut self) -> Rxph0divW<DivctlSpec> {
+    pub fn rxph0div(&mut self) -> Rxph0divW<'_, DivctlSpec> {
         Rxph0divW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxph90div(&mut self) -> Rxph90divW<DivctlSpec> {
+    pub fn rxph90div(&mut self) -> Rxph90divW<'_, DivctlSpec> {
         Rxph90divW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph0div(&mut self) -> Txph0divW<DivctlSpec> {
+    pub fn txph0div(&mut self) -> Txph0divW<'_, DivctlSpec> {
         Txph0divW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph180div(&mut self) -> Txph180divW<DivctlSpec> {
+    pub fn txph180div(&mut self) -> Txph180divW<'_, DivctlSpec> {
         Txph180divW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph020dbmdiv(&mut self) -> Txph020dbmdivW<DivctlSpec> {
+    pub fn txph020dbmdiv(&mut self) -> Txph020dbmdivW<'_, DivctlSpec> {
         Txph020dbmdivW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph18020dbmdiv(&mut self) -> Txph18020dbmdivW<DivctlSpec> {
+    pub fn txph18020dbmdiv(&mut self) -> Txph18020dbmdivW<'_, DivctlSpec> {
         Txph18020dbmdivW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ensynth(&mut self) -> EnsynthW<DivctlSpec> {
+    pub fn ensynth(&mut self) -> EnsynthW<'_, DivctlSpec> {
         EnsynthW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcdiv(&mut self) -> AdcdivW<DivctlSpec> {
+    pub fn adcdiv(&mut self) -> AdcdivW<'_, DivctlSpec> {
         AdcdivW::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s1g20dbmmux(&mut self) -> S1g20dbmmuxW<DivctlSpec> {
+    pub fn s1g20dbmmux(&mut self) -> S1g20dbmmuxW<'_, DivctlSpec> {
         S1g20dbmmuxW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare11(&mut self) -> Spare11W<DivctlSpec> {
+    pub fn spare11(&mut self) -> Spare11W<'_, DivctlSpec> {
         Spare11W::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph90(&mut self) -> Div2ph90W<DivctlSpec> {
+    pub fn div2ph90(&mut self) -> Div2ph90W<'_, DivctlSpec> {
         Div2ph90W::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph270(&mut self) -> Div2ph270W<DivctlSpec> {
+    pub fn div2ph270(&mut self) -> Div2ph270W<'_, DivctlSpec> {
         Div2ph270W::new(self, 13)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph0(&mut self) -> Div2ph0W<DivctlSpec> {
+    pub fn div2ph0(&mut self) -> Div2ph0W<'_, DivctlSpec> {
         Div2ph0W::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph180(&mut self) -> Div2ph180W<DivctlSpec> {
+    pub fn div2ph180(&mut self) -> Div2ph180W<'_, DivctlSpec> {
         Div2ph180W::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`divctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`divctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`divctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`divctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DivctlSpec;
 impl crate::RegisterSpec for DivctlSpec {
     type Ux = u32;
@@ -1040,10 +1024,6 @@ impl crate::Readable for DivctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`divctl::W`](W) writer structure"]
 impl crate::Writable for DivctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DIVCTL to value 0"]
-impl crate::Resettable for DivctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DivctlSpec {}

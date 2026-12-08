@@ -529,60 +529,51 @@ impl R {
 impl W {
     #[doc = "Bit 0 - RXFIFO overflow event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxovf(&mut self) -> RxovfW<ImaskSpec> {
+    pub fn rxovf(&mut self) -> RxovfW<'_, ImaskSpec> {
         RxovfW::new(self, 0)
     }
     #[doc = "Bit 1 - Parity error event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn per(&mut self) -> PerW<ImaskSpec> {
+    pub fn per(&mut self) -> PerW<'_, ImaskSpec> {
         PerW::new(self, 1)
     }
     #[doc = "Bit 2 - SPI Receive Time-Out event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn rtout(&mut self) -> RtoutW<ImaskSpec> {
+    pub fn rtout(&mut self) -> RtoutW<'_, ImaskSpec> {
         RtoutW::new(self, 2)
     }
     #[doc = "Bit 3 - Receive FIFO event."]
     #[inline(always)]
-    #[must_use]
-    pub fn rx(&mut self) -> RxW<ImaskSpec> {
+    pub fn rx(&mut self) -> RxW<'_, ImaskSpec> {
         RxW::new(self, 3)
     }
     #[doc = "Bit 4 - Transmit FIFO event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn tx(&mut self) -> TxW<ImaskSpec> {
+    pub fn tx(&mut self) -> TxW<'_, ImaskSpec> {
         TxW::new(self, 4)
     }
     #[doc = "Bit 5 - Transmit FIFO Empty event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn txempty(&mut self) -> TxemptyW<ImaskSpec> {
+    pub fn txempty(&mut self) -> TxemptyW<'_, ImaskSpec> {
         TxemptyW::new(self, 5)
     }
     #[doc = "Bit 6 - SPI Idle event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn idle(&mut self) -> IdleW<ImaskSpec> {
+    pub fn idle(&mut self) -> IdleW<'_, ImaskSpec> {
         IdleW::new(self, 6)
     }
     #[doc = "Bit 7 - DMA Done RX event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmarx(&mut self) -> DmarxW<ImaskSpec> {
+    pub fn dmarx(&mut self) -> DmarxW<'_, ImaskSpec> {
         DmarxW::new(self, 7)
     }
     #[doc = "Bit 8 - DMA Done TX event mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmatx(&mut self) -> DmatxW<ImaskSpec> {
+    pub fn dmatx(&mut self) -> DmatxW<'_, ImaskSpec> {
         DmatxW::new(self, 8)
     }
 }
-#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`imask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImaskSpec;
 impl crate::RegisterSpec for ImaskSpec {
     type Ux = u32;
@@ -592,10 +583,6 @@ impl crate::Readable for ImaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`imask::W`](W) writer structure"]
 impl crate::Writable for ImaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK to value 0"]
-impl crate::Resettable for ImaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImaskSpec {}

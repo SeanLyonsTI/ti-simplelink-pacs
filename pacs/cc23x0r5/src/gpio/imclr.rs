@@ -809,162 +809,136 @@ where
 impl W {
     #[doc = "Bit 0 - Clears DIO0 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<ImclrSpec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, ImclrSpec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 1 - Clears DIO1 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<ImclrSpec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, ImclrSpec> {
         Dio1W::new(self, 1)
     }
     #[doc = "Bit 2 - Clears DIO2 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<ImclrSpec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, ImclrSpec> {
         Dio2W::new(self, 2)
     }
     #[doc = "Bit 3 - Clears DIO3 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<ImclrSpec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, ImclrSpec> {
         Dio3W::new(self, 3)
     }
     #[doc = "Bit 4 - Clears DIO4 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<ImclrSpec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, ImclrSpec> {
         Dio4W::new(self, 4)
     }
     #[doc = "Bit 5 - Clears DIO5 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<ImclrSpec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, ImclrSpec> {
         Dio5W::new(self, 5)
     }
     #[doc = "Bit 6 - Clears DIO6 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<ImclrSpec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, ImclrSpec> {
         Dio6W::new(self, 6)
     }
     #[doc = "Bit 7 - Clears DIO7 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<ImclrSpec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, ImclrSpec> {
         Dio7W::new(self, 7)
     }
     #[doc = "Bit 8 - Clears DIO8 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio8(&mut self) -> Dio8W<ImclrSpec> {
+    pub fn dio8(&mut self) -> Dio8W<'_, ImclrSpec> {
         Dio8W::new(self, 8)
     }
     #[doc = "Bit 9 - Clears DIO9 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio9(&mut self) -> Dio9W<ImclrSpec> {
+    pub fn dio9(&mut self) -> Dio9W<'_, ImclrSpec> {
         Dio9W::new(self, 9)
     }
     #[doc = "Bit 10 - Clears DIO10 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio10(&mut self) -> Dio10W<ImclrSpec> {
+    pub fn dio10(&mut self) -> Dio10W<'_, ImclrSpec> {
         Dio10W::new(self, 10)
     }
     #[doc = "Bit 11 - Clears DIO11 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio11(&mut self) -> Dio11W<ImclrSpec> {
+    pub fn dio11(&mut self) -> Dio11W<'_, ImclrSpec> {
         Dio11W::new(self, 11)
     }
     #[doc = "Bit 12 - Clears DIO12 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<ImclrSpec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, ImclrSpec> {
         Dio12W::new(self, 12)
     }
     #[doc = "Bit 13 - Clears DIO13 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<ImclrSpec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, ImclrSpec> {
         Dio13W::new(self, 13)
     }
     #[doc = "Bit 14 - Clears DIO14 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<ImclrSpec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, ImclrSpec> {
         Dio14W::new(self, 14)
     }
     #[doc = "Bit 15 - Clears DIO15 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<ImclrSpec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, ImclrSpec> {
         Dio15W::new(self, 15)
     }
     #[doc = "Bit 16 - Clears DIO16 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<ImclrSpec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, ImclrSpec> {
         Dio16W::new(self, 16)
     }
     #[doc = "Bit 17 - Clears DIO17 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<ImclrSpec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, ImclrSpec> {
         Dio17W::new(self, 17)
     }
     #[doc = "Bit 18 - Clears DIO18 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<ImclrSpec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, ImclrSpec> {
         Dio18W::new(self, 18)
     }
     #[doc = "Bit 19 - Clears DIO19 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<ImclrSpec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, ImclrSpec> {
         Dio19W::new(self, 19)
     }
     #[doc = "Bit 20 - Clears DIO20 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio20(&mut self) -> Dio20W<ImclrSpec> {
+    pub fn dio20(&mut self) -> Dio20W<'_, ImclrSpec> {
         Dio20W::new(self, 20)
     }
     #[doc = "Bit 21 - Clears DIO21 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio21(&mut self) -> Dio21W<ImclrSpec> {
+    pub fn dio21(&mut self) -> Dio21W<'_, ImclrSpec> {
         Dio21W::new(self, 21)
     }
     #[doc = "Bit 22 - Clears DIO22 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio22(&mut self) -> Dio22W<ImclrSpec> {
+    pub fn dio22(&mut self) -> Dio22W<'_, ImclrSpec> {
         Dio22W::new(self, 22)
     }
     #[doc = "Bit 23 - Clears DIO23 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio23(&mut self) -> Dio23W<ImclrSpec> {
+    pub fn dio23(&mut self) -> Dio23W<'_, ImclrSpec> {
         Dio23W::new(self, 23)
     }
     #[doc = "Bit 24 - Clears DIO24 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<ImclrSpec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, ImclrSpec> {
         Dio24W::new(self, 24)
     }
     #[doc = "Bit 25 - Clears DIO25 in IMASK"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<ImclrSpec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, ImclrSpec> {
         Dio25W::new(self, 25)
     }
 }
-#[doc = "Clear interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clear interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImclrSpec;
 impl crate::RegisterSpec for ImclrSpec {
     type Ux = u32;
@@ -972,10 +946,6 @@ impl crate::RegisterSpec for ImclrSpec {
 #[doc = "`write(|w| ..)` method takes [`imclr::W`](W) writer structure"]
 impl crate::Writable for ImclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMCLR to value 0"]
-impl crate::Resettable for ImclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImclrSpec {}

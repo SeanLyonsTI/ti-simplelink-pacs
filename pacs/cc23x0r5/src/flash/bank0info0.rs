@@ -49,7 +49,7 @@ impl R {
         MainsizeR::new((self.bits & 0x0fff) as u16)
     }
 }
-#[doc = "Bank Info 0 Register for bank 0. Read only register detailing information about Main region size in the bank.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bank0info0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Bank Info 0 Register for bank 0. Read only register detailing information about Main region size in the bank.\n\nYou can [`read`](crate::Reg::read) this register and get [`bank0info0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Bank0info0Spec;
 impl crate::RegisterSpec for Bank0info0Spec {
     type Ux = u32;

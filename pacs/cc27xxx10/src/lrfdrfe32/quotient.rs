@@ -49,7 +49,7 @@ impl R {
         ValR::new(self.bits)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`quotient::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`quotient::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct QuotientSpec;
 impl crate::RegisterSpec for QuotientSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for QuotientSpec {
 #[doc = "`read()` method returns [`quotient::R`](R) reader structure"]
 impl crate::Readable for QuotientSpec {}
 #[doc = "`reset()` method sets QUOTIENT to value 0"]
-impl crate::Resettable for QuotientSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for QuotientSpec {}

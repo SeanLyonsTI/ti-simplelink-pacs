@@ -127,30 +127,26 @@ where
 impl W {
     #[doc = "Bit 2 - Clear interrupt flag for the MEMRESx result register being higher than the WCHIGHx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn highifg(&mut self) -> HighifgW<Iclr1Spec> {
+    pub fn highifg(&mut self) -> HighifgW<'_, Iclr1Spec> {
         HighifgW::new(self, 2)
     }
     #[doc = "Bit 3 - Clear interrupt flag for the MEMRESx result register being below than the WCLOWx threshold of the window comparator."]
     #[inline(always)]
-    #[must_use]
-    pub fn lowifg(&mut self) -> LowifgW<Iclr1Spec> {
+    pub fn lowifg(&mut self) -> LowifgW<'_, Iclr1Spec> {
         LowifgW::new(self, 3)
     }
     #[doc = "Bit 4 - Clear INIFG in MIS1 register."]
     #[inline(always)]
-    #[must_use]
-    pub fn inifg(&mut self) -> InifgW<Iclr1Spec> {
+    pub fn inifg(&mut self) -> InifgW<'_, Iclr1Spec> {
         InifgW::new(self, 4)
     }
     #[doc = "Bit 8 - Clear interrupt status for MEMRES0."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg0(&mut self) -> Memresifg0W<Iclr1Spec> {
+    pub fn memresifg0(&mut self) -> Memresifg0W<'_, Iclr1Spec> {
         Memresifg0W::new(self, 8)
     }
 }
-#[doc = "Interrupt clear register. This register allows software to clear interrupts. Writing a 1 to a bit in this register will clear the event and the corresponding RIS bit also gets cleared. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets cleared.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt clear register. This register allows software to clear interrupts. Writing a 1 to a bit in this register will clear the event and the corresponding RIS bit also gets cleared. If the corresponding IMASK bit is set, then the corresponding MIS register bit also gets cleared.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iclr1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Iclr1Spec;
 impl crate::RegisterSpec for Iclr1Spec {
     type Ux = u32;
@@ -158,10 +154,6 @@ impl crate::RegisterSpec for Iclr1Spec {
 #[doc = "`write(|w| ..)` method takes [`iclr1::W`](W) writer structure"]
 impl crate::Writable for Iclr1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ICLR1 to value 0"]
-impl crate::Resettable for Iclr1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Iclr1Spec {}

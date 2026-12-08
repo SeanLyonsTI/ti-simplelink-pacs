@@ -9,7 +9,7 @@ impl R {
         ValR::new((self.bits & 0x03ff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`maxminindex::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`maxminindex::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MaxminindexSpec;
 impl crate::RegisterSpec for MaxminindexSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for MaxminindexSpec {
 #[doc = "`read()` method returns [`maxminindex::R`](R) reader structure"]
 impl crate::Readable for MaxminindexSpec {}
 #[doc = "`reset()` method sets MAXMININDEX to value 0"]
-impl crate::Resettable for MaxminindexSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MaxminindexSpec {}

@@ -163,7 +163,7 @@ impl R {
         HfoscsettledR::new(((self.bits >> 23) & 1) != 0)
     }
 }
-#[doc = "Raw interrupt flag register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Raw interrupt flag register\n\nYou can [`read`](crate::Reg::read) this register and get [`ris::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RisSpec;
 impl crate::RegisterSpec for RisSpec {
     type Ux = u32;
@@ -171,6 +171,4 @@ impl crate::RegisterSpec for RisSpec {
 #[doc = "`read()` method returns [`ris::R`](R) reader structure"]
 impl crate::Readable for RisSpec {}
 #[doc = "`reset()` method sets RIS to value 0"]
-impl crate::Resettable for RisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RisSpec {}

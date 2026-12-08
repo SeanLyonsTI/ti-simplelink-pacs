@@ -84,7 +84,7 @@ impl R {
         Ev1R::new(((self.bits >> 1) & 1) != 0)
     }
 }
-#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS to MIS when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`ris::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RisSpec;
 impl crate::RegisterSpec for RisSpec {
     type Ux = u32;
@@ -92,6 +92,4 @@ impl crate::RegisterSpec for RisSpec {
 #[doc = "`read()` method returns [`ris::R`](R) reader structure"]
 impl crate::Readable for RisSpec {}
 #[doc = "`reset()` method sets RIS to value 0"]
-impl crate::Resettable for RisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RisSpec {}

@@ -238,36 +238,31 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enable DTB output"]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<DtbctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, DtbctlSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bits 3:7 - Select clock to output on DTB\\[0\\]"]
     #[inline(always)]
-    #[must_use]
-    pub fn clksel(&mut self) -> ClkselW<DtbctlSpec> {
+    pub fn clksel(&mut self) -> ClkselW<'_, DtbctlSpec> {
         ClkselW::new(self, 3)
     }
     #[doc = "Bits 8:12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsel0(&mut self) -> Dsel0W<DtbctlSpec> {
+    pub fn dsel0(&mut self) -> Dsel0W<'_, DtbctlSpec> {
         Dsel0W::new(self, 8)
     }
     #[doc = "Bits 13:17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsel1(&mut self) -> Dsel1W<DtbctlSpec> {
+    pub fn dsel1(&mut self) -> Dsel1W<'_, DtbctlSpec> {
         Dsel1W::new(self, 13)
     }
     #[doc = "Bits 18:22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsel2(&mut self) -> Dsel2W<DtbctlSpec> {
+    pub fn dsel2(&mut self) -> Dsel2W<'_, DtbctlSpec> {
         Dsel2W::new(self, 18)
     }
 }
-#[doc = "Digital test bus mux control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtbctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Digital test bus mux control\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtbctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DtbctlSpec;
 impl crate::RegisterSpec for DtbctlSpec {
     type Ux = u32;
@@ -277,10 +272,6 @@ impl crate::Readable for DtbctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`dtbctl::W`](W) writer structure"]
 impl crate::Writable for DtbctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DTBCTL to value 0"]
-impl crate::Resettable for DtbctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DtbctlSpec {}

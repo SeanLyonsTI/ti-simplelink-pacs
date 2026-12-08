@@ -129,30 +129,26 @@ where
 impl W {
     #[doc = "Bit 0 - This field is to set the controller enable."]
     #[inline(always)]
-    #[must_use]
-    pub fn run(&mut self) -> RunW<CctlSpec> {
+    pub fn run(&mut self) -> RunW<'_, CctlSpec> {
         RunW::new(self, 0)
     }
     #[doc = "Bit 1 - This field is to set start or repeated start condition."]
     #[inline(always)]
-    #[must_use]
-    pub fn start(&mut self) -> StartW<CctlSpec> {
+    pub fn start(&mut self) -> StartW<'_, CctlSpec> {
         StartW::new(self, 1)
     }
     #[doc = "Bit 2 - This field is to set stop condition . Note: This bit-field determines if the cycle stops at the end of the data cycle or continues on to a repeated start condition."]
     #[inline(always)]
-    #[must_use]
-    pub fn stop(&mut self) -> StopW<CctlSpec> {
+    pub fn stop(&mut self) -> StopW<'_, CctlSpec> {
         StopW::new(self, 2)
     }
     #[doc = "Bit 3 - This field is to enable the data acknowledge. Note:This bit-field must be cleared when the I2C bus controller requires no further data to be transmitted from the target transmitter."]
     #[inline(always)]
-    #[must_use]
-    pub fn ack(&mut self) -> AckW<CctlSpec> {
+    pub fn ack(&mut self) -> AckW<'_, CctlSpec> {
         AckW::new(self, 3)
     }
 }
-#[doc = "Controller control This register functions as a controller control register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Controller control This register functions as a controller control register\n\nYou can [`read`](crate::Reg::read) this register and get [`cctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CctlSpec;
 impl crate::RegisterSpec for CctlSpec {
     type Ux = u32;
@@ -162,10 +158,6 @@ impl crate::Readable for CctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`cctl::W`](W) writer structure"]
 impl crate::Writable for CctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CCTL to value 0"]
-impl crate::Resettable for CctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CctlSpec {}

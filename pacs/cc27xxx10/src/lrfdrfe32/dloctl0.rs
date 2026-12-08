@@ -427,48 +427,41 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rstn(&mut self) -> RstnW<Dloctl0Spec> {
+    pub fn rstn(&mut self) -> RstnW<'_, Dloctl0Spec> {
         RstnW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loopmode(&mut self) -> LoopmodeW<Dloctl0Spec> {
+    pub fn loopmode(&mut self) -> LoopmodeW<'_, Dloctl0Spec> {
         LoopmodeW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ph2(&mut self) -> Ph2W<Dloctl0Spec> {
+    pub fn ph2(&mut self) -> Ph2W<'_, Dloctl0Spec> {
         Ph2W::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ph3(&mut self) -> Ph3W<Dloctl0Spec> {
+    pub fn ph3(&mut self) -> Ph3W<'_, Dloctl0Spec> {
         Ph3W::new(self, 3)
     }
     #[doc = "Bits 4:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loopupd(&mut self) -> LoopupdW<Dloctl0Spec> {
+    pub fn loopupd(&mut self) -> LoopupdW<'_, Dloctl0Spec> {
         LoopupdW::new(self, 4)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dtstxtal(&mut self) -> DtstxtalW<Dloctl0Spec> {
+    pub fn dtstxtal(&mut self) -> DtstxtalW<'_, Dloctl0Spec> {
         DtstxtalW::new(self, 7)
     }
     #[doc = "Bits 8:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcstop(&mut self) -> TdcstopW<Dloctl0Spec> {
+    pub fn tdcstop(&mut self) -> TdcstopW<'_, Dloctl0Spec> {
         TdcstopW::new(self, 8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dloctl0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dloctl0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`dloctl0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dloctl0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dloctl0Spec;
 impl crate::RegisterSpec for Dloctl0Spec {
     type Ux = u32;
@@ -478,10 +471,6 @@ impl crate::Readable for Dloctl0Spec {}
 #[doc = "`write(|w| ..)` method takes [`dloctl0::W`](W) writer structure"]
 impl crate::Writable for Dloctl0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DLOCTL0 to value 0"]
-impl crate::Resettable for Dloctl0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dloctl0Spec {}

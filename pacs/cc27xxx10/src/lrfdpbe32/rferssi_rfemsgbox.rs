@@ -96,7 +96,7 @@ impl R {
         RferssiValR::new(((self.bits >> 16) & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rferssi_rfemsgbox::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rferssi_rfemsgbox::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RferssiRfemsgboxSpec;
 impl crate::RegisterSpec for RferssiRfemsgboxSpec {
     type Ux = u32;
@@ -104,6 +104,4 @@ impl crate::RegisterSpec for RferssiRfemsgboxSpec {
 #[doc = "`read()` method returns [`rferssi_rfemsgbox::R`](R) reader structure"]
 impl crate::Readable for RferssiRfemsgboxSpec {}
 #[doc = "`reset()` method sets RFERSSI_RFEMSGBOX to value 0"]
-impl crate::Resettable for RferssiRfemsgboxSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RferssiRfemsgboxSpec {}

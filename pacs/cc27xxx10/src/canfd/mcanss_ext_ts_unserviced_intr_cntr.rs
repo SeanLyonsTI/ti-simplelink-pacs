@@ -9,7 +9,7 @@ impl R {
         ExtTsIntrCntrR::new((self.bits & 0x1f) as u8)
     }
 }
-#[doc = "MCAN Subsystem External Timestamp Unserviced Interrupts Counter\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_ext_ts_unserviced_intr_cntr::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Subsystem External Timestamp Unserviced Interrupts Counter\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_ext_ts_unserviced_intr_cntr::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssExtTsUnservicedIntrCntrSpec;
 impl crate::RegisterSpec for McanssExtTsUnservicedIntrCntrSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for McanssExtTsUnservicedIntrCntrSpec {
 #[doc = "`read()` method returns [`mcanss_ext_ts_unserviced_intr_cntr::R`](R) reader structure"]
 impl crate::Readable for McanssExtTsUnservicedIntrCntrSpec {}
 #[doc = "`reset()` method sets MCANSS_EXT_TS_UNSERVICED_INTR_CNTR to value 0"]
-impl crate::Resettable for McanssExtTsUnservicedIntrCntrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanssExtTsUnservicedIntrCntrSpec {}

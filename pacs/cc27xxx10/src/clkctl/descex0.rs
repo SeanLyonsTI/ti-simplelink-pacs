@@ -617,7 +617,7 @@ impl R {
         Lgpt3R::new(((self.bits >> 30) & 1) != 0)
     }
 }
-#[doc = "Extended Description Register 0. This register shows SVT IP availability, HW features and memory size configuration.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Extended Description Register 0. This register shows SVT IP availability, HW features and memory size configuration.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Descex0Spec;
 impl crate::RegisterSpec for Descex0Spec {
     type Ux = u32;

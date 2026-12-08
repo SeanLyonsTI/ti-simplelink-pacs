@@ -1225,132 +1225,111 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2mtdciso(&mut self) -> Div2mtdcisoW<DivctlAnaisoctlSpec> {
+    pub fn div2mtdciso(&mut self) -> Div2mtdcisoW<'_, DivctlAnaisoctlSpec> {
         Div2mtdcisoW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mtdc2svtiso(&mut self) -> Mtdc2svtisoW<DivctlAnaisoctlSpec> {
+    pub fn mtdc2svtiso(&mut self) -> Mtdc2svtisoW<'_, DivctlAnaisoctlSpec> {
         Mtdc2svtisoW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ifadciso(&mut self) -> Div2ifadcisoW<DivctlAnaisoctlSpec> {
+    pub fn div2ifadciso(&mut self) -> Div2ifadcisoW<'_, DivctlAnaisoctlSpec> {
         Div2ifadcisoW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ifadc2svtiso(&mut self) -> Ifadc2svtisoW<DivctlAnaisoctlSpec> {
+    pub fn ifadc2svtiso(&mut self) -> Ifadc2svtisoW<'_, DivctlAnaisoctlSpec> {
         Ifadc2svtisoW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcdigrstn(&mut self) -> AdcdigrstnW<DivctlAnaisoctlSpec> {
+    pub fn adcdigrstn(&mut self) -> AdcdigrstnW<'_, DivctlAnaisoctlSpec> {
         AdcdigrstnW::new(self, 4)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<DivctlAnaisoctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, DivctlAnaisoctlSpec> {
         EnW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare1(&mut self) -> Spare1W<DivctlAnaisoctlSpec> {
+    pub fn spare1(&mut self) -> Spare1W<'_, DivctlAnaisoctlSpec> {
         Spare1W::new(self, 17)
     }
     #[doc = "Bit 18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxph0div(&mut self) -> Rxph0divW<DivctlAnaisoctlSpec> {
+    pub fn rxph0div(&mut self) -> Rxph0divW<'_, DivctlAnaisoctlSpec> {
         Rxph0divW::new(self, 18)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxph90div(&mut self) -> Rxph90divW<DivctlAnaisoctlSpec> {
+    pub fn rxph90div(&mut self) -> Rxph90divW<'_, DivctlAnaisoctlSpec> {
         Rxph90divW::new(self, 19)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph0div(&mut self) -> Txph0divW<DivctlAnaisoctlSpec> {
+    pub fn txph0div(&mut self) -> Txph0divW<'_, DivctlAnaisoctlSpec> {
         Txph0divW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph180div(&mut self) -> Txph180divW<DivctlAnaisoctlSpec> {
+    pub fn txph180div(&mut self) -> Txph180divW<'_, DivctlAnaisoctlSpec> {
         Txph180divW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph020dbmdiv(&mut self) -> Txph020dbmdivW<DivctlAnaisoctlSpec> {
+    pub fn txph020dbmdiv(&mut self) -> Txph020dbmdivW<'_, DivctlAnaisoctlSpec> {
         Txph020dbmdivW::new(self, 22)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txph18020dbmdiv(&mut self) -> Txph18020dbmdivW<DivctlAnaisoctlSpec> {
+    pub fn txph18020dbmdiv(&mut self) -> Txph18020dbmdivW<'_, DivctlAnaisoctlSpec> {
         Txph18020dbmdivW::new(self, 23)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ensynth(&mut self) -> EnsynthW<DivctlAnaisoctlSpec> {
+    pub fn ensynth(&mut self) -> EnsynthW<'_, DivctlAnaisoctlSpec> {
         EnsynthW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn adcdiv(&mut self) -> AdcdivW<DivctlAnaisoctlSpec> {
+    pub fn adcdiv(&mut self) -> AdcdivW<'_, DivctlAnaisoctlSpec> {
         AdcdivW::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s1g20dbmmux(&mut self) -> S1g20dbmmuxW<DivctlAnaisoctlSpec> {
+    pub fn s1g20dbmmux(&mut self) -> S1g20dbmmuxW<'_, DivctlAnaisoctlSpec> {
         S1g20dbmmuxW::new(self, 26)
     }
     #[doc = "Bit 27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare11(&mut self) -> Spare11W<DivctlAnaisoctlSpec> {
+    pub fn spare11(&mut self) -> Spare11W<'_, DivctlAnaisoctlSpec> {
         Spare11W::new(self, 27)
     }
     #[doc = "Bit 28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph90(&mut self) -> Div2ph90W<DivctlAnaisoctlSpec> {
+    pub fn div2ph90(&mut self) -> Div2ph90W<'_, DivctlAnaisoctlSpec> {
         Div2ph90W::new(self, 28)
     }
     #[doc = "Bit 29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph270(&mut self) -> Div2ph270W<DivctlAnaisoctlSpec> {
+    pub fn div2ph270(&mut self) -> Div2ph270W<'_, DivctlAnaisoctlSpec> {
         Div2ph270W::new(self, 29)
     }
     #[doc = "Bit 30 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph0(&mut self) -> Div2ph0W<DivctlAnaisoctlSpec> {
+    pub fn div2ph0(&mut self) -> Div2ph0W<'_, DivctlAnaisoctlSpec> {
         Div2ph0W::new(self, 30)
     }
     #[doc = "Bit 31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn div2ph180(&mut self) -> Div2ph180W<DivctlAnaisoctlSpec> {
+    pub fn div2ph180(&mut self) -> Div2ph180W<'_, DivctlAnaisoctlSpec> {
         Div2ph180W::new(self, 31)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`divctl_anaisoctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`divctl_anaisoctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`divctl_anaisoctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`divctl_anaisoctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DivctlAnaisoctlSpec;
 impl crate::RegisterSpec for DivctlAnaisoctlSpec {
     type Ux = u32;
@@ -1360,8 +1339,6 @@ impl crate::Readable for DivctlAnaisoctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`divctl_anaisoctl::W`](W) writer structure"]
 impl crate::Writable for DivctlAnaisoctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DIVCTL_ANAISOCTL to value 0x0f"]
 impl crate::Resettable for DivctlAnaisoctlSpec {

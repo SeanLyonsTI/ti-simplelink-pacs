@@ -9,7 +9,7 @@ impl R {
         LooperrR::new(self.bits & 0x3fff_ffff)
     }
 }
-#[doc = "AF tracking loop status information\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trackstataf1::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "AF tracking loop status information\n\nYou can [`read`](crate::Reg::read) this register and get [`trackstataf1::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Trackstataf1Spec;
 impl crate::RegisterSpec for Trackstataf1Spec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for Trackstataf1Spec {
 #[doc = "`read()` method returns [`trackstataf1::R`](R) reader structure"]
 impl crate::Readable for Trackstataf1Spec {}
 #[doc = "`reset()` method sets TRACKSTATAF1 to value 0"]
-impl crate::Resettable for Trackstataf1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Trackstataf1Spec {}

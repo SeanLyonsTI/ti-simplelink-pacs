@@ -661,60 +661,51 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ratio(&mut self) -> RatioW<DivSpec> {
+    pub fn ratio(&mut self) -> RatioW<'_, DivSpec> {
         RatioW::new(self, 0)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn out(&mut self) -> OutW<DivSpec> {
+    pub fn out(&mut self) -> OutW<'_, DivSpec> {
         OutW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bias(&mut self) -> BiasW<DivSpec> {
+    pub fn bias(&mut self) -> BiasW<'_, DivSpec> {
         BiasW::new(self, 4)
     }
     #[doc = "Bits 5:6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn bufgain(&mut self) -> BufgainW<DivSpec> {
+    pub fn bufgain(&mut self) -> BufgainW<'_, DivSpec> {
         BufgainW::new(self, 5)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s1gfrc(&mut self) -> S1gfrcW<DivSpec> {
+    pub fn s1gfrc(&mut self) -> S1gfrcW<'_, DivSpec> {
         S1gfrcW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn txbboost(&mut self) -> TxbboostW<DivSpec> {
+    pub fn txbboost(&mut self) -> TxbboostW<'_, DivSpec> {
         TxbboostW::new(self, 8)
     }
     #[doc = "Bits 9:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pmireftrim(&mut self) -> PmireftrimW<DivSpec> {
+    pub fn pmireftrim(&mut self) -> PmireftrimW<'_, DivSpec> {
         PmireftrimW::new(self, 9)
     }
     #[doc = "Bits 12:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn nmireftrim(&mut self) -> NmireftrimW<DivSpec> {
+    pub fn nmireftrim(&mut self) -> NmireftrimW<'_, DivSpec> {
         NmireftrimW::new(self, 12)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn pdet(&mut self) -> PdetW<DivSpec> {
+    pub fn pdet(&mut self) -> PdetW<'_, DivSpec> {
         PdetW::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`div::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`div::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`div::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`div::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DivSpec;
 impl crate::RegisterSpec for DivSpec {
     type Ux = u32;
@@ -724,10 +715,6 @@ impl crate::Readable for DivSpec {}
 #[doc = "`write(|w| ..)` method takes [`div::W`](W) writer structure"]
 impl crate::Writable for DivSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DIV to value 0"]
-impl crate::Resettable for DivSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DivSpec {}

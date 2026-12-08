@@ -123,18 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Halt LGPT when CPU is halted in debug."]
     #[inline(always)]
-    #[must_use]
-    pub fn halt(&mut self) -> HaltW<EmuSpec> {
+    pub fn halt(&mut self) -> HaltW<'_, EmuSpec> {
         HaltW::new(self, 0)
     }
     #[doc = "Bit 1 - Halt control. Configure when the counter shall stop upon CPU halt. This bitfield only applies if HALT = 1."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<EmuSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, EmuSpec> {
         CtlW::new(self, 1)
     }
 }
-#[doc = "Debug control This register can be used to freeze the timer when CPU halts when HALT is set to 1. When HALT is set to 0, or when the CPU releases debug halt, the filters and edge detection logic is flushed and the timer starts. For setting a predefined output value during a CPU debug halt, PARK, if the timer has this register, should be configured additionally. If this timer does not have the PARK register a predefined output value during CPU halt is not possible.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`emu::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`emu::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Debug control This register can be used to freeze the timer when CPU halts when HALT is set to 1. When HALT is set to 0, or when the CPU releases debug halt, the filters and edge detection logic is flushed and the timer starts. For setting a predefined output value during a CPU debug halt, PARK, if the timer has this register, should be configured additionally. If this timer does not have the PARK register a predefined output value during CPU halt is not possible.\n\nYou can [`read`](crate::Reg::read) this register and get [`emu::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`emu::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EmuSpec;
 impl crate::RegisterSpec for EmuSpec {
     type Ux = u32;
@@ -144,10 +142,6 @@ impl crate::Readable for EmuSpec {}
 #[doc = "`write(|w| ..)` method takes [`emu::W`](W) writer structure"]
 impl crate::Writable for EmuSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EMU to value 0"]
-impl crate::Resettable for EmuSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EmuSpec {}

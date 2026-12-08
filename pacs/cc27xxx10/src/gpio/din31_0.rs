@@ -1273,7 +1273,7 @@ impl R {
         Dio30R::new(((self.bits >> 30) & 1) != 0)
     }
 }
-#[doc = "Data input from DIO 31 to 0 pins.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`din31_0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Data input from DIO 31 to 0 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`din31_0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Din31_0Spec;
 impl crate::RegisterSpec for Din31_0Spec {
     type Ux = u32;
@@ -1281,6 +1281,4 @@ impl crate::RegisterSpec for Din31_0Spec {
 #[doc = "`read()` method returns [`din31_0::R`](R) reader structure"]
 impl crate::Readable for Din31_0Spec {}
 #[doc = "`reset()` method sets DIN31_0 to value 0"]
-impl crate::Resettable for Din31_0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Din31_0Spec {}

@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Transmit Data. When read, the last entry in the transmit FIFO, pointed to by the current FIFO write pointer is accessed. When written, the entry in the TX FIFO pointed to by the write pointer, is written to. Data values are read from the transmit FIFO by the transmit logic. It is loaded into the transmit serial shifter, then serially shifted out onto the output pin at the programmed bit rate. When a data size of less than 16 bits is selected, the user must right-justify data written to the transmit FIFO. The transmit logic ignores the unused bits."]
     #[inline(always)]
-    #[must_use]
-    pub fn data(&mut self) -> DataW<TxdataSpec> {
+    pub fn data(&mut self) -> DataW<'_, TxdataSpec> {
         DataW::new(self, 0)
     }
 }
-#[doc = "TXDATA Register. Writing a value in this register puts the data into the TX FIFO. Reading this register returns the last written value.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txdata::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`txdata::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "TXDATA Register. Writing a value in this register puts the data into the TX FIFO. Reading this register returns the last written value.\n\nYou can [`read`](crate::Reg::read) this register and get [`txdata::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txdata::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct TxdataSpec;
 impl crate::RegisterSpec for TxdataSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for TxdataSpec {}
 #[doc = "`write(|w| ..)` method takes [`txdata::W`](W) writer structure"]
 impl crate::Writable for TxdataSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TXDATA to value 0"]
-impl crate::Resettable for TxdataSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for TxdataSpec {}

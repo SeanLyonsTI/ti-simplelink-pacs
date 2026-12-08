@@ -34,24 +34,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enable Timeout Counter 0 Timeout Counter disabled 1 Timeout Counter enabled Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn etoc(&mut self) -> EtocW<McanToccSpec> {
+    pub fn etoc(&mut self) -> EtocW<'_, McanToccSpec> {
         EtocW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Timeout Select. When operating in Continuous mode, a write to TOCV presets the counter to the value configured by TOCC.TOP and continues down-counting. When the Timeout Counter is controlled by one of the FIFOs, an empty FIFO presets the counter to the value configured by TOCC.TOP. Down-counting is started when the first FIFO element is stored. 00 Continuous operation 01 Timeout controlled by Tx Event FIFO 10 Timeout controlled by Rx FIFO 0 11 Timeout controlled by Rx FIFO 1 Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn tos(&mut self) -> TosW<McanToccSpec> {
+    pub fn tos(&mut self) -> TosW<'_, McanToccSpec> {
         TosW::new(self, 1)
     }
     #[doc = "Bits 16:31 - Timeout Period. Start value of the Timeout Counter (down-counter). Configures the Timeout Period. Qualified Write is possible only with CCCR.CCE='1' and CCCR.INIT='1'."]
     #[inline(always)]
-    #[must_use]
-    pub fn top(&mut self) -> TopW<McanToccSpec> {
+    pub fn top(&mut self) -> TopW<'_, McanToccSpec> {
         TopW::new(self, 16)
     }
 }
-#[doc = "MCAN Timeout Counter Configuration\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_tocc::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcan_tocc::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Timeout Counter Configuration\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_tocc::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcan_tocc::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanToccSpec;
 impl crate::RegisterSpec for McanToccSpec {
     type Ux = u32;
@@ -61,8 +58,6 @@ impl crate::Readable for McanToccSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcan_tocc::W`](W) writer structure"]
 impl crate::Writable for McanToccSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCAN_TOCC to value 0xffff_0000"]
 impl crate::Resettable for McanToccSpec {

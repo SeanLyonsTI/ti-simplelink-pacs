@@ -123,18 +123,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - SRAM Parity Enable."]
     #[inline(always)]
-    #[must_use]
-    pub fn paren(&mut self) -> ParenW<CfgSpec> {
+    pub fn paren(&mut self) -> ParenW<'_, CfgSpec> {
         ParenW::new(self, 0)
     }
     #[doc = "Bit 8 - SRAM Parity Debug Enable."]
     #[inline(always)]
-    #[must_use]
-    pub fn pardbgen(&mut self) -> PardbgenW<CfgSpec> {
+    pub fn pardbgen(&mut self) -> PardbgenW<'_, CfgSpec> {
         PardbgenW::new(self, 8)
     }
 }
-#[doc = "Configuration Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration Register\n\nYou can [`read`](crate::Reg::read) this register and get [`cfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CfgSpec;
 impl crate::RegisterSpec for CfgSpec {
     type Ux = u32;
@@ -144,10 +142,6 @@ impl crate::Readable for CfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`cfg::W`](W) writer structure"]
 impl crate::Writable for CfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CFG to value 0"]
-impl crate::Resettable for CfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CfgSpec {}

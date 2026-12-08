@@ -22,6 +22,15 @@ fn try_main() -> Result<(), DynError> {
     }
 }
 
+/// Runs a command and fails if it exits with an error.
+fn run(command: &mut Command) -> Result<(), DynError> {
+    let status = command.status()?;
+    if !status.success() {
+        return Err(format!("{:?} failed: {}", command, status).into());
+    }
+    Ok(())
+}
+
 fn print_help() {
     eprintln!(
         "Tasks:
@@ -33,43 +42,20 @@ install-deps        Install the required dependencies for generating PACs and bu
 }
 
 fn install_deps() -> Result<(), DynError> {
-    // Create a from PAC name to target triple
-    let mut map = std::collections::HashMap::new();
-    map.insert("cc23x0r5", "thumbv6m-none-eabi");
-    map.insert("cc27xxx10", "thumbv8m.main-none-eabihf");
-
-    // Check that rustup is installed and on path
-    Command::new("rustup").args(["target", "list"]).output()?;
-    // Check that cargo is installed and on path
-    Command::new("cargo").args(["--version"]).output()?;
-
-    // Install necessary target triple
-    for (pac_name, target_triple) in map {
-        println!("Installing dependencies for {}", pac_name);
-        Command::new("rustup")
-            .args(["target", "add", target_triple])
-            .stdout(io::stdout())
-            .stderr(io::stdout())
-            .output()?;
-    }
-
-    Command::new("cargo")
-        .args(["install", "svd2rust@0.33.1", "--locked"])
+    run(Command::new("cargo")
+        .args(["install", "svd2rust@0.37.1", "--locked"])
         .stdout(io::stdout())
-        .stderr(io::stdout())
-        .output()?;
+        .stderr(io::stdout()))?;
 
-    Command::new("cargo")
-        .args(["install", "form@0.12.1", "--locked"])
+    run(Command::new("cargo")
+        .args(["install", "form@0.13.0", "--locked"])
         .stdout(io::stdout())
-        .stderr(io::stdout())
-        .output()?;
+        .stderr(io::stdout()))?;
 
-    Command::new("cargo")
-        .args(["install", "probe-rs-tools@0.28.0", "--locked"])
+    run(Command::new("cargo")
+        .args(["install", "probe-rs-tools@0.32.0", "--locked"])
         .stdout(io::stdout())
-        .stderr(io::stdout())
-        .output()?;
+        .stderr(io::stdout()))?;
 
     Ok(())
 }
@@ -103,7 +89,7 @@ fn generate_svds_and_pacs() -> Result<(), DynError> {
     // Run the python script to generate PACs from SVD files
     // Now using the refactored script that works directly with SVD files
     // The device input files (CCFG definitions) are in the input/devices directory
-    Command::new(python_executable)
+    run(Command::new(python_executable)
         .args([
             "tools/generate_pacs.py",
             "svds",          // SVD files directory
@@ -112,7 +98,6 @@ fn generate_svds_and_pacs() -> Result<(), DynError> {
             "pacs", // Output directory for PACs
         ])
         .stdout(io::stdout())
-        .stderr(io::stdout())
-        .output()?;
+        .stderr(io::stdout()))?;
     Ok(())
 }

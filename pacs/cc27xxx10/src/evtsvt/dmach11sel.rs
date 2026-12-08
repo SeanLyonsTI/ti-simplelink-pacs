@@ -887,18 +887,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:6 - Read/write selection value. Writing any other value than values defined by a ENUM may result in undefined behavior."]
     #[inline(always)]
-    #[must_use]
-    pub fn pubid(&mut self) -> PubidW<Dmach11selSpec> {
+    pub fn pubid(&mut self) -> PubidW<'_, Dmach11selSpec> {
         PubidW::new(self, 0)
     }
     #[doc = "Bit 16 - Edge detect disable. 0: Enabled. 1: Disabled"]
     #[inline(always)]
-    #[must_use]
-    pub fn edgdetdis(&mut self) -> EdgdetdisW<Dmach11selSpec> {
+    pub fn edgdetdis(&mut self) -> EdgdetdisW<'_, Dmach11selSpec> {
         EdgdetdisW::new(self, 16)
     }
 }
-#[doc = "Output Selection for DMA CH11\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmach11sel::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmach11sel::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Output Selection for DMA CH11\n\nYou can [`read`](crate::Reg::read) this register and get [`dmach11sel::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmach11sel::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dmach11selSpec;
 impl crate::RegisterSpec for Dmach11selSpec {
     type Ux = u32;
@@ -908,10 +906,6 @@ impl crate::Readable for Dmach11selSpec {}
 #[doc = "`write(|w| ..)` method takes [`dmach11sel::W`](W) writer structure"]
 impl crate::Writable for Dmach11selSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DMACH11SEL to value 0"]
-impl crate::Resettable for Dmach11selSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dmach11selSpec {}

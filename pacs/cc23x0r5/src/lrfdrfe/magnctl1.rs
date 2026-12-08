@@ -286,24 +286,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn per(&mut self) -> PerW<Magnctl1Spec> {
+    pub fn per(&mut self) -> PerW<'_, Magnctl1Spec> {
         PerW::new(self, 0)
     }
     #[doc = "Bits 8:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn scl(&mut self) -> SclW<Magnctl1Spec> {
+    pub fn scl(&mut self) -> SclW<'_, Magnctl1Spec> {
         SclW::new(self, 8)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn permode(&mut self) -> PermodeW<Magnctl1Spec> {
+    pub fn permode(&mut self) -> PermodeW<'_, Magnctl1Spec> {
         PermodeW::new(self, 12)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`magnctl1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`magnctl1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`magnctl1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`magnctl1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Magnctl1Spec;
 impl crate::RegisterSpec for Magnctl1Spec {
     type Ux = u32;
@@ -313,10 +310,6 @@ impl crate::Readable for Magnctl1Spec {}
 #[doc = "`write(|w| ..)` method takes [`magnctl1::W`](W) writer structure"]
 impl crate::Writable for Magnctl1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MAGNCTL1 to value 0"]
-impl crate::Resettable for Magnctl1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Magnctl1Spec {}

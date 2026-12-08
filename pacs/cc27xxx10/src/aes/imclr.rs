@@ -127,30 +127,26 @@ where
 impl W {
     #[doc = "Bit 0 - Clear AES Done interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn aesdone(&mut self) -> AesdoneW<ImclrSpec> {
+    pub fn aesdone(&mut self) -> AesdoneW<'_, ImclrSpec> {
         AesdoneW::new(self, 0)
     }
     #[doc = "Bit 1 - Clear AES Start interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn aesstart(&mut self) -> AesstartW<ImclrSpec> {
+    pub fn aesstart(&mut self) -> AesstartW<'_, ImclrSpec> {
         AesstartW::new(self, 1)
     }
     #[doc = "Bit 2 - Clear DMA Channel A Done interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn chadone(&mut self) -> ChadoneW<ImclrSpec> {
+    pub fn chadone(&mut self) -> ChadoneW<'_, ImclrSpec> {
         ChadoneW::new(self, 2)
     }
     #[doc = "Bit 3 - Clear DMA Channel B Done interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn chbdone(&mut self) -> ChbdoneW<ImclrSpec> {
+    pub fn chbdone(&mut self) -> ChbdoneW<'_, ImclrSpec> {
         ChbdoneW::new(self, 3)
     }
 }
-#[doc = "Interrupt Mask Clear register\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Mask Clear register\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ImclrSpec;
 impl crate::RegisterSpec for ImclrSpec {
     type Ux = u32;
@@ -158,10 +154,6 @@ impl crate::RegisterSpec for ImclrSpec {
 #[doc = "`write(|w| ..)` method takes [`imclr::W`](W) writer structure"]
 impl crate::Writable for ImclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMCLR to value 0"]
-impl crate::Resettable for ImclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ImclrSpec {}

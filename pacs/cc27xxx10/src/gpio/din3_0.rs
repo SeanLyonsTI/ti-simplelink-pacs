@@ -166,8 +166,7 @@ impl R {
         Dio3R::new(((self.bits >> 24) & 1) != 0)
     }
 }
-#[doc = "Alias register for byte access to DIN31_0\\[3:0\\]
-bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`din3_0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias register for byte access to DIN31_0\\[3:0\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din3_0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Din3_0Spec;
 impl crate::RegisterSpec for Din3_0Spec {
     type Ux = u32;
@@ -175,6 +174,4 @@ impl crate::RegisterSpec for Din3_0Spec {
 #[doc = "`read()` method returns [`din3_0::R`](R) reader structure"]
 impl crate::Readable for Din3_0Spec {}
 #[doc = "`reset()` method sets DIN3_0 to value 0"]
-impl crate::Resettable for Din3_0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Din3_0Spec {}

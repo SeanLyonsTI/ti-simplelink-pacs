@@ -655,78 +655,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - SPI enable. NOTE: This bit field must be set to 1 using a separate write access, after the other bit fields have been configured."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<Ctl1Spec> {
+    pub fn en(&mut self) -> EnW<'_, Ctl1Spec> {
         EnW::new(self, 0)
     }
     #[doc = "Bit 1 - Loop back mode control"]
     #[inline(always)]
-    #[must_use]
-    pub fn lbm(&mut self) -> LbmW<Ctl1Spec> {
+    pub fn lbm(&mut self) -> LbmW<'_, Ctl1Spec> {
         LbmW::new(self, 1)
     }
     #[doc = "Bit 2 - Controller or peripheral mode select. This bit can be modified only when SPI is disabled, CTL1.EN=0."]
     #[inline(always)]
-    #[must_use]
-    pub fn ms(&mut self) -> MsW<Ctl1Spec> {
+    pub fn ms(&mut self) -> MsW<'_, Ctl1Spec> {
         MsW::new(self, 2)
     }
     #[doc = "Bit 3 - Peripheral data output disable. This bit is relevant only in the peripheral mode, MS=1. In multiple-peripheral systems, it is possible for a SPI controller to broadcast a message to all peripherals in the system while ensuring that only one peripheral drives data onto its serial output line. In such systems the POCI lines from multiple peripherals could be tied together. To operate in such systems, this bit field can be set if the SPI peripheral is not supposed to drive the POCI output."]
     #[inline(always)]
-    #[must_use]
-    pub fn pod(&mut self) -> PodW<Ctl1Spec> {
+    pub fn pod(&mut self) -> PodW<'_, Ctl1Spec> {
         PodW::new(self, 3)
     }
     #[doc = "Bit 4 - MSB first select. Controls the direction of receive and transmit shift register. MSB first configuration (MSB = 1) must be selected when CRC feature is used for SPI communication."]
     #[inline(always)]
-    #[must_use]
-    pub fn msb(&mut self) -> MsbW<Ctl1Spec> {
+    pub fn msb(&mut self) -> MsbW<'_, Ctl1Spec> {
         MsbW::new(self, 4)
     }
     #[doc = "Bit 5 - Parity enable. If enabled the last bit will be used as parity to evaluate the correct reception of the previous bits. In case of parity mismatch the parity error flag RIS.PER will be set. This feature is available only in SPI controller mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn pen(&mut self) -> PenW<Ctl1Spec> {
+    pub fn pen(&mut self) -> PenW<'_, Ctl1Spec> {
         PenW::new(self, 5)
     }
     #[doc = "Bit 6 - Even parity select."]
     #[inline(always)]
-    #[must_use]
-    pub fn pes(&mut self) -> PesW<Ctl1Spec> {
+    pub fn pes(&mut self) -> PesW<'_, Ctl1Spec> {
         PesW::new(self, 6)
     }
     #[doc = "Bit 7 - Parity bit select"]
     #[inline(always)]
-    #[must_use]
-    pub fn pbs(&mut self) -> PbsW<Ctl1Spec> {
+    pub fn pbs(&mut self) -> PbsW<'_, Ctl1Spec> {
         PbsW::new(self, 7)
     }
     #[doc = "Bit 11 - Command/Data mode enable. This feature is applicable only in controller mode and for 8-bit transfers (CTL0.DSS = 7). The chip select pin is used for command/data signaling in Motorola SPI frame format (3-wire) operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn cden(&mut self) -> CdenW<Ctl1Spec> {
+    pub fn cden(&mut self) -> CdenW<'_, Ctl1Spec> {
         CdenW::new(self, 11)
     }
     #[doc = "Bits 12:15 - Command Data Mode. This bit field value determines the behavior of C/D or CS signal when CDEN = 1. CS pin held low indicates command phase and CS pin held high indicates data phase. When CDMODE = 0x0, the CS pin is always held high during transfer indicating data phase only operation (manual mode). When CDMODE = 0xF, the CS pin is always held low during transfer indicating command phase only operation (manual mode). When CDMODE = 0x1 to 0xE, the CS pin is held low for the number of bytes indicated by CDMODE value for the command phase and held high for the remaining transfers in the data phase (automatic mode). When CDMODE is set to value 0x1 to 0xE, reading CDMODE during operation indicates the remaining bytes to be transferred in the command phase."]
     #[inline(always)]
-    #[must_use]
-    pub fn cdmode(&mut self) -> CdmodeW<Ctl1Spec> {
+    pub fn cdmode(&mut self) -> CdmodeW<'_, Ctl1Spec> {
         CdmodeW::new(self, 12)
     }
     #[doc = "Bits 16:23 - Counter to repeat last transfer (only in controller mode) 0: repeat last transfer is disabled. x: repeat the last transfer with the provided value. The transfer will be started with writing a data into the TX FIFO. Sending the data will be repeated REPTX number of times, so the data will be transferred x+1 times in total. It can be used to clean a transfer or to pull a certain amount of data by a peripheral."]
     #[inline(always)]
-    #[must_use]
-    pub fn reptx(&mut self) -> ReptxW<Ctl1Spec> {
+    pub fn reptx(&mut self) -> ReptxW<'_, Ctl1Spec> {
         ReptxW::new(self, 16)
     }
     #[doc = "Bits 24:29 - Receive Timeout (only for Peripheral mode) Defines the number of CLKSVT clock cycles after which the Receive Timeout flag RIS.RTOUT is set. A value of 0 disables this function."]
     #[inline(always)]
-    #[must_use]
-    pub fn rtout(&mut self) -> RtoutW<Ctl1Spec> {
+    pub fn rtout(&mut self) -> RtoutW<'_, Ctl1Spec> {
         RtoutW::new(self, 24)
     }
 }
-#[doc = "SPI control register 1\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "SPI control register 1\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ctl1Spec;
 impl crate::RegisterSpec for Ctl1Spec {
     type Ux = u32;
@@ -736,8 +724,6 @@ impl crate::Readable for Ctl1Spec {}
 #[doc = "`write(|w| ..)` method takes [`ctl1::W`](W) writer structure"]
 impl crate::Writable for Ctl1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL1 to value 0x04"]
 impl crate::Resettable for Ctl1Spec {

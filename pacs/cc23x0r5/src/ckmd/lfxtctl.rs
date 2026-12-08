@@ -246,54 +246,46 @@ impl R {
 impl W {
     #[doc = "Bit 0 - LFXT enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<LfxtctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, LfxtctlSpec> {
         EnW::new(self, 0)
     }
     #[doc = "Bit 1 - Amplitude regulation mode"]
     #[inline(always)]
-    #[must_use]
-    pub fn ampregmode(&mut self) -> AmpregmodeW<LfxtctlSpec> {
+    pub fn ampregmode(&mut self) -> AmpregmodeW<'_, LfxtctlSpec> {
         AmpregmodeW::new(self, 1)
     }
     #[doc = "Bit 2 - Control the buffer used. In normal operation, low-power buffer is used in all device modes. The high-performance buffer is only used for test purposes."]
     #[inline(always)]
-    #[must_use]
-    pub fn hpbufen(&mut self) -> HpbufenW<LfxtctlSpec> {
+    pub fn hpbufen(&mut self) -> HpbufenW<'_, LfxtctlSpec> {
         HpbufenW::new(self, 2)
     }
     #[doc = "Bits 4:5 - Regulation loop bias resistor value This value depends on the crystal and needs to be configured by Firmware."]
     #[inline(always)]
-    #[must_use]
-    pub fn regbias(&mut self) -> RegbiasW<LfxtctlSpec> {
+    pub fn regbias(&mut self) -> RegbiasW<'_, LfxtctlSpec> {
         RegbiasW::new(self, 4)
     }
     #[doc = "Bits 6:7 - Boost oscillator amplitude This value depends on the crystal and needs to be configured by Firmware."]
     #[inline(always)]
-    #[must_use]
-    pub fn biasboost(&mut self) -> BiasboostW<LfxtctlSpec> {
+    pub fn biasboost(&mut self) -> BiasboostW<'_, LfxtctlSpec> {
         BiasboostW::new(self, 6)
     }
     #[doc = "Bits 8:11 - Adjust current mirror ratio into oscillator core. This value is depending on crystal and is set by FW. This field uses a 2's complement encoding."]
     #[inline(always)]
-    #[must_use]
-    pub fn ampbias(&mut self) -> AmpbiasW<LfxtctlSpec> {
+    pub fn ampbias(&mut self) -> AmpbiasW<'_, LfxtctlSpec> {
         AmpbiasW::new(self, 8)
     }
     #[doc = "Bit 12 - Control the BIAS current of the input amp in LP buffer"]
     #[inline(always)]
-    #[must_use]
-    pub fn bufbias(&mut self) -> BufbiasW<LfxtctlSpec> {
+    pub fn bufbias(&mut self) -> BufbiasW<'_, LfxtctlSpec> {
         BufbiasW::new(self, 12)
     }
     #[doc = "Bits 13:14 - Leakage compensation control"]
     #[inline(always)]
-    #[must_use]
-    pub fn leakcomp(&mut self) -> LeakcompW<LfxtctlSpec> {
+    pub fn leakcomp(&mut self) -> LeakcompW<'_, LfxtctlSpec> {
         LeakcompW::new(self, 13)
     }
 }
-#[doc = "Low frequency crystal control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`lfxtctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`lfxtctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Low frequency crystal control\n\nYou can [`read`](crate::Reg::read) this register and get [`lfxtctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`lfxtctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct LfxtctlSpec;
 impl crate::RegisterSpec for LfxtctlSpec {
     type Ux = u32;
@@ -303,10 +295,6 @@ impl crate::Readable for LfxtctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`lfxtctl::W`](W) writer structure"]
 impl crate::Writable for LfxtctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets LFXTCTL to value 0"]
-impl crate::Resettable for LfxtctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for LfxtctlSpec {}

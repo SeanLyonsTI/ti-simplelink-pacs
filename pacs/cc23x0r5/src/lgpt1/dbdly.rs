@@ -25,18 +25,16 @@ impl R {
 impl W {
     #[doc = "Bits 0:11 - Rise delay. The number of system clock periods inserted between the rise of the dead band reference signal and the rise of the output signal."]
     #[inline(always)]
-    #[must_use]
-    pub fn risedly(&mut self) -> RisedlyW<DbdlySpec> {
+    pub fn risedly(&mut self) -> RisedlyW<'_, DbdlySpec> {
         RisedlyW::new(self, 0)
     }
     #[doc = "Bits 16:27 - Fall delay. The number of system clock periods inserted between the fall of the dead band reference signal and the rise of the inverted output signal."]
     #[inline(always)]
-    #[must_use]
-    pub fn falldly(&mut self) -> FalldlyW<DbdlySpec> {
+    pub fn falldly(&mut self) -> FalldlyW<'_, DbdlySpec> {
         FalldlyW::new(self, 16)
     }
 }
-#[doc = "Dead Band Delay This register is used to insert a dead band delay when generating complementary PWM signals. To enable dead band, on for example IO output 0, create a reference PWM signal on Output 0, then set DBCTL.IOC0 = EN. TBD: 12-bit width fall delay and rise delay may be excessive, if 8-bits are enough we can join DBDLY and DBCTL.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dbdly::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dbdly::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Dead Band Delay This register is used to insert a dead band delay when generating complementary PWM signals. To enable dead band, on for example IO output 0, create a reference PWM signal on Output 0, then set DBCTL.IOC0 = EN. TBD: 12-bit width fall delay and rise delay may be excessive, if 8-bits are enough we can join DBDLY and DBCTL.\n\nYou can [`read`](crate::Reg::read) this register and get [`dbdly::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dbdly::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DbdlySpec;
 impl crate::RegisterSpec for DbdlySpec {
     type Ux = u32;
@@ -46,10 +44,6 @@ impl crate::Readable for DbdlySpec {}
 #[doc = "`write(|w| ..)` method takes [`dbdly::W`](W) writer structure"]
 impl crate::Writable for DbdlySpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DBDLY to value 0"]
-impl crate::Resettable for DbdlySpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DbdlySpec {}

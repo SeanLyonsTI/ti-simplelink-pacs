@@ -132,24 +132,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - This is used to select DIO for event generation. For example, DIOSEL = 0x0 selects DIO0 and DIOSEL = 0x8 selects DIO8."]
     #[inline(always)]
-    #[must_use]
-    pub fn diosel(&mut self) -> DioselW<EvtcfgSpec> {
+    pub fn diosel(&mut self) -> DioselW<'_, EvtcfgSpec> {
         DioselW::new(self, 0)
     }
     #[doc = "Bit 7 - Enables IOC to publish event on AON event fabric when EVTIFG is set."]
     #[inline(always)]
-    #[must_use]
-    pub fn evten(&mut self) -> EvtenW<EvtcfgSpec> {
+    pub fn evten(&mut self) -> EvtenW<'_, EvtcfgSpec> {
         EvtenW::new(self, 7)
     }
     #[doc = "Bit 8 - Event flag. It is set when edge is detected on selected DIO. Note: The edge detector flop is cleared for the selected DIO when EVTIFG is cleared by software."]
     #[inline(always)]
-    #[must_use]
-    pub fn evtifg(&mut self) -> EvtifgW<EvtcfgSpec> {
+    pub fn evtifg(&mut self) -> EvtifgW<'_, EvtcfgSpec> {
         EvtifgW::new(self, 8)
     }
 }
-#[doc = "Event configuration. This register is used to select DIO for IOC to publish event on ULL event fabric. It also contains enable bit that is used to mask the event and event flag bit.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`evtcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`evtcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Event configuration. This register is used to select DIO for IOC to publish event on ULL event fabric. It also contains enable bit that is used to mask the event and event flag bit.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EvtcfgSpec;
 impl crate::RegisterSpec for EvtcfgSpec {
     type Ux = u32;
@@ -159,10 +156,6 @@ impl crate::Readable for EvtcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`evtcfg::W`](W) writer structure"]
 impl crate::Writable for EvtcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets EVTCFG to value 0"]
-impl crate::Resettable for EvtcfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EvtcfgSpec {}

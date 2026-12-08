@@ -239,31 +239,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Data output for DIO16"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<Dout19_16Spec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, Dout19_16Spec> {
         Dio16W::new(self, 0)
     }
     #[doc = "Bit 8 - Data output for DIO17"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<Dout19_16Spec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, Dout19_16Spec> {
         Dio17W::new(self, 8)
     }
     #[doc = "Bit 16 - Data output for DIO18"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<Dout19_16Spec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, Dout19_16Spec> {
         Dio18W::new(self, 16)
     }
     #[doc = "Bit 24 - Data output for DIO19"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<Dout19_16Spec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, Dout19_16Spec> {
         Dio19W::new(self, 24)
     }
 }
-#[doc = "Alias register for byte access to DOUT31_0\\[19:16\\]
-bits\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dout19_16::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dout19_16::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias register for byte access to DOUT31_0\\[19:16\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout19_16::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout19_16::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Dout19_16Spec;
 impl crate::RegisterSpec for Dout19_16Spec {
     type Ux = u32;
@@ -273,10 +268,6 @@ impl crate::Readable for Dout19_16Spec {}
 #[doc = "`write(|w| ..)` method takes [`dout19_16::W`](W) writer structure"]
 impl crate::Writable for Dout19_16Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOUT19_16 to value 0"]
-impl crate::Resettable for Dout19_16Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Dout19_16Spec {}

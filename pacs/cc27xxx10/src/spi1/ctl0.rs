@@ -886,78 +886,66 @@ impl R {
 impl W {
     #[doc = "Bits 0:3 - Data size select. The applicable DSS values for controller mode operation are 0x3 to 0xF and for peripheral mode operation are 0x6 to 0xF. DSS values 0x0 to 0x2 are reserved and must not be used."]
     #[inline(always)]
-    #[must_use]
-    pub fn dss(&mut self) -> DssW<Ctl0Spec> {
+    pub fn dss(&mut self) -> DssW<'_, Ctl0Spec> {
         DssW::new(self, 0)
     }
     #[doc = "Bits 5:6 - Frame format select"]
     #[inline(always)]
-    #[must_use]
-    pub fn frf(&mut self) -> FrfW<Ctl0Spec> {
+    pub fn frf(&mut self) -> FrfW<'_, Ctl0Spec> {
         FrfW::new(self, 5)
     }
     #[doc = "Bit 8 - SCLK polarity (Motorola SPI frame format only)."]
     #[inline(always)]
-    #[must_use]
-    pub fn spo(&mut self) -> SpoW<Ctl0Spec> {
+    pub fn spo(&mut self) -> SpoW<'_, Ctl0Spec> {
         SpoW::new(self, 8)
     }
     #[doc = "Bit 9 - SCLK phase (Motorola SPI frame format only). This bit selects the clock edge that captures data and enables it to change state. It has the most impact on the first bit transmitted by either permitting or not permitting a clock transition before the first data capture clock edge."]
     #[inline(always)]
-    #[must_use]
-    pub fn sph(&mut self) -> SphW<Ctl0Spec> {
+    pub fn sph(&mut self) -> SphW<'_, Ctl0Spec> {
         SphW::new(self, 9)
     }
     #[doc = "Bit 10 - Hardware controlled chip select (CS) value. When set CS is zero till TX FIFO is empty, as in - a. CS is de-asserted b. All data bytes are transmitted c. CS is asserted"]
     #[inline(always)]
-    #[must_use]
-    pub fn hwcsn(&mut self) -> HwcsnW<Ctl0Spec> {
+    pub fn hwcsn(&mut self) -> HwcsnW<'_, Ctl0Spec> {
         HwcsnW::new(self, 10)
     }
     #[doc = "Bit 11 - This bit is used to reset transmit and receive FIFO pointers. This bit is auto cleared once the FIFO pointer reset operation is completed."]
     #[inline(always)]
-    #[must_use]
-    pub fn fiforst(&mut self) -> FiforstW<Ctl0Spec> {
+    pub fn fiforst(&mut self) -> FiforstW<'_, Ctl0Spec> {
         FiforstW::new(self, 11)
     }
     #[doc = "Bit 12 - Clear shift register counter on CS inactive. This bit is relevant only in the peripheral mode, when CTL1.MS=0."]
     #[inline(always)]
-    #[must_use]
-    pub fn csclr(&mut self) -> CsclrW<Ctl0Spec> {
+    pub fn csclr(&mut self) -> CsclrW<'_, Ctl0Spec> {
         CsclrW::new(self, 12)
     }
     #[doc = "Bit 13 - CRC16 Endianness"]
     #[inline(always)]
-    #[must_use]
-    pub fn crcend(&mut self) -> CrcendW<Ctl0Spec> {
+    pub fn crcend(&mut self) -> CrcendW<'_, Ctl0Spec> {
         CrcendW::new(self, 13)
     }
     #[doc = "Bit 14 - Auto insert CRC"]
     #[inline(always)]
-    #[must_use]
-    pub fn autocrc(&mut self) -> AutocrcW<Ctl0Spec> {
+    pub fn autocrc(&mut self) -> AutocrcW<'_, Ctl0Spec> {
         AutocrcW::new(self, 14)
     }
     #[doc = "Bit 15 - CRC polynomial selection."]
     #[inline(always)]
-    #[must_use]
-    pub fn crcpoly(&mut self) -> CrcpolyW<Ctl0Spec> {
+    pub fn crcpoly(&mut self) -> CrcpolyW<'_, Ctl0Spec> {
         CrcpolyW::new(self, 15)
     }
     #[doc = "Bit 16 - General purpose CRC enable. This bit enables transmit side CRC unit for general purpose use by software when SPI is disabled (CTL1.EN = 0). This bit must be 0 when SPI is enabled."]
     #[inline(always)]
-    #[must_use]
-    pub fn gpcrcen(&mut self) -> GpcrcenW<Ctl0Spec> {
+    pub fn gpcrcen(&mut self) -> GpcrcenW<'_, Ctl0Spec> {
         GpcrcenW::new(self, 16)
     }
     #[doc = "Bit 17 - The Idle value of POCI - when TXFIFO is empty and before data is written into TXFIFO - can be controlled by this field."]
     #[inline(always)]
-    #[must_use]
-    pub fn idlepoci(&mut self) -> IdlepociW<Ctl0Spec> {
+    pub fn idlepoci(&mut self) -> IdlepociW<'_, Ctl0Spec> {
         IdlepociW::new(self, 17)
     }
 }
-#[doc = "SPI control register 0\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "SPI control register 0\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ctl0Spec;
 impl crate::RegisterSpec for Ctl0Spec {
     type Ux = u32;
@@ -967,10 +955,6 @@ impl crate::Readable for Ctl0Spec {}
 #[doc = "`write(|w| ..)` method takes [`ctl0::W`](W) writer structure"]
 impl crate::Writable for Ctl0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL0 to value 0"]
-impl crate::Resettable for Ctl0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ctl0Spec {}

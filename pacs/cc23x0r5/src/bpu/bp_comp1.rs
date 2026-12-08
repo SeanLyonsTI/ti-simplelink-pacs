@@ -165,24 +165,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Comparison address, UNKNOWN on reset."]
     #[inline(always)]
-    #[must_use]
-    pub fn enable(&mut self) -> EnableW<BpComp1Spec> {
+    pub fn enable(&mut self) -> EnableW<'_, BpComp1Spec> {
         EnableW::new(self, 0)
     }
     #[doc = "Bits 2:28 - Comparison address. Although it is architecturally Unpredictable whether breakpoint matches on the address of the second halfword of a 32-bit instruction to generates a debug event, in this processor it is predictable and a debug event is generated."]
     #[inline(always)]
-    #[must_use]
-    pub fn comp(&mut self) -> CompW<BpComp1Spec> {
+    pub fn comp(&mut self) -> CompW<'_, BpComp1Spec> {
         CompW::new(self, 2)
     }
     #[doc = "Bits 30:31 - This selects what happens when the COMP address is matched"]
     #[inline(always)]
-    #[must_use]
-    pub fn bp_match(&mut self) -> BpMatchW<BpComp1Spec> {
+    pub fn bp_match(&mut self) -> BpMatchW<'_, BpComp1Spec> {
         BpMatchW::new(self, 30)
     }
 }
-#[doc = "Breakpoint Comparator Register 1 Use the Breakpoint Comparator Registers to store the values to compare with the instruction address.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`bp_comp1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`bp_comp1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Breakpoint Comparator Register 1 Use the Breakpoint Comparator Registers to store the values to compare with the instruction address.\n\nYou can [`read`](crate::Reg::read) this register and get [`bp_comp1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`bp_comp1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct BpComp1Spec;
 impl crate::RegisterSpec for BpComp1Spec {
     type Ux = u32;
@@ -192,10 +189,6 @@ impl crate::Readable for BpComp1Spec {}
 #[doc = "`write(|w| ..)` method takes [`bp_comp1::W`](W) writer structure"]
 impl crate::Writable for BpComp1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets BP_COMP1 to value 0"]
-impl crate::Resettable for BpComp1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for BpComp1Spec {}

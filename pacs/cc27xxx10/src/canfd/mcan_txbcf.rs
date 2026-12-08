@@ -226,7 +226,7 @@ impl R {
         Cf31R::new(((self.bits >> 31) & 1) != 0)
     }
 }
-#[doc = "MCAN Tx Buffer Cancellation Finished\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcan_txbcf::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Tx Buffer Cancellation Finished\n\nYou can [`read`](crate::Reg::read) this register and get [`mcan_txbcf::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanTxbcfSpec;
 impl crate::RegisterSpec for McanTxbcfSpec {
     type Ux = u32;
@@ -234,6 +234,4 @@ impl crate::RegisterSpec for McanTxbcfSpec {
 #[doc = "`read()` method returns [`mcan_txbcf::R`](R) reader structure"]
 impl crate::Readable for McanTxbcfSpec {}
 #[doc = "`reset()` method sets MCAN_TXBCF to value 0"]
-impl crate::Resettable for McanTxbcfSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanTxbcfSpec {}

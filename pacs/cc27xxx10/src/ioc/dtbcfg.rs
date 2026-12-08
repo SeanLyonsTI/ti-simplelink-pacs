@@ -451,23 +451,17 @@ where
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Padsel {
-    #[doc = "5: DTB\\[2:0\\]
-selected"]
+    #[doc = "5: DTB\\[2:0\\] selected"]
     Dtb2to0 = 5,
-    #[doc = "4: DTB\\[5:3\\]
-selected"]
+    #[doc = "4: DTB\\[5:3\\] selected"]
     Dtb5to3 = 4,
-    #[doc = "3: DTB\\[8:6\\]
-selected"]
+    #[doc = "3: DTB\\[8:6\\] selected"]
     Dtb8to6 = 3,
-    #[doc = "2: DTB\\[11:9\\]
-selected"]
+    #[doc = "2: DTB\\[11:9\\] selected"]
     Dtb11to9 = 2,
-    #[doc = "1: DTB\\[14:12\\]
-selected"]
+    #[doc = "1: DTB\\[14:12\\] selected"]
     Dtb14to12 = 1,
-    #[doc = "0: DTB\\[15:13\\]
-selected"]
+    #[doc = "0: DTB\\[15:13\\] selected"]
     Dtb15to13 = 0,
 }
 impl From<Padsel> for u8 {
@@ -496,38 +490,32 @@ impl PadselR {
             _ => None,
         }
     }
-    #[doc = "DTB\\[2:0\\]
-selected"]
+    #[doc = "DTB\\[2:0\\] selected"]
     #[inline(always)]
     pub fn is_dtb2to0(&self) -> bool {
         *self == Padsel::Dtb2to0
     }
-    #[doc = "DTB\\[5:3\\]
-selected"]
+    #[doc = "DTB\\[5:3\\] selected"]
     #[inline(always)]
     pub fn is_dtb5to3(&self) -> bool {
         *self == Padsel::Dtb5to3
     }
-    #[doc = "DTB\\[8:6\\]
-selected"]
+    #[doc = "DTB\\[8:6\\] selected"]
     #[inline(always)]
     pub fn is_dtb8to6(&self) -> bool {
         *self == Padsel::Dtb8to6
     }
-    #[doc = "DTB\\[11:9\\]
-selected"]
+    #[doc = "DTB\\[11:9\\] selected"]
     #[inline(always)]
     pub fn is_dtb11to9(&self) -> bool {
         *self == Padsel::Dtb11to9
     }
-    #[doc = "DTB\\[14:12\\]
-selected"]
+    #[doc = "DTB\\[14:12\\] selected"]
     #[inline(always)]
     pub fn is_dtb14to12(&self) -> bool {
         *self == Padsel::Dtb14to12
     }
-    #[doc = "DTB\\[15:13\\]
-selected"]
+    #[doc = "DTB\\[15:13\\] selected"]
     #[inline(always)]
     pub fn is_dtb15to13(&self) -> bool {
         *self == Padsel::Dtb15to13
@@ -540,38 +528,32 @@ where
     REG: crate::Writable + crate::RegisterSpec,
     REG::Ux: From<u8>,
 {
-    #[doc = "DTB\\[2:0\\]
-selected"]
+    #[doc = "DTB\\[2:0\\] selected"]
     #[inline(always)]
     pub fn dtb2to0(self) -> &'a mut crate::W<REG> {
         self.variant(Padsel::Dtb2to0)
     }
-    #[doc = "DTB\\[5:3\\]
-selected"]
+    #[doc = "DTB\\[5:3\\] selected"]
     #[inline(always)]
     pub fn dtb5to3(self) -> &'a mut crate::W<REG> {
         self.variant(Padsel::Dtb5to3)
     }
-    #[doc = "DTB\\[8:6\\]
-selected"]
+    #[doc = "DTB\\[8:6\\] selected"]
     #[inline(always)]
     pub fn dtb8to6(self) -> &'a mut crate::W<REG> {
         self.variant(Padsel::Dtb8to6)
     }
-    #[doc = "DTB\\[11:9\\]
-selected"]
+    #[doc = "DTB\\[11:9\\] selected"]
     #[inline(always)]
     pub fn dtb11to9(self) -> &'a mut crate::W<REG> {
         self.variant(Padsel::Dtb11to9)
     }
-    #[doc = "DTB\\[14:12\\]
-selected"]
+    #[doc = "DTB\\[14:12\\] selected"]
     #[inline(always)]
     pub fn dtb14to12(self) -> &'a mut crate::W<REG> {
         self.variant(Padsel::Dtb14to12)
     }
-    #[doc = "DTB\\[15:13\\]
-selected"]
+    #[doc = "DTB\\[15:13\\] selected"]
     #[inline(always)]
     pub fn dtb15to13(self) -> &'a mut crate::W<REG> {
         self.variant(Padsel::Dtb15to13)
@@ -630,8 +612,7 @@ where
         self.variant(Dtb0diven::Dis)
     }
 }
-#[doc = "These bits are used to configure the DTB\\[0\\]
-divider value.\n\nValue on reset: 0"]
+#[doc = "These bits are used to configure the DTB\\[0\\] divider value.\n\nValue on reset: 0"]
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]
 pub enum Dtb0divval {
@@ -654,8 +635,7 @@ impl crate::FieldSpec for Dtb0divval {
     type Ux = u8;
 }
 impl crate::IsEnum for Dtb0divval {}
-#[doc = "Field `DTB0DIVVAL` reader - These bits are used to configure the DTB\\[0\\]
-divider value."]
+#[doc = "Field `DTB0DIVVAL` reader - These bits are used to configure the DTB\\[0\\] divider value."]
 pub type Dtb0divvalR = crate::FieldReader<Dtb0divval>;
 impl Dtb0divvalR {
     #[doc = "Get enumerated values variant"]
@@ -690,8 +670,7 @@ impl Dtb0divvalR {
         *self == Dtb0divval::Divby2
     }
 }
-#[doc = "Field `DTB0DIVVAL` writer - These bits are used to configure the DTB\\[0\\]
-divider value."]
+#[doc = "Field `DTB0DIVVAL` writer - These bits are used to configure the DTB\\[0\\] divider value."]
 pub type Dtb0divvalW<'a, REG> = crate::FieldWriter<'a, REG, 2, Dtb0divval, crate::Safe>;
 impl<'a, REG> Dtb0divvalW<'a, REG>
 where
@@ -740,8 +719,7 @@ impl R {
     pub fn dtb0diven(&self) -> Dtb0divenR {
         Dtb0divenR::new(((self.bits >> 23) & 1) != 0)
     }
-    #[doc = "Bits 28:29 - These bits are used to configure the DTB\\[0\\]
-divider value."]
+    #[doc = "Bits 28:29 - These bits are used to configure the DTB\\[0\\] divider value."]
     #[inline(always)]
     pub fn dtb0divval(&self) -> Dtb0divvalR {
         Dtb0divvalR::new(((self.bits >> 28) & 3) as u8)
@@ -750,37 +728,31 @@ divider value."]
 impl W {
     #[doc = "Bits 0:4 - SVT DTB Mux selection"]
     #[inline(always)]
-    #[must_use]
-    pub fn svtsel(&mut self) -> SvtselW<DtbcfgSpec> {
+    pub fn svtsel(&mut self) -> SvtselW<'_, DtbcfgSpec> {
         SvtselW::new(self, 0)
     }
     #[doc = "Bits 8:12 - ULL DTB Mux selection"]
     #[inline(always)]
-    #[must_use]
-    pub fn ullsel(&mut self) -> UllselW<DtbcfgSpec> {
+    pub fn ullsel(&mut self) -> UllselW<'_, DtbcfgSpec> {
         UllselW::new(self, 8)
     }
     #[doc = "Bits 16:18 - Selects which 3 DTB lines out of total 16 are routed to DTB pins 15 to 13."]
     #[inline(always)]
-    #[must_use]
-    pub fn padsel(&mut self) -> PadselW<DtbcfgSpec> {
+    pub fn padsel(&mut self) -> PadselW<'_, DtbcfgSpec> {
         PadselW::new(self, 16)
     }
     #[doc = "Bit 23 - This bit is used to enable the programmable divider on DTB\\[0\\]."]
     #[inline(always)]
-    #[must_use]
-    pub fn dtb0diven(&mut self) -> Dtb0divenW<DtbcfgSpec> {
+    pub fn dtb0diven(&mut self) -> Dtb0divenW<'_, DtbcfgSpec> {
         Dtb0divenW::new(self, 23)
     }
-    #[doc = "Bits 28:29 - These bits are used to configure the DTB\\[0\\]
-divider value."]
+    #[doc = "Bits 28:29 - These bits are used to configure the DTB\\[0\\] divider value."]
     #[inline(always)]
-    #[must_use]
-    pub fn dtb0divval(&mut self) -> Dtb0divvalW<DtbcfgSpec> {
+    pub fn dtb0divval(&mut self) -> Dtb0divvalW<'_, DtbcfgSpec> {
         Dtb0divvalW::new(self, 28)
     }
 }
-#[doc = "DTB configuration\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dtbcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dtbcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DTB configuration\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtbcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DtbcfgSpec;
 impl crate::RegisterSpec for DtbcfgSpec {
     type Ux = u32;
@@ -790,10 +762,6 @@ impl crate::Readable for DtbcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`dtbcfg::W`](W) writer structure"]
 impl crate::Writable for DtbcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DTBCFG to value 0"]
-impl crate::Resettable for DtbcfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DtbcfgSpec {}

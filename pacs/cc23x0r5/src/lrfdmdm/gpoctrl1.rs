@@ -267,30 +267,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sw(&mut self) -> SwW<Gpoctrl1Spec> {
+    pub fn sw(&mut self) -> SwW<'_, Gpoctrl1Spec> {
         SwW::new(self, 0)
     }
     #[doc = "Bits 8:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hwclkmux0(&mut self) -> Hwclkmux0W<Gpoctrl1Spec> {
+    pub fn hwclkmux0(&mut self) -> Hwclkmux0W<'_, Gpoctrl1Spec> {
         Hwclkmux0W::new(self, 8)
     }
     #[doc = "Bits 11:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hwclkmux1(&mut self) -> Hwclkmux1W<Gpoctrl1Spec> {
+    pub fn hwclkmux1(&mut self) -> Hwclkmux1W<'_, Gpoctrl1Spec> {
         Hwclkmux1W::new(self, 11)
     }
     #[doc = "Bits 14:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hwclkstretch(&mut self) -> HwclkstretchW<Gpoctrl1Spec> {
+    pub fn hwclkstretch(&mut self) -> HwclkstretchW<'_, Gpoctrl1Spec> {
         HwclkstretchW::new(self, 14)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gpoctrl1::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`gpoctrl1::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`gpoctrl1::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`gpoctrl1::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Gpoctrl1Spec;
 impl crate::RegisterSpec for Gpoctrl1Spec {
     type Ux = u32;
@@ -300,10 +296,6 @@ impl crate::Readable for Gpoctrl1Spec {}
 #[doc = "`write(|w| ..)` method takes [`gpoctrl1::W`](W) writer structure"]
 impl crate::Writable for Gpoctrl1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets GPOCTRL1 to value 0"]
-impl crate::Resettable for Gpoctrl1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Gpoctrl1Spec {}

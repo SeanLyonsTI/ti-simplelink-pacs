@@ -110,42 +110,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Target HFXT Q1 cap trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn q1cap(&mut self) -> Q1capW<HfxtdynSpec> {
+    pub fn q1cap(&mut self) -> Q1capW<'_, HfxtdynSpec> {
         Q1capW::new(self, 0)
     }
     #[doc = "Bits 6:11 - Target HFXT Q2 cap trim"]
     #[inline(always)]
-    #[must_use]
-    pub fn q2cap(&mut self) -> Q2capW<HfxtdynSpec> {
+    pub fn q2cap(&mut self) -> Q2capW<'_, HfxtdynSpec> {
         Q2capW::new(self, 6)
     }
     #[doc = "Bits 12:15 - Target HFXT IREF current"]
     #[inline(always)]
-    #[must_use]
-    pub fn iref(&mut self) -> IrefW<HfxtdynSpec> {
+    pub fn iref(&mut self) -> IrefW<'_, HfxtdynSpec> {
         IrefW::new(self, 12)
     }
     #[doc = "Bits 16:22 - Minimum IDAC current"]
     #[inline(always)]
-    #[must_use]
-    pub fn idac(&mut self) -> IdacW<HfxtdynSpec> {
+    pub fn idac(&mut self) -> IdacW<'_, HfxtdynSpec> {
         IdacW::new(self, 16)
     }
     #[doc = "Bits 23:29 - Minimum HFXT amplitude"]
     #[inline(always)]
-    #[must_use]
-    pub fn ampthr(&mut self) -> AmpthrW<HfxtdynSpec> {
+    pub fn ampthr(&mut self) -> AmpthrW<'_, HfxtdynSpec> {
         AmpthrW::new(self, 23)
     }
     #[doc = "Bit 31 - Select the dynamic configuration. Amplitude ramping will always happen using the values in HFXTINIT, and HFXTTARG. Afterwards, this bit can be used to select between HFXTTARG and HFXTDYN. Hardware will ensure a smooth transition of analog control signals."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel(&mut self) -> SelW<HfxtdynSpec> {
+    pub fn sel(&mut self) -> SelW<'_, HfxtdynSpec> {
         SelW::new(self, 31)
     }
 }
-#[doc = "Alternative target values for HFXT configuration Software can change these values to dynamically transition the HFXT configuration while HFXT is running. Set SEL to select the alternative set of target values.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hfxtdyn::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hfxtdyn::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alternative target values for HFXT configuration Software can change these values to dynamically transition the HFXT configuration while HFXT is running. Set SEL to select the alternative set of target values.\n\nYou can [`read`](crate::Reg::read) this register and get [`hfxtdyn::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`hfxtdyn::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct HfxtdynSpec;
 impl crate::RegisterSpec for HfxtdynSpec {
     type Ux = u32;
@@ -155,8 +149,6 @@ impl crate::Readable for HfxtdynSpec {}
 #[doc = "`write(|w| ..)` method takes [`hfxtdyn::W`](W) writer structure"]
 impl crate::Writable for HfxtdynSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets HFXTDYN to value 0x1446_4b6d"]
 impl crate::Resettable for HfxtdynSpec {

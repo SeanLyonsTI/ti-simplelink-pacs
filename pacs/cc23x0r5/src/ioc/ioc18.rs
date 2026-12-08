@@ -928,72 +928,61 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Selects usage of DIO18"]
     #[inline(always)]
-    #[must_use]
-    pub fn portcfg(&mut self) -> PortcfgW<Ioc18Spec> {
+    pub fn portcfg(&mut self) -> PortcfgW<'_, Ioc18Spec> {
         PortcfgW::new(self, 0)
     }
     #[doc = "Bits 8:9 - Drive strength configuration"]
     #[inline(always)]
-    #[must_use]
-    pub fn iostr(&mut self) -> IostrW<Ioc18Spec> {
+    pub fn iostr(&mut self) -> IostrW<'_, Ioc18Spec> {
         IostrW::new(self, 8)
     }
     #[doc = "Bits 10:11 - Output current configuration. Writing value 0x3 defaults to 2mA current setting."]
     #[inline(always)]
-    #[must_use]
-    pub fn iocurr(&mut self) -> IocurrW<Ioc18Spec> {
+    pub fn iocurr(&mut self) -> IocurrW<'_, Ioc18Spec> {
         IocurrW::new(self, 10)
     }
     #[doc = "Bit 12 - Slew rate configuration"]
     #[inline(always)]
-    #[must_use]
-    pub fn slewred(&mut self) -> SlewredW<Ioc18Spec> {
+    pub fn slewred(&mut self) -> SlewredW<'_, Ioc18Spec> {
         SlewredW::new(self, 12)
     }
     #[doc = "Bits 13:14 - Pull control. Setting this to value 0x3 disables pull."]
     #[inline(always)]
-    #[must_use]
-    pub fn pullctl(&mut self) -> PullctlW<Ioc18Spec> {
+    pub fn pullctl(&mut self) -> PullctlW<'_, Ioc18Spec> {
         PullctlW::new(self, 13)
     }
     #[doc = "Bits 16:17 - Edge detect configuration"]
     #[inline(always)]
-    #[must_use]
-    pub fn edgedet(&mut self) -> EdgedetW<Ioc18Spec> {
+    pub fn edgedet(&mut self) -> EdgedetW<'_, Ioc18Spec> {
         EdgedetW::new(self, 16)
     }
     #[doc = "Bit 18 - Wakeup enable from standby"]
     #[inline(always)]
-    #[must_use]
-    pub fn wuensb(&mut self) -> WuensbW<Ioc18Spec> {
+    pub fn wuensb(&mut self) -> WuensbW<'_, Ioc18Spec> {
         WuensbW::new(self, 18)
     }
     #[doc = "Bits 20:21 - Wakeup configuration from shutdown"]
     #[inline(always)]
-    #[must_use]
-    pub fn wucfgsd(&mut self) -> WucfgsdW<Ioc18Spec> {
+    pub fn wucfgsd(&mut self) -> WucfgsdW<'_, Ioc18Spec> {
         WucfgsdW::new(self, 20)
     }
     #[doc = "Bits 24:26 - IO Mode. Setting this to value 0x6 or 0x7 will default to normal IO behavior."]
     #[inline(always)]
-    #[must_use]
-    pub fn iomode(&mut self) -> IomodeW<Ioc18Spec> {
+    pub fn iomode(&mut self) -> IomodeW<'_, Ioc18Spec> {
         IomodeW::new(self, 24)
     }
     #[doc = "Bit 29 - This field controls the input capability of DIO"]
     #[inline(always)]
-    #[must_use]
-    pub fn inpen(&mut self) -> InpenW<Ioc18Spec> {
+    pub fn inpen(&mut self) -> InpenW<'_, Ioc18Spec> {
         InpenW::new(self, 29)
     }
     #[doc = "Bit 30 - This field controls input hysteresis"]
     #[inline(always)]
-    #[must_use]
-    pub fn hysten(&mut self) -> HystenW<Ioc18Spec> {
+    pub fn hysten(&mut self) -> HystenW<'_, Ioc18Spec> {
         HystenW::new(self, 30)
     }
 }
-#[doc = "Configuration of DIO18\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ioc18::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ioc18::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Configuration of DIO18\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc18::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc18::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ioc18Spec;
 impl crate::RegisterSpec for Ioc18Spec {
     type Ux = u32;
@@ -1003,10 +992,6 @@ impl crate::Readable for Ioc18Spec {}
 #[doc = "`write(|w| ..)` method takes [`ioc18::W`](W) writer structure"]
 impl crate::Writable for Ioc18Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IOC18 to value 0"]
-impl crate::Resettable for Ioc18Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ioc18Spec {}

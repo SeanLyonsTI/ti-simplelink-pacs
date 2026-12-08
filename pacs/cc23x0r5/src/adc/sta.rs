@@ -84,7 +84,7 @@ impl R {
         AscactR::new(((self.bits >> 2) & 1) != 0)
     }
 }
-#[doc = "Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`sta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StaSpec;
 impl crate::RegisterSpec for StaSpec {
     type Ux = u32;
@@ -92,6 +92,4 @@ impl crate::RegisterSpec for StaSpec {
 #[doc = "`read()` method returns [`sta::R`](R) reader structure"]
 impl crate::Readable for StaSpec {}
 #[doc = "`reset()` method sets STA to value 0"]
-impl crate::Resettable for StaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for StaSpec {}

@@ -181,24 +181,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - This bit is used to enable/disable MCAN clock (both host clock and functional clock) gating request. Note: This bit can be reset by HW by Clock-Stop Wake-up via CAN RX Activity. See spec for more details."]
     #[inline(always)]
-    #[must_use]
-    pub fn stopreq(&mut self) -> StopreqW<McanssClkctlSpec> {
+    pub fn stopreq(&mut self) -> StopreqW<'_, McanssClkctlSpec> {
         StopreqW::new(self, 0)
     }
     #[doc = "Bit 4 - This bit contols enabling or disabling the MCAN IP clock stop wakeup interrupt (when MCANSS_CTRL.WAKEUPREQEN wakeup request is enabled to wakeup MCAN IP upon CAN RXD activity)"]
     #[inline(always)]
-    #[must_use]
-    pub fn wakeup_int_en(&mut self) -> WakeupIntEnW<McanssClkctlSpec> {
+    pub fn wakeup_int_en(&mut self) -> WakeupIntEnW<'_, McanssClkctlSpec> {
         WakeupIntEnW::new(self, 4)
     }
     #[doc = "Bit 8 - Setting this bit enables the glitch filter on MCAN RXD input, which wakes up the MCAN controller to exit clock gating."]
     #[inline(always)]
-    #[must_use]
-    pub fn wkup_gltflt_en(&mut self) -> WkupGltfltEnW<McanssClkctlSpec> {
+    pub fn wkup_gltflt_en(&mut self) -> WkupGltfltEnW<'_, McanssClkctlSpec> {
         WkupGltfltEnW::new(self, 8)
     }
 }
-#[doc = "MCANSS clock stop control MMR.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_clkctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`mcanss_clkctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCANSS clock stop control MMR.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_clkctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mcanss_clkctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssClkctlSpec;
 impl crate::RegisterSpec for McanssClkctlSpec {
     type Ux = u32;
@@ -208,10 +205,6 @@ impl crate::Readable for McanssClkctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`mcanss_clkctl::W`](W) writer structure"]
 impl crate::Writable for McanssClkctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MCANSS_CLKCTL to value 0"]
-impl crate::Resettable for McanssClkctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanssClkctlSpec {}

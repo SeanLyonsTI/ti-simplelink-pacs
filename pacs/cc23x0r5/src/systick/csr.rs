@@ -39,18 +39,16 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Enable SysTick counter 0x0:Counter disabled 0x1:Counter operates in a multi-shot way. that is, counter loads with the reload value and then begins counting down. on reaching 0, it sets the countflag to 1 and optionally pends the systick handler, based on tickint. it then loads the reload value again, and begins counting."]
     #[inline(always)]
-    #[must_use]
-    pub fn enable(&mut self) -> EnableW<CsrSpec> {
+    pub fn enable(&mut self) -> EnableW<'_, CsrSpec> {
         EnableW::new(self, 0)
     }
     #[doc = "Bit 1 - 0x0:Counting down to zero does not pend the systick handler. software can use countflag to determine if the systick handler has ever counted to zero. 0x1:Counting down to zero pends the systick handler."]
     #[inline(always)]
-    #[must_use]
-    pub fn tickint(&mut self) -> TickintW<CsrSpec> {
+    pub fn tickint(&mut self) -> TickintW<'_, CsrSpec> {
         TickintW::new(self, 1)
     }
 }
-#[doc = "SysTick Control and Status Register Use the SysTick Control and Status Register to enable the SysTick features.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`csr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`csr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "SysTick Control and Status Register Use the SysTick Control and Status Register to enable the SysTick features.\n\nYou can [`read`](crate::Reg::read) this register and get [`csr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`csr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CsrSpec;
 impl crate::RegisterSpec for CsrSpec {
     type Ux = u32;
@@ -60,10 +58,6 @@ impl crate::Readable for CsrSpec {}
 #[doc = "`write(|w| ..)` method takes [`csr::W`](W) writer structure"]
 impl crate::Writable for CsrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CSR to value 0"]
-impl crate::Resettable for CsrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CsrSpec {}

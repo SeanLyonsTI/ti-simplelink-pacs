@@ -738,78 +738,66 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn trim(&mut self) -> TrimW<Pa1Pa0Spec> {
+    pub fn trim(&mut self) -> TrimW<'_, Pa1Pa0Spec> {
         TrimW::new(self, 0)
     }
     #[doc = "Bits 5:10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ib(&mut self) -> IbW<Pa1Pa0Spec> {
+    pub fn ib(&mut self) -> IbW<'_, Pa1Pa0Spec> {
         IbW::new(self, 5)
     }
     #[doc = "Bits 11:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn gain(&mut self) -> GainW<Pa1Pa0Spec> {
+    pub fn gain(&mut self) -> GainW<'_, Pa1Pa0Spec> {
         GainW::new(self, 11)
     }
     #[doc = "Bit 14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mode(&mut self) -> ModeW<Pa1Pa0Spec> {
+    pub fn mode(&mut self) -> ModeW<'_, Pa1Pa0Spec> {
         ModeW::new(self, 14)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare15(&mut self) -> Spare15W<Pa1Pa0Spec> {
+    pub fn spare15(&mut self) -> Spare15W<'_, Pa1Pa0Spec> {
         Spare15W::new(self, 15)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<Pa1Pa0Spec> {
+    pub fn en(&mut self) -> EnW<'_, Pa1Pa0Spec> {
         EnW::new(self, 16)
     }
     #[doc = "Bit 17 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ramp(&mut self) -> RampW<Pa1Pa0Spec> {
+    pub fn ramp(&mut self) -> RampW<'_, Pa1Pa0Spec> {
         RampW::new(self, 17)
     }
     #[doc = "Bits 18:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rc(&mut self) -> RcW<Pa1Pa0Spec> {
+    pub fn rc(&mut self) -> RcW<'_, Pa1Pa0Spec> {
         RcW::new(self, 18)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldoatst(&mut self) -> LdoatstW<Pa1Pa0Spec> {
+    pub fn ldoatst(&mut self) -> LdoatstW<'_, Pa1Pa0Spec> {
         LdoatstW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ldoitst(&mut self) -> LdoitstW<Pa1Pa0Spec> {
+    pub fn ldoitst(&mut self) -> LdoitstW<'_, Pa1Pa0Spec> {
         LdoitstW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mixatst(&mut self) -> MixatstW<Pa1Pa0Spec> {
+    pub fn mixatst(&mut self) -> MixatstW<'_, Pa1Pa0Spec> {
         MixatstW::new(self, 22)
     }
     #[doc = "Bits 23:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<Pa1Pa0Spec> {
+    pub fn spare(&mut self) -> SpareW<'_, Pa1Pa0Spec> {
         SpareW::new(self, 23)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pa1_pa0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pa1_pa0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pa1_pa0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pa1_pa0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pa1Pa0Spec;
 impl crate::RegisterSpec for Pa1Pa0Spec {
     type Ux = u32;
@@ -819,10 +807,6 @@ impl crate::Readable for Pa1Pa0Spec {}
 #[doc = "`write(|w| ..)` method takes [`pa1_pa0::W`](W) writer structure"]
 impl crate::Writable for Pa1Pa0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PA1_PA0 to value 0"]
-impl crate::Resettable for Pa1Pa0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pa1Pa0Spec {}

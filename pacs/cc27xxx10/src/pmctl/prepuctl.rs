@@ -253,30 +253,26 @@ impl R {
 impl W {
     #[doc = "Bits 0:7 - Nominal pre-wakeup time. When PREPUEN is set, the device will start the wakeup process in advance of the RTC wakeup event. This field will give the nominal time in advance of a RTC event. Nominal value is used if no temperature change has been detected since STANDBY mode was entered. The time unit for the value is 8us."]
     #[inline(always)]
-    #[must_use]
-    pub fn nom(&mut self) -> NomW<PrepuctlSpec> {
+    pub fn nom(&mut self) -> NomW<'_, PrepuctlSpec> {
         NomW::new(self, 0)
     }
     #[doc = "Bits 8:15 - Conservative pre-wakeup time. When PREPUEN is set, the device will start the wakeup process in advance of the RTC wakeup event. This field will give the conservative time in advance of a RTC event. Conservative value is used if a temperature change has been detected since STANDBY mode was entered. The time unit for the value is 8us."]
     #[inline(always)]
-    #[must_use]
-    pub fn cons(&mut self) -> ConsW<PrepuctlSpec> {
+    pub fn cons(&mut self) -> ConsW<'_, PrepuctlSpec> {
         ConsW::new(self, 8)
     }
     #[doc = "Bit 30 - Wakeup time measurement enable. When set will enable WUTIME.DIGWU, WUTIME.HFXTWU and DELTA.TIME time measurements."]
     #[inline(always)]
-    #[must_use]
-    pub fn wutimen(&mut self) -> WutimenW<PrepuctlSpec> {
+    pub fn wutimen(&mut self) -> WutimenW<'_, PrepuctlSpec> {
         WutimenW::new(self, 30)
     }
     #[doc = "Bit 31 - Pre powerup Enable. When this bit is set, the device will start the wakeup process in advance of the RTC wakeup event. This to start HFXT settling earlier, so that HFXT can be ready when SW is ready. Note that HFXTCTL.AUTO must be enabled to turn on HFXT."]
     #[inline(always)]
-    #[must_use]
-    pub fn prepuen(&mut self) -> PrepuenW<PrepuctlSpec> {
+    pub fn prepuen(&mut self) -> PrepuenW<'_, PrepuctlSpec> {
         PrepuenW::new(self, 31)
     }
 }
-#[doc = "Pre Power-Up Control Register. This register contains settings and control for pre-powerup, STANDBY and wakeup measurements.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`prepuctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`prepuctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Pre Power-Up Control Register. This register contains settings and control for pre-powerup, STANDBY and wakeup measurements.\n\nYou can [`read`](crate::Reg::read) this register and get [`prepuctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`prepuctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct PrepuctlSpec;
 impl crate::RegisterSpec for PrepuctlSpec {
     type Ux = u32;
@@ -286,10 +282,6 @@ impl crate::Readable for PrepuctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`prepuctl::W`](W) writer structure"]
 impl crate::Writable for PrepuctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PREPUCTL to value 0"]
-impl crate::Resettable for PrepuctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for PrepuctlSpec {}

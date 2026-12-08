@@ -9,7 +9,7 @@ impl R {
         ValR::new(self.bits)
     }
 }
-#[doc = "Text Word 3 XOR Buffer Word3 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`txtxbuf3::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Text Word 3 XOR Buffer Word3 Read this register to obtain plaintext during CFB decryption.\n\nYou can [`read`](crate::Reg::read) this register and get [`txtxbuf3::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Txtxbuf3Spec;
 impl crate::RegisterSpec for Txtxbuf3Spec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for Txtxbuf3Spec {
 #[doc = "`read()` method returns [`txtxbuf3::R`](R) reader structure"]
 impl crate::Readable for Txtxbuf3Spec {}
 #[doc = "`reset()` method sets TXTXBUF3 to value 0"]
-impl crate::Resettable for Txtxbuf3Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Txtxbuf3Spec {}

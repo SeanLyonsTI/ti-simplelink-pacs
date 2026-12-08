@@ -335,18 +335,16 @@ impl R {
 impl W {
     #[doc = "Bit 5 - Detection of CS deassertion in the middle of a data frame transmission results in this error being set. This feature is only available in the peripheral mode."]
     #[inline(always)]
-    #[must_use]
-    pub fn csd(&mut self) -> CsdW<StaSpec> {
+    pub fn csd(&mut self) -> CsdW<'_, StaSpec> {
         CsdW::new(self, 5)
     }
     #[doc = "Bit 6 - Transmit done. Indicates whether the last bit has left the Shift register after a transmission"]
     #[inline(always)]
-    #[must_use]
-    pub fn txdone(&mut self) -> TxdoneW<StaSpec> {
+    pub fn txdone(&mut self) -> TxdoneW<'_, StaSpec> {
         TxdoneW::new(self, 6)
     }
 }
-#[doc = "Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sta::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`sta::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`sta::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`sta::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct StaSpec;
 impl crate::RegisterSpec for StaSpec {
     type Ux = u32;
@@ -356,8 +354,6 @@ impl crate::Readable for StaSpec {}
 #[doc = "`write(|w| ..)` method takes [`sta::W`](W) writer structure"]
 impl crate::Writable for StaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets STA to value 0x0f"]
 impl crate::Resettable for StaSpec {

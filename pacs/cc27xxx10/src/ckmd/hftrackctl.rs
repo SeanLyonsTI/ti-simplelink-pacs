@@ -203,36 +203,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:25 - Reference clock ratio. Ratio format is 2b.24b RATIO = 24MHz / (2*reference-frequency) * 2^24 Commonly used reference clock frequencies are provided as enumerations."]
     #[inline(always)]
-    #[must_use]
-    pub fn ratio(&mut self) -> RatioW<HftrackctlSpec> {
+    pub fn ratio(&mut self) -> RatioW<'_, HftrackctlSpec> {
         RatioW::new(self, 0)
     }
     #[doc = "Bits 26:27 - Select the reference clock for the tracking loop. Change only while the tracking loop is disabled."]
     #[inline(always)]
-    #[must_use]
-    pub fn refclk(&mut self) -> RefclkW<HftrackctlSpec> {
+    pub fn refclk(&mut self) -> RefclkW<'_, HftrackctlSpec> {
         RefclkW::new(self, 26)
     }
     #[doc = "Bits 28:29 - When the HFOSC tracking loop is not running, this bitfield can be used to set the condition to automatically lower the HFOSC frequency. This will prevent frequency drift that may lead to SOC instability."]
     #[inline(always)]
-    #[must_use]
-    pub fn underclk(&mut self) -> UnderclkW<HftrackctlSpec> {
+    pub fn underclk(&mut self) -> UnderclkW<'_, HftrackctlSpec> {
         UnderclkW::new(self, 28)
     }
     #[doc = "Bit 30 - Bypass Delta-Sigma-Modulation of fine trim."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsmbyp(&mut self) -> DsmbypW<HftrackctlSpec> {
+    pub fn dsmbyp(&mut self) -> DsmbypW<'_, HftrackctlSpec> {
         DsmbypW::new(self, 30)
     }
     #[doc = "Bit 31 - Enable tracking loop."]
     #[inline(always)]
-    #[must_use]
-    pub fn en(&mut self) -> EnW<HftrackctlSpec> {
+    pub fn en(&mut self) -> EnW<'_, HftrackctlSpec> {
         EnW::new(self, 31)
     }
 }
-#[doc = "High frequency tracking loop control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`hftrackctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`hftrackctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "High frequency tracking loop control\n\nYou can [`read`](crate::Reg::read) this register and get [`hftrackctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`hftrackctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct HftrackctlSpec;
 impl crate::RegisterSpec for HftrackctlSpec {
     type Ux = u32;
@@ -242,8 +237,6 @@ impl crate::Readable for HftrackctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`hftrackctl::W`](W) writer structure"]
 impl crate::Writable for HftrackctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets HFTRACKCTL to value 0x0040_0000"]
 impl crate::Resettable for HftrackctlSpec {

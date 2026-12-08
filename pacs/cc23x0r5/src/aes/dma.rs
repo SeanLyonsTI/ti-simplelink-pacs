@@ -501,36 +501,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:2 - Channel A Trigger Select the condition that triggers DMA channel A request. Non-enumerated values are not supported and ignored."]
     #[inline(always)]
-    #[must_use]
-    pub fn trgcha(&mut self) -> TrgchaW<DmaSpec> {
+    pub fn trgcha(&mut self) -> TrgchaW<'_, DmaSpec> {
         TrgchaW::new(self, 0)
     }
     #[doc = "Bits 4:5 - Channel A Read Write Address The DMA accesses DMACHA to read or write contents of TXT and BUF as a response to a burst request. This field specifes the start address of the first DMA transfer that follows the burst request. The internal address gets incremented automatically for subsequent accesses. The DMA can transfer 8-bit, 16-bit, or 32-bit words, and must always complete a 16-byte transfer before re-arbitration."]
     #[inline(always)]
-    #[must_use]
-    pub fn adrcha(&mut self) -> AdrchaW<DmaSpec> {
+    pub fn adrcha(&mut self) -> AdrchaW<'_, DmaSpec> {
         AdrchaW::new(self, 4)
     }
     #[doc = "Bits 8:10 - Channel B Trigger Select the condition that triggers DMA channel B request. Non-enumerated values are not supported and ignored."]
     #[inline(always)]
-    #[must_use]
-    pub fn trgchb(&mut self) -> TrgchbW<DmaSpec> {
+    pub fn trgchb(&mut self) -> TrgchbW<'_, DmaSpec> {
         TrgchbW::new(self, 8)
     }
     #[doc = "Bits 12:13 - Channel B Read Write Address The DMA accesses DMACHB to read or write contents of TXT and BUF as a response to a burst request. This field specifes the start address of the first DMA transfer that follows the burst request. The internal address gets incremented automatically for subsequent accesses. The DMA can transfer 8-bit, 16-bit, or 32-bit words, and must always complete a 16-byte transfer before re-arbitration."]
     #[inline(always)]
-    #[must_use]
-    pub fn adrchb(&mut self) -> AdrchbW<DmaSpec> {
+    pub fn adrchb(&mut self) -> AdrchbW<'_, DmaSpec> {
         AdrchbW::new(self, 12)
     }
     #[doc = "Bits 16:19 - Done Action This field determines the side effects of DMA done. It is allowed to configure this field with an OR-combination of supported enums, with the exception that GATE_TRGAES_ON_CHA and GATE_TRGAES_ON_CHA_DEL must be mutually exclusive"]
     #[inline(always)]
-    #[must_use]
-    pub fn doneact(&mut self) -> DoneactW<DmaSpec> {
+    pub fn doneact(&mut self) -> DoneactW<'_, DmaSpec> {
         DoneactW::new(self, 16)
     }
 }
-#[doc = "Direct Memory Access This register controls the conditions that will generate burst requests on each DMA channel.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dma::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dma::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Direct Memory Access This register controls the conditions that will generate burst requests on each DMA channel.\n\nYou can [`read`](crate::Reg::read) this register and get [`dma::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dma::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DmaSpec;
 impl crate::RegisterSpec for DmaSpec {
     type Ux = u32;
@@ -540,10 +535,6 @@ impl crate::Readable for DmaSpec {}
 #[doc = "`write(|w| ..)` method takes [`dma::W`](W) writer structure"]
 impl crate::Writable for DmaSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DMA to value 0"]
-impl crate::Resettable for DmaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DmaSpec {}

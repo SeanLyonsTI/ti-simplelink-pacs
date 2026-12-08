@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bit 16 - Prescaler counter capture strobe. Write a 1 to CAPT to capture the value of the 16-bit prescaler counter into CNT. Read CNT to get the captured value."]
     #[inline(always)]
-    #[must_use]
-    pub fn capt(&mut self) -> CaptW<PrecntrSpec> {
+    pub fn capt(&mut self) -> CaptW<'_, PrecntrSpec> {
         CaptW::new(self, 16)
     }
 }
-#[doc = "Prescaler Counter\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`precntr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`precntr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Prescaler Counter\n\nYou can [`read`](crate::Reg::read) this register and get [`precntr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`precntr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct PrecntrSpec;
 impl crate::RegisterSpec for PrecntrSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for PrecntrSpec {}
 #[doc = "`write(|w| ..)` method takes [`precntr::W`](W) writer structure"]
 impl crate::Writable for PrecntrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PRECNTR to value 0"]
-impl crate::Resettable for PrecntrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for PrecntrSpec {}

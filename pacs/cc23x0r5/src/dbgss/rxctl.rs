@@ -57,12 +57,11 @@ impl R {
 impl W {
     #[doc = "Bits 1:7 - Software defined flags that are used by the SACI protocol (device to host)."]
     #[inline(always)]
-    #[must_use]
-    pub fn flags(&mut self) -> FlagsW<RxctlSpec> {
+    pub fn flags(&mut self) -> FlagsW<'_, RxctlSpec> {
         FlagsW::new(self, 1)
     }
 }
-#[doc = "Receive control register. This register contains status of the RXD register (full/empty), and also software defined flags that are used by the SACI protocol. The device (boot code) can write the FLAGS field of the RXCTL register. The device (boot code) can read the RXCTL register. The host (SWD interface) can only read the RXCTL register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxctl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`rxctl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Receive control register. This register contains status of the RXD register (full/empty), and also software defined flags that are used by the SACI protocol. The device (boot code) can write the FLAGS field of the RXCTL register. The device (boot code) can read the RXCTL register. The host (SWD interface) can only read the RXCTL register\n\nYou can [`read`](crate::Reg::read) this register and get [`rxctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rxctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxctlSpec;
 impl crate::RegisterSpec for RxctlSpec {
     type Ux = u32;
@@ -72,10 +71,6 @@ impl crate::Readable for RxctlSpec {}
 #[doc = "`write(|w| ..)` method takes [`rxctl::W`](W) writer structure"]
 impl crate::Writable for RxctlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets RXCTL to value 0"]
-impl crate::Resettable for RxctlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxctlSpec {}

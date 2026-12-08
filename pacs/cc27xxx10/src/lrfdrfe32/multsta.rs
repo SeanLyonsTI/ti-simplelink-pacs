@@ -43,7 +43,7 @@ impl R {
         StatR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`multsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`multsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MultstaSpec;
 impl crate::RegisterSpec for MultstaSpec {
     type Ux = u32;
@@ -51,6 +51,4 @@ impl crate::RegisterSpec for MultstaSpec {
 #[doc = "`read()` method returns [`multsta::R`](R) reader structure"]
 impl crate::Readable for MultstaSpec {}
 #[doc = "`reset()` method sets MULTSTA to value 0"]
-impl crate::Resettable for MultstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MultstaSpec {}

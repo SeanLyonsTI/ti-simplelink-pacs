@@ -964,192 +964,161 @@ where
 impl W {
     #[doc = "Bit 0 - Clears DIO0 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio0(&mut self) -> Dio0W<IclrSpec> {
+    pub fn dio0(&mut self) -> Dio0W<'_, IclrSpec> {
         Dio0W::new(self, 0)
     }
     #[doc = "Bit 1 - Clears DIO1 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio1(&mut self) -> Dio1W<IclrSpec> {
+    pub fn dio1(&mut self) -> Dio1W<'_, IclrSpec> {
         Dio1W::new(self, 1)
     }
     #[doc = "Bit 2 - Clears DIO2 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio2(&mut self) -> Dio2W<IclrSpec> {
+    pub fn dio2(&mut self) -> Dio2W<'_, IclrSpec> {
         Dio2W::new(self, 2)
     }
     #[doc = "Bit 3 - Clears DIO3 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio3(&mut self) -> Dio3W<IclrSpec> {
+    pub fn dio3(&mut self) -> Dio3W<'_, IclrSpec> {
         Dio3W::new(self, 3)
     }
     #[doc = "Bit 4 - Clears DIO4 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio4(&mut self) -> Dio4W<IclrSpec> {
+    pub fn dio4(&mut self) -> Dio4W<'_, IclrSpec> {
         Dio4W::new(self, 4)
     }
     #[doc = "Bit 5 - Clears DIO5 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio5(&mut self) -> Dio5W<IclrSpec> {
+    pub fn dio5(&mut self) -> Dio5W<'_, IclrSpec> {
         Dio5W::new(self, 5)
     }
     #[doc = "Bit 6 - Clears DIO6 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio6(&mut self) -> Dio6W<IclrSpec> {
+    pub fn dio6(&mut self) -> Dio6W<'_, IclrSpec> {
         Dio6W::new(self, 6)
     }
     #[doc = "Bit 7 - Clears DIO7 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio7(&mut self) -> Dio7W<IclrSpec> {
+    pub fn dio7(&mut self) -> Dio7W<'_, IclrSpec> {
         Dio7W::new(self, 7)
     }
     #[doc = "Bit 8 - Clears DIO8 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio8(&mut self) -> Dio8W<IclrSpec> {
+    pub fn dio8(&mut self) -> Dio8W<'_, IclrSpec> {
         Dio8W::new(self, 8)
     }
     #[doc = "Bit 9 - Clears DIO9 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio9(&mut self) -> Dio9W<IclrSpec> {
+    pub fn dio9(&mut self) -> Dio9W<'_, IclrSpec> {
         Dio9W::new(self, 9)
     }
     #[doc = "Bit 10 - Clears DIO10 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio10(&mut self) -> Dio10W<IclrSpec> {
+    pub fn dio10(&mut self) -> Dio10W<'_, IclrSpec> {
         Dio10W::new(self, 10)
     }
     #[doc = "Bit 11 - Clears DIO11 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio11(&mut self) -> Dio11W<IclrSpec> {
+    pub fn dio11(&mut self) -> Dio11W<'_, IclrSpec> {
         Dio11W::new(self, 11)
     }
     #[doc = "Bit 12 - Clears DIO12 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<IclrSpec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, IclrSpec> {
         Dio12W::new(self, 12)
     }
     #[doc = "Bit 13 - Clears DIO13 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<IclrSpec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, IclrSpec> {
         Dio13W::new(self, 13)
     }
     #[doc = "Bit 14 - Clears DIO14 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<IclrSpec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, IclrSpec> {
         Dio14W::new(self, 14)
     }
     #[doc = "Bit 15 - Clears DIO15 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<IclrSpec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, IclrSpec> {
         Dio15W::new(self, 15)
     }
     #[doc = "Bit 16 - Clears DIO16 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio16(&mut self) -> Dio16W<IclrSpec> {
+    pub fn dio16(&mut self) -> Dio16W<'_, IclrSpec> {
         Dio16W::new(self, 16)
     }
     #[doc = "Bit 17 - Clears DIO17 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio17(&mut self) -> Dio17W<IclrSpec> {
+    pub fn dio17(&mut self) -> Dio17W<'_, IclrSpec> {
         Dio17W::new(self, 17)
     }
     #[doc = "Bit 18 - Clears DIO18 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio18(&mut self) -> Dio18W<IclrSpec> {
+    pub fn dio18(&mut self) -> Dio18W<'_, IclrSpec> {
         Dio18W::new(self, 18)
     }
     #[doc = "Bit 19 - Clears DIO19 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio19(&mut self) -> Dio19W<IclrSpec> {
+    pub fn dio19(&mut self) -> Dio19W<'_, IclrSpec> {
         Dio19W::new(self, 19)
     }
     #[doc = "Bit 20 - Clears DIO20 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio20(&mut self) -> Dio20W<IclrSpec> {
+    pub fn dio20(&mut self) -> Dio20W<'_, IclrSpec> {
         Dio20W::new(self, 20)
     }
     #[doc = "Bit 21 - Clears DIO21 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio21(&mut self) -> Dio21W<IclrSpec> {
+    pub fn dio21(&mut self) -> Dio21W<'_, IclrSpec> {
         Dio21W::new(self, 21)
     }
     #[doc = "Bit 22 - Clears DIO22 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio22(&mut self) -> Dio22W<IclrSpec> {
+    pub fn dio22(&mut self) -> Dio22W<'_, IclrSpec> {
         Dio22W::new(self, 22)
     }
     #[doc = "Bit 23 - Clears DIO23 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio23(&mut self) -> Dio23W<IclrSpec> {
+    pub fn dio23(&mut self) -> Dio23W<'_, IclrSpec> {
         Dio23W::new(self, 23)
     }
     #[doc = "Bit 24 - Clears DIO24 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio24(&mut self) -> Dio24W<IclrSpec> {
+    pub fn dio24(&mut self) -> Dio24W<'_, IclrSpec> {
         Dio24W::new(self, 24)
     }
     #[doc = "Bit 25 - Clears DIO25 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio25(&mut self) -> Dio25W<IclrSpec> {
+    pub fn dio25(&mut self) -> Dio25W<'_, IclrSpec> {
         Dio25W::new(self, 25)
     }
     #[doc = "Bit 26 - Clears DIO26 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio26(&mut self) -> Dio26W<IclrSpec> {
+    pub fn dio26(&mut self) -> Dio26W<'_, IclrSpec> {
         Dio26W::new(self, 26)
     }
     #[doc = "Bit 27 - Clears DIO27 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio27(&mut self) -> Dio27W<IclrSpec> {
+    pub fn dio27(&mut self) -> Dio27W<'_, IclrSpec> {
         Dio27W::new(self, 27)
     }
     #[doc = "Bit 28 - Clears DIO28 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio28(&mut self) -> Dio28W<IclrSpec> {
+    pub fn dio28(&mut self) -> Dio28W<'_, IclrSpec> {
         Dio28W::new(self, 28)
     }
     #[doc = "Bit 29 - Clears DIO29 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio29(&mut self) -> Dio29W<IclrSpec> {
+    pub fn dio29(&mut self) -> Dio29W<'_, IclrSpec> {
         Dio29W::new(self, 29)
     }
     #[doc = "Bit 30 - Clears DIO30 in RIS"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio30(&mut self) -> Dio30W<IclrSpec> {
+    pub fn dio30(&mut self) -> Dio30W<'_, IclrSpec> {
         Dio30W::new(self, 30)
     }
 }
-#[doc = "Clear interrupt flag in RIS by writing a one\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`iclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Clear interrupt flag in RIS by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iclr::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IclrSpec;
 impl crate::RegisterSpec for IclrSpec {
     type Ux = u32;
@@ -1157,10 +1126,6 @@ impl crate::RegisterSpec for IclrSpec {
 #[doc = "`write(|w| ..)` method takes [`iclr::W`](W) writer structure"]
 impl crate::Writable for IclrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ICLR to value 0"]
-impl crate::Resettable for IclrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IclrSpec {}

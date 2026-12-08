@@ -289,7 +289,7 @@ impl R {
         XcntcaptR::new(((self.bits >> 6) & 1) != 0)
     }
 }
-#[doc = "This registers gives the raw interrupt status\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`irqflags::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This registers gives the raw interrupt status\n\nYou can [`read`](crate::Reg::read) this register and get [`irqflags::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IrqflagsSpec;
 impl crate::RegisterSpec for IrqflagsSpec {
     type Ux = u32;
@@ -297,6 +297,4 @@ impl crate::RegisterSpec for IrqflagsSpec {
 #[doc = "`read()` method returns [`irqflags::R`](R) reader structure"]
 impl crate::Readable for IrqflagsSpec {}
 #[doc = "`reset()` method sets IRQFLAGS to value 0"]
-impl crate::Resettable for IrqflagsSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IrqflagsSpec {}

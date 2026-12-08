@@ -43,7 +43,7 @@ impl R {
         DoneR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "Raw Interrupt Status Register: The RIS register reflects all pending interrupts, regardless of masking. The RIS register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing a 1 to the ICLR register bit even if the corresponding IMASK bit is not enabled. A flag can be set by software by writing a 1 to the ISET register. Reading the IIDX register will also clear the corresponding bit in RIS. PSD compliant register.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ris::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Raw Interrupt Status Register: The RIS register reflects all pending interrupts, regardless of masking. The RIS register allows the user to implement a poll scheme. A flag set in this register can be cleared by writing a 1 to the ICLR register bit even if the corresponding IMASK bit is not enabled. A flag can be set by software by writing a 1 to the ISET register. Reading the IIDX register will also clear the corresponding bit in RIS. PSD compliant register.\n\nYou can [`read`](crate::Reg::read) this register and get [`ris::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RisSpec;
 impl crate::RegisterSpec for RisSpec {
     type Ux = u32;
@@ -51,6 +51,4 @@ impl crate::RegisterSpec for RisSpec {
 #[doc = "`read()` method returns [`ris::R`](R) reader structure"]
 impl crate::Readable for RisSpec {}
 #[doc = "`reset()` method sets RIS to value 0"]
-impl crate::Resettable for RisSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RisSpec {}

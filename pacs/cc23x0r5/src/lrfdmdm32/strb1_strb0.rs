@@ -798,156 +798,131 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn cmddone(&mut self) -> CmddoneW<Strb1Strb0Spec> {
+    pub fn cmddone(&mut self) -> CmddoneW<'_, Strb1Strb0Spec> {
         CmddoneW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dsburst(&mut self) -> DsburstW<Strb1Strb0Spec> {
+    pub fn dsburst(&mut self) -> DsburstW<'_, Strb1Strb0Spec> {
         DsburstW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timbalign(&mut self) -> TimbalignW<Strb1Strb0Spec> {
+    pub fn timbalign(&mut self) -> TimbalignW<'_, Strb1Strb0Spec> {
         TimbalignW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn evt0(&mut self) -> Evt0W<Strb1Strb0Spec> {
+    pub fn evt0(&mut self) -> Evt0W<'_, Strb1Strb0Spec> {
         Evt0W::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn evt1(&mut self) -> Evt1W<Strb1Strb0Spec> {
+    pub fn evt1(&mut self) -> Evt1W<'_, Strb1Strb0Spec> {
         Evt1W::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn evt2(&mut self) -> Evt2W<Strb1Strb0Spec> {
+    pub fn evt2(&mut self) -> Evt2W<'_, Strb1Strb0Spec> {
         Evt2W::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn evt3(&mut self) -> Evt3W<Strb1Strb0Spec> {
+    pub fn evt3(&mut self) -> Evt3W<'_, Strb1Strb0Spec> {
         Evt3W::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mlseterm(&mut self) -> MlsetermW<Strb1Strb0Spec> {
+    pub fn mlseterm(&mut self) -> MlsetermW<'_, Strb1Strb0Spec> {
         MlsetermW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn evt4(&mut self) -> Evt4W<Strb1Strb0Spec> {
+    pub fn evt4(&mut self) -> Evt4W<'_, Strb1Strb0Spec> {
         Evt4W::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn evt5(&mut self) -> Evt5W<Strb1Strb0Spec> {
+    pub fn evt5(&mut self) -> Evt5W<'_, Strb1Strb0Spec> {
         Evt5W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timbstall(&mut self) -> TimbstallW<Strb1Strb0Spec> {
+    pub fn timbstall(&mut self) -> TimbstallW<'_, Strb1Strb0Spec> {
         TimbstallW::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn timbadvance(&mut self) -> TimbadvanceW<Strb1Strb0Spec> {
+    pub fn timbadvance(&mut self) -> TimbadvanceW<'_, Strb1Strb0Spec> {
         TimbadvanceW::new(self, 11)
     }
     #[doc = "Bit 16 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becopy(&mut self) -> C1becopyW<Strb1Strb0Spec> {
+    pub fn c1becopy(&mut self) -> C1becopyW<'_, Strb1Strb0Spec> {
         C1becopyW::new(self, 16)
     }
     #[doc = "Bits 17:18 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1berot(&mut self) -> C1berotW<Strb1Strb0Spec> {
+    pub fn c1berot(&mut self) -> C1berotW<'_, Strb1Strb0Spec> {
         C1berotW::new(self, 17)
     }
     #[doc = "Bit 19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bestall(&mut self) -> C1bestallW<Strb1Strb0Spec> {
+    pub fn c1bestall(&mut self) -> C1bestallW<'_, Strb1Strb0Spec> {
         C1bestallW::new(self, 19)
     }
     #[doc = "Bit 20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1beadvance(&mut self) -> C1beadvanceW<Strb1Strb0Spec> {
+    pub fn c1beadvance(&mut self) -> C1beadvanceW<'_, Strb1Strb0Spec> {
         C1beadvanceW::new(self, 20)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeaka(&mut self) -> C1bepeakaW<Strb1Strb0Spec> {
+    pub fn c1bepeaka(&mut self) -> C1bepeakaW<'_, Strb1Strb0Spec> {
         C1bepeakaW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakb(&mut self) -> C1bepeakbW<Strb1Strb0Spec> {
+    pub fn c1bepeakb(&mut self) -> C1bepeakbW<'_, Strb1Strb0Spec> {
         C1bepeakbW::new(self, 22)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakc(&mut self) -> C1bepeakcW<Strb1Strb0Spec> {
+    pub fn c1bepeakc(&mut self) -> C1bepeakcW<'_, Strb1Strb0Spec> {
         C1bepeakcW::new(self, 23)
     }
     #[doc = "Bit 24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakab(&mut self) -> C1bepeakabW<Strb1Strb0Spec> {
+    pub fn c1bepeakab(&mut self) -> C1bepeakabW<'_, Strb1Strb0Spec> {
         C1bepeakabW::new(self, 24)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt0(&mut self) -> Systcapt0W<Strb1Strb0Spec> {
+    pub fn systcapt0(&mut self) -> Systcapt0W<'_, Strb1Strb0Spec> {
         Systcapt0W::new(self, 25)
     }
     #[doc = "Bit 26 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt1(&mut self) -> Systcapt1W<Strb1Strb0Spec> {
+    pub fn systcapt1(&mut self) -> Systcapt1W<'_, Strb1Strb0Spec> {
         Systcapt1W::new(self, 26)
     }
     #[doc = "Bit 27 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt2(&mut self) -> Systcapt2W<Strb1Strb0Spec> {
+    pub fn systcapt2(&mut self) -> Systcapt2W<'_, Strb1Strb0Spec> {
         Systcapt2W::new(self, 27)
     }
     #[doc = "Bit 28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmatrg(&mut self) -> DmatrgW<Strb1Strb0Spec> {
+    pub fn dmatrg(&mut self) -> DmatrgW<'_, Strb1Strb0Spec> {
         DmatrgW::new(self, 28)
     }
     #[doc = "Bit 29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rtrg(&mut self) -> S2rtrgW<Strb1Strb0Spec> {
+    pub fn s2rtrg(&mut self) -> S2rtrgW<'_, Strb1Strb0Spec> {
         S2rtrgW::new(self, 29)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`strb1_strb0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`strb1_strb0::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Strb1Strb0Spec;
 impl crate::RegisterSpec for Strb1Strb0Spec {
     type Ux = u32;
@@ -955,10 +930,6 @@ impl crate::RegisterSpec for Strb1Strb0Spec {
 #[doc = "`write(|w| ..)` method takes [`strb1_strb0::W`](W) writer structure"]
 impl crate::Writable for Strb1Strb0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets STRB1_STRB0 to value 0"]
-impl crate::Resettable for Strb1Strb0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Strb1Strb0Spec {}

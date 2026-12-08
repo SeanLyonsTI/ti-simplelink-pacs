@@ -118,7 +118,7 @@ impl R {
         Flag2R::new(((self.bits >> 2) & 1) != 0)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`sysfsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`sysfsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct SysfstaSpec;
 impl crate::RegisterSpec for SysfstaSpec {
     type Ux = u32;
@@ -126,6 +126,4 @@ impl crate::RegisterSpec for SysfstaSpec {
 #[doc = "`read()` method returns [`sysfsta::R`](R) reader structure"]
 impl crate::Readable for SysfstaSpec {}
 #[doc = "`reset()` method sets SYSFSTA to value 0"]
-impl crate::Resettable for SysfstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for SysfstaSpec {}

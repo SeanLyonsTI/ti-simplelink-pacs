@@ -181,24 +181,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - I2C loopback"]
     #[inline(always)]
-    #[must_use]
-    pub fn lpbk(&mut self) -> LpbkW<CcrSpec> {
+    pub fn lpbk(&mut self) -> LpbkW<'_, CcrSpec> {
         LpbkW::new(self, 0)
     }
     #[doc = "Bit 4 - I2C controller function enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn cfe(&mut self) -> CfeW<CcrSpec> {
+    pub fn cfe(&mut self) -> CfeW<'_, CcrSpec> {
         CfeW::new(self, 4)
     }
     #[doc = "Bit 5 - I2C target function enable"]
     #[inline(always)]
-    #[must_use]
-    pub fn tfe(&mut self) -> TfeW<CcrSpec> {
+    pub fn tfe(&mut self) -> TfeW<'_, CcrSpec> {
         TfeW::new(self, 5)
     }
 }
-#[doc = "Controller Configuration This register configures the mode (Controller or Target) and sets the interface for test mode loopback.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ccr::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ccr::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Controller Configuration This register configures the mode (Controller or Target) and sets the interface for test mode loopback.\n\nYou can [`read`](crate::Reg::read) this register and get [`ccr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ccr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct CcrSpec;
 impl crate::RegisterSpec for CcrSpec {
     type Ux = u32;
@@ -208,10 +205,6 @@ impl crate::Readable for CcrSpec {}
 #[doc = "`write(|w| ..)` method takes [`ccr::W`](W) writer structure"]
 impl crate::Writable for CcrSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CCR to value 0"]
-impl crate::Resettable for CcrSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for CcrSpec {}

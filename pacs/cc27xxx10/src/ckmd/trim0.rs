@@ -61,42 +61,36 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hfosc_coarse(&mut self) -> HfoscCoarseW<Trim0Spec> {
+    pub fn hfosc_coarse(&mut self) -> HfoscCoarseW<'_, Trim0Spec> {
         HfoscCoarseW::new(self, 0)
     }
     #[doc = "Bits 5:8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hfosc_mid(&mut self) -> HfoscMidW<Trim0Spec> {
+    pub fn hfosc_mid(&mut self) -> HfoscMidW<'_, Trim0Spec> {
         HfoscMidW::new(self, 5)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hfosc_mode(&mut self) -> HfoscModeW<Trim0Spec> {
+    pub fn hfosc_mode(&mut self) -> HfoscModeW<'_, Trim0Spec> {
         HfoscModeW::new(self, 9)
     }
     #[doc = "Bits 16:20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn afosc_coarse(&mut self) -> AfoscCoarseW<Trim0Spec> {
+    pub fn afosc_coarse(&mut self) -> AfoscCoarseW<'_, Trim0Spec> {
         AfoscCoarseW::new(self, 16)
     }
     #[doc = "Bits 21:24 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn afosc_mid(&mut self) -> AfoscMidW<Trim0Spec> {
+    pub fn afosc_mid(&mut self) -> AfoscMidW<'_, Trim0Spec> {
         AfoscMidW::new(self, 21)
     }
     #[doc = "Bit 25 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn afosc_mode(&mut self) -> AfoscModeW<Trim0Spec> {
+    pub fn afosc_mode(&mut self) -> AfoscModeW<'_, Trim0Spec> {
         AfoscModeW::new(self, 25)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`trim0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`trim0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`trim0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`trim0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Trim0Spec;
 impl crate::RegisterSpec for Trim0Spec {
     type Ux = u32;
@@ -106,10 +100,6 @@ impl crate::Readable for Trim0Spec {}
 #[doc = "`write(|w| ..)` method takes [`trim0::W`](W) writer structure"]
 impl crate::Writable for Trim0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets TRIM0 to value 0"]
-impl crate::Resettable for Trim0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Trim0Spec {}

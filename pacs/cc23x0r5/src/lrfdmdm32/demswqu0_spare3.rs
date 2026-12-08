@@ -311,36 +311,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<Demswqu0Spare3Spec> {
+    pub fn val(&mut self) -> ValW<'_, Demswqu0Spare3Spec> {
         ValW::new(self, 0)
     }
     #[doc = "Bits 16:20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn reflen(&mut self) -> ReflenW<Demswqu0Spare3Spec> {
+    pub fn reflen(&mut self) -> ReflenW<'_, Demswqu0Spare3Spec> {
         ReflenW::new(self, 16)
     }
     #[doc = "Bit 21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn run(&mut self) -> RunW<Demswqu0Spare3Spec> {
+    pub fn run(&mut self) -> RunW<'_, Demswqu0Spare3Spec> {
         RunW::new(self, 21)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn automafc(&mut self) -> AutomafcW<Demswqu0Spare3Spec> {
+    pub fn automafc(&mut self) -> AutomafcW<'_, Demswqu0Spare3Spec> {
         AutomafcW::new(self, 22)
     }
     #[doc = "Bit 23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn syncmode(&mut self) -> SyncmodeW<Demswqu0Spare3Spec> {
+    pub fn syncmode(&mut self) -> SyncmodeW<'_, Demswqu0Spare3Spec> {
         SyncmodeW::new(self, 23)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`demswqu0_spare3::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`demswqu0_spare3::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`demswqu0_spare3::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`demswqu0_spare3::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Demswqu0Spare3Spec;
 impl crate::RegisterSpec for Demswqu0Spare3Spec {
     type Ux = u32;
@@ -350,10 +345,6 @@ impl crate::Readable for Demswqu0Spare3Spec {}
 #[doc = "`write(|w| ..)` method takes [`demswqu0_spare3::W`](W) writer structure"]
 impl crate::Writable for Demswqu0Spare3Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DEMSWQU0_SPARE3 to value 0"]
-impl crate::Resettable for Demswqu0Spare3Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Demswqu0Spare3Spec {}

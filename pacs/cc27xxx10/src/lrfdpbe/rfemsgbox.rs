@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rfemsgbox::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rfemsgbox::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RfemsgboxSpec;
 impl crate::RegisterSpec for RfemsgboxSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RfemsgboxSpec {
 #[doc = "`read()` method returns [`rfemsgbox::R`](R) reader structure"]
 impl crate::Readable for RfemsgboxSpec {}
 #[doc = "`reset()` method sets RFEMSGBOX to value 0"]
-impl crate::Resettable for RfemsgboxSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RfemsgboxSpec {}

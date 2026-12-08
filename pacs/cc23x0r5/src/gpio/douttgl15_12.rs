@@ -127,31 +127,26 @@ where
 impl W {
     #[doc = "Bit 0 - Toggles bit DOUT31_0.DIO12"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio12(&mut self) -> Dio12W<Douttgl15_12Spec> {
+    pub fn dio12(&mut self) -> Dio12W<'_, Douttgl15_12Spec> {
         Dio12W::new(self, 0)
     }
     #[doc = "Bit 8 - Toggles bit DOUT31_0.DIO13"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio13(&mut self) -> Dio13W<Douttgl15_12Spec> {
+    pub fn dio13(&mut self) -> Dio13W<'_, Douttgl15_12Spec> {
         Dio13W::new(self, 8)
     }
     #[doc = "Bit 16 - Toggles bit DOUT31_0.DIO14"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio14(&mut self) -> Dio14W<Douttgl15_12Spec> {
+    pub fn dio14(&mut self) -> Dio14W<'_, Douttgl15_12Spec> {
         Dio14W::new(self, 16)
     }
     #[doc = "Bit 24 - Toggles bit DOUT31_0.DIO15"]
     #[inline(always)]
-    #[must_use]
-    pub fn dio15(&mut self) -> Dio15W<Douttgl15_12Spec> {
+    pub fn dio15(&mut self) -> Dio15W<'_, Douttgl15_12Spec> {
         Dio15W::new(self, 24)
     }
 }
-#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[15:12\\]
-register.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`douttgl15_12::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[15:12\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl15_12::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Douttgl15_12Spec;
 impl crate::RegisterSpec for Douttgl15_12Spec {
     type Ux = u32;
@@ -159,10 +154,6 @@ impl crate::RegisterSpec for Douttgl15_12Spec {
 #[doc = "`write(|w| ..)` method takes [`douttgl15_12::W`](W) writer structure"]
 impl crate::Writable for Douttgl15_12Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DOUTTGL15_12 to value 0"]
-impl crate::Resettable for Douttgl15_12Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Douttgl15_12Spec {}

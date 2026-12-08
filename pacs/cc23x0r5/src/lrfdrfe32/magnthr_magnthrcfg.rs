@@ -188,24 +188,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ctl(&mut self) -> CtlW<MagnthrMagnthrcfgSpec> {
+    pub fn ctl(&mut self) -> CtlW<'_, MagnthrMagnthrcfgSpec> {
         CtlW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn sel(&mut self) -> SelW<MagnthrMagnthrcfgSpec> {
+    pub fn sel(&mut self) -> SelW<'_, MagnthrMagnthrcfgSpec> {
         SelW::new(self, 1)
     }
     #[doc = "Bits 16:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<MagnthrMagnthrcfgSpec> {
+    pub fn val(&mut self) -> ValW<'_, MagnthrMagnthrcfgSpec> {
         ValW::new(self, 16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`magnthr_magnthrcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`magnthr_magnthrcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`magnthr_magnthrcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`magnthr_magnthrcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MagnthrMagnthrcfgSpec;
 impl crate::RegisterSpec for MagnthrMagnthrcfgSpec {
     type Ux = u32;
@@ -215,10 +212,6 @@ impl crate::Readable for MagnthrMagnthrcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`magnthr_magnthrcfg::W`](W) writer structure"]
 impl crate::Writable for MagnthrMagnthrcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MAGNTHR_MAGNTHRCFG to value 0"]
-impl crate::Resettable for MagnthrMagnthrcfgSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MagnthrMagnthrcfgSpec {}

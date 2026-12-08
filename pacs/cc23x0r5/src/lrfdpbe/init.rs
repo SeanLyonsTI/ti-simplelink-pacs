@@ -160,36 +160,31 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn topsm(&mut self) -> TopsmW<InitSpec> {
+    pub fn topsm(&mut self) -> TopsmW<'_, InitSpec> {
         TopsmW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loctim(&mut self) -> LoctimW<InitSpec> {
+    pub fn loctim(&mut self) -> LoctimW<'_, InitSpec> {
         LoctimW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmf(&mut self) -> MdmfW<InitSpec> {
+    pub fn mdmf(&mut self) -> MdmfW<'_, InitSpec> {
         MdmfW::new(self, 2)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdm(&mut self) -> MdmW<InitSpec> {
+    pub fn mdm(&mut self) -> MdmW<'_, InitSpec> {
         MdmW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn rfe(&mut self) -> RfeW<InitSpec> {
+    pub fn rfe(&mut self) -> RfeW<'_, InitSpec> {
         RfeW::new(self, 4)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`init::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`init::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`init::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`init::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct InitSpec;
 impl crate::RegisterSpec for InitSpec {
     type Ux = u32;
@@ -199,10 +194,6 @@ impl crate::Readable for InitSpec {}
 #[doc = "`write(|w| ..)` method takes [`init::W`](W) writer structure"]
 impl crate::Writable for InitSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets INIT to value 0"]
-impl crate::Resettable for InitSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for InitSpec {}

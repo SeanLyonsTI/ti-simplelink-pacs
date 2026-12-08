@@ -330,7 +330,7 @@ impl R {
         Mb2availR::new(((self.bits >> 7) & 1) != 0)
     }
 }
-#[doc = "Mailbox Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mbsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Mailbox Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mbsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MbstaSpec;
 impl crate::RegisterSpec for MbstaSpec {
     type Ux = u32;
@@ -338,6 +338,4 @@ impl crate::RegisterSpec for MbstaSpec {
 #[doc = "`read()` method returns [`mbsta::R`](R) reader structure"]
 impl crate::Readable for MbstaSpec {}
 #[doc = "`reset()` method sets MBSTA to value 0"]
-impl crate::Resettable for MbstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MbstaSpec {}

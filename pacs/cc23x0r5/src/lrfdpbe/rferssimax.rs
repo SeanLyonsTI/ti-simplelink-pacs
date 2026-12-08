@@ -49,7 +49,7 @@ impl R {
         ValR::new((self.bits & 0xff) as u8)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rferssimax::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rferssimax::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RferssimaxSpec;
 impl crate::RegisterSpec for RferssimaxSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RferssimaxSpec {
 #[doc = "`read()` method returns [`rferssimax::R`](R) reader structure"]
 impl crate::Readable for RferssimaxSpec {}
 #[doc = "`reset()` method sets RFERSSIMAX to value 0"]
-impl crate::Resettable for RferssimaxSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RferssimaxSpec {}

@@ -9,7 +9,7 @@ impl R {
         ExtTsCntrOvflR::new((self.bits & 1) != 0)
     }
 }
-#[doc = "MCAN Subsystem Masked Interrupt Status. It is the logical AND of IRS and IE for the respecitve bits.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mcanss_ies::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "MCAN Subsystem Masked Interrupt Status. It is the logical AND of IRS and IE for the respecitve bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`mcanss_ies::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct McanssIesSpec;
 impl crate::RegisterSpec for McanssIesSpec {
     type Ux = u32;
@@ -17,6 +17,4 @@ impl crate::RegisterSpec for McanssIesSpec {
 #[doc = "`read()` method returns [`mcanss_ies::R`](R) reader structure"]
 impl crate::Readable for McanssIesSpec {}
 #[doc = "`reset()` method sets MCANSS_IES to value 0"]
-impl crate::Resettable for McanssIesSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for McanssIesSpec {}

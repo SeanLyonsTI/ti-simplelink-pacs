@@ -49,7 +49,7 @@ impl R {
         DataregistersR::new((self.bits & 0x0f) as u8)
     }
 }
-#[doc = "Global Info 2 Register Read only register detailing information about the number of data registers present.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gblinfo2::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Global Info 2 Register Read only register detailing information about the number of data registers present.\n\nYou can [`read`](crate::Reg::read) this register and get [`gblinfo2::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Gblinfo2Spec;
 impl crate::RegisterSpec for Gblinfo2Spec {
     type Ux = u32;

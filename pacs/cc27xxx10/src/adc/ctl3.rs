@@ -390,24 +390,21 @@ impl R {
 impl W {
     #[doc = "Bits 0:4 - ASC channel select"]
     #[inline(always)]
-    #[must_use]
-    pub fn ascchsel(&mut self) -> AscchselW<Ctl3Spec> {
+    pub fn ascchsel(&mut self) -> AscchselW<'_, Ctl3Spec> {
         AscchselW::new(self, 0)
     }
     #[doc = "Bit 8 - ASC sample time compare value select. This is used to select between SCOMP0 and SCOMP1 registers for ASC operation."]
     #[inline(always)]
-    #[must_use]
-    pub fn ascstime(&mut self) -> AscstimeW<Ctl3Spec> {
+    pub fn ascstime(&mut self) -> AscstimeW<'_, Ctl3Spec> {
         AscstimeW::new(self, 8)
     }
     #[doc = "Bits 12:13 - Selects voltage reference for ASC operation. AREF- must be connected to on-board ground when external reference option is selected. Note: Writing value 0x3 defaults to INTREF."]
     #[inline(always)]
-    #[must_use]
-    pub fn ascvrsel(&mut self) -> AscvrselW<Ctl3Spec> {
+    pub fn ascvrsel(&mut self) -> AscvrselW<'_, Ctl3Spec> {
         AscvrselW::new(self, 12)
     }
 }
-#[doc = "Control Register 3. This register is used to configure ADC for ad-hoc single conversion.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`ctl3::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`ctl3::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Control Register 3. This register is used to configure ADC for ad-hoc single conversion.\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl3::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl3::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Ctl3Spec;
 impl crate::RegisterSpec for Ctl3Spec {
     type Ux = u32;
@@ -417,10 +414,6 @@ impl crate::Readable for Ctl3Spec {}
 #[doc = "`write(|w| ..)` method takes [`ctl3::W`](W) writer structure"]
 impl crate::Writable for Ctl3Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CTL3 to value 0"]
-impl crate::Resettable for Ctl3Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Ctl3Spec {}

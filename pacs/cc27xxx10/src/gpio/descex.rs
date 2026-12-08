@@ -9,7 +9,7 @@ impl R {
         NumdioR::new((self.bits & 0x3f) as u8)
     }
 }
-#[doc = "Provide IP-specific instance information\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`descex::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Provide IP-specific instance information\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DescexSpec;
 impl crate::RegisterSpec for DescexSpec {
     type Ux = u32;

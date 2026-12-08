@@ -518,54 +518,46 @@ impl R {
 impl W {
     #[doc = "Bits 0:1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdc_spare(&mut self) -> TdcSpareW<Cal0Spec> {
+    pub fn tdc_spare(&mut self) -> TdcSpareW<'_, Cal0Spec> {
         TdcSpareW::new(self, 0)
     }
     #[doc = "Bits 2:3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn tdcavg(&mut self) -> TdcavgW<Cal0Spec> {
+    pub fn tdcavg(&mut self) -> TdcavgW<'_, Cal0Spec> {
         TdcavgW::new(self, 2)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn kdco(&mut self) -> KdcoW<Cal0Spec> {
+    pub fn kdco(&mut self) -> KdcoW<'_, Cal0Spec> {
         KdcoW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ktdc(&mut self) -> KtdcW<Cal0Spec> {
+    pub fn ktdc(&mut self) -> KtdcW<'_, Cal0Spec> {
         KtdcW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mid(&mut self) -> MidW<Cal0Spec> {
+    pub fn mid(&mut self) -> MidW<'_, Cal0Spec> {
         MidW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn crs(&mut self) -> CrsW<Cal0Spec> {
+    pub fn crs(&mut self) -> CrsW<'_, Cal0Spec> {
         CrsW::new(self, 7)
     }
     #[doc = "Bits 8:14 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fcstart(&mut self) -> FcstartW<Cal0Spec> {
+    pub fn fcstart(&mut self) -> FcstartW<'_, Cal0Spec> {
         FcstartW::new(self, 8)
     }
     #[doc = "Bit 15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare15(&mut self) -> Spare15W<Cal0Spec> {
+    pub fn spare15(&mut self) -> Spare15W<'_, Cal0Spec> {
         Spare15W::new(self, 15)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`cal0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`cal0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`cal0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`cal0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Cal0Spec;
 impl crate::RegisterSpec for Cal0Spec {
     type Ux = u32;
@@ -575,10 +567,6 @@ impl crate::Readable for Cal0Spec {}
 #[doc = "`write(|w| ..)` method takes [`cal0::W`](W) writer structure"]
 impl crate::Writable for Cal0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets CAL0 to value 0"]
-impl crate::Resettable for Cal0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Cal0Spec {}

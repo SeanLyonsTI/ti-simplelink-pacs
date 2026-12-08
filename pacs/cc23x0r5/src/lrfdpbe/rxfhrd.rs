@@ -49,7 +49,7 @@ impl R {
         DataR::new((self.bits & 0xffff) as u16)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`rxfhrd::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxfhrd::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct RxfhrdSpec;
 impl crate::RegisterSpec for RxfhrdSpec {
     type Ux = u32;
@@ -57,6 +57,4 @@ impl crate::RegisterSpec for RxfhrdSpec {
 #[doc = "`read()` method returns [`rxfhrd::R`](R) reader structure"]
 impl crate::Readable for RxfhrdSpec {}
 #[doc = "`reset()` method sets RXFHRD to value 0"]
-impl crate::Resettable for RxfhrdSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for RxfhrdSpec {}

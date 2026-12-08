@@ -448,30 +448,26 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn ibranchen(&mut self) -> IbranchenW<ModprectrlAdcdigconfSpec> {
+    pub fn ibranchen(&mut self) -> IbranchenW<'_, ModprectrlAdcdigconfSpec> {
         IbranchenW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn qbranchen(&mut self) -> QbranchenW<ModprectrlAdcdigconfSpec> {
+    pub fn qbranchen(&mut self) -> QbranchenW<'_, ModprectrlAdcdigconfSpec> {
         QbranchenW::new(self, 1)
     }
     #[doc = "Bits 16:19 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn size(&mut self) -> SizeW<ModprectrlAdcdigconfSpec> {
+    pub fn size(&mut self) -> SizeW<'_, ModprectrlAdcdigconfSpec> {
         SizeW::new(self, 16)
     }
     #[doc = "Bits 20:23 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn reps(&mut self) -> RepsW<ModprectrlAdcdigconfSpec> {
+    pub fn reps(&mut self) -> RepsW<'_, ModprectrlAdcdigconfSpec> {
         RepsW::new(self, 20)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`modprectrl_adcdigconf::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`modprectrl_adcdigconf::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`modprectrl_adcdigconf::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`modprectrl_adcdigconf::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct ModprectrlAdcdigconfSpec;
 impl crate::RegisterSpec for ModprectrlAdcdigconfSpec {
     type Ux = u32;
@@ -481,10 +477,6 @@ impl crate::Readable for ModprectrlAdcdigconfSpec {}
 #[doc = "`write(|w| ..)` method takes [`modprectrl_adcdigconf::W`](W) writer structure"]
 impl crate::Writable for ModprectrlAdcdigconfSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets MODPRECTRL_ADCDIGCONF to value 0"]
-impl crate::Resettable for ModprectrlAdcdigconfSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for ModprectrlAdcdigconfSpec {}

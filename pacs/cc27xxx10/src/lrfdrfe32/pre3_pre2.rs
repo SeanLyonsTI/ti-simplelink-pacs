@@ -332,36 +332,31 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn fsmdiv(&mut self) -> FsmdivW<Pre3Pre2Spec> {
+    pub fn fsmdiv(&mut self) -> FsmdivW<'_, Pre3Pre2Spec> {
         FsmdivW::new(self, 0)
     }
     #[doc = "Bits 6:11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn crscaldiv(&mut self) -> CrscaldivW<Pre3Pre2Spec> {
+    pub fn crscaldiv(&mut self) -> CrscaldivW<'_, Pre3Pre2Spec> {
         CrscaldivW::new(self, 6)
     }
     #[doc = "Bits 12:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn midcaldivlsb(&mut self) -> MidcaldivlsbW<Pre3Pre2Spec> {
+    pub fn midcaldivlsb(&mut self) -> MidcaldivlsbW<'_, Pre3Pre2Spec> {
         MidcaldivlsbW::new(self, 12)
     }
     #[doc = "Bits 16:20 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn midcaldivmsb(&mut self) -> MidcaldivmsbW<Pre3Pre2Spec> {
+    pub fn midcaldivmsb(&mut self) -> MidcaldivmsbW<'_, Pre3Pre2Spec> {
         MidcaldivmsbW::new(self, 16)
     }
     #[doc = "Bits 21:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn finecaldiv(&mut self) -> FinecaldivW<Pre3Pre2Spec> {
+    pub fn finecaldiv(&mut self) -> FinecaldivW<'_, Pre3Pre2Spec> {
         FinecaldivW::new(self, 21)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pre3_pre2::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pre3_pre2::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pre3_pre2::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pre3_pre2::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pre3Pre2Spec;
 impl crate::RegisterSpec for Pre3Pre2Spec {
     type Ux = u32;
@@ -371,10 +366,6 @@ impl crate::Readable for Pre3Pre2Spec {}
 #[doc = "`write(|w| ..)` method takes [`pre3_pre2::W`](W) writer structure"]
 impl crate::Writable for Pre3Pre2Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PRE3_PRE2 to value 0"]
-impl crate::Resettable for Pre3Pre2Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pre3Pre2Spec {}

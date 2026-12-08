@@ -16,12 +16,11 @@ impl R {
 impl W {
     #[doc = "Bits 0:31 - Value transferred through DMA Channel B"]
     #[inline(always)]
-    #[must_use]
-    pub fn val(&mut self) -> ValW<DmachbSpec> {
+    pub fn val(&mut self) -> ValW<'_, DmachbSpec> {
         ValW::new(self, 0)
     }
 }
-#[doc = "DMA Channel B data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHB.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmachb::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmachb::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DMA Channel B data transfer DMA accesses this register to read or write contents from sequential addresses specifed by DMA.ADRCHB.\n\nYou can [`read`](crate::Reg::read) this register and get [`dmachb::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmachb::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DmachbSpec;
 impl crate::RegisterSpec for DmachbSpec {
     type Ux = u32;
@@ -31,10 +30,6 @@ impl crate::Readable for DmachbSpec {}
 #[doc = "`write(|w| ..)` method takes [`dmachb::W`](W) writer structure"]
 impl crate::Writable for DmachbSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DMACHB to value 0"]
-impl crate::Resettable for DmachbSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DmachbSpec {}

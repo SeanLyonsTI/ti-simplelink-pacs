@@ -604,60 +604,51 @@ impl R {
 impl W {
     #[doc = "Bits 0:5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn plldiv0(&mut self) -> Plldiv0W<Pre1Pre0Spec> {
+    pub fn plldiv0(&mut self) -> Plldiv0W<'_, Pre1Pre0Spec> {
         Plldiv0W::new(self, 0)
     }
     #[doc = "Bits 6:7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare6(&mut self) -> Spare6W<Pre1Pre0Spec> {
+    pub fn spare6(&mut self) -> Spare6W<'_, Pre1Pre0Spec> {
         Spare6W::new(self, 6)
     }
     #[doc = "Bits 8:13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn plldiv1(&mut self) -> Plldiv1W<Pre1Pre0Spec> {
+    pub fn plldiv1(&mut self) -> Plldiv1W<'_, Pre1Pre0Spec> {
         Plldiv1W::new(self, 8)
     }
     #[doc = "Bits 14:15 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn spare14(&mut self) -> Spare14W<Pre1Pre0Spec> {
+    pub fn spare14(&mut self) -> Spare14W<'_, Pre1Pre0Spec> {
         Spare14W::new(self, 14)
     }
     #[doc = "Bits 16:21 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn hsddc(&mut self) -> HsddcW<Pre1Pre0Spec> {
+    pub fn hsddc(&mut self) -> HsddcW<'_, Pre1Pre0Spec> {
         HsddcW::new(self, 16)
     }
     #[doc = "Bit 22 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn calhsddc(&mut self) -> CalhsddcW<Pre1Pre0Spec> {
+    pub fn calhsddc(&mut self) -> CalhsddcW<'_, Pre1Pre0Spec> {
         CalhsddcW::new(self, 22)
     }
     #[doc = "Bits 24:28 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iirdiv(&mut self) -> IirdivW<Pre1Pre0Spec> {
+    pub fn iirdiv(&mut self) -> IirdivW<'_, Pre1Pre0Spec> {
         IirdivW::new(self, 24)
     }
     #[doc = "Bit 29 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iirord(&mut self) -> IirordW<Pre1Pre0Spec> {
+    pub fn iirord(&mut self) -> IirordW<'_, Pre1Pre0Spec> {
         IirordW::new(self, 29)
     }
     #[doc = "Bits 30:31 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn iirbw(&mut self) -> IirbwW<Pre1Pre0Spec> {
+    pub fn iirbw(&mut self) -> IirbwW<'_, Pre1Pre0Spec> {
         IirbwW::new(self, 30)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`pre1_pre0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`pre1_pre0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`pre1_pre0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`pre1_pre0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Pre1Pre0Spec;
 impl crate::RegisterSpec for Pre1Pre0Spec {
     type Ux = u32;
@@ -667,10 +658,6 @@ impl crate::Readable for Pre1Pre0Spec {}
 #[doc = "`write(|w| ..)` method takes [`pre1_pre0::W`](W) writer structure"]
 impl crate::Writable for Pre1Pre0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets PRE1_PRE0 to value 0"]
-impl crate::Resettable for Pre1Pre0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Pre1Pre0Spec {}

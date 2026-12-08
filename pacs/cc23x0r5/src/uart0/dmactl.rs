@@ -34,24 +34,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Receive DMA enable. If this bit is set to 1, DMA for the receive FIFO is enabled."]
     #[inline(always)]
-    #[must_use]
-    pub fn rxdmae(&mut self) -> RxdmaeW<DmactlSpec> {
+    pub fn rxdmae(&mut self) -> RxdmaeW<'_, DmactlSpec> {
         RxdmaeW::new(self, 0)
     }
     #[doc = "Bit 1 - Transmit DMA enable. If this bit is set to 1, DMA for the transmit FIFO is enabled."]
     #[inline(always)]
-    #[must_use]
-    pub fn txdmae(&mut self) -> TxdmaeW<DmactlSpec> {
+    pub fn txdmae(&mut self) -> TxdmaeW<'_, DmactlSpec> {
         TxdmaeW::new(self, 1)
     }
     #[doc = "Bit 2 - DMA on error. If this bit is set to 1, the DMA receive request outputs (for single and burst requests) are disabled when the UART error interrupt is asserted (more specifically if any of the error interrupts RIS.PERIS, RIS.BERIS, RIS.FERIS or RIS.OERIS are asserted)."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmaonerr(&mut self) -> DmaonerrW<DmactlSpec> {
+    pub fn dmaonerr(&mut self) -> DmaonerrW<'_, DmactlSpec> {
         DmaonerrW::new(self, 2)
     }
 }
-#[doc = "DMA Control\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`dmactl::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`dmactl::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "DMA Control\n\nYou can [`read`](crate::Reg::read) this register and get [`dmactl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dmactl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct DmactlSpec;
 impl crate::RegisterSpec for DmactlSpec {
     type Ux = u32;
@@ -61,10 +58,6 @@ impl crate::Readable for DmactlSpec {}
 #[doc = "`write(|w| ..)` method takes [`dmactl::W`](W) writer structure"]
 impl crate::Writable for DmactlSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets DMACTL to value 0"]
-impl crate::Resettable for DmactlSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for DmactlSpec {}

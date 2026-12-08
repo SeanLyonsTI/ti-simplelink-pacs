@@ -181,24 +181,21 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn topsm(&mut self) -> TopsmW<EnableSpec> {
+    pub fn topsm(&mut self) -> TopsmW<'_, EnableSpec> {
         TopsmW::new(self, 0)
     }
     #[doc = "Bit 1 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn loctim(&mut self) -> LoctimW<EnableSpec> {
+    pub fn loctim(&mut self) -> LoctimW<'_, EnableSpec> {
         LoctimW::new(self, 1)
     }
     #[doc = "Bit 2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn mdmf(&mut self) -> MdmfW<EnableSpec> {
+    pub fn mdmf(&mut self) -> MdmfW<'_, EnableSpec> {
         MdmfW::new(self, 2)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`enable::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`enable::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`read`](crate::Reg::read) this register and get [`enable::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`enable::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct EnableSpec;
 impl crate::RegisterSpec for EnableSpec {
     type Ux = u32;
@@ -208,10 +205,6 @@ impl crate::Readable for EnableSpec {}
 #[doc = "`write(|w| ..)` method takes [`enable::W`](W) writer structure"]
 impl crate::Writable for EnableSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets ENABLE to value 0"]
-impl crate::Resettable for EnableSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for EnableSpec {}

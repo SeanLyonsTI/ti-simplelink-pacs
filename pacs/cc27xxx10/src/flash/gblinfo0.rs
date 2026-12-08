@@ -96,7 +96,7 @@ impl R {
         NumbanksR::new(((self.bits >> 16) & 7) as u8)
     }
 }
-#[doc = "Global Info 0 Register Read only register detailing information about sector size and number of banks present.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`gblinfo0::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Global Info 0 Register Read only register detailing information about sector size and number of banks present.\n\nYou can [`read`](crate::Reg::read) this register and get [`gblinfo0::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Gblinfo0Spec;
 impl crate::RegisterSpec for Gblinfo0Spec {
     type Ux = u32;

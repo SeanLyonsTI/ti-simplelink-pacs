@@ -248,7 +248,7 @@ impl R {
         Mb2lnkdR::new(((self.bits >> 6) & 1) != 0)
     }
 }
-#[doc = "Raw Mailbox Status Register\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`mbrsta::R`](R).  See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Raw Mailbox Status Register\n\nYou can [`read`](crate::Reg::read) this register and get [`mbrsta::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct MbrstaSpec;
 impl crate::RegisterSpec for MbrstaSpec {
     type Ux = u32;
@@ -256,6 +256,4 @@ impl crate::RegisterSpec for MbrstaSpec {
 #[doc = "`read()` method returns [`mbrsta::R`](R) reader structure"]
 impl crate::Readable for MbrstaSpec {}
 #[doc = "`reset()` method sets MBRSTA to value 0"]
-impl crate::Resettable for MbrstaSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for MbrstaSpec {}

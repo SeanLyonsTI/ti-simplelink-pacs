@@ -413,48 +413,41 @@ impl R {
 impl W {
     #[doc = "Bit 0 - IRQFLAGS.PTRERR interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ptrerr(&mut self) -> PtrerrW<IrqmaskSpec> {
+    pub fn ptrerr(&mut self) -> PtrerrW<'_, IrqmaskSpec> {
         PtrerrW::new(self, 0)
     }
     #[doc = "Bit 1 - IRQFLAGS.WCLKERR interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn wclkerr(&mut self) -> WclkerrW<IrqmaskSpec> {
+    pub fn wclkerr(&mut self) -> WclkerrW<'_, IrqmaskSpec> {
         WclkerrW::new(self, 1)
     }
     #[doc = "Bit 2 - IRQFLAGS.BUSERR interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn buserr(&mut self) -> BuserrW<IrqmaskSpec> {
+    pub fn buserr(&mut self) -> BuserrW<'_, IrqmaskSpec> {
         BuserrW::new(self, 2)
     }
     #[doc = "Bit 3 - IRQFLAGS.WCLKTIMEOUT interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn wclktimeout(&mut self) -> WclktimeoutW<IrqmaskSpec> {
+    pub fn wclktimeout(&mut self) -> WclktimeoutW<'_, IrqmaskSpec> {
         WclktimeoutW::new(self, 3)
     }
     #[doc = "Bit 4 - IRQFLAGS.DMAOUT interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmaout(&mut self) -> DmaoutW<IrqmaskSpec> {
+    pub fn dmaout(&mut self) -> DmaoutW<'_, IrqmaskSpec> {
         DmaoutW::new(self, 4)
     }
     #[doc = "Bit 5 - IRQFLAGS.DMAIN interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn dmain(&mut self) -> DmainW<IrqmaskSpec> {
+    pub fn dmain(&mut self) -> DmainW<'_, IrqmaskSpec> {
         DmainW::new(self, 5)
     }
     #[doc = "Bit 6 - IRQFLAGS.XCNTCAPT interrupt mask"]
     #[inline(always)]
-    #[must_use]
-    pub fn xcntcapt(&mut self) -> XcntcaptW<IrqmaskSpec> {
+    pub fn xcntcapt(&mut self) -> XcntcaptW<'_, IrqmaskSpec> {
         XcntcaptW::new(self, 6)
     }
 }
-#[doc = "Interrupt Mask Register Selects mask states of the flags in IRQFLAGS that contribute to the I2S_IRQ event.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`irqmask::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`irqmask::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt Mask Register Selects mask states of the flags in IRQFLAGS that contribute to the I2S_IRQ event.\n\nYou can [`read`](crate::Reg::read) this register and get [`irqmask::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`irqmask::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct IrqmaskSpec;
 impl crate::RegisterSpec for IrqmaskSpec {
     type Ux = u32;
@@ -464,10 +457,6 @@ impl crate::Readable for IrqmaskSpec {}
 #[doc = "`write(|w| ..)` method takes [`irqmask::W`](W) writer structure"]
 impl crate::Writable for IrqmaskSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IRQMASK to value 0"]
-impl crate::Resettable for IrqmaskSpec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for IrqmaskSpec {}

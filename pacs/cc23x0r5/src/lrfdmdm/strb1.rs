@@ -426,84 +426,71 @@ where
 impl W {
     #[doc = "Bit 0 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1becopy(&mut self) -> C1becopyW<Strb1Spec> {
+    pub fn c1becopy(&mut self) -> C1becopyW<'_, Strb1Spec> {
         C1becopyW::new(self, 0)
     }
     #[doc = "Bits 1:2 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1berot(&mut self) -> C1berotW<Strb1Spec> {
+    pub fn c1berot(&mut self) -> C1berotW<'_, Strb1Spec> {
         C1berotW::new(self, 1)
     }
     #[doc = "Bit 3 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bestall(&mut self) -> C1bestallW<Strb1Spec> {
+    pub fn c1bestall(&mut self) -> C1bestallW<'_, Strb1Spec> {
         C1bestallW::new(self, 3)
     }
     #[doc = "Bit 4 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1beadvance(&mut self) -> C1beadvanceW<Strb1Spec> {
+    pub fn c1beadvance(&mut self) -> C1beadvanceW<'_, Strb1Spec> {
         C1beadvanceW::new(self, 4)
     }
     #[doc = "Bit 5 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeaka(&mut self) -> C1bepeakaW<Strb1Spec> {
+    pub fn c1bepeaka(&mut self) -> C1bepeakaW<'_, Strb1Spec> {
         C1bepeakaW::new(self, 5)
     }
     #[doc = "Bit 6 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakb(&mut self) -> C1bepeakbW<Strb1Spec> {
+    pub fn c1bepeakb(&mut self) -> C1bepeakbW<'_, Strb1Spec> {
         C1bepeakbW::new(self, 6)
     }
     #[doc = "Bit 7 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakc(&mut self) -> C1bepeakcW<Strb1Spec> {
+    pub fn c1bepeakc(&mut self) -> C1bepeakcW<'_, Strb1Spec> {
         C1bepeakcW::new(self, 7)
     }
     #[doc = "Bit 8 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn c1bepeakab(&mut self) -> C1bepeakabW<Strb1Spec> {
+    pub fn c1bepeakab(&mut self) -> C1bepeakabW<'_, Strb1Spec> {
         C1bepeakabW::new(self, 8)
     }
     #[doc = "Bit 9 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt0(&mut self) -> Systcapt0W<Strb1Spec> {
+    pub fn systcapt0(&mut self) -> Systcapt0W<'_, Strb1Spec> {
         Systcapt0W::new(self, 9)
     }
     #[doc = "Bit 10 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt1(&mut self) -> Systcapt1W<Strb1Spec> {
+    pub fn systcapt1(&mut self) -> Systcapt1W<'_, Strb1Spec> {
         Systcapt1W::new(self, 10)
     }
     #[doc = "Bit 11 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn systcapt2(&mut self) -> Systcapt2W<Strb1Spec> {
+    pub fn systcapt2(&mut self) -> Systcapt2W<'_, Strb1Spec> {
         Systcapt2W::new(self, 11)
     }
     #[doc = "Bit 12 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmatrg(&mut self) -> DmatrgW<Strb1Spec> {
+    pub fn dmatrg(&mut self) -> DmatrgW<'_, Strb1Spec> {
         DmatrgW::new(self, 12)
     }
     #[doc = "Bit 13 - Internal. Only to be used through TI provided API."]
     #[inline(always)]
-    #[must_use]
-    pub fn s2rtrg(&mut self) -> S2rtrgW<Strb1Spec> {
+    pub fn s2rtrg(&mut self) -> S2rtrgW<'_, Strb1Spec> {
         S2rtrgW::new(self, 13)
     }
 }
-#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`strb1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Internal. Only to be used through TI provided API.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`strb1::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Strb1Spec;
 impl crate::RegisterSpec for Strb1Spec {
     type Ux = u32;
@@ -511,10 +498,6 @@ impl crate::RegisterSpec for Strb1Spec {
 #[doc = "`write(|w| ..)` method takes [`strb1::W`](W) writer structure"]
 impl crate::Writable for Strb1Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets STRB1 to value 0"]
-impl crate::Resettable for Strb1Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Strb1Spec {}

@@ -143,36 +143,31 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Disables undershoot detector in VGM."]
     #[inline(always)]
-    #[must_use]
-    pub fn ushtdetdis(&mut self) -> UshtdetdisW<VgmcfgSpec> {
+    pub fn ushtdetdis(&mut self) -> UshtdetdisW<'_, VgmcfgSpec> {
         UshtdetdisW::new(self, 0)
     }
     #[doc = "Bit 1 - Disables overshoot detector in VGM."]
     #[inline(always)]
-    #[must_use]
-    pub fn oshdetdis(&mut self) -> OshdetdisW<VgmcfgSpec> {
+    pub fn oshdetdis(&mut self) -> OshdetdisW<'_, VgmcfgSpec> {
         OshdetdisW::new(self, 1)
     }
     #[doc = "Bits 8:11 - These bits are used to generate VGM ATB mux selection control."]
     #[inline(always)]
-    #[must_use]
-    pub fn atbmuxsel(&mut self) -> AtbmuxselW<VgmcfgSpec> {
+    pub fn atbmuxsel(&mut self) -> AtbmuxselW<'_, VgmcfgSpec> {
         AtbmuxselW::new(self, 8)
     }
     #[doc = "Bits 16:19 - Spare bits"]
     #[inline(always)]
-    #[must_use]
-    pub fn spare(&mut self) -> SpareW<VgmcfgSpec> {
+    pub fn spare(&mut self) -> SpareW<'_, VgmcfgSpec> {
         SpareW::new(self, 16)
     }
     #[doc = "Bits 24:31 - Key must be written with value 0x5A for successful write to VGMCFG and to unlock register state. Write with any value other than 0x5A to KEY will be ignored and the register content is not updated. Read value of KEY is 0x0."]
     #[inline(always)]
-    #[must_use]
-    pub fn key(&mut self) -> KeyW<VgmcfgSpec> {
+    pub fn key(&mut self) -> KeyW<'_, VgmcfgSpec> {
         KeyW::new(self, 24)
     }
 }
-#[doc = "This register is used to configure the VGM module.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`vgmcfg::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`vgmcfg::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "This register is used to configure the VGM module.\n\nYou can [`read`](crate::Reg::read) this register and get [`vgmcfg::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`vgmcfg::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct VgmcfgSpec;
 impl crate::RegisterSpec for VgmcfgSpec {
     type Ux = u32;
@@ -182,8 +177,6 @@ impl crate::Readable for VgmcfgSpec {}
 #[doc = "`write(|w| ..)` method takes [`vgmcfg::W`](W) writer structure"]
 impl crate::Writable for VgmcfgSpec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets VGMCFG to value 0x03"]
 impl crate::Resettable for VgmcfgSpec {

@@ -703,78 +703,66 @@ impl R {
 impl W {
     #[doc = "Bit 0 - Conversion overflow interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn ovifg(&mut self) -> OvifgW<Imask0Spec> {
+    pub fn ovifg(&mut self) -> OvifgW<'_, Imask0Spec> {
         OvifgW::new(self, 0)
     }
     #[doc = "Bit 1 - Sequence conversion time overflow interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn tovifg(&mut self) -> TovifgW<Imask0Spec> {
+    pub fn tovifg(&mut self) -> TovifgW<'_, Imask0Spec> {
         TovifgW::new(self, 1)
     }
     #[doc = "Bit 2 - High threshold compare interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn highifg(&mut self) -> HighifgW<Imask0Spec> {
+    pub fn highifg(&mut self) -> HighifgW<'_, Imask0Spec> {
         HighifgW::new(self, 2)
     }
     #[doc = "Bit 3 - Low threshold compare interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn lowifg(&mut self) -> LowifgW<Imask0Spec> {
+    pub fn lowifg(&mut self) -> LowifgW<'_, Imask0Spec> {
         LowifgW::new(self, 3)
     }
     #[doc = "Bit 4 - In-range comparator interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn inifg(&mut self) -> InifgW<Imask0Spec> {
+    pub fn inifg(&mut self) -> InifgW<'_, Imask0Spec> {
         InifgW::new(self, 4)
     }
     #[doc = "Bit 5 - DMA done interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn dmadone(&mut self) -> DmadoneW<Imask0Spec> {
+    pub fn dmadone(&mut self) -> DmadoneW<'_, Imask0Spec> {
         DmadoneW::new(self, 5)
     }
     #[doc = "Bit 6 - Conversion underflow interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn uvifg(&mut self) -> UvifgW<Imask0Spec> {
+    pub fn uvifg(&mut self) -> UvifgW<'_, Imask0Spec> {
         UvifgW::new(self, 6)
     }
     #[doc = "Bit 7 - Mask for ASC done raw interrupt flag."]
     #[inline(always)]
-    #[must_use]
-    pub fn ascdone(&mut self) -> AscdoneW<Imask0Spec> {
+    pub fn ascdone(&mut self) -> AscdoneW<'_, Imask0Spec> {
         AscdoneW::new(self, 7)
     }
     #[doc = "Bit 8 - MEMRES0 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg0(&mut self) -> Memresifg0W<Imask0Spec> {
+    pub fn memresifg0(&mut self) -> Memresifg0W<'_, Imask0Spec> {
         Memresifg0W::new(self, 8)
     }
     #[doc = "Bit 9 - MEMRES1 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg1(&mut self) -> Memresifg1W<Imask0Spec> {
+    pub fn memresifg1(&mut self) -> Memresifg1W<'_, Imask0Spec> {
         Memresifg1W::new(self, 9)
     }
     #[doc = "Bit 10 - MEMRES2 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg2(&mut self) -> Memresifg2W<Imask0Spec> {
+    pub fn memresifg2(&mut self) -> Memresifg2W<'_, Imask0Spec> {
         Memresifg2W::new(self, 10)
     }
     #[doc = "Bit 11 - MEMRES3 conversion result interrupt mask."]
     #[inline(always)]
-    #[must_use]
-    pub fn memresifg3(&mut self) -> Memresifg3W<Imask0Spec> {
+    pub fn memresifg3(&mut self) -> Memresifg3W<'_, Imask0Spec> {
         Memresifg3W::new(self, 11)
     }
 }
-#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS0 to MIS0 when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::generic::Reg::read) this register and get [`imask0::R`](R).  You can [`reset`](crate::generic::Reg::reset), [`write`](crate::generic::Reg::write), [`write_with_zero`](crate::generic::Reg::write_with_zero) this register using [`imask0::W`](W). You can also [`modify`](crate::generic::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+#[doc = "Interrupt mask. This register selects interrupt sources which are allowed to pass from RIS0 to MIS0 when the corresponding bit-fields are set to 1.\n\nYou can [`read`](crate::Reg::read) this register and get [`imask0::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask0::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
 pub struct Imask0Spec;
 impl crate::RegisterSpec for Imask0Spec {
     type Ux = u32;
@@ -784,10 +772,6 @@ impl crate::Readable for Imask0Spec {}
 #[doc = "`write(|w| ..)` method takes [`imask0::W`](W) writer structure"]
 impl crate::Writable for Imask0Spec {
     type Safety = crate::Unsafe;
-    const ZERO_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
-    const ONE_TO_MODIFY_FIELDS_BITMAP: u32 = 0;
 }
 #[doc = "`reset()` method sets IMASK0 to value 0"]
-impl crate::Resettable for Imask0Spec {
-    const RESET_VALUE: u32 = 0;
-}
+impl crate::Resettable for Imask0Spec {}
