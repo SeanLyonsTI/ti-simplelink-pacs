@@ -4,11 +4,11 @@
    <version>1.0</version>
    <description>CC27x0 Family of Devices</description>
    <cpu>
-      <name>CM4</name>
-      <revision>r0p4</revision>
+      <name>CM33</name>
+      <revision>r1p0</revision>
       <endian>little</endian>
-      <mpuPresent>false</mpuPresent>
-      <fpuPresent>false</fpuPresent>
+      <mpuPresent>true</mpuPresent>
+      <fpuPresent>true</fpuPresent>
       <nvicPrioBits>4</nvicPrioBits>
       <vendorSystickConfig>false</vendorSystickConfig>
       <vtorPresent>true</vtorPresent>
