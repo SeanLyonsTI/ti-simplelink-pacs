@@ -1,62 +1,63 @@
-/// A struct that represents the CCFG flash region
-/// This struct is used to initialize the CCFG region at application compile time
-/// Details about the CCFG region can be found in the \
-/// [TRM](https://www.ti.com/lit/ug/swcu193/swcu193.pdf), in the Device Configuration chapter.
-///
-/// # Initialization
-///
-/// Since this struct must go in flash, it should be initialized as `pub static`.
-/// Its values should be constant initialized.
-///
-/// The used (`#[used]`) attribute is used to ensure that the CCFG struct is not optimized out by the linker.
-/// Since the CCFG struct is read by the boot ROM and other critical parts of the
-/// chip, it has a specific address, at the end of flash. To control placement of the struct in flash,
-/// the `#[link_section = ".ccfg"]` attribute must be used.
-///
-/// Finally, name mangling should be avoided with the `#[no_mangle]` attribute.
-///
-/// # Example
-///
-/// The following example will initialize the CCFG with default values.
-/// Note that the `Default` trait cannot be used because the CCFG must be
-/// constant initialized.
-/// ```
-/// #[used]
-/// #[no_mangle]
-/// #[link_section = ".ccfg"]
-/// pub static CCFG: Ccfg = Ccfg::new().update_crcs();
-/// ```
-///
-/// The linker script must also be updated, add this at the end of the file:
-///
-/// ```ld
-/// SECTIONS
-/// {
-///     .ccfg :
-///     {
-///         KEEP(*(.ccfg));
-///     } > FLASH_CCFG
-/// }
-/// ```
-///
-/// # CRCs
-///
-/// There are CRCs which are computed over certain fields of the CCFG.
-/// These CRCs are used by the boot ROM to validate the CCFG is correct and valid.
-/// If the CRCs are not correct, the device may not boot properly.
-///
-/// Thus, the CCFG struct's initialization must be always followed by a call to
-/// `update_crcs()`, which updates the CRCs with the current values in the struct.
-///
+//! A struct that represents the CCFG flash region
+//! This struct is used to initialize the CCFG region at application compile time
+//! Details about the CCFG region can be found in the \
+//! [TRM](https://www.ti.com/lit/ug/swcu193/swcu193.pdf), in the Device Configuration chapter.
+//!
+//! # Initialization
+//!
+//! Since this struct must go in flash, it should be initialized as `pub static`.
+//! Its values should be constant initialized.
+//!
+//! The used (`#[used]`) attribute is used to ensure that the CCFG struct is not optimized out by the linker.
+//! Since the CCFG struct is read by the boot ROM and other critical parts of the
+//! chip, it has a specific address, at the end of flash. To control placement of the struct in flash,
+//! the `#[link_section = ".ccfg"]` attribute must be used.
+//!
+//! Finally, name mangling should be avoided with the `#[no_mangle]` attribute.
+//!
+//! # Example
+//!
+//! The following example will initialize the CCFG with default values.
+//! Note that the `Default` trait cannot be used because the CCFG must be
+//! constant initialized.
+//! ```ignore
+//! #[used]
+//! #[no_mangle]
+//! #[link_section = ".ccfg"]
+//! pub static CCFG: Ccfg = Ccfg::new().update_crcs();
+//! ```
+//!
+//! The linker script must also be updated, add this at the end of the file:
+//!
+//! ```ld
+//! SECTIONS
+//! {
+//!     .ccfg :
+//!     {
+//!         KEEP(*(.ccfg));
+//!     } > FLASH_CCFG
+//! }
+//! ```
+//!
+//! # CRCs
+//!
+//! There are CRCs which are computed over certain fields of the CCFG.
+//! These CRCs are used by the boot ROM to validate the CCFG is correct and valid.
+//! If the CRCs are not correct, the device may not boot properly.
+//!
+//! Thus, the CCFG struct's initialization must be always followed by a call to
+//! `update_crcs()`, which updates the CRCs with the current values in the struct.
+//!
+
 use bitfield_struct::bitfield;
 
 /// Special values for bootloader vector table pointer
-pub const CCFG_BC_PBLDR_USE_FCFG: *const () = 0xFFFFFFF0 as *const ();
-pub const XCFG_BC_PBLDR_FORBID: *const () = 0xFFFFFFFC as *const ();
-pub const XCFG_BC_PBLDR_UNDEF: *const () = 0xFFFFFFFF as *const ();
+pub const CCFG_BC_PBLDR_USE_FCFG: u32 = 0xFFFFFFF0;
+pub const XCFG_BC_PBLDR_FORBID: u32 = 0xFFFFFFFC;
+pub const XCFG_BC_PBLDR_UNDEF: u32 = 0xFFFFFFFF;
 
 /// Special values for application vector table pointer
-pub const CCFG_BC_PAPP_NONE: *const () = 0xFFFFFFFF as *const ();
+pub const CCFG_BC_PAPP_NONE: u32 = 0xFFFFFFFF;
 
 #[bitfield(u32)]
 pub struct SerialRomBldrParam {
@@ -83,24 +84,21 @@ pub struct SerialRomBldrParam {
     pub res2: u8,
 }
 
-/// Bootloader/application configuration [0]: length 16B
+/// Bootloader/application configuration \[0\]: length 16B
 #[repr(C)]
 pub struct BootCfg {
-    /// Pointer to user bootloader vector table
-    pub p_bldr_vtor: *const (),
+    /// Address of the user bootloader vector table, or a special value
+    pub p_bldr_vtor: u32,
     /// Parameter passed to bootloader
     pub bldr_param: SerialRomBldrParam,
-    /// Pointer to application VTOR table
-    pub p_app_vtor: *const (),
+    /// Address of the application vector table. A number, not a symbol, so
+    /// that update_crcs() can run at compile time.
+    pub p_app_vtor: u32,
     /// CRC32 checksum
     pub crc32: u32,
 }
 
-// Safety: BootCfg is a compile-time constant and can be safely shared between threads
-unsafe impl Send for BootCfg {}
-unsafe impl Sync for BootCfg {}
-
-/// Device permissions [24]: length 4 B
+/// Device permissions \[24\]: length 4 B
 /// This is maximally-restrictive combined with similar field in FCFG
 #[bitfield(u32)]
 pub struct Permissions {
@@ -130,7 +128,7 @@ pub struct Permissions {
     pub allow_debug_port: u8,
 }
 
-/// Miscellaneous fields [28]: length 4B
+/// Miscellaneous fields \[28\]: length 4B
 #[bitfield(u32)]
 pub struct Misc {
     /// SACI timeout exponent (0=infinite, else (2^saciTimeoutExp)*64 ms)
@@ -144,7 +142,7 @@ pub struct Misc {
     pub res0: u32,
 }
 
-/// Flash protection [32]: length 32 B
+/// Flash protection \[32\]: length 32 B
 /// This is maximally-restrictive combined with similar field in FCFG
 #[repr(C)]
 pub struct FlashProt {
@@ -175,6 +173,8 @@ pub struct ChipEraseRetain {
     /// Set bits (sectors 0-31, 1/bit) define what a chip erase command can optionally retain
     pub main_sectors_0_31: u32,
     /// Set bits (sectors 32-255, 8/bit) define what a chip erase command can optionally retain
+    /// Bits 31:28 must be 1, as SysConfig sets them. Otherwise the SACI chip erase that
+    /// retains sectors fails.
     pub main_sectors_32_255: u32,
 }
 
@@ -204,7 +204,7 @@ pub struct DebugCfg {
     pub pwd_id: [u8; 8],
     /// Password hash
     pub pwd_hash: [u8; 32],
-    /// Reserved
+    /// CRC32 of the previous fields in debugCfg
     pub crc32: u32,
 }
 
@@ -213,19 +213,19 @@ pub struct DebugCfg {
 /// the linker file.
 #[repr(C)]
 pub struct Ccfg {
-    /// Bootloader/application configuration [0]: length 16B
+    /// Bootloader/application configuration \[0\]: length 16B
     pub boot_cfg: BootCfg,
-    /// HW options [16]: length 8 B
+    /// HW options \[16\]: length 8 B
     pub hw_opts: [u32; 2],
-    /// Device permissions [24]: length 4 B
+    /// Device permissions \[24\]: length 4 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub permissions: Permissions,
-    /// Miscellaneous fields [28]: length 4B
+    /// Miscellaneous fields \[28\]: length 4B
     pub misc: Misc,
-    /// Flash protection [32]: length 32 B
+    /// Flash protection \[32\]: length 32 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub flash_prot: FlashProt,
-    /// Optional HW initialization copy-list [64]: length x B
+    /// Optional HW initialization copy-list \[64\]: length x B
     /// Copy list applied before user application is entered. May be used by customer/SYSCFG to
     /// initialize hardware right before application is entered.
     /// Also used to pad out CCFG to correct size
@@ -240,6 +240,8 @@ pub struct Ccfg {
 }
 
 impl Ccfg {
+    // No Default: the value is built in a const context and needs update_crcs()
+    #[allow(clippy::new_without_default)]
     pub const fn new() -> Self {
         Ccfg {
             boot_cfg: BootCfg {
@@ -253,7 +255,7 @@ impl Ccfg {
                     .with_res1(0)
                     .with_serial_io_cfg_index(0)
                     .with_res2(0),
-                p_app_vtor: 0x00000000 as *const (),
+                p_app_vtor: 0,
                 crc32: 0x0BAD0BAD,
             },
             hw_opts: [0xFFFFFFFF; 2],
@@ -279,7 +281,7 @@ impl Ccfg {
                 res: 0xFFFFFFFF,
                 chip_erase_retain: ChipEraseRetain {
                     main_sectors_0_31: 0,
-                    main_sectors_32_255: 0,
+                    main_sectors_32_255: 0xF0000000,
                 },
                 res0: [0; 2],
             },

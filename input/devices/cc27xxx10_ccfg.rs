@@ -1,6 +1,7 @@
-/// A struct that represents the CCFG flash region for CC27xx devices
-/// This struct is used to initialize the CCFG region at application compile time
-/// Details about the CCFG region can be found in the TRM, in the Device Configuration chapter.
+//! A struct that represents the CCFG flash region for CC27xx devices
+//! This struct is used to initialize the CCFG region at application compile time
+//! Details about the CCFG region can be found in the TRM, in the Device Configuration chapter.
+
 use bitfield_struct::bitfield;
 
 // Flash sector size constant (2KB for CC27xx)
@@ -8,7 +9,7 @@ const FLASH_1T_SECTOR_SIZE: usize = 2048;
 
 /// Bootloader vector table pointer options
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-#[repr(usize)]
+#[repr(u32)]
 pub enum BootloaderVtor {
     /// Use FCFG bootloader
     UseFcfg = 0xFFFFFFF0,
@@ -18,26 +19,12 @@ pub enum BootloaderVtor {
     Undefined = 0xFFFFFFFF,
 }
 
-impl BootloaderVtor {
-    /// Convert to raw pointer
-    pub const fn as_ptr(self) -> *const () {
-        self as usize as *const ()
-    }
-}
-
 /// Application vector table pointer options
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-#[repr(usize)]
+#[repr(u32)]
 pub enum AppVtor {
     /// No application
     None = 0xFFFFFFFF,
-}
-
-impl AppVtor {
-    /// Convert to raw pointer
-    pub const fn as_ptr(self) -> *const () {
-        self as usize as *const ()
-    }
 }
 
 /// Permission values for CCFG fields
@@ -102,24 +89,21 @@ pub struct SerialRomBldrParam {
     pub res2: u8,
 }
 
-/// Bootloader/application configuration [0]: length 16B
+/// Bootloader/application configuration \[0\]: length 16B
 #[repr(C)]
 pub struct BootCfg {
-    /// Pointer to user bootloader vector table
-    pub p_bldr_vtor: *const (),
+    /// Address of the user bootloader vector table, or a special value
+    pub p_bldr_vtor: u32,
     /// Parameter passed to bootloader
     pub bldr_param: SerialRomBldrParam,
-    /// Pointer to application VTOR table
-    pub p_app_vtor: *const (),
+    /// Address of the application vector table. A number, not a symbol, so
+    /// that update_crcs() can run at compile time.
+    pub p_app_vtor: u32,
     /// CRC32 checksum
     pub crc32: u32,
 }
 
-// Safety: BootCfg is a compile-time constant and can be safely shared between threads
-unsafe impl Send for BootCfg {}
-unsafe impl Sync for BootCfg {}
-
-/// Device permissions [24]: length 4 B
+/// Device permissions \[24\]: length 4 B
 /// This is maximally-restrictive combined with similar fields in FCFG and SCFG
 #[bitfield(u32)]
 pub struct Permissions {
@@ -149,7 +133,7 @@ pub struct Permissions {
     pub allow_debug_port: u8,
 }
 
-/// Miscellaneous fields [28]: length 4B
+/// Miscellaneous fields \[28\]: length 4B
 #[bitfield(u32)]
 pub struct Misc {
     /// SACI timeout exponent (0=infinite, else (2^saciTimeoutExp)*64 ms)
@@ -206,7 +190,7 @@ pub struct ChipEraseRetain {
     pub main_sectors_256_511: u32,
 }
 
-/// Flash protection [32]: length 32 B
+/// Flash protection \[32\]: length 32 B
 /// This is maximally-restrictive combined with similar field in FCFG
 #[repr(C)]
 pub struct FlashProt {
@@ -248,19 +232,19 @@ pub struct DebugCfg {
 /// the linker file.
 #[repr(C)]
 pub struct Ccfg {
-    /// Bootloader/application configuration [0]: length 16B
+    /// Bootloader/application configuration \[0\]: length 16B
     pub boot_cfg: BootCfg,
-    /// Reserved [16]: length 8 B
+    /// Reserved \[16\]: length 8 B
     pub res0: [u32; 2],
-    /// Device permissions [24]: length 4 B
+    /// Device permissions \[24\]: length 4 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub permissions: Permissions,
-    /// Miscellaneous fields [28]: length 4B
+    /// Miscellaneous fields \[28\]: length 4B
     pub misc: Misc,
-    /// Flash protection [32]: length 32 B
+    /// Flash protection \[32\]: length 32 B
     /// This is maximally-restrictive combined with similar field in FCFG
     pub flash_prot: FlashProt,
-    /// Optional HW initialization copy-list [64]: length x B
+    /// Optional HW initialization copy-list \[64\]: length x B
     /// Copy list applied before user application is entered. May be used by customer/SYSCFG to
     /// initialize hardware right before application is entered.
     /// Also used to pad out CCFG to correct size
@@ -275,11 +259,13 @@ pub struct Ccfg {
 }
 
 impl Ccfg {
+    // No Default: the value is built in a const context and needs update_crcs()
+    #[allow(clippy::new_without_default)]
     pub const fn new() -> Self {
         Ccfg {
             boot_cfg: BootCfg {
                 // Use FCFG bootloader (0xFFFFFFF0)
-                p_bldr_vtor: BootloaderVtor::UseFcfg.as_ptr(),
+                p_bldr_vtor: BootloaderVtor::UseFcfg as u32,
                 bldr_param: SerialRomBldrParam::new()
                     .with_bldr_enabled(false)
                     .with_pin_trigger_enabled(false)
@@ -289,7 +275,7 @@ impl Ccfg {
                     .with_res1(0)
                     .with_serial_io_cfg_index(0)
                     .with_res2(0),
-                p_app_vtor: 0x00000000 as *const (),
+                p_app_vtor: 0,
                 // CRC32 - will be calculated by update_crcs()
                 crc32: 0x00000000,
             },
@@ -401,7 +387,3 @@ impl Ccfg {
         self
     }
 }
-
-// Safety: Ccfg is a compile-time constant and can be safely shared between threads
-unsafe impl Send for Ccfg {}
-unsafe impl Sync for Ccfg {}
