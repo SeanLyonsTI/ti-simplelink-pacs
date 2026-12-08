@@ -5,7 +5,7 @@
   <img alt="Texas Instruments Logo" src="https://www.ti.com/content/dam/ticom/images/identities/ti-brand/ti-hz-2c-pos-rgb.svg" width="300">
 </picture>
 
-# <TI SimpleLink PACs>
+# TI SimpleLink PACs
 
 This repository contains TI's `TI SimpleLink PACs` Software Development Kit (SDK).
 
@@ -33,8 +33,8 @@ The PACs are listed below:
 
 | PAC                 | Supported Devices                                                                      | TI SDK Link                                                                        | target                       |
 |---------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|------------------------------|
-| `cc23x0r5`          | CC2340R5                                                                               | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv6m-none-eabi`         |
-| `cc27xxx10`         | CC2745R10-Q1                                                                           | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv8m.main-none-eabihf`  |
+| `cc23x0r5`          | CC23x0R5 family                                                                        | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv6m-none-eabi`         |
+| `cc27xxx10`         | CC27xxx10 family                                                                       | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv8m.main-none-eabihf`  |
 
 ## Setup Instructions
 
